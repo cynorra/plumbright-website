@@ -21,7 +21,14 @@ const { title, description, schema = [], noindex = false, ogType = "website", og
 const ogImageUrl = new URL(ogImage, SITE.url).href;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const isHome = Astro.url.pathname === "/";
-const fullTitle = isHome ? `${SITE.name}: ${SITE.tagline}` : `${title} | ${SITE.name}`;
+// Search titles: keep "Page | Site" only while it fits ~60 chars; otherwise drop the site suffix, then fall back to the part before the first colon when that is still a meaningful title.
+const seoTitle = (t: string, site: string) => {
+  const full = `${t} | ${site}`;
+  if (full.length <= 60 || t.length <= 60) return full.length <= 60 ? full : t;
+  const head = t.split(/:\s/)[0];
+  return head.length >= 25 && head.length <= 60 ? head : t;
+};
+const fullTitle = isHome ? `${SITE.name}: ${SITE.tagline}` : seoTitle(title, SITE.name);
 
 // Site-wide entities. Pages reference them by @id instead of repeating them.
 const siteSchema = [
