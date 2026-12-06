@@ -601,5 +601,14 @@
     "title": "Concrete Stairs: Cubic Yards & Bags for Steps, Treads & Risers",
     "tool": "stairs",
     "prompt": "Authentic DIY jobsite close-up illustrating \"Concrete Stairs: Cubic Yards & Bags for Steps, Treads & Risers\", showing a partially formed concrete stair structure, a bag of concrete mix, a tape measure extended to show a tread depth, a calculator, and a trowel nearby, natural daylight, shallow depth of field, editorial construction photography. --ar 16:9 --style raw --v 6.0"
+  },
+  {
+    "index": 68,
+    "slug": "drywall-joint-compound-calculator-weight-per-sheet",
+    "fileName": "drywall-joint-compound-calculator-weight-per-sheet.webp",
+    "targetPath": "public/images/guides/drywall-joint-compound-calculator-weight-per-sheet.webp",
+    "title": "Drywall Joint Compound Calculator: Weight Needed per Sheet",
+    "tool": "drywall",
+    "prompt": "Authentic DIY jobsite close-up illustrating drywall joint compound calculation, showing an open bucket of joint compound, a drywall knife smoothing mud over taped seams on a sheet of drywall, a tape measure, and a calculator nearby, natural daylight, shallow depth of field, editorial home improvement photography --ar 16:9 --style raw --v 6.0"
   }
 ]
