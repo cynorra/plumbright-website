@@ -6,7 +6,7 @@ tool: paint
 updated: 2026-11-18
 ---
 
-**A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons of paint for two coats, so buy 2 gal.** That assumes a typical 350 sq ft per gallon coverage. The ceiling, if you paint it, takes another 1 gal of ceiling paint.
+**A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons of paint for two coats, so buy 2 gallons.** That assumes a typical 350 sq ft per gallon coverage. The ceiling, if you paint it, takes another 1 gallon of ceiling paint.
 
 ## The math for a 12 × 12 room
 
@@ -15,7 +15,7 @@ updated: 2026-11-18
 3. **Two coats:** 348 × 2 = 696 sq ft of coverage needed.
 4. **Gallons:** 696 ÷ 350 = **1.99 gallons**.
 
-Notice how close that is to exactly 2 gallons. Leave out the door and window and it becomes 2.19 gallons, which tips the purchase to 2 gal + 1 qt. In practice, two gallons does a 12 × 12 room with normal openings, and an extra quart covers touch-ups. With 9 ft walls it's 2.26 gallons: buy 2 gal + 2 qt.
+Notice how close that is to exactly 2 gallons. Leave out the door and window and it becomes 2.19 gallons, which tips the purchase to 2 gallons + 1 qt. In practice, two gallons does a 12 × 12 room with normal openings, and an extra quart covers touch-ups. With 9 ft walls it's 2.26 gallons: buy 2 gallons + 2 qt.
 
 One coat is 0.99 gallons, but a single coat rarely covers well unless you're repainting the same color. Plan on two.
 
@@ -27,15 +27,15 @@ Two coats, 350 sq ft per gallon, one door and one window per room:
 <table>
 <thead><tr><th>Room</th><th>Wall area, 8 ft walls (sq ft)</th><th>Gallons, 8 ft walls</th><th>Buy, 8 ft walls</th><th>Buy, 9 ft walls</th><th>Ceiling, 2 coats</th></tr></thead>
 <tbody>
-<tr><td>10 × 10 ft</td><td>284</td><td>1.62</td><td>2 gal</td><td>2 gal</td><td>1 gal</td></tr>
-<tr><td>10 × 12 ft</td><td>316</td><td>1.81</td><td>2 gal</td><td>2 gal + 1 qt</td><td>1 gal</td></tr>
-<tr><td>12 × 12 ft</td><td>348</td><td>1.99</td><td>2 gal</td><td>2 gal + 2 qt</td><td>1 gal</td></tr>
-<tr><td>12 × 14 ft</td><td>380</td><td>2.17</td><td>2 gal + 1 qt</td><td>2 gal + 2 qt</td><td>1 gal</td></tr>
-<tr><td>14 × 14 ft</td><td>412</td><td>2.35</td><td>2 gal + 2 qt</td><td>3 gal</td><td>1 gal + 1 qt</td></tr>
-<tr><td>12 × 16 ft</td><td>412</td><td>2.35</td><td>2 gal + 2 qt</td><td>3 gal</td><td>1 gal + 1 qt</td></tr>
-<tr><td>16 × 16 ft</td><td>476</td><td>2.72</td><td>3 gal</td><td>3 gal + 1 qt</td><td>1 gal + 2 qt</td></tr>
-<tr><td>16 × 20 ft</td><td>540</td><td>3.09</td><td>3 gal + 1 qt</td><td>3 gal + 2 qt</td><td>2 gal</td></tr>
-<tr><td>20 × 20 ft</td><td>604</td><td>3.45</td><td>3 gal + 2 qt</td><td>4 gal</td><td>2 gal + 2 qt</td></tr>
+<tr><td>10 × 10 ft</td><td>284</td><td>1.62</td><td>2 gallons</td><td>2 gallons</td><td>1 gallon</td></tr>
+<tr><td>10 × 12 ft</td><td>316</td><td>1.81</td><td>2 gallons</td><td>2 gallons + 1 qt</td><td>1 gallon</td></tr>
+<tr><td>12 × 12 ft</td><td>348</td><td>1.99</td><td>2 gallons</td><td>2 gallons + 2 qt</td><td>1 gallon</td></tr>
+<tr><td>12 × 14 ft</td><td>380</td><td>2.17</td><td>2 gallons + 1 qt</td><td>2 gallons + 2 qt</td><td>1 gallon</td></tr>
+<tr><td>14 × 14 ft</td><td>412</td><td>2.35</td><td>2 gallons + 2 qt</td><td>3 gallons</td><td>1 gallon + 1 qt</td></tr>
+<tr><td>12 × 16 ft</td><td>412</td><td>2.35</td><td>2 gallons + 2 qt</td><td>3 gallons</td><td>1 gallon + 1 qt</td></tr>
+<tr><td>16 × 16 ft</td><td>476</td><td>2.72</td><td>3 gallons</td><td>3 gallons + 1 qt</td><td>1 gallon + 2 qt</td></tr>
+<tr><td>16 × 20 ft</td><td>540</td><td>3.09</td><td>3 gallons + 1 qt</td><td>3 gallons + 2 qt</td><td>2 gallons</td></tr>
+<tr><td>20 × 20 ft</td><td>604</td><td>3.45</td><td>3 gallons + 2 qt</td><td>4 gallons</td><td>2 gallons + 2 qt</td></tr>
 </tbody>
 <caption>Gallon and quart purchases round up; 3 or more quarts round to another gallon, since it costs about the same.</caption>
 </table>
@@ -51,10 +51,10 @@ Labels quote anywhere from about 250 to 400 sq ft per gallon. Same 12 × 12 room
 <table>
 <thead><tr><th>Coverage</th><th>Gallons</th><th>Buy</th></tr></thead>
 <tbody>
-<tr><td>250 sq ft/gal</td><td>2.78</td><td>3 gal</td></tr>
-<tr><td>300 sq ft/gal</td><td>2.32</td><td>2 gal + 2 qt</td></tr>
-<tr><td>350 sq ft/gal</td><td>1.99</td><td>2 gal</td></tr>
-<tr><td>400 sq ft/gal</td><td>1.74</td><td>2 gal</td></tr>
+<tr><td>250 sq ft per gallon</td><td>2.78</td><td>3 gallons</td></tr>
+<tr><td>300 sq ft per gallon</td><td>2.32</td><td>2 gallons + 2 qt</td></tr>
+<tr><td>350 sq ft per gallon</td><td>1.99</td><td>2 gallons</td></tr>
+<tr><td>400 sq ft per gallon</td><td>1.74</td><td>2 gallons</td></tr>
 </tbody>
 <caption>Rough or textured walls, porous new drywall and deep colors land at the low end.</caption>
 </table>

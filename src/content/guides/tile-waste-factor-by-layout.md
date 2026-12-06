@@ -72,6 +72,14 @@ In a straight layout, the piece you cut off at one wall can often finish the row
 
 After the job, keep at least a few whole tiles, or a full box if you can. Tile lines get discontinued, and replacing one cracked tile years later is easy only if you have a match from the same lot. Count those spares inside your waste allowance, not on top of it.
 
+## Worked example: a small bathroom
+
+A 5 × 8 ft bathroom floor is 40 sq ft. In 12 × 12 in tile that is exactly 40 tiles before waste. The count table above shows that about 12 of those 40 positions meet a wall and need cutting, and small offcuts from a bathroom are rarely reusable, so use 15% even for a straight grid: 40 × 1.15 = 46 tiles. If the tile is sold in boxes of 10, that is 5 boxes (50 tiles), which leaves 4 spare tiles for a future repair. Check the box count on your own tile, because it varies by product.
+
+## Buy everything from one lot
+
+Order the whole job, waste included, in one purchase. Tile is fired in batches, and color and size can shift slightly from one lot to the next, which shows as a visible band when a later box is mixed in. The lot or shade number is printed on each box, so check that every box in your order matches before you open them.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

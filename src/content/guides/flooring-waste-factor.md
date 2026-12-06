@@ -86,6 +86,14 @@ The [flooring calculator](/flooring-calculator/) sets these automatically from t
 - **Lay out from the longest straight wall.**
 - **Open several boxes at once** and mix planks, so color and pattern variation spreads evenly and you spot damaged pieces early.
 
+## Whole house or room by room?
+
+When several rooms get the same flooring, calculate waste on the combined floor area rather than room by room, unless one room is clearly harder than the rest. For a 12 × 14 ft bedroom (168 sq ft), a 3.5 × 12 ft hallway (42 sq ft) and a 4 × 6 ft closet (24 sq ft), the total is 234 sq ft. Ordering 10% on the total gives 234 × 1.10 = 257.4, so about **258 sq ft**. Room by room, at 10% for the bedroom and 15% for the hallway and closet, you would order 184.8 + 48.3 + 27.6 = 260.7, so about **261 sq ft**. The two answers are close; the room-by-room figure only matters when the tight rooms are a large share of the job.
+
+## Material matters too
+
+The percentages above assume a plank that is cut cleanly and every piece is usable. Solid hardwood is graded, and boards with knots, splits or color mismatches are often set aside, so many installers lean toward the upper end of the range. Click-lock vinyl, laminate and engineered boards that are consistent from box to box are closer to the cutting-waste numbers in the table. Whatever you choose, open a few boxes before you start and check for damage while returns are still possible.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

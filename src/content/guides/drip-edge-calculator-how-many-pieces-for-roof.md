@@ -60,6 +60,17 @@ For the shingles, underlayment and the rest of the roof, use the [roofing calcul
 - **Materials.** Aluminum and galvanized steel are the usual choices. Do not mix dissimilar metals where they touch.
 - **Local rules.** Drip edge is required by the IRC at eaves and rakes of shingle roofs, but local amendments vary, so check yours.
 
+## Short runs and dormers
+
+The formula above assumes long runs. Every separate run ends in a cut, and the offcut is only useful if another run needs a piece that short. A 40 ft eave needs just over four pieces once the laps are counted, and a 5 ft dormer eave still consumes half a piece, with the other half wasted unless it can serve a second short run. If your roof has dormers, a porch roof or several levels, list each run separately, round each one up to whole pieces after allowing for the lap, and pair up short runs where you can. That is why a cut-up roof can need noticeably more pieces than the total length suggests.
+
+## Common counting mistakes
+
+- **Counting the ridge or hips.** Neither takes drip edge; only the eaves and rakes do.
+- **Measuring rakes along the ground.** A rake runs up the slope, so use the sloped length from the pitch multiplier, not the horizontal width of the gable.
+- **Forgetting the lap.** Ordering by length ÷ 10 leaves you a piece or two short once each joint overlaps.
+- **Buying exactly the count.** Corner miters and one bad cut are normal; keep the 10% allowance or at least one spare piece.
+
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.2.8.5 covers drip edge placement, laps and fastening; local adoption varies.

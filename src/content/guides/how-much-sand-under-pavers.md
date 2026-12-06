@@ -72,6 +72,20 @@ The sand only gives the pavers a bed to settle into. Loads spread through the co
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Call 811 before you dig, even for a shallow patio. Utility lines are sometimes closer to the surface than you'd expect.</div>
 
+## What a thicker sand layer costs
+
+The 1 in layer is a target, not a minimum you can casually exceed. Because the sand is spread over the whole patio, every extra fraction of an inch adds up. Per 100 sq ft:
+
+- **3/4 in** of sand is 6.25 cu ft, about 0.23 yd³.
+- **1 in** is 8.33 cu ft, about 0.31 yd³.
+- **1 1/2 in** is 12.5 cu ft, about 0.46 yd³.
+
+Going from 1 in to 1 1/2 in uses half again as much sand, and it does not help: a deep layer compresses unevenly under traffic and lets the pavers settle out of level. If the base is flat enough, a uniform 1 in layer is both cheaper and better.
+
+## Bags or bulk
+
+Bagged sand is convenient for a small repair or a walkway. For the 14 × 12 ft example above you would need 28 bags of 0.5 cu ft, and each bag has to be carried and cut open. Bulk sand by the half yard is delivered in one load and costs less per cubic foot, but you need a place to keep it dry and a way to move it. Cover the pile with a tarp so rain does not turn it into a heavy, wet mass before you screed it.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

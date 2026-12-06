@@ -72,6 +72,14 @@ Even a well-built gravel driveway needs a fresh top layer every few years, usual
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Call 811 before excavating, and check whether your town requires a permit for a new driveway or a curb cut onto the street.</div>
 
+## Matching the depth to your soil and traffic
+
+The 8 to 12 inch range depends on what is underneath and what drives over it. Firm, well-drained soil under a driveway used by cars can sit at the shallow end. Soft or clay soil, wet ground, and delivery or garbage trucks call for the deeper end plus geotextile fabric, because the stone has to spread the load over a weak subgrade. If you are unsure, dig a test hole where the driveway will go and look at what the soil is like at the bottom.
+
+## Crown, turnarounds and pads
+
+A crown that drops about 1/4 inch per foot from the center to each edge (about a 2% slope) is a common target; it sheds water without making the surface feel tilted. If your driveway has a turnaround, a parking pad or a wider apron at the street, treat each as its own rectangle, calculate it with the same three layers, and add the tons together. Curves are easiest to estimate by measuring the center line length and multiplying by the average width.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

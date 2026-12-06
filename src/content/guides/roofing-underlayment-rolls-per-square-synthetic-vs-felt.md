@@ -55,6 +55,14 @@ Synthetic rolls cover far more area per roll, so you handle fewer rolls and fewe
 
 For the rest of the roof, the [roofing calculator](/roofing-calculator/) estimates shingle bundles, underlayment and drip edge together, and [how many bundles of shingles in a square](/guides/how-many-bundles-of-shingles-in-a-square/) covers the shingles.
 
+## Felt or synthetic: what to compare
+
+Synthetic underlayment rolls are wider and cover more area per roll, and they are generally lighter and more tear-resistant than felt, but products differ in how long they may stay exposed before the roof covering goes on, so read the label for the exposure limit. Felt costs less per roll but a roll covers less. To compare fairly, use price per square: roll price ÷ effective squares per roll. A 15 lb felt roll covers 4.08 effective squares, while the 10-square synthetic roll above covers about 9.17, so a synthetic roll has to cost more than twice as much per roll before it stops being competitive.
+
+## Low slopes and special cases
+
+The method above assumes a conventional slope. Below 4:12 the code requires a different, more heavily lapped application, and valleys, eaves in cold climates and areas around chimneys may call for additional self-adhering membrane that is not part of this count. Add those areas separately and follow the product instructions and local code.
+
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.1.1 sets the underlayment lap and application rules; local adoption and amendments vary.

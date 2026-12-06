@@ -58,6 +58,14 @@ In the US, wallpaper is often priced per single roll but sold only in double rol
 
 Buy at least one extra roll, from the same batch or "run" number. Wallpaper from a later run can differ in shade, and if a strip tears or a wall turns out wider than measured, a matching roll is hard to find later.
 
+## Pattern matches change the count
+
+The strip length in step 3 depends on how the pattern lines up from one strip to the next. With a **straight match** every strip starts at the same point in the repeat, which is the case the worked example uses. With a **half-drop match** every second strip starts half a repeat lower, so some strips need up to half a repeat of extra length. A **random match** (many textures and stripes) needs no alignment at all and wastes the least. Check the label on the roll for the repeat size and match type before you count, because the same room can need an extra roll or two depending on the match.
+
+## Windows and doors
+
+Subtract only doors from the width, as in step 1. Over and under a window you still hang full strips, and the short pieces cut from them must continue the pattern, so the paper above and below the opening is not saved. If your room has several large openings or an alcove, count each wall as its own run of strips rather than using the room perimeter.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

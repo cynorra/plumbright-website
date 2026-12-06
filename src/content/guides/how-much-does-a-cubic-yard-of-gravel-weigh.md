@@ -60,6 +60,14 @@ Weight is the reason most people get gravel delivered. A cubic yard of stone is 
 
 A 0.5 cu ft bag of pea gravel weighs about 48 lb at the weight we use, and it takes 54 such bags to make one cubic yard. Bags make sense for a few square feet of decorative stone; for anything past about a yard, bulk delivery is cheaper and much less work.
 
+## Delivered yards versus placed yards
+
+Stone leaves the quarry loose, and it settles when you spread and compact it. A yard that was delivered will fill somewhat less than a yard of finished, compacted depth, which is why calculators add 10% to 15% for compaction. If you order the exact volume of your hole, you will usually come up short on a compacted base. The [gravel driveway depth and layers guide](/guides/gravel-driveway-depth-and-layers/) shows how the allowance is applied layer by layer.
+
+## Read the delivery ticket
+
+Quarries bill from the weight on the scale ticket, which is the weight of the loaded truck minus the empty truck. That ticket is the real number for what you received, whatever the table above says. If you are checking whether an order was fair, convert the ticket weight to yards using your supplier's lb per yard figure, and ask them to explain a large difference.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

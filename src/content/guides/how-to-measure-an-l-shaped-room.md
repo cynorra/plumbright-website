@@ -87,6 +87,14 @@ Tape measures read in feet and inches, but the math needs decimal feet. Divide t
 
 Once you have the total, enter it in the [tile calculator](/tile-calculator/) with the "I know the sq ft" option to get tile and box counts.
 
+## Check your total before you order
+
+Two quick checks catch most measuring mistakes. First, work the room both ways. If the split method and the subtract method differ by more than a square foot, one tape reading is wrong. Second, sanity-check the answer against the bounding box: the total must be smaller than the longest wall times the widest wall (here 14 × 12 = 168 sq ft) and larger than either rectangle on its own (96 and 42 sq ft). The 138 sq ft answer sits comfortably between those limits.
+
+## Add waste for the extra corners
+
+An L-shaped room has more wall segments and an inside corner, so it needs more cuts than a plain rectangle. A common rule of thumb is 10% extra for straight-lay tile or plank and about 15% for diagonal or patterned layouts. For the 138 sq ft example that is 138 × 1.10 = 151.8, so order for **152 sq ft**, or 138 × 1.15 = 158.7, so **159 sq ft** for a diagonal lay. The [flooring waste factor guide](/guides/flooring-waste-factor/) explains how to choose between them.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

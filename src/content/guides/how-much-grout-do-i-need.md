@@ -75,6 +75,17 @@ Always check the grout maker's stated joint-width range.
 - **Buy one color lot.** Grout color varies between batches, just like tile.
 - **Keep a little extra** for repairs. A small bag of the same color makes future fixes invisible.
 
+## Check the 12 × 12 number yourself
+
+You can verify the chart with the formula. A square foot of 12 × 12 in tile has 24 in of joint. At 1/8 in wide and 3/8 in deep that is 24 × 0.125 × 0.375 = 1.125 cubic inches of grout. Over 100 sq ft that is 112.5 cubic inches, and at about 12 cubic inches per pound it comes to 9.4 lb, matching the 1/8 in column in the table. Doing this for your own tile takes a minute and shows why wide joints and small tiles change the answer so much: joint width multiplies the volume directly, and smaller tiles put more joint into every square foot.
+
+## What changes the amount in practice
+
+- **Rectified tile.** Tile with precisely cut edges can be set with narrower joints, often down to 1/16 in, which uses far less grout than the 1/8 in default.
+- **Textured or uneven edges.** Natural stone, handmade and pressed tile have irregular edges and surface, so the joints take more grout than the formula says. Add more than 10%.
+- **Tile thickness.** Thicker tile means deeper joints. Check the actual thickness of your tile, not the typical value.
+- **Wasted mix.** Cement grout that sets in the bucket is lost. Mixing in small batches avoids it.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
