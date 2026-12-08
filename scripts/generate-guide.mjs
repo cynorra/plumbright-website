@@ -297,7 +297,7 @@ EDITORIAL QUALITY MANDATES:
    - AVOID cookie-cutter generic headings like exact "## How the Formula Works" or "## Material Estimation Table".
    - Instead, craft topic-specific headings tailored to the topic (e.g. for rebar: "## How to Calculate Rebar Footing and Grid Needs", "## Rebar Size and Spacing Decision Matrix", "## Worked Example: 12x12 Patio Slab", "## Expansion Joints and Lap Splice Rules").
    - Must include a complete Markdown/HTML table wrapped in <div class="table-wrap"><table>...</table></div>.
-6. MANDATORY LENGTH: The body MUST be detailed and comprehensive, containing at least 650 words of thorough technical explanation.
+6. MANDATORY LENGTH: The body MUST be detailed and comprehensive, containing at least 900 words of thorough technical explanation.
 7. STRICT ANTI-DUPLICATION:
    - NEVER repeat or paraphrase any topic already written.
    - NEVER use generic formula titles like "The Ultimate Guide to...", "Complete Guide to...", "Everything You Need to Know".
@@ -334,7 +334,7 @@ Target Tool: "${targetTopic.tool}"
 Format Type: "${targetTopic.formatType || 'Material Calculation'}"
 Strategic Hook: "${targetTopic.clickHook || 'Provide step-by-step formula math and bag conversion tables.'}"
 Target Keyword: "${targetTopic.primaryKeyword}"
-Target Word Count: 600 - 950 words.
+Target Word Count: 900 - 1200 words.
 
 Structure Requirements:
 1. Opening bold AEO summary paragraph.
