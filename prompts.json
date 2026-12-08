@@ -610,5 +610,14 @@
     "title": "Drywall Joint Compound Calculator: Weight Needed per Sheet",
     "tool": "drywall",
     "prompt": "Authentic DIY jobsite close-up illustrating drywall joint compound calculation, showing an open bucket of joint compound, a drywall knife smoothing mud over taped seams on a sheet of drywall, a tape measure, and a calculator nearby, natural daylight, shallow depth of field, editorial home improvement photography --ar 16:9 --style raw --v 6.0"
+  },
+  {
+    "index": 69,
+    "slug": "sod-roll-vs-sod-square-coverage-calculator",
+    "fileName": "sod-roll-vs-sod-square-coverage-calculator.webp",
+    "targetPath": "public/images/guides/sod-roll-vs-sod-square-coverage-calculator.webp",
+    "title": "Sod Calculator Square Feet to Pallets: Exact Yardage Math",
+    "tool": "area",
+    "prompt": "Authentic DIY jobsite close-up illustrating sod square feet and pallet calculation, showing fresh green sod rolls on prepared topsoil, a wooden pallet, a tape measure extended across the grass, a square spade, and a calculator nearby, natural daylight, shallow depth of field, editorial landscaping photography --ar 16:9 --style raw --v 6.0"
   }
 ]

@@ -17,7 +17,7 @@
 
 ---
 
-## Tüm 68 Blog Yazısı İçin Özel Görsel Promptları
+## Tüm 69 Blog Yazısı İçin Özel Görsel Promptları
 
 | # | Dosya Adı (`public/images/guides/`) | Konu / Başlık | Midjourney / Flux Promptu |
 |---|---|---|---|
@@ -89,3 +89,4 @@
 | 66 | `concrete-footing-depth-and-width.webp` | **Concrete Footing Depth and Width: Frost Line and Load Sizing** (concrete) | `Authentic jobsite close-up illustrating "Concrete Footing Depth and Width: Frost Line and Load Sizing", showing a partially dug footing trench with a tape measure extended to show depth, rebar, a soil auger, and a calculator nearby, natural daylight, shallow depth of field, editorial construction photography. --ar 16:9 --style raw --v 6.0` |
 | 67 | `concrete-stairs-cubic-yards-bags.webp` | **Concrete Stairs: Cubic Yards & Bags for Steps, Treads & Risers** (stairs) | `Authentic DIY jobsite close-up illustrating "Concrete Stairs: Cubic Yards & Bags for Steps, Treads & Risers", showing a partially formed concrete stair structure, a bag of concrete mix, a tape measure extended to show a tread depth, a calculator, and a trowel nearby, natural daylight, shallow depth of field, editorial construction photography. --ar 16:9 --style raw --v 6.0` |
 | 68 | `drywall-joint-compound-calculator-weight-per-sheet.webp` | **Drywall Joint Compound Calculator: Weight Needed per Sheet** (drywall) | `Authentic DIY jobsite close-up illustrating drywall joint compound calculation, showing an open bucket of joint compound, a drywall knife smoothing mud over taped seams on a sheet of drywall, a tape measure, and a calculator nearby, natural daylight, shallow depth of field, editorial home improvement photography --ar 16:9 --style raw --v 6.0` |
+| 69 | `sod-roll-vs-sod-square-coverage-calculator.webp` | **Sod Calculator Square Feet to Pallets: Exact Yardage Math** (area) | `Authentic DIY jobsite close-up illustrating sod square feet and pallet calculation, showing fresh green sod rolls on prepared topsoil, a wooden pallet, a tape measure extended across the grass, a square spade, and a calculator nearby, natural daylight, shallow depth of field, editorial landscaping photography --ar 16:9 --style raw --v 6.0` |
