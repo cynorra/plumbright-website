@@ -80,6 +80,23 @@ jobs:
             git push origin main
           fi
 
+      # Rewritten guides reach the live site one a day (never in bulk). Runs even if generation failed.
+      - name: Release one queued rewrite
+        if: always()
+        run: |
+          node scripts/push-rewrites.mjs
+          if git diff --quiet -- scripts/data/rewrite-queue.json; then exit 0; fi
+          git config user.name "Plumbright Bot"
+          git config user.email "bot@plumbright.com"
+          git commit -qm "content: release one queued rewrite" -- scripts/data/rewrite-queue.json
+          git pull --rebase --autostash origin main
+          git push origin main
+          gh workflow run deploy.yml --ref main
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       # The run only counts as green when the new guide is really reachable on the live site.
       - name: Deploy and verify the guide is live
         if: steps.commit.outputs.slug != ''

@@ -432,6 +432,14 @@ Structure Requirements:
 }
 
 async function main() {
+  // No bulk publishing: at most 2 guides go live per day (new posts + rewrites).
+  if (process.argv.includes('--publish')) {
+    const day = getNextPublishDate();
+    let rewrites = 0;
+    try { rewrites = JSON.parse(readFileSync('scripts/data/rewrite-queue.json', 'utf8')).lastPushed === day ? 1 : 0; } catch {}
+    const taken = existingGuidesSummary.filter((g) => g.date === day).length + rewrites;
+    if (taken >= 2) { console.log(`Daily limit reached for ${day} (${taken} guides). Nothing generated.`); return; }
+  }
   const targetTopic = await getNextTopic();
   const targetDate = getNextPublishDate();
 
