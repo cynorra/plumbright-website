@@ -4,60 +4,45 @@ description: "Crushed stone versus pea gravel for driveways and walkways: how an
 published: 2026-11-28
 draft: true
 tool: gravel
+updated: 2026-12-09
 ---
-**Crushed stone (angular gravel with sharp edges) interlocks and compacts into a firm, drivable surface that stays in place under car tires and snowplows, whereas pea gravel (rounded, smooth river rock) constantly shifts like ball bearings under foot and vehicle traffic.** For driveways and sloped paths, crushed stone (#411 or crusher run) is required; pea gravel is strictly suited for flat garden walkways, decorative borders, or playground bedding.
 
-## Angular vs Rounded Aggregate: The Engineering Difference
+**Crushed stone has sharp, angular edges that lock together when compacted, so it makes a firm surface that stays put under tires. Pea gravel is rounded and smooth, so it shifts underfoot and under wheels and cannot be compacted into a hard surface.** For driveways and slopes, use crushed stone, often a compactable mix with fines (sold as crusher run or road base, depending on the region). Pea gravel suits flat walkways, borders and play areas.
 
-The mechanical performance of gravel depends on how the rock particles were formed:
+## Angular versus rounded stone
 
-- **Crushed Stone (Angular Aggregate):** Mechanically fractured rock (limestone, granite, or traprock). The sharp, irregular faces interlock tightly when compacted with a plate compactor or heavy roller. Fines fill the voids, creating an almost concrete-like hardpack that resists wheel rutting.
-- **Pea Gravel (Rounded Aggregate):** Naturally tumbled in rivers or glacial deposits (sizes 3/8 to 5/8 in). Because the stones are smooth and round with no fines, they cannot interlock or compact. They shift continuously under load, sink under car tires, and wash out on slopes exceeding 3 degrees.
-
-## Material Comparison Table: Crushed Stone vs Pea Gravel
+- **Crushed stone** is rock that has been fractured, so every piece has rough faces. Compacted with a plate compactor or roller, the pieces interlock and the fines fill the gaps, giving a hard-packed layer that resists rutting.
+- **Pea gravel** is naturally rounded, typically 3/8 to 5/8 in. Without sharp faces and fines it does not interlock, so it moves under load and can wash downhill on a slope.
 
 <div class="table-wrap">
 <table>
-<thead>
-<tr>
-<th>Property</th>
-<th>Crushed Stone (#57 / Crusher Run)</th>
-<th>Pea Gravel (3/8" Rounded)</th>
-<th>Recommended Application</th>
-</tr>
-</thead>
+<thead><tr><th>Property</th><th>Crushed stone</th><th>Pea gravel</th></tr></thead>
 <tbody>
-<tr><td>Particle Shape</td><td>Sharp, angular, irregular edges</td><td>Smooth, rounded river pebbles</td><td>Crushed for stability; Pea for bare feet</td></tr>
-<tr><td>Compaction Ability</td><td>High (forms solid hardpack with fines)</td><td>Zero (cannot be compacted)</td><td>Driveways require crushed hardpack</td></tr>
-<tr><td>Vehicle Rutting</td><td>Minimal once settled and rolled</td><td>Severe (tires spin and dig ruts)</td><td>Crushed for cars; Pea for light walking</td></tr>
-<tr><td>Drainage Speed</td><td>Moderate to high</td><td>Immediate (high void ratio)</td><td>Both drain well; Pea for French drains</td></tr>
-<tr><td>Weight per Cubic Yard</td><td>1.40 tons (2,800 lbs)</td><td>1.30 tons (2,600 lbs)</td><td>Estimate tonnage accurately for delivery</td></tr>
-<tr><td>Recommended Depth</td><td>3 to 4 inches over base</td><td>2 to 3 inches over fabric</td><td>Pea deeper than 3 in is hard to walk on</td></tr>
+<tr><td>Shape</td><td>Angular</td><td>Rounded</td></tr><tr><td>Compacts into a hard surface</td><td>Yes, especially with fines</td><td>No</td></tr><tr><td>Tire traffic</td><td>Holds up once compacted</td><td>Shifts and ruts</td></tr><tr><td>Drainage</td><td>Good</td><td>Very good</td></tr><tr><td>Weight per cubic yard</td><td>About 1.4 tons</td><td>About 1.3 to 1.4 tons</td></tr><tr><td>Typical depth for walkways</td><td>3 to 4 in over a base</td><td>2 to 3 in; deeper is hard to walk on</td></tr>
 </tbody>
-<caption>Both aggregates require heavy-duty geotextile landscape fabric underneath to prevent soil mixing.</caption>
+<caption>Typical figures. Weight depends on the stone and moisture, so use your supplier's figure for ordering.</caption>
 </table>
 </div>
 
-## Step-by-Step Walkway Installation Rules
+## Installing a walkway
 
-To install either material without migration:
+1. **Excavate** to the depth of the base plus the surface layer, about 4 in for a pedestrian path. Driveways need a much deeper, compacted base; ask your supplier or an installer what your soil and traffic call for.
+2. **Install edging** that stands slightly above the finished surface, so the stone cannot spread into the lawn.
+3. **Lay geotextile fabric** on the compacted subgrade to keep soil and stone from mixing. Thin plastic sheeting tears under the weight of stone.
+4. **Spread and compact** the stone in layers.
 
-1. **Excavation Depth:** Dig 4 inches deep for pedestrian walkways. For driveways using crushed stone, excavate 10 to 12 inches to allow a coarse #3 base layer.
-2. **Edging Restraints:** Install rigid steel, aluminum, or heavy timber landscape edging standing 1/2 inch above the finished stone surface. Without edging, both crushed stone and pea gravel spread into lawn grass within weeks.
-3. **Underlayment:** Lay non-woven geotextile fabric. Avoid thin plastic weed barrier, which tears under stone pressure.
-4. **Volume Formula:** Length (ft) × Width (ft) × Depth (ft) ÷ 27 = Cubic Yards. Multiply cubic yards by 1.35 to get tons.
+**Volume:** length (ft) × width (ft) × depth (ft) ÷ 27 = cubic yards, then multiply by the weight per cubic yard to get tons. For example, a 3 × 40 ft path at 4 in deep is 3 × 40 × 0.333 ÷ 27 = 1.48 cubic yards, which is about 2.1 tons at 1.4 tons per yard. Add 10% for settling and uneven ground.
 
-## Snow Removal and Seasonal Maintenance Differences
+## Snow and seasonal upkeep
 
-Winter maintenance is one of the most frequently overlooked factors when choosing between crushed stone and pea gravel:
+- **Plowing:** compacted crushed stone takes a plow blade well, but set the blade slightly above the surface so it does not scoop up the stone. Loose pea gravel is easily thrown by plows and blowers.
+- **Leaves:** a leaf blower on a low setting moves leaves off compacted stone; on loose pea gravel it also moves the gravel.
+- **Topping up:** both materials need a fresh layer every few years where traffic wears them down.
+- **Grids:** plastic cellular grids filled with gravel keep rounded stone from shifting under light vehicles and are an alternative where the look of pea gravel is wanted.
 
-- **Plowing and Snow Blowing:** Compacted crushed stone (#411 or crusher run) freezes into a rigid, monolithic slab during cold weather. A snowplow with a rubber cutting edge or a snowblower set 1/2 inch off the deck glides over the surface without throwing rocks into the lawn. Pea gravel, by contrast, never freezes solid; snowblower augers pull loose round pebbles into the impeller and throw them like shrapnel, ruining lawns and denting car doors.
-- **Raking and Leaf Clearing:** In autumn, clearing leaves from crushed stone is straightforward with a leaf blower held at a low angle. Pea gravel blows away along with dry leaves, requiring constant raking and seasonal replenishment.
-- **Stabilization Grid Alternative:** If you love the aesthetic appeal of smooth pea gravel for patios or light driving pads, consider installing permeable honeycomb stabilizer grids (such as TRUEGRID or CORE Gravel). These plastic cellular pavers lock the round pebbles into place, preventing sinking and rutting while preserving natural surface drainage.
-
-To calculate exact tonnage, cubic yards, and delivery loads for your project dimensions, use our [gravel calculator](/gravel-calculator/).
+To work out the volume and tons for your own path, use the [gravel calculator](/gravel-calculator/).
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.
+- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

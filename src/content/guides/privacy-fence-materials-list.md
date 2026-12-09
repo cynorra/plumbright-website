@@ -48,13 +48,11 @@ The [fence calculator](/fence-calculator/) redoes all of this for any length, he
 - Circular saw, drill/driver, and a nail gun if you're nailing pickets
 - Wheelbarrow and hoe for mixing concrete, and braces to hold posts plumb
 
-## Wood Preservative Ratings and Gate Diagonal Bracing
+## Treated lumber, gate bracing and squaring corners
 
-Before purchasing lumber for a 100-foot installation, double check quality specs that dictate the fence's lifespan:
-
-- **Lumber Treatment Tag (AWPA UC4A):** Check the plastic end-stapled tag on every 4x4 post. Building supply stores stock both UC3B (above-ground only) and **UC4A (ground contact)**. Setting UC3B posts directly into damp concrete holes results in subterranean rot within 5 to 7 years. Demand UC4A rated timber for all posts.
-- **Gate Anti-Sag Geometry (The Compression Brace Rule):** When building the 4-foot gate frame, always install a diagonal 2x4 wood brace running from the **bottom hinge corner up to the top latch corner**. This puts the diagonal board under compression, transferring gate weight back down into the heavy hinge post. Installing the diagonal in the opposite direction puts it under tension, causing the gate to sag into the dirt within weeks.
-- **The 3-4-5 Corner Squaring Rule:** Ensure property corners form precise 90-degree right angles using basic carpentry geometry: measure 3 feet along one string line, 4 feet along the intersecting perpendicular line, and adjust the corner stake until the diagonal hypotenuse measures exactly 5 feet.
+- **Treatment tag:** the tag on a post shows its use category. Posts that touch the ground or sit in concrete need a ground-contact rating (AWPA UC4A is a common one); lumber rated only for above-ground use is meant for rails and pickets, not posts.
+- **Gate brace:** a diagonal board runs from the bottom corner on the hinge side up to the top corner on the latch side. In that direction it is in compression and holds the gate square; in the other direction the gate sags.
+- **Squaring corners:** the 3-4-5 method checks a right angle: mark 3 ft along one line and 4 ft along the other, and adjust until the diagonal between the marks is exactly 5 ft.
 
 ## Before you dig
 

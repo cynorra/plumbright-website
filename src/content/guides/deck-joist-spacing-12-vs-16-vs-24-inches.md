@@ -1,62 +1,52 @@
 ---
-title: "Deck Post Sizing: When 4x4 Is Allowed vs When Code Requires 6x6"
-description: "Compare 4x4 vs 6x6 deck support posts under IRC building codes. Maximum allowed heights, tributary load tables, and beam notch requirements."
+title: "Deck Post Size: 4x4 vs 6x6 and How Tall a Post Can Be"
+description: "The IRC limits deck post height by post size: 6 ft 9 in for a 4x4, 8 ft for a 4x6, 14 ft for a 6x6. How to pick, how notching works and how to find post load."
 published: 2026-11-29
 draft: true
 tool: deck
+updated: 2026-12-09
 ---
-**The International Residential Code (IRC) permits 4x4 deck posts only up to a maximum height of 8 feet under light tributary loads (under 36 sq ft), while all second-story decks, heavy beam spans, and posts exceeding 8 feet in height strictly require 6x6 timber.** Furthermore, many local jurisdictions prohibit notched 4x4 posts entirely, requiring 6x6 lumber so beams can bear directly on solid wood rather than fastening hardware.
 
-## Understanding IRC Deck Post Sizing Limits
-
-The structural posts transfer the entire live weight (people, furniture, snow) and dead weight (framing, decking) to concrete footings. Undersized posts bow under compressive stress or fail under lateral wind loads:
-
-- **4x4 Posts (Actual 3.5 × 3.5 in):** Approved only for ground-level or low-height platform decks up to 8 ft tall with small post tributary areas (under 36 sq ft).
-- **6x6 Posts (Actual 5.5 × 5.5 in):** Required for all posts taller than 8 feet (up to 14 ft max height), multi-level decks, and any installation where the beam is notched into the post.
-- **Notching Rules:** Code requires beams to bear on solid wood. A 2-ply 2x beam takes up 3.0 inches of bearing width. Notching a 4x4 leaves only 0.5 inches of wood, which violates IRC R507. A 6x6 notched for a 2-ply beam leaves a strong 2.5 inches of solid shoulder.
-
-## Deck Post Sizing & Maximum Height Table
+**The International Residential Code limits how tall a deck post can be by its size, measured from the top of the footing to the underside of the beam: about 6 ft 9 in for a 4×4, 8 ft for a 4×6, and 14 ft for a 6×6 or 8×8 (Table R507.4 in recent editions).** A 6×6 costs little more than a 4×4 and gives the beam more wood to bear on, which is why many builders and building departments use 6×6 on every deck. Your local code is the final word, because jurisdictions adopt different editions and add amendments.
 
 <div class="table-wrap">
 <table>
-<thead>
-<tr>
-<th>Post Dimension</th>
-<th>Max Height (Tributary Area ≤ 36 sq ft)</th>
-<th>Max Height (Tributary Area ≤ 72 sq ft)</th>
-<th>Max Height (Tributary Area ≤ 120 sq ft)</th>
-<th>Beam Bearing Method</th>
-</tr>
-</thead>
+<thead><tr><th>Post</th><th>Actual size</th><th>Maximum height (IRC R507.4)</th></tr></thead>
 <tbody>
-<tr><td>4×4 Southern Pine</td><td>8 ft 0 in</td><td>6 ft 0 in</td><td>Not Allowed</td><td>Post-cap bracket only (no notch)</td></tr>
-<tr><td>4×4 Douglas Fir</td><td>6 ft 0 in</td><td>4 ft 0 in</td><td>Not Allowed</td><td>Post-cap bracket only (no notch)</td></tr>
-<tr><td>6×6 Southern Pine</td><td>14 ft 0 in</td><td>12 ft 0 in</td><td>10 ft 0 in</td><td>Notched shoulder or post-cap bracket</td></tr>
-<tr><td>6×6 Douglas Fir</td><td>14 ft 0 in</td><td>12 ft 0 in</td><td>9 ft 0 in</td><td>Notched shoulder or post-cap bracket</td></tr>
+<tr><td>4×4</td><td>3 1/2 × 3 1/2 in</td><td>6 ft 9 in</td></tr><tr><td>4×6</td><td>3 1/2 × 5 1/2 in</td><td>8 ft</td></tr><tr><td>6×6</td><td>5 1/2 × 5 1/2 in</td><td>14 ft</td></tr><tr><td>8×8</td><td>7 1/4 × 7 1/4 in</td><td>14 ft</td></tr>
 </tbody>
-<caption>Based on IRC Table R507.4. Heights measured from top of concrete footing to underside of beam.</caption>
+<caption>Height from the top of the footing to the underside of the beam. The table applies to single-level residential decks at the code live load of 40 psf. Check the edition your jurisdiction has adopted.</caption>
 </table>
 </div>
 
-## Lateral Racking and Diagonal Knee Bracing
+## Why 6×6 is the usual choice
 
-Vertical compressive strength is only one axis of structural safety. Tall decks are highly vulnerable to lateral racking (side-to-side wobble) caused by crowds walking or wind loads:
+- **More bearing for the beam.** A beam of two 2× boards is 3 in wide. On a 4×4 post, which is 3 1/2 in wide, there is almost no wood left if the post is notched to hold the beam. Many jurisdictions therefore do not allow notching a 4×4, and a 6×6 notched for the same beam keeps a much thicker shoulder.
+- **Stiffer against side loads.** A thicker post resists bowing and swaying better, which matters on a tall deck.
+- **Small price difference.** The cost gap between a 4×4 and a 6×6 for a whole deck is small compared with the total, and posts are the one part that is hard to replace later.
 
-- **Diagonal Knee Bracing:** The IRC dictates that all support posts taller than 4 to 6 feet must include diagonal 2x4 or 2x6 knee braces installed at a 45-degree angle between the post and the underside of the beam or joist. Braces must be fastened using 1/2-inch through-bolts with washers, not simple deck screws.
-- **Fastener Metallurgy (ACQ Corrosion):** Modern pressure-treated lumber is treated with Alkaline Copper Quaternary (ACQ) or Micronized Copper Azole (MCA), which contains high concentrations of elemental copper. Ordinary electro-galvanized or zinc-plated nails corrode through within years when exposed to copper and outdoor moisture. Use only **G185 triple-zinc hot-dipped galvanized** hardware or **Grade 304/316 stainless steel** for all post brackets, bolts, and structural structural lag screws.
+## How the beam connects to the post
 
-## Calculating Tributary Area for Deck Posts
+A beam can sit on top of the post with a post-cap connector, or the post can be notched so the beam bears on the notch and is bolted through. Whichever the plan shows, the connection has to be one the code or the deck guide allows for that post size. Notching removes wood where the post carries the most load, so the notch size and the bolts matter; the American Wood Council's DCA 6 prescriptive deck guide shows the accepted details.
 
-To verify your post size:
+## Finding the load a post carries
 
-1. **Calculate Post Spacing:** Multiply half the beam span by half the joist span supported by the post. For a post supporting a 10 ft beam (5 ft each side) and 12 ft joists (6 ft load), the tributary area is 5 × 6 = **30 sq ft**.
-2. **Select Lumber Grade:** In Southern Pine No. 2, 30 sq ft allows a 4x4 up to 8 ft high. However, upgrading to 6x6 costs less than $15 to $25 per post and provides substantially superior resistance to twisting and warping.
-3. **Hardware Attachment:** Always anchor the bottom of the post to the concrete footing using elevated standoff bases (e.g. Simpson Strong-Tie ABA/ABU) to keep end-grain wood 1 inch above concrete and prevent moisture rot.
+Each post carries the area of deck that drains to it: half the beam span on each side of the post by half the joist span on each side. A post supporting a 10 ft beam run (5 ft each side) and 12 ft joists (6 ft of joist load) has a tributary area of 5 × 6 = **30 sq ft**.
 
-To calculate deck joist lengths, board quantities, and framing materials for your project, visit our [deck calculator](/deck-calculator/).
+The code live load for a deck is 40 psf, and DCA 6 assumes about 10 psf for the weight of the deck itself, so the load on that post is 30 × (40 + 10) = **1,500 lb**. That load goes into the footing, which is sized from the soil's bearing capacity: divide the load by the soil's capacity in psf to get the footing area. Soil capacity is a local number that your building department can give you. See [our footing guide](/guides/concrete-footing-depth-and-width/).
+
+## Lateral bracing and post bases
+
+- **Bracing:** tall decks and free-standing decks need lateral bracing, usually diagonal knee braces between posts and the beam. The code and DCA 6 show when and how; follow the plan your building department approves.
+- **Post base:** a standoff base keeps the end grain of the post off the concrete, where moisture collects. Use a connector rated for the post size.
+- **Fasteners:** modern treated lumber corrodes plain steel faster than older treatments, so use hot-dipped galvanized or stainless hardware rated for the treatment. The lumber's tag or the treatment maker lists what is allowed.
+
+Joist and beam sizing is in our [deck beam span guide](/guides/deck-beam-span-rules-and-sizing-joists/). To count framing, boards and footings for your own deck, use the [deck calculator](/deck-calculator/).
+
+<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Most decks need a permit, and the plan reviewer checks posts, footings and connections. Confirm sizes with your building department before you build.</div>
 
 ## Sources
 
+- [UpCodes: IRC R507.4 deck posts](https://up.codes/s/deck-posts), UpCodes. The maximum post height by size.
+- [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Post, beam, footing and bracing details for residential decks.
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-- [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Prescriptive joist, beam and post tables for residential decks.
-- [Anne Arundel County deck guide, based on the 2021 IRC](https://www.aacounty.org/sites/default/files/2023-03/Deck_Guide.pdf), Anne Arundel County. Plain-language summary of IRC Tables R507.6 and R507.7.

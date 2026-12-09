@@ -49,21 +49,21 @@ The [brick and block calculator](/brick-calculator/) does this for any wall and 
 - **Half blocks** (8 × 8 face) and **cap blocks** (2 to 4 in thick) are counted separately: caps by wall length ÷ 16 in.
 - **Retaining wall blocks** have their own sizes and setbacks; use the maker's count per square foot of face.
 
-## Core Grouting and Rebar Reinforcement Rules
+## Reinforcement and grout
 
-Hollow concrete masonry units (CMU) depend on internal steel reinforcement and core-fill grout when supporting soil or structural roofs:
+Hollow concrete blocks are weak against sideways loads unless their cores are reinforced and filled with grout. How much depends on what the wall holds back or carries, so it is set by code or an engineer, not by a block count:
 
-- **Vertical Rebar Spacing:** Building codes typically specify #4 (1/2-inch) or #5 (5/8-inch) deformed rebar placed in the hollow cores every 32 to 48 inches on center, as well as on both sides of every door or window opening and at all corners. Rebar must lap at least 24 inches (48 bar diameters).
-- **Core-Fill Grout Calculation:** Standard 8x8x16 two-core blocks have approximately 0.17 cubic feet of hollow void per block. If you are grouting every third core (32-inch spacing), figure 0.057 cubic feet of high-slump fine pea-gravel grout per block. If grouting solid (required for retaining walls or below-grade foundations), calculate 1.0 cubic yard of grout for every 160 blocks.
-- **Bond Beams:** The top course of a load-bearing CMU wall should use "bond beam" trough blocks (cut-out webs). Two horizontal #4 or #5 rebar strands sit continuously in the trough, encapsulated in solid-poured grout, tying the entire perimeter wall together against tensile lateral forces.
+- **Vertical rebar** sits in the cores at corners, on both sides of openings and at intervals along the wall. Bar size and spacing come from the wall's design.
+- **Grout** fills the cores that hold the rebar, or all the cores in walls that retain soil. Grouted cores need extra material that is not in the block count.
+- **Bond beams** at the top of a wall use trough-shaped blocks that hold a horizontal bar in grout and tie the wall together.
 
-## Footing Requirements for Block Walls
+## Footings for block walls
 
-Concrete blocks must never be laid directly onto soil, gravel, or subgrade dirt:
+Block walls are built on a footing, not directly on soil or gravel:
 
-1. **Footing Dimensions:** The poured concrete footing must measure at least twice the width of the block wall (a minimum 16-inch wide footing for standard 8-inch CMU) and at least 8 to 12 inches thick.
-2. **Rebar Dowels:** Embed vertical L-shaped #4 rebar dowels into the wet footing concrete, extending at least 24 inches upward into the hollow cores of the first two block courses.
-3. **First Course Mortar Bed:** The starter course rests on a full 1/2 to 3/4-inch deep bed of Type S mortar directly on the leveled concrete footing. Subsequent courses use standard 3/8-inch face-shell mortar joints.
+1. **Footing size:** a common starting point is a footing at least twice as wide as the wall (16 in for an 8 in block) and several inches thick. The code and the soil set the real size, and the footing must reach below the frost line.
+2. **Dowels:** vertical rebar dowels are set into the wet footing so they line up with the block cores.
+3. **First course:** it sits on a full mortar bed on the footing, which is leveled and allowed to cure before the wall goes up.
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Block walls that hold back soil, carry a building or rise over about 4 ft usually need a footing, reinforcement and grouted cores sized by code or an engineer. Check with your building department.</div>
 

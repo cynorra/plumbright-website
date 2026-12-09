@@ -55,13 +55,11 @@ Same room, plain paper versus a 25 1/4 in half-drop:
 
 Our [roll-counting guide](/guides/how-many-rolls-of-wallpaper-do-i-need/) walks through the full method, and the [wallpaper calculator](/wallpaper-calculator/) takes the repeat and match type directly.
 
-## Wall Sizing (Primer) and Double-Cutting Techniques
+## Wall prep, double-cutting and run numbers
 
-Hanging high-end patterned wallpaper without peeling seams or crooked repeats requires strict substrate preparation:
-
-- **Acrylic Wallpaper Primer (Sizing):** Never apply wallpaper paste directly onto bare painted drywall. Roll on a dedicated acrylic wallpaper primer/size (such as Roman PRO-977 or Zinsser Shieldz). Sizing seals the porous drywall paper, creates uniform tack, and allows you to slide strips horizontally for a few minutes to align delicate pattern motifs. Crucially, it ensures paper can be stripped years later without gouging the drywall.
-- **Double-Cutting Seams:** For complex botanical prints or heavy vinyl papers with overlapping edges, hang adjacent strips overlapping by 1 inch to align the pattern repeat perfectly. Then, place a 6-foot metal straightedge down the center of the overlap and slice through both layers simultaneously using a fresh break-away razor blade. Peel away the inner and outer waste strips and smooth the seam flat; the two edges will butt together with laser precision.
-- **Dye Lot Run Numbers:** Always inspect the factory run or "dye lot" number printed on every roll label. Rolls from different print runs often exhibit subtle color shifts in background ink or metallic foil that become glaringly obvious under natural window lighting. Always order all required rolls from a single run batch.
+- **Primer or sizing:** a wallpaper primer on the painted wall seals it, helps the paste grip, and lets you slide a strip slightly into place. It also makes the paper easier to remove years later without damaging the wall. Follow the wallpaper maker's instructions on which primer to use.
+- **Double-cutting:** with some heavy or patterned papers, adjacent strips are overlapped and aligned on the pattern, and a straightedge and a sharp blade cut through both layers down the middle. The waste strips are removed and the two edges butt together.
+- **Run numbers:** every roll carries a run or batch number. Rolls from different runs can differ in color, so order all the rolls for one room from the same run.
 
 ## Tips for patterned paper
 

@@ -43,20 +43,21 @@ Carpet pieces always use the full width of the roll. In a room 13 ft wide, a 12 
 
 Patterned and some textured carpets must match across seams, just like wallpaper. That adds a repeat's worth of length to each piece. Ask for the pattern repeat and add it to each cut length when you estimate.
 
-## Carpet Padding Density and Thickness Guidelines
+## Carpet padding: thickness and density
 
-Never reuse old padding or skimp on underlayment when installing new broadloom carpet:
+Padding affects how the carpet wears and how the seams behave, so check the carpet maker's requirements before buying it.
 
-- **Thickness Limits:** For residential cut-pile or plush carpet, the Carpet and Rug Institute (CRI Standard 105) specifies a maximum cushion thickness of 7/16 inch. Installing a pad thicker than 7/16 inch causes excessive flexing at seams and voids manufacturer warranties. For low-profile Berber or loop-pile carpet, pad thickness should not exceed 3/8 inch.
-- **Density Ratings:** Cushion density is rated in pounds per cubic foot. Choose bonded polyurethane (rebond) foam with at least an **8 lb/cu ft density** for high-traffic living rooms and hallways. Cheaper 6 lb foam crushes permanently under heavy furniture, causing broadloom carpet to ripple and buckle within 2 to 3 years.
+- **Thickness:** residential cushion is commonly limited to about 7/16 in for cut-pile carpet and about 3/8 in for loop pile such as Berber, because a thicker, softer pad lets the carpet flex at seams. The carpet maker's warranty states the limit.
+- **Density:** cushion density is rated in pounds per cubic foot. Many manufacturers call for a denser pad, often 6 to 8 lb rebond foam or higher, for living rooms and hallways. A heavier pad resists crushing under furniture and keeps the carpet from rippling.
+- **Do not reuse old padding.** It has already compressed, and it can hold odors and dust.
 
-## Professional Seaming and Power-Stretching Mandates
+## Seaming and stretching
 
-Visible seam lines and premature ripples are the two most common DIY carpet installation failures:
+Visible seams and ripples are the two most common problems after a carpet install:
 
-- **Hot-Melt Seam Ironing:** When joining two roll widths, apply professional hot-melt thermoplastic seaming tape centered directly beneath the joint. Use a temperature-regulated seaming iron (set between 250°F and 300°F) to melt the adhesive, following immediately with a weighted seam roller. Never drag an iron too fast; cold joints fail when walked on.
-- **Seam Sealer Application:** Apply a continuous bead of latex edge seam sealer to both trimmed backing edges before ironing the seam together. This seals cut fibers, preventing raveling, tuft loss, and visible fraying along the joint line.
-- **Power Stretching vs. Knee Kicker:** A knee kicker is meant solely for positioning carpet onto tack strips around door jambs and corners. Wall-to-wall tensioning must be performed using a mechanical **pole-driven power stretcher**. Power-stretching pulls broadloom carpet tight across both dimensions, eliminating temperature-related rippling and wrinkles.
+- **Seaming:** seams are joined with hot-melt seaming tape centered under the joint and pressed down with a seaming iron and a roller. The tape maker sets the iron temperature and how fast to move it; going too fast gives a joint that has not bonded.
+- **Edge sealing:** a bead of seam sealer on the cut edges keeps the backing from fraying and the tufts from pulling out along the joint.
+- **Stretching:** a knee kicker positions the carpet onto the tack strips near doorways and corners, but pulling it tight across a whole room is done with a power stretcher. Carpet that has not been stretched tends to ripple as it relaxes.
 
 Run your own room through the [carpet calculator](/carpet-calculator/), which compares both directions and all three roll widths. For measuring, see [how much carpet you need](/guides/how-much-carpet-do-i-need/).
 

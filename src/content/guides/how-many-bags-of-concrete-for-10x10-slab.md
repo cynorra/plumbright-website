@@ -49,21 +49,19 @@ Pouring a durable 10x10 patio requires more than just mixing bags:
 3. **Reinforcement:** Place 6x6 welded wire mesh (or #3 rebar on 18-inch centers) supported by 2-inch plastic chairs so reinforcement stays centered.
 4. **Bag Purchase Plan:** Buy **56 bags of 80 lb premix**. Mixing 56 bags by hand in a wheelbarrow takes substantial physical effort; renting an electric barrel mixer for one day saves hours and ensures uniform hydration.
 
-## Mixing Consistency: The Water-to-Cement Ratio Rule
+## Mixing: water makes it easy to place and weaker
 
-The single biggest mistake DIYers make when mixing 56 bags is adding too much water to make spreading easier:
+Adding water to make concrete easier to spread is the most common mixing mistake on a job with dozens of bags:
 
-- **Exact Water Ratio:** An 80 lb bag of standard concrete requires only **3.0 to 3.5 quarts of clean water**. Adding an extra quart of water makes the concrete soupy and easy to pull with a rake, but reduces the slab's final compressive strength from 4,000 PSI down to less than 2,200 PSI, leading to premature surface spalling and winter freeze-thaw flaking.
-- **Slump Test Appearance:** Properly hydrated concrete should have a 3- to 4-inch "slump"—looking like stiff, oatmeal-like paste that holds a mounded shape without slumping into a runny puddle.
-- **Screeding and Floating Sequence:** Screed excess concrete level with the top of your 2x4 forms using a straight 12-foot 2x4 board pulled in a sawing motion. Immediately follow with a magnesium bull float to embed aggregate and bring cream to the surface. Crucially, **wait until all bleed water has completely evaporated** before finishing with a broom texture; floating while surface water is present creates a weak, powdery top layer.
+- **Follow the bag.** The label gives the amount of water per bag, commonly around 3 quarts for an 80 lb bag of standard mix. Extra water makes the mix easier to rake and finish but lowers its strength, and it can lead to a dusty, flaking surface and to freeze-thaw damage.
+- **Consistency:** the mix should be workable but stiff enough to hold a mounded shape rather than flow like a puddle.
+- **Finishing order:** screed the surface level with the top of the forms using a straight board in a sawing motion, then float it. Wait until the bleed water on the surface has evaporated before the final finish; working it while water is present can leave a weak, powdery top layer.
 
-## Curing Time, Form Removal, and Expansion Joints
+## Joints, curing and form removal
 
-Pouring 56 bags of concrete requires proper finishing and curing to reach full 3,000 to 4,000 PSI compressive strength:
-
-- **Control Joints:** Concrete shrinks as water evaporates during hydration. Tool control joints at least 1 inch deep (1/4 the slab thickness) dividing the 10x10 slab into four equal 5x5 quadrants within 12 hours of pouring.
-- **Moisture Curing:** Keep the slab wet by misting with water and covering with poly sheeting for at least 3 to 5 days. Wet-curing increases final surface hardness and drastically reduces spiderweb shrinkage cracking.
-- **Form Stripping:** 2x4 edge forms can be removed after 24 to 48 hours. Light foot traffic is safe after 48 hours; allow 7 full days before placing storage sheds or heavy patio furniture.
+- **Control joints:** concrete shrinks as it cures, and joints make it crack along planned lines. They are cut or tooled about one quarter of the slab thickness deep, so about 1 in for a 4 in slab, and a common rule is to space them no more than 2 to 3 times the thickness in feet apart. At 4 in thick that is 8 to 12 ft, so a 10 × 10 ft slab is at the limit, and one joint across the middle is a sensible precaution.
+- **Curing:** keep the slab damp and covered for several days, commonly up to a week, so the surface does not dry out too fast. Slow, moist curing reduces surface cracking.
+- **Forms:** edge forms can usually come off after a day or two. Wait until the slab is hard before walking on it, and longer before putting heavy furniture or a shed on it. The bag and your local weather set the timing.
 
 To customize slab dimensions, bag weights, and gravel requirements, use our [concrete calculator](/concrete-calculator/).
 

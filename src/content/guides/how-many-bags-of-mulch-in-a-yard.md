@@ -49,14 +49,12 @@ Compare that with what your local landscape yard charges per cubic yard, plus de
 - **Storage.** Bags can wait in the garage for a free weekend; a bulk pile on the driveway can't.
 - **Partial yards.** Many yards sell half yards; few sell less. Bags let you buy exactly what you need.
 
-## Settling, Pallet Math, and Vehicle Limits
+## Settling, pallets and loads
 
-When deciding between bags and bulk delivery, keep settling, pallet counts, and vehicle weight limits in mind:
-
-- **Commercial Pallet Quantities:** If buying bagged mulch in volume from home improvement centers (Lowe's or The Home Depot), full shrink-wrapped pallets typically contain **65 to 70 bags of 2 cu ft mulch** (approx. 5 cubic yards per pallet) or **45 to 50 bags of 3 cu ft mulch**. Many retailers offer a 10% to 15% volume discount when purchasing unbroken full pallets.
-- **Settling factor:** Freshly shredded wood mulch settles by approximately 10% to 15% within the first two weeks of watering and rain. If your target finished depth is 3 inches, spreading closer to 3.5 inches ensures full weed prevention once settled.
-- **Payload limits:** A full cubic yard of moist shredded bark weighs between 600 and 1,000 lbs (wood chips are lighter, while wet double-shredded hardwood is heavier). Most mid-size SUVs and standard passenger car trunks can safely carry 6 to 10 bags of 2 cu ft mulch per trip without sagging the suspension. Anything beyond 15 bags is best suited for a half-ton pickup truck bed or professional bulk driveway drop-off.
-- **Environmental Disposal:** Buying 5 cubic yards of bagged mulch generates 68 heavy polyethylene plastic bags that end up in municipal landfills. Bulk drop-off produces zero plastic waste and is delivered directly to your driveway.
+- **Pallets:** bagged mulch is often sold on pallets, and a full pallet is usually priced lower per bag than loose bags. The bags per pallet depend on the bag size and the store, so ask. At 2 cu ft a bag, one cubic yard is 13.5 bags.
+- **Settling:** fresh mulch settles over a few weeks as it is watered and rained on. If the target depth is 3 in, spreading a little thicker at first leaves you at the right depth once it settles.
+- **Weight:** a cubic yard of mulch can weigh from a few hundred pounds to about a thousand, depending on the material and how wet it is. Check your vehicle's payload before loading, and spread the load over several trips if needed.
+- **Plastic:** many 2 cu ft bags mean a lot of packaging. Bulk delivery avoids the bags but needs a place to land on the driveway.
 
 ## How many bags for your beds?
 
