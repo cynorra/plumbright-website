@@ -4,6 +4,7 @@ description: "Pavers per square foot = 144 ÷ (paver width × length in inches).
 published: 2026-11-26
 draft: true
 tool: brick
+updated: 2026-12-09
 ---
 
 **Pavers per square foot = 144 ÷ (paver width × paver length, in inches). Multiply by the patio's square footage and add 5% for a straight pattern or 10% or more for herringbone, curves and borders.** A 4 × 8 in brick paver works out to 4.5 per square foot; a 12 × 12 in paver to 1.
@@ -47,6 +48,16 @@ The [brick and block calculator](/brick-calculator/) includes pavers by count.
 6. Edge restraint: the exposed perimeter, up to 2 × (14 + 12) = **52 ft**.
 
 For the sand and base layers in detail, see [how much sand you need under pavers](/guides/how-much-sand-under-pavers/).
+
+## Pallets, a round patio and a border
+
+**From pavers to pallets.** The 14 × 12 ft patio above needs about 185 sq ft of pavers with 10% waste (168 × 1.10). At 100 sq ft per pallet, that is **2 pallets**; a pallet's real coverage is on the supplier's sheet, so divide by that number instead.
+
+**A round patio.** Area = 3.1416 × radius². A circle with a 6 ft radius is 113 sq ft. Curves are cut on every row, so add 15 to 20% waste: 113 × 1.15 = 130 sq ft of pavers, and edge restraint around the whole curve, which is 2 × 3.1416 × 6 = 38 ft.
+
+**A soldier-course border.** A border of 4 × 8 in pavers laid on end with the 4 in face showing takes 12 ÷ 4 = 3 pavers per foot of border; laid lengthwise with the 8 in face showing it takes 12 ÷ 8 = 1.5 per foot. The border is counted separately and subtracted from the field area it replaces: a border 4 in wide around the 14 × 12 ft patio removes about 4 in from each side, so the field is 13.3 × 11.3 ft.
+
+**The cut rule of thumb.** The more cuts a pattern needs, the more waste you will have, and every cut piece should be at least a third of a paver so it does not rock or crack. Plan the layout on paper first so the edge pieces come out as wide as possible.
 
 ## Buying and installation tips
 

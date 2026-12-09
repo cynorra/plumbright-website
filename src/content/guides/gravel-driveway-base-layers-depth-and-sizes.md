@@ -33,6 +33,34 @@ updated: 2026-12-09
 
 **Volume:** length (ft) × width (ft) × depth (ft) ÷ 27 = cubic yards, then multiply by the weight per cubic yard to get tons. For example, a 3 × 40 ft path at 4 in deep is 3 × 40 × 0.333 ÷ 27 = 1.48 cubic yards, which is about 2.1 tons at 1.4 tons per yard. Add 10% for settling and uneven ground.
 
+## How far a ton goes
+
+Stone is sold by the ton, so it helps to know the coverage per ton. One cubic yard covers 324 ÷ depth (in) sq ft, and a ton is 1 ÷ (tons per yard) of a yard:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Depth</th><th>Sq ft per ton, crushed stone (1.4 t/yd)</th><th>Sq ft per ton, pea gravel (1.3 t/yd)</th></tr></thead>
+<tbody>
+<tr><td>2 in</td><td>116 sq ft</td><td>125 sq ft</td></tr><tr><td>3 in</td><td>77 sq ft</td><td>83 sq ft</td></tr><tr><td>4 in</td><td>58 sq ft</td><td>62 sq ft</td></tr>
+</tbody>
+<caption>Calculated from the weights per cubic yard in the table above. Use your supplier's weight.</caption>
+</table>
+</div>
+
+## Three jobs worked out
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Job</th><th>Size</th><th>Cubic yards</th><th>Tons</th><th>Tons with 10% extra</th></tr></thead>
+<tbody>
+<tr><td>Walkway, crushed stone</td><td>3 × 40 ft at 4 in</td><td>1.48</td><td>2.07</td><td>2.28</td></tr><tr><td>Garden path, pea gravel</td><td>4 × 30 ft at 3 in</td><td>1.11</td><td>1.44</td><td>1.59</td></tr><tr><td>Parking pad surface layer, crushed stone</td><td>10 × 20 ft at 4 in</td><td>2.47</td><td>3.46</td><td>3.80</td></tr>
+</tbody>
+<caption>Cubic yards = length × width × depth in feet ÷ 27, tons = cubic yards × weight per yard.</caption>
+</table>
+</div>
+
+Compaction reduces the volume of crushed stone, so a 10% allowance is a sensible minimum when the surface will be rolled or plate-compacted, and some installers order more for a driveway base. Order the stone to arrive on the day you are ready to spread it, because a pile on the driveway can be hard to move later.
+
 ## Snow and seasonal upkeep
 
 - **Plowing:** compacted crushed stone takes a plow blade well, but set the blade slightly above the surface so it does not scoop up the stone. Loose pea gravel is easily thrown by plows and blowers.

@@ -3,7 +3,7 @@ title: "How Much Soil Do I Need for a Raised Bed?"
 description: "Length × width × depth gives cubic feet of soil. A 4×8 bed 12 in deep holds 32 cu ft. Charts by bed size, bags versus bulk and a three-bed example."
 published: 2026-11-25
 draft: true
-updated: 2026-11-17
+updated: 2026-12-09
 tool: mulch
 ---
 
@@ -51,6 +51,29 @@ A raised bed needs a loose growing mix that holds moisture and does not pack dow
 
 - **Hardware cloth:** if gophers or moles are a problem, line the bottom of the frame with 1/2 in galvanized hardware cloth. Chicken wire and plastic sheeting do not stop them.
 - **Cardboard:** plain, unprinted cardboard laid over grass before the soil goes in smothers the grass and weeds and breaks down over time.
+
+## Bags, bulk and mixing a blend
+
+A 4 × 8 ft bed filled 12 in deep holds 32 cu ft, which is 1.19 cubic yards. In bags:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Bag size</th><th>Bags to fill one bed</th></tr></thead>
+<tbody>
+<tr><td>1.5 cu ft</td><td>22</td></tr><tr><td>2 cu ft</td><td>16</td></tr><tr><td>3 cu ft</td><td>11</td></tr>
+</tbody>
+<caption>Rounded up to whole bags.</caption>
+</table>
+</div>
+
+Compare bagged and bulk prices by converting each to a price per cubic yard, as in our [bags in a yard guide](/guides/how-many-bags-of-mulch-in-a-yard/). For one bed, bags are simpler; for three or more beds, a bulk delivery of a garden mix is often cheaper.
+
+**Mixing by volume.** If you blend your own, work in equal buckets or wheelbarrow loads of each ingredient:
+
+- **Mel's Mix** (equal thirds of vermiculite, peat or coir, and compost): 10.7 cu ft of each for the 32 cu ft bed.
+- **60% topsoil and 40% compost:** 19.2 cu ft of topsoil and 12.8 cu ft of compost.
+
+**What a deep bed saves.** A 4 × 8 ft bed that is 24 in deep holds 64 cu ft. If the bottom 40%, 25.6 cu ft, is filled with logs and branches in the hügelkultur style, only 38.4 cu ft of soil is needed, but that wood shrinks as it rots, so the surface will drop over a few years and need topping up.
 
 ## Topping up each year
 

@@ -60,7 +60,7 @@ When building cylindrical post piers above the spread footing, builders use roun
 
 Avoid burying wooden posts directly in concrete. Wood in contact with concrete can hold moisture and rot out of sight, so most deck builders set a metal post base on the footing instead:
 
-- **Elevated Standoff Bases:** Install galvanized post bases (such as Simpson Strong-Tie ABU or ABA series) that provide a 1-inch standoff plate between the concrete surface and the bottom wood grain. This gap prevents capillary water absorption.
+- **Elevated Standoff Bases:** Install galvanized post bases rated for the post size that provide a 1-inch standoff plate between the concrete surface and the bottom wood grain. This gap prevents capillary water absorption.
 - **Embedded Anchor Bolts:** Wet-set 1/2-inch hot-dipped galvanized J-bolts or threaded anchor rods directly into the center of the wet concrete pier. Leave 1.5 to 2 inches of threaded rod exposed to receive the standoff base and washer nut.
 - **Curing Time Before Loading:** Let pier concrete cure before loading it. Many builders wait at least 3 days before setting posts and about a week before loading with beams and joists; follow the mix manufacturer's guidance.
 

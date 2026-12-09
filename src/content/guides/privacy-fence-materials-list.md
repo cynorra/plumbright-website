@@ -4,6 +4,7 @@ description: "Everything to buy for a 100 ft, 6 ft tall wood privacy fence with 
 published: 2026-11-24
 draft: true
 tool: fence
+updated: 2026-12-09
 ---
 
 **A 100 ft, 6 ft tall wood privacy fence with posts 8 ft apart and one 4 ft gate takes 14 posts, 36 rails, about 220 pickets plus 9 for the gate, and 24 bags of 80 lb concrete.** Here's the full list and how each number is worked out.
@@ -40,6 +41,26 @@ tool: fence
 
 The [fence calculator](/fence-calculator/) redoes all of this for any length, height, spacing and gate count. For the reasoning behind 8 ft spacing see [fence post spacing](/guides/fence-post-spacing/), and for picket counts with gaps see [how many pickets you need](/guides/how-many-fence-pickets-do-i-need/).
 
+## Scaling the list to your fence
+
+The list above is for 100 ft with one gate. For another length, work per 8 ft section:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Per 8 ft section</th><th>Quantity</th></tr></thead>
+<tbody>
+<tr><td>Posts</td><td>1 (plus 1 at the end of the run, plus 1 for each gate)</td></tr><tr><td>Rails</td><td>3</td></tr><tr><td>Pickets (1×6, tight)</td><td>18 with 5% extra</td></tr><tr><td>Concrete</td><td>about 1.7 bags of 80 lb per post, from the 24 bags for 14 posts</td></tr><tr><td>Picket fasteners</td><td>about 114 (2 per picket at each of 3 rails)</td></tr>
+</tbody>
+<caption>From the 100 ft list above.</caption>
+</table>
+</div>
+
+**Corners, ends and gates.** Add one post for every corner that does not fall on a regular post, and a pair of posts for every gate. A gate opening is taken out of the fence length, and its posts are usually set deeper and in more concrete than the line posts.
+
+**Sloping ground.** A fence can be stepped, with each section level and a step at each post, or raked, with the rails following the slope. Stepping needs longer posts on the downhill side and gives gaps under the pickets; raking keeps the pickets close to the ground but needs the pickets and rails cut to follow the slope, which changes the quantities, so measure the slope before you order.
+
+**Checking the budget.** Multiply each quantity in the list by your local price, add the gate hardware, and compare the total with a contractor's quote per linear foot. The difference is your labor, tool rental and time.
+
 ## Tools you'll need
 
 - Post hole digger or a rented power auger
@@ -50,7 +71,7 @@ The [fence calculator](/fence-calculator/) redoes all of this for any length, he
 
 ## Treated lumber, gate bracing and squaring corners
 
-- **Treatment tag:** the tag on a post shows its use category. Posts that touch the ground or sit in concrete need a ground-contact rating (AWPA UC4A is a common one); lumber rated only for above-ground use is meant for rails and pickets, not posts.
+- **Treatment tag:** the tag on a post shows its use category. Posts that touch the ground or sit in concrete need a ground-contact rating (the tag reads something like "UC4A" or "ground contact"); lumber rated only for above-ground use is meant for rails and pickets, not posts.
 - **Gate brace:** a diagonal board runs from the bottom corner on the hinge side up to the top corner on the latch side. In that direction it is in compression and holds the gate square; in the other direction the gate sags.
 - **Squaring corners:** the 3-4-5 method checks a right angle: mark 3 ft along one line and 4 ft along the other, and adjust until the diagonal between the marks is exactly 5 ft.
 

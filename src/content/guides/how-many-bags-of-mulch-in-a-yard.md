@@ -3,7 +3,7 @@ title: "How Many Bags of Mulch Are in a Yard?"
 description: "One cubic yard equals 13.5 bags of 2 cu ft mulch, 9 bags of 3 cu ft or 18 of 1.5 cu ft. How to compare bag and bulk prices, with coverage per bag."
 published: 2026-11-21
 draft: true
-updated: 2026-11-17
+updated: 2026-12-09
 tool: mulch
 ---
 
@@ -55,6 +55,40 @@ Compare that with what your local landscape yard charges per cubic yard, plus de
 - **Settling:** fresh mulch settles over a few weeks as it is watered and rained on. If the target depth is 3 in, spreading a little thicker at first leaves you at the right depth once it settles.
 - **Weight:** a cubic yard of mulch can weigh from a few hundred pounds to about a thousand, depending on the material and how wet it is. Check your vehicle's payload before loading, and spread the load over several trips if needed.
 - **Plastic:** many 2 cu ft bags mean a lot of packaging. Bulk delivery avoids the bags but needs a place to land on the driveway.
+
+## The break-even point between bags and bulk
+
+Bulk delivery has a fixed delivery fee, bags do not, so the cheaper option depends on how much you need. Convert both to a price per cubic yard, then:
+
+**Break-even yards = delivery fee ÷ (bagged price per yard − bulk price per yard)**
+
+With example prices, not quotes: 2 cu ft bags at $4.50 ($60.75 per yard), bulk mulch at $38 per yard and a $60 delivery fee, the break-even is 60 ÷ (60.75 − 38) = **2.6 cubic yards**.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Amount</th><th>Bags (2 cu ft at $4.50)</th><th>Bulk with $60 delivery</th><th>Cheaper</th></tr></thead>
+<tbody>
+<tr><td>1 cu yd</td><td>$60.75</td><td>$98.00</td><td>Bags</td></tr><tr><td>2 cu yd</td><td>$121.50</td><td>$136.00</td><td>Bags</td></tr><tr><td>3 cu yd</td><td>$182.25</td><td>$174.00</td><td>Bulk</td></tr><tr><td>5 cu yd</td><td>$303.75</td><td>$250.00</td><td>Bulk</td></tr>
+</tbody>
+<caption>Example prices for illustration. Substitute your own prices and fee.</caption>
+</table>
+</div>
+
+Below the break-even point, bags are cheaper and need no place to put a pile; above it, bulk wins by more with every yard. The effort changes the answer too: 5 yards in bags is 68 bags to lift and 68 empty bags to dispose of.
+
+## How many bags for a bed at 3 inches
+
+Bed area × 3 in ÷ 324 gives cubic yards, and each yard is 13.5 two-cubic-foot bags:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Bed area</th><th>Cubic yards at 3 in</th><th>2 cu ft bags (rounded up)</th></tr></thead>
+<tbody>
+<tr><td>100 sq ft</td><td>0.93</td><td>13</td></tr><tr><td>200 sq ft</td><td>1.85</td><td>25</td></tr><tr><td>400 sq ft</td><td>3.70</td><td>50</td></tr>
+</tbody>
+
+</table>
+</div>
 
 ## How many bags for your beds?
 

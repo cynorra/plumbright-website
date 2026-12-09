@@ -16,6 +16,7 @@ import https from "node:https";
 import { loadEnv } from "vite";
 import { ZERO_CLICK_TOPIC_BANK } from "./lib/topic-bank.mjs";
 import { validateGuide } from "./lib/guide-quality.mjs";
+import { evidenceProblems, brokenSources } from "./lib/guide-audit-extra.mjs";
 import { checkDuplicateTopic } from "./lib/topic-dedup.mjs";
 import { ensureCover } from "./lib/guide-cover.mjs";
 
@@ -302,7 +303,15 @@ EDITORIAL QUALITY MANDATES:
    - NEVER repeat or paraphrase any topic already written.
    - NEVER use generic formula titles like "The Ultimate Guide to...", "Complete Guide to...", "Everything You Need to Know".
    - Tailor the headings and structure specifically to this topic's Format Type ("${targetTopic.formatType || 'Actionable Guide'}").
-8. INTERNAL LINKING:
+8. EVIDENCE RULES (a review found invented tables and wrong numbers in earlier guides):
+   - Every number is either (a) computed from numbers shown in the guide, (b) a standard dimension, or (c) taken from a source listed under "## Sources". If you are not sure of a figure, give a range with "commonly" or "typically" and tell the reader to check the product label or local code. Never invent a table and attribute it to a building code.
+   - Do not quote a code section number (IRC, ASTM, ACI) unless you are certain it exists and says what you state, and then add the link to the "## Sources" list. If unsure, write "check your local building code".
+   - No durability promises ("lasts 25 years", "rots within 5 years"), no "up to 80%" style claims, no strength-loss figures, no product or store names in the advice.
+   - Write plain text formulas. Never use LaTeX ($$, \text, \frac).
+   - Avoid commanding language ("never", "must", "mandate", "strictly"); say what is usual and why.
+   - End with "## Sources": 1 to 3 links to real pages you are certain exist (extension services, manufacturer data sheets, code bodies), plus "[Material Guides methodology](/methodology/)". If you are not certain of a URL, leave it out; dead links are rejected.
+   - The slug must describe the same topic as the title.
+9. INTERNAL LINKING:
    - You MUST explicitly include this exact link in the body text: [${targetTopic.tool} calculator](${calcPath}).
    - Also naturally integrate 1-2 relevant internal links to existing Plumbright guides from this list:
    ${internalLinksContext}
@@ -397,6 +406,12 @@ Structure Requirements:
       );
       const body = fmMatch[2].replace(/\r\n/g, "\n").trim();
       const validation = validateGuide(fm, body, { existingArticles: existingGuidesSummary });
+      // Evidence rules (invented tables, LaTeX, commanding voice, unsourced claims, slug/title mismatch, dead source links)
+      // are hard errors for new guides, so a guide like that is regenerated instead of published.
+      for (const e of [...evidenceProblems(fm, body, targetTopic.slug), ...(await brokenSources(body))]) {
+        validation.errors.push(`Evidence: ${e}`);
+        validation.valid = false;
+      }
       if (!validation.valid) {
         console.warn(`[Quality Reject] Guide failed validation:`);
         for (const err of validation.errors) {

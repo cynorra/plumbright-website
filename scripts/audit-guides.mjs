@@ -5,16 +5,18 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseGuide } from "../src/lib/frontmatter.js";
 import { validateGuide } from "./lib/guide-quality.mjs";
-import { draftingProblems, truncationProblems, descriptionLength, linkProblems, arithmeticProblems } from "./lib/guide-audit-extra.mjs";
+import { draftingProblems, truncationProblems, descriptionLength, linkProblems, arithmeticProblems, evidenceProblems } from "./lib/guide-audit-extra.mjs";
 
 // --strict turns the extra checks (drafting notes, half sentences, description length, sources, arithmetic) into errors.
 // Without it they are reported as warnings, so a bad new guide cannot stop the daily auto-blog run.
 const STRICT = process.argv.includes("--strict");
 
 const GUIDES_DIR = join(process.cwd(), "src", "content", "guides");
-// Drafts (draft: true) are not published, so they are not audited until they are un-drafted.
+// Drafts (draft: true) are not published, so they are skipped unless --drafts is given. Run with --drafts before
+// releasing any draft: it also checks that the slug matches the title.
+const WITH_DRAFTS = process.argv.includes("--drafts");
 const isDraft = (f) => /^draft:\s*true\s*$/m.test(readFileSync(join(GUIDES_DIR, f), "utf8").slice(0, 800));
-const files = readdirSync(GUIDES_DIR).filter((f) => f.endsWith(".md") && !isDraft(f));
+const files = readdirSync(GUIDES_DIR).filter((f) => f.endsWith(".md") && (WITH_DRAFTS || !isDraft(f)));
 
 console.log(`\n==================================================`);
 console.log(`🔍 AUDITING ${files.length} GUIDES IN src/content/guides/`);
@@ -65,6 +67,7 @@ for (const file of files) {
     ...descriptionLength(fm),
     ...linkProblems(body),
     ...arithmeticProblems(body),
+    ...evidenceProblems(fm, body, slug),
   ];
   if (extra.length) {
     if (STRICT) { result.errors.push(...extra); result.valid = false; } else result.warnings.push(...extra);
