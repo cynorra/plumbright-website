@@ -2,17 +2,17 @@
 title: "Fence Post Depth & Frost Line Rules: How Deep to Dig"
 description: "How deep to set fence posts: the one-third rule, the local frost line, and how much concrete, gravel and post length that means for a stable fence."
 published: 2026-10-31
-updated: 2026-11-18
+updated: 2026-12-09
 tool: fence
 ---
 
-**Fence posts require a minimum buried depth equal to one-third of their exposed height, or below the local frost line, whichever is greater.** This ensures stability against wind loads and prevents frost heave, which can lift and misalign posts over time. Always account for a 6-inch gravel base for drainage and add a 10% waste buffer to material estimates for concrete and gravel.
+**A common rule is to bury a fence post one-third to one-half of its exposed height, and below the local frost line where the ground freezes, whichever is deeper.** This table and example use one-third as the minimum; go toward one-half for tall fences, wind-exposed sites and soft soil. The depth helps stability against wind loads and prevents frost heave, which can lift and misalign posts over time. Always account for a 6-inch gravel base for drainage and add a 10% waste buffer to material estimates for concrete and gravel.
 
 ## The 1/3 Rule and Frost Line Calculation Method
 
 Proper fence post depth is critical for the longevity and stability of any fence. Two primary rules dictate how deep a post hole must be: the "1/3 rule" and the "frost line rule." The greater of these two depths, plus a gravel base, determines the total excavation required.
 
-1.  **The 1/3 Rule:** For optimal structural stability, at least one-third of the fence post's total exposed height should be buried. For example, a 6-foot (72-inch) fence post exposed above ground requires a minimum of 2 feet (24 inches) buried depth. This ratio provides adequate resistance against lateral forces like wind.
+1.  **The 1/3 rule:** a widely repeated guideline puts the buried depth at one-third to one-half of the exposed height. One-third is the minimum used below. For example, a 6-foot (72-inch) exposed post gets at least 2 feet (24 inches) buried, and 3 feet (36 inches) if you use one-half, which is the safer choice in wind or soft soil. Some sources apply the one-third to the post's total length instead, which gives a similar or deeper result.
 
     *   **Formula:** `Minimum Buried Depth (1/3 Rule) = Exposed Post Height / 3`
 
@@ -195,3 +195,4 @@ Use the [fence calculator](/fence-calculator/) to run these numbers for your own
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [HGTV: how deep should I dig fence posts](https://www.hgtv.com/gardening/landscaping-and-hardscaping/how-deep-should-dig-fence-posts), HGTV. The one-third to one-half of exposed height guideline. Fence post depth is not set by the IRC, so local rules and frost depth decide.
