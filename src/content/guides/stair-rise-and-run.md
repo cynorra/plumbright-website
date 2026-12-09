@@ -2,7 +2,7 @@
 title: "Stair Rise and Run: Code Limits and Comfortable Dimensions"
 description: "The IRC allows risers up to 7 3/4 in and treads down to 10 in, but comfortable stairs sit nearer 7 in by 11 in. Rules of thumb, a chart and an example."
 published: 2026-10-22
-updated: 2026-11-18
+updated: 2026-12-09
 tool: stairs
 ---
 
@@ -92,6 +92,26 @@ The single most common stair mistake is building to the subfloor. If the top flo
 ## Outdoor and deck stairs
 
 Deck stairs follow the same IRC rules for risers, treads and handrails. Outside, slightly shallower risers and deeper treads (around 6 to 7 in by 11 to 12 in) feel safer in wet weather, and the bottom step needs a solid, level landing rather than soft ground.
+
+## Trimming the first riser and sizing the stairwell opening
+
+Two layout details are easy to miss on paper and expensive to fix after the stringers are cut.
+
+**The bottom riser is shorter than the rest.** The floor under the first step is lower than the top of the tread by the tread's own thickness, so the stringer's first riser is cut short by that amount. In the example above, the finished riser is 7.033 in. With 1 in thick treads, the bottom of the stringer is trimmed to 6.033 in; with 1 1/2 in treads it is 5.533 in. Once the treads are on, every riser measures the same, which is what the 3/8 in variation rule checks. At the top, the stringer is set so the top tread surface lines up with the upper floor.
+
+**The opening in the upper floor must be long enough for the headroom rule.** Headroom of 6 ft 8 in (80 in) is measured straight up from the line of the nosings. Take the example's 105 1/2 in floor-to-floor height and a floor system 10 1/2 in thick (joists, subfloor and ceiling finish), which leaves a 95 in ceiling below it:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Tread</th><th>Nosing height</th><th>Clearance to ceiling</th><th>Meets 80 in?</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>7.03 in</td><td>87.97 in</td><td>Yes</td></tr><tr><td>2</td><td>14.07 in</td><td>80.93 in</td><td>Yes</td></tr><tr><td>3</td><td>21.10 in</td><td>73.90 in</td><td>No, must be under the opening</td></tr><tr><td>4</td><td>28.13 in</td><td>66.87 in</td><td>No, must be under the opening</td></tr>
+</tbody>
+<caption>Clearance = 95 in minus the nosing height, with a 7.033 in riser.</caption>
+</table>
+</div>
+
+Tread 3 is the first nosing that fails, so the opening has to reach back to it. Tread 3 sits 12 runs from the face of the top riser (15 risers minus 3), so with 10 1/2 in treads the opening must be at least 12 × 10.5 = **126 in, or 10 ft 6 in**, long. A floor system that is thicker, or a lower ceiling, pushes that number up. Check it before the floor joists are framed, not after.
 
 ## Sources
 

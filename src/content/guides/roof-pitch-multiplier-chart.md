@@ -3,7 +3,7 @@ title: "Roof Pitch Factor Chart & Multiplier: Slopes from 1/12 to 18/12"
 description: "Complete roof pitch factor chart and multiplier table from 1/12 to 18/12. Convert footprint area to actual sloped roof area with hip and valley factors."
 published: 2026-10-23
 tool: roofing
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **To find the area of a sloped roof using a pitch factor chart, multiply the horizontal footprint area (overhangs included) by the pitch multiplier: √(1 + (rise ÷ 12)²).** A 6/12 roof has a pitch factor multiplier of 1.118, meaning a 1,176 sq ft flat footprint requires 1,315 sq ft of roofing shingles.
@@ -76,6 +76,24 @@ The [roofing calculator](/roofing-calculator/) turns that area into shingle bund
 Low slopes shed water slowly. Asphalt shingle makers set a minimum slope, and below about 4/12 they typically require extra underlayment, while very low slopes need a different roofing system altogether. Steep roofs, from about 8/12 up, are dangerous to walk and usually need roof jacks or harness systems, which matters if you're comparing a DIY quote with a contractor's.
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Measuring and working on roofs is dangerous. Take what measurements you can from the ground or the attic, and leave steep or high roofs to a professional.</div>
+
+## From sloped area to a shingle order
+
+The multiplier gives roof area, but shingles are ordered in squares (100 sq ft) with waste added on top. Continuing the 7/12 hip example, whose area is 1,361 sq ft (13.6 squares):
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Roof type</th><th>Typical waste</th><th>Squares to order</th><th>Bundles at 3 per square</th></tr></thead>
+<tbody>
+<tr><td>Simple gable</td><td>10%</td><td>15</td><td>45</td></tr><tr><td>Hip roof (this example)</td><td>15%</td><td>16</td><td>48</td></tr><tr><td>Cut-up roof with many valleys and dormers</td><td>15 to 20%</td><td>16 to 17</td><td>48 to 51</td></tr>
+</tbody>
+<caption>Waste allowances are common planning figures, not manufacturer rules. 13.6 × 1.15 = 15.65, rounded up to 16 squares for the hip roof.</caption>
+</table>
+</div>
+
+The number of bundles per square depends on the product, so check the wrapper. The [bundles in a square guide](/guides/how-many-bundles-of-shingles-in-a-square/) covers that.
+
+**Two other ways to get the multiplier.** If you know the roof angle instead of the pitch, the multiplier is 1 ÷ cos(angle): at 26.6° that is 1.118, matching the 6/12 row. And pitches that are not whole numbers work with the same formula: a 5.5/12 roof has √(1 + (5.5 ÷ 12)²) = **1.100**. To turn an angle into a pitch, rise per 12 in of run is 12 × tan(angle), so 30° is 6.93, close to 7/12.
 
 ## Sources
 

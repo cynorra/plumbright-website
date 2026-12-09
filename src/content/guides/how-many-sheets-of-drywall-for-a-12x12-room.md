@@ -3,7 +3,7 @@ title: "How Many Sheets of Drywall for a 12x12 Room?"
 description: "A 12x12 room with 8 ft walls takes 12 sheets of 4x8 drywall for the walls and 5 for the ceiling. See counts for 9 and 10 ft walls and 4x12 sheets."
 published: 2026-10-19
 tool: drywall
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **A 12 × 12 ft room with 8 ft walls takes 12 sheets of 4 × 8 drywall for the walls and 5 for the ceiling: 17 sheets in total.** That includes one door and one window subtracted and 10% added for cutting waste. With 4 × 12 sheets it's 12.
@@ -63,6 +63,22 @@ For the 8 ft room with the ceiling, 17 sheets of 4 × 8:
 Many builders use 1/2 in sag-resistant board or 5/8 in board on ceilings, especially with joists 24 in apart. Regular 1/2 in board can sag between framing members over time. Check what your framing and local code call for before buying the ceiling sheets with the wall sheets.
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">If the room is a garage or shares a wall with one, the code may require fire-rated (Type X) board on that wall or ceiling. Check with your building department.</div>
+
+## Weight, handling and butt joints
+
+Sheet size changes more than the count. It also changes how heavy each sheet is to lift and how many butt joints you will have to finish. Approximate weight for 1/2 in regular board is about 1.6 to 1.8 lb per sq ft; 5/8 in board is heavier, near 2.2 lb per sq ft. Check the weight printed for the product you buy.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Sheet</th><th>Area</th><th>1/2 in board (approx.)</th><th>5/8 in board (approx.)</th></tr></thead>
+<tbody>
+<tr><td>4 × 8 ft</td><td>32 sq ft</td><td>50 to 58 lb</td><td>70 lb</td></tr><tr><td>4 × 10 ft</td><td>40 sq ft</td><td>64 to 72 lb</td><td>88 lb</td></tr><tr><td>4 × 12 ft</td><td>48 sq ft</td><td>77 to 86 lb</td><td>106 lb</td></tr>
+</tbody>
+<caption>Weight = area × lb per sq ft; rounded planning figures.</caption>
+</table>
+</div>
+
+For the 12 × 12 room with 8 ft walls, a 4 × 8 sheet is a single-person lift on the walls but an awkward one overhead, and the 4 × 12 sheets are a two-person job at any height. The trade-off is on the finishing side. Each 12 ft wall hung with 4 × 8 sheets has one butt joint per row, and butt joints are harder to hide than the tapered edges because they have no recess. Hanging 4 × 12 sheets gives full-length walls with no butt joints at all (8 sheets for the four walls, as above). When the board is hung in two rows, stagger the end joints by at least one stud bay so that the seams do not line up from top to bottom.
 
 ## Sources
 

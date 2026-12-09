@@ -3,7 +3,7 @@ title: "How Many Tiles in a Box? Coverage by Tile Size"
 description: "Tiles per box vary by brand, but the label gives pieces and square feet. Convert between them and see per-tile coverage by size, with and without grout."
 published: 2026-10-27
 tool: tile
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **There's no standard number of tiles in a box. The label on the box lists both the number of pieces and the square feet they cover, and those are the numbers to plan with.** As a rough guide, one 12 × 12 in tile covers 1 sq ft, a 12 × 24 in tile covers 2 sq ft and a 24 × 24 in tile covers 4 sq ft; boxes are packed so they stay liftable, which is why large tiles come only a few to a box.
@@ -71,6 +71,24 @@ The two methods differ by a box, because the piece count includes the grout join
 - **Open a box before you leave the store** if you can, to check for breakage and the actual size.
 - **Ask about returns.** Many stores take back unopened boxes, which makes rounding up nearly free.
 - **Mosaic sheets** are sold by the sheet, with the sheet size (often about 12 × 12 in) and sq ft per carton on the label. Count sheets, not individual tiles.
+
+## Comparing two boxes: cost per square foot of floor, not per box
+
+A larger tile can come in a box that looks pricier and still cost less on the floor, because you pay for whole boxes and the leftover is wasted money. Compare in three steps: divide each box price by its coverage, work out how many whole boxes the job needs, then divide the total cost by the floor area.
+
+Example: a 90 sq ft floor, 10% waste, so 99 sq ft of tile to cover.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th></th><th>Box A: 12 × 24 in</th><th>Box B: 24 × 24 in</th></tr></thead>
+<tbody>
+<tr><td>In the box</td><td>8 pieces, 15.5 sq ft</td><td>5 pieces, 20 sq ft</td></tr><tr><td>Box price (example)</td><td>$62</td><td>$70</td></tr><tr><td>Price per sq ft on the label</td><td>$4.00</td><td>$3.50</td></tr><tr><td>Boxes for 99 sq ft</td><td>99 ÷ 15.5 = 6.39, so 7</td><td>99 ÷ 20 = 4.95, so 5</td></tr><tr><td>Total cost</td><td>$434</td><td>$350</td></tr><tr><td>Tile bought / left over</td><td>108.5 sq ft / 9.5 sq ft</td><td>100 sq ft / 1.0 sq ft</td></tr><tr><td>Cost per sq ft of floor</td><td>$4.82</td><td>$3.89</td></tr>
+</tbody>
+<caption>Prices are examples to show the method, not quotes.</caption>
+</table>
+</div>
+
+Two things change the comparison in real projects. Large tiles need flatter floors and often more prep, which can cost more than the tile saves. And on a floor with many small cuts, large tiles waste more at the edges. Keep one spare box of the same lot number for repairs when the pattern or color is discontinued.
 
 ## Sources
 

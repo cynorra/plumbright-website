@@ -13,6 +13,11 @@ on:
     - cron: "0 4 * * *"
   workflow_dispatch: # Allows manual trigger from GitHub Actions UI anytime
 
+# New-guide generation is paused while the existing guides are deepened (AdSense "low value content").
+# Queued rewrites still go out one a day. Set to "false" to resume the daily new guide.
+env:
+  PAUSE_NEW_GUIDES: "true"
+
 concurrency:
   group: auto-blog
   cancel-in-progress: false
@@ -44,6 +49,7 @@ jobs:
 
       # Gemini quota/network hiccups are transient: retry the whole generate+push step.
       - name: Generate and publish next guide
+        if: env.PAUSE_NEW_GUIDES != 'true'
         run: |
           for i in 1 2 3; do
             node scripts/generate-guide.mjs --today --publish && exit 0
@@ -59,6 +65,7 @@ jobs:
 
       # Cover-photo prompt for the new guide (never blocks publishing)
       - name: Add cover prompt for the new guide
+        if: env.PAUSE_NEW_GUIDES != 'true'
         continue-on-error: true
         run: node scripts/update-prompts.mjs
         env:

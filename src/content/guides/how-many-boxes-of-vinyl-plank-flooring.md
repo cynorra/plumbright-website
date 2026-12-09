@@ -3,7 +3,7 @@ title: "How Many Boxes of Vinyl Plank Flooring Do I Need?"
 description: "Work out boxes of vinyl plank flooring from your square footage and the coverage on the box, with a chart for common box sizes and a worked example."
 published: 2026-10-17
 tool: flooring
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **Measure the floor in square feet, add 10%, divide by the square feet printed on one box, and round up.** A 200 sq ft room with boxes that cover 23.64 sq ft needs 200 × 1.10 ÷ 23.64 = 9.3, so **10 boxes**. Use 15% instead of 10% for diagonal layouts, small rooms and rooms with closets or many doorways.
@@ -59,6 +59,28 @@ Many vinyl plank products have a foam or cork pad attached to the back. Most of 
 - **Using the room's footprint from a listing.** Measure the actual floor, wall to wall, including closets you'll floor.
 - **Forgetting the waste allowance.** Every row ends in a cut, and some planks arrive with damaged edges.
 - **Buying exactly the rounded-up count for several rooms separately and together.** Pick one method. Counting each room separately, then adding, gives the safer number.
+
+## Waste by layout, and a room that sits close to a box boundary
+
+The 10% rule is a starting point. How much you cut off depends on the plank direction and the room shape:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Layout</th><th>Waste to plan for</th></tr></thead>
+<tbody>
+<tr><td>Straight, in a simple rectangular room</td><td>5 to 10%</td></tr><tr><td>Straight, with closets, angles or an irregular outline</td><td>10%</td></tr><tr><td>Narrow halls and many doorways</td><td>15%</td></tr><tr><td>Diagonal or herringbone</td><td>15 to 20%</td></tr>
+</tbody>
+<caption>Common planning ranges. If the manufacturer specifies one, use that.</caption>
+</table>
+</div>
+
+Example: a 14 × 16 ft room, a 3 × 6 ft closet and a 3.5 × 12 ft hall, planks at 23.64 sq ft per box.
+
+- Area: 224 + 18 + 42 = 284 sq ft
+- With 10% waste: 312.4 sq ft
+- Boxes: 312.4 ÷ 23.64 = 13.21, so **14 boxes**
+
+Here the answer lands just past 13 boxes. If a measurement is off by a few inches the count could still stay at 14, but in a close case like this it is cheaper to take the extra box than to risk a mismatched lot later. Also set aside time for the plank manufacturer's steps before installing: most call for the planks to rest in the room for a period (commonly 24 to 48 hours) and for an expansion gap along the walls, usually between 1/4 and 1/2 in. The baseboard or quarter round hides that gap, so measure its length in linear feet too.
 
 ## Sources
 

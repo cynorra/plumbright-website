@@ -3,7 +3,7 @@ title: "How Much Paint Do You Need for Kitchen Cabinets?"
 description: "Most kitchens need about a gallon of primer and one to two gallons of cabinet paint for two coats. Estimate by linear feet of cabinets, with a chart."
 published: 2026-11-09
 tool: paint
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **A medium kitchen, about 20 linear feet of base cabinets and 16 feet of upper cabinets, has roughly 197 sq ft of surface to paint once you count both sides of the doors, the face frames and the exposed ends. That takes about 1 gal of primer and 1 gal + 1 qt of cabinet paint for two coats.** Small kitchens often need just a gallon of paint; large ones, two or more.
@@ -59,6 +59,28 @@ Three quarts cost about as much as a gallon, so the primer rounds to a gallon. F
 Remove the doors and hardware, label everything, degrease thoroughly (kitchen grease ruins adhesion), scuff-sand, vacuum and wipe down, then prime. The paint quantity is small; the surface prep is what makes the finish last.
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">When sanding old cabinets, assume older finishes could contain lead if the home was built before 1978. Test first, and follow EPA lead-safe practices if the test is positive.</div>
+
+## Measuring piece by piece, and adjusting for a sprayer
+
+The linear-foot model is quick, but doors and drawers vary. Counting each piece is more accurate and takes about ten minutes. For one door 15 × 30 in, painted on both faces and all four edges (3/4 in thick):
+
+- Both faces: 2 × 15 × 30 ÷ 144 = **6.25 sq ft**
+- Edges: 2 × (15 + 30) × 0.75 ÷ 144 = **0.47 sq ft**
+- Door total: **6.72 sq ft**
+
+Count doors and drawer fronts the same way and add the face frames and exposed ends, then apply the coverage on the can.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Method</th><th>Paint multiplier</th><th>Medium kitchen, two coats (197 sq ft)</th></tr></thead>
+<tbody>
+<tr><td>Brush and roller</td><td>1.0</td><td>197 × 2 ÷ 350 = 1.13 gal</td></tr><tr><td>Sprayer, a third more paint</td><td>1.33</td><td>1.13 × 1.33 = 1.50 gal</td></tr>
+</tbody>
+<caption>The spraying allowance is a planning figure; waste varies with the sprayer and the technique.</caption>
+</table>
+</div>
+
+A cabinet-enamel can lists the coverage for a thin, even coat, which is what two coats on cabinets should be. Work from one batch of paint so the color stays even across doors, and keep a little for touch-ups: a scratch a year from now is easier to repair with the original paint than to match again.
 
 ## Sources
 

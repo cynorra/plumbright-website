@@ -2,7 +2,7 @@
 title: "Concrete for Solid Stairs: Cubic Yards and Bags by Number of Steps"
 description: "How much concrete a solid concrete staircase takes: the stacked-step formula, a table for 2 to 7 steps and a worked example in cubic yards and bags."
 published: 2026-11-17
-updated: 2026-11-18
+updated: 2026-12-09
 tool: stairs
 ---
 
@@ -54,6 +54,24 @@ Volume grows with the square of the step count, so a 6-step stair needs about 40
 - **The footing.** Stairs in freezing climates may need a footing below the frost line. Depth is set locally; see the [footing depth and width guide](/guides/concrete-footing-depth-and-width/).
 - **The top step.** If the top tread is the landing itself, count it as a step in N and do not add it again.
 - **Rebar and forms.** Reinforcement and form lumber are separate costs.
+
+## When the landing is a solid block
+
+The note above treats a landing as a flat slab. That holds only for a landing that sits on a frame or a thin slab. A landing poured solid on the ground, which is how most small stoops are built, is a block as tall as the last riser, not 4 in thick.
+
+Example: three steps rising to a 36 × 36 in landing. There are four risers of 7 in, so the landing surface is 28 in above the ground.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Part</th><th>Calculation</th><th>Cubic feet</th></tr></thead>
+<tbody>
+<tr><td>Three stacked steps, 36 in wide</td><td>36 × 11 × 7 × (3 × 4 ÷ 2) ÷ 1,728</td><td>9.63</td></tr><tr><td>Landing block</td><td>36 × 36 × 28 ÷ 1,728</td><td>21.00</td></tr><tr><td>Total</td><td></td><td>30.63</td></tr><tr><td>With 10% extra</td><td>30.63 × 1.10</td><td>33.69 (1.25 cu yd)</td></tr>
+</tbody>
+<caption>Treads 11 in deep, risers 7 in.</caption>
+</table>
+</div>
+
+The landing holds more than twice the concrete of the three steps. In 80 lb bags (0.60 cu ft each) the job is 56.15, so **57 bags**. In 60 lb bags (0.45 cu ft) it is 74.9, so 75 bags. Poured solid to the ground, this is a ready-mix job at 1.25 cubic yards, and the footing and any fill under the block are extra. A landing that bridges between walls or rests on a frame is a different structure; ask the building department how thick and how reinforced it must be.
 
 ## Related guides and tools
 

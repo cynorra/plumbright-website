@@ -2,7 +2,7 @@
 title: "Square Feet vs Linear Feet vs Board Feet: What Each Measures"
 description: "Square feet measure area, linear feet measure length and board feet measure lumber volume. How to convert between them, with charts for boards and lumber."
 published: 2026-10-24
-updated: 2026-11-18
+updated: 2026-12-09
 tool: area
 ---
 
@@ -85,6 +85,27 @@ So a 2×6 that is 12 ft long is 2 × 6 × 12 ÷ 12 = 12 board feet. If a yard qu
 ## Which one do you need?
 
 Look at how the material is sold. Flooring and tile come in boxes labeled in square feet. Trim comes in pieces of a set length, so you need linear feet and then round up to whole pieces. Hardwood for a project comes by the board foot, and you should add 20 to 30% for defects and cutting when buying rough stock.
+
+## One order, three units: a 12 × 16 ft deck
+
+Deck boards show how all three units appear in a single purchase. The deck surface is 12 × 16 = **192 sq ft**, covered with 5/4 × 6 boards (5.5 in actual width) laid with a 1/8 in gap.
+
+1. **Coverage per linear foot:** each board covers (5.5 + 0.125) ÷ 12 = 0.469 sq ft for every foot of its length.
+2. **Linear feet:** 192 ÷ 0.469 = 409.6 LF. With 10% for cuts and defects: 450.6 LF.
+3. **Boards:** 450.6 ÷ 16 ft = 28.2, so **29 boards** of 16 ft.
+4. **Board feet:** a 5/4 × 6 board counts as 1.25 × 6 × 16 ÷ 12 = 10 BF, so 29 boards are 290 BF, or 0.625 BF per linear foot.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Unit</th><th>Quantity for this deck</th><th>Where it is used</th></tr></thead>
+<tbody>
+<tr><td>Square feet</td><td>192</td><td>Planning the surface and paint or stain</td></tr><tr><td>Linear feet</td><td>450.6, bought as 29 boards of 16 ft</td><td>Boards sold by length</td></tr><tr><td>Board feet</td><td>290</td><td>A lumberyard that prices by volume</td></tr>
+</tbody>
+<caption>Gap and waste included in the linear feet.</caption>
+</table>
+</div>
+
+Prices make the units easy to mix up: if one yard quotes $1.45 per linear foot and another quotes $2.32 per board foot for the same 5/4 × 6 board, they are the same price ($2.32 × 0.625 = $1.45). Convert both to the same unit before comparing, and ask whether a price is per piece, per linear foot or per board foot.
 
 ## Sources
 

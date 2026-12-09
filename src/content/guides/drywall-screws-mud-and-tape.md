@@ -3,7 +3,7 @@ title: "Drywall Screws, Mud and Tape: Quantities per Sheet"
 description: "How many screws, how much joint compound and tape each drywall sheet needs, with per-sheet tables for 4x8, 4x10 and 4x12 board and a basement example."
 published: 2026-10-29
 tool: drywall
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **A 4 × 8 sheet of drywall on walls framed 16 in on center takes about 28 screws, about 0.3 gallons of joint compound and about 12 ft of paper tape.** On a ceiling the same sheet takes about 35 screws, because screws go closer together overhead. Per 1,000 sq ft of board, plan on about 9 gallons of premixed compound and 370 ft of tape.
@@ -51,6 +51,24 @@ About 370 ft of paper tape per 1,000 sq ft covers flat seams and inside corners.
 **A basement:** 1,100 sq ft of walls and a 600 sq ft ceiling in 4 × 12 sheets, 10% waste: 26 wall sheets and 14 ceiling sheets, 40 in total. That's about **1,740 screws**, **17.3 gallons** of compound (4 pails) and **710 ft of tape** (2 rolls of 500 ft).
 
 The [drywall calculator](/drywall-calculator/) totals all of this for any room. For a single room, see [how many sheets a 12 × 12 room takes](/guides/how-many-sheets-of-drywall-for-a-12x12-room/).
+
+## Finish levels decide how much compound you use
+
+The compound figure above assumes a typical job. The real quantity depends on the finish level you choose, defined in the Gypsum Association's GA-214:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Level</th><th>What is done</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>No taping or finishing</td><td>Temporary construction</td></tr><tr><td>1</td><td>Tape embedded in compound at joints and angles</td><td>Hidden areas such as above ceilings</td></tr><tr><td>2</td><td>One coat of compound over joints, angles and fastener heads, over the embedded tape</td><td>Garages, where appearance is secondary</td></tr><tr><td>3</td><td>Two coats of compound over joints and angles</td><td>Heavy textures</td></tr><tr><td>4</td><td>Three coats over joints and angles, two over fastener heads</td><td>Flat or light-textured walls with flat paint</td></tr><tr><td>5</td><td>Level 4 plus a skim coat over the whole surface</td><td>Gloss paint or strong side lighting</td></tr>
+</tbody>
+<caption>Summary of GA-214. Always follow the project specification if there is one.</caption>
+</table>
+</div>
+
+Most rooms are finished to Level 4. Level 5 adds a coat over the entire surface, which can add a large share to the compound total. Each coat needs to dry before the next one is applied; premixed compound commonly needs about a day per coat, while setting-type powder hardens in the time on the bag, which allows several coats in a day. Sanding between coats and a final sanding set how smooth the wall looks under paint.
+
+**Counting corner bead.** Each outside corner takes a bead as tall as the wall. A room with four outside corners and 8 ft walls needs 4 pieces of 8 ft bead; if the bead is sold in 10 ft lengths, trimming to 8 ft leaves offcuts that can be used on short returns such as window reveals.
 
 ## Sources
 

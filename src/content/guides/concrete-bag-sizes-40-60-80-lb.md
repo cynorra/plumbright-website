@@ -2,7 +2,7 @@
 title: "40 lb vs 60 lb vs 80 lb Concrete Bags: Yield and Cost"
 description: "How much concrete each bag size makes, how many bags fill a cubic yard, how to compare cost per cubic foot, and when 80 lb bags are worth the weight."
 published: 2026-10-26
-updated: 2026-11-18
+updated: 2026-12-09
 tool: concrete
 ---
 
@@ -78,6 +78,26 @@ The 80 lb bag is the default for a reason: fewer bags to buy, carry, open and mi
 - **Fast-setting post mix** is poured dry and soaked in the hole. Its yield per bag can be lower than standard mix, so check the label before counting bags.
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Wet concrete is caustic and can burn skin. Wear gloves, eye protection and long sleeves, and a dust mask when opening and pouring dry mix.</div>
+
+## Bags or a ready-mix truck: finding the break-even
+
+Ready-mix concrete is billed per cubic yard, usually with a delivery charge or a short-load fee on small orders. Bags have no such fee, so they win on small jobs and lose on large ones. The crossover is:
+
+**Break-even yards = delivery or short-load fee ÷ (bag cost per yard − ready-mix price per yard)**
+
+Example with made-up prices, to show the method: 80 lb bags at $326 per cubic yard (from the table above), ready-mix at $175 per yard and a $100 short-load fee.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Job size</th><th>Bags</th><th>Ready-mix</th><th>Cheaper</th></tr></thead>
+<tbody>
+<tr><td>0.5 cu yd</td><td>$163</td><td>$187.50</td><td>Bags</td></tr><tr><td>0.66 cu yd</td><td>about $215</td><td>about $215</td><td>Break-even: 100 ÷ (326 − 175)</td></tr><tr><td>2 cu yd</td><td>$652</td><td>$450</td><td>Ready-mix</td></tr>
+</tbody>
+<caption>Example prices only; get local quotes.</caption>
+</table>
+</div>
+
+Price is not the only factor. A cubic yard is 45 bags of 80 lb, which is 3,600 lb of dry mix to carry, load and mix by hand. A standard 6 cubic foot wheelbarrow holds the equivalent of 10 bags of 80 lb mix once wet, so a full yard is 4.5 barrow loads of finished concrete, and it has to be placed before it stiffens. For slabs and footings that need one continuous pour, a truck also avoids cold joints between batches.
 
 ## Sources
 

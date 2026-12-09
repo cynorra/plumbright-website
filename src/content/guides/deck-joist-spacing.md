@@ -3,7 +3,7 @@ title: "Deck Joist Spacing: 12, 16 or 24 Inches?"
 description: "Joist spacing depends on the decking: 16 in suits most 5/4 boards and composites, 12 in diagonals, 24 in 2x decking. IRC span limits and joist counts."
 published: 2026-11-03
 tool: deck
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **Space deck joists 16 in on center for 5/4 wood boards and most composite boards laid square to the joists. Use 12 in for diagonal decking and for composites that call for it. 24 in works only with 2× (1 1/2 in thick) wood decking or products rated for it.** The deck boards set the spacing; the joist size then has to span the distance from ledger to beam at that spacing.
@@ -73,6 +73,24 @@ For a 16 × 12 ft deck, going from 16 in to 12 in spacing adds 4 joists, and the
 Ask the board maker, not just the code: composite and PVC decking warranties often depend on following their span rating, and those ratings sometimes drop in hot climates or for diagonal layouts.
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Joist size, span, beam, footing and ledger attachment are set by your local building code, and most decks need a permit. Have your plan checked by your building department before you build.</div>
+
+## Fewer, bigger joists or more, smaller ones?
+
+The span table allows two ways to cross the same 12 ft from ledger to beam: 2×10 joists at 16 in, or 2×8 joists at 12 in on center (southern pine, 40 psf live load). For a deck 16 ft long, the counts and the lumber compare like this:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th></th><th>2×10 at 16 in</th><th>2×8 at 12 in</th></tr></thead>
+<tbody>
+<tr><td>Joists, 16 ft deck length</td><td>13</td><td>17</td></tr><tr><td>Board feet per 12 ft joist</td><td>20</td><td>16</td></tr><tr><td>Total board feet</td><td>260</td><td>272</td></tr><tr><td>Joist hangers</td><td>13 at the ledger, 13 at the beam</td><td>17 at the ledger, 17 at the beam</td></tr><tr><td>Joists crossed by each full-length 16 ft board</td><td>13</td><td>17</td></tr>
+</tbody>
+<caption>Board feet = thickness × width × length in ft ÷ 12, nominal sizes. Rim joists excluded.</caption>
+</table>
+</div>
+
+The lumber volume is almost the same, so price per board foot decides it. The tighter layout uses more hangers and screws and takes more time, and it makes a stiffer floor; the wider layout is fewer pieces to handle. Both are within the same code table, so the choice comes down to the deck boards, the budget and how the deck should feel underfoot.
+
+**Where boards meet end to end,** each board needs bearing on its joist. A single joist is 1 1/2 in wide, which does not leave room for two board ends and a gap, so these seams are normally built on a doubled joist or on two joists side by side. Plan for the extra joists when counting.
 
 ## Sources
 
