@@ -96,6 +96,8 @@ const UNSOURCED = [
 ];
 const CODE_CITE = /\b(?:IRC|IBC|ASTM|ACI|AWPA|AWC|TMS|ANSI)\b[ -]?(?:Section |Table |No\. )?[A-Z]{0,2}\d/;
 const SLUG_STOP = new Set(["vs", "and", "the", "for", "do", "i", "need", "how", "much", "many", "to", "of", "in", "a", "per", "or", "with", "what", "is", "guide", "calculator"]);
+// "## Sources", "## Official Sources and Verification", "## Sources and Further Reading"
+const SOURCES_HEAD = /^##\s+(?:Official\s+)?Sources\b.*$/m;
 const stem = (w) => w.replace(/(ing|es|s)$/i, "");
 
 /** Tokens of a slug or title without stop words and numbers, lower-cased and stemmed. */
@@ -105,15 +107,18 @@ const stems = (s) => String(s).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w
  * @param {object} fm frontmatter (title, description)
  * @param {string} body markdown body
  * @param {string} [slug] file name without .md; enables the slug/title check
+ * @param {{latex?: "forbid"|"allow", brands?: boolean}} [opts] per-site switches: a site that renders KaTeX sets latex "allow";
+ *   a site whose subject is products or legal cases sets brands false
  * @returns {string[]} problems
  */
-export function evidenceProblems(fm, body, slug = "") {
+export function evidenceProblems(fm, body, slug = "", opts = {}) {
+  const { latex = "forbid", brands = true } = opts;
   const out = [];
-  const parts = body.split(/^## Sources\b/m);
+  const parts = body.split(SOURCES_HEAD);
   const main = parts[0];
   const sources = parts.slice(1).join("\n");
 
-  if (/\$\$|\\(?:text|frac|times|approx)\b|\\\(|\\\[/.test(body)) out.push("raw LaTeX in the page (it does not render); write formulas in plain text");
+  if (latex === "forbid" && /\$\$|\\(?:text|frac|times|approx)\b/.test(body)) out.push("raw LaTeX in the page (it does not render); write formulas in plain text");
 
   for (const h of body.match(/^##+\s.+$/gm) || []) {
     if (/\b(mandates?|mandatory|strict(?:ly)?)\b/i.test(h)) out.push(`absolute heading: "${h.replace(/^#+\s*/, "")}"`);
@@ -126,7 +131,7 @@ export function evidenceProblems(fm, body, slug = "") {
     const m = re.exec(main);
     if (m) out.push(`${label} without a source: "${main.slice(Math.max(0, m.index - 25), m.index + m[0].length + 20).replace(/\s+/g, " ").trim()}"`);
   }
-  const brand = BRANDS.exec(main);
+  const brand = brands ? BRANDS.exec(main) : null;
   if (brand) out.push(`product or store name in the advice: "${brand[0]}" (name a product only in Sources)`);
 
   if (CODE_CITE.test(main) && !/https?:\/\//.test(sources)) out.push("cites a code or standard but the Sources section has no external link");
@@ -148,7 +153,7 @@ export function evidenceProblems(fm, body, slug = "") {
  * @returns {Promise<string[]>} problems
  */
 export async function brokenSources(body, fetchImpl = globalThis.fetch) {
-  const sources = body.split(/^## Sources\b/m).slice(1).join("\n");
+  const sources = body.split(SOURCES_HEAD).slice(1).join("\n");
   const urls = [...new Set([...sources.matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)].map((m) => m[1]))];
   const out = [];
   for (const u of urls) {

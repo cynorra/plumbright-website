@@ -68,3 +68,12 @@ test("dead source links (404) are reported, other failures are not", async () =>
   assert.equal(out.length, 1);
   assert.match(out[0], /a\.example\/gone/);
 });
+
+test("evidence options: KaTeX sites allow LaTeX, legal sites allow case names, official-sources headings are understood", () => {
+  const fm = { title: "Overtime Pay", description: "Overtime pay rules." };
+  assert.equal(evidenceProblems(fm, "Pay = $$\text{rate}$$").length, 1);
+  assert.equal(evidenceProblems(fm, "Pay = $$\text{rate}$$", "", { latex: "allow" }).length, 0);
+  assert.equal(evidenceProblems(fm, "Camp v. Home Depot held it.", "", { brands: false }).length, 0);
+  assert.equal(evidenceProblems(fm, "A path is C:\Program Files\Steam\[id].").length, 0);
+  assert.equal(evidenceProblems(fm, "FLSA 29 USC 207 applies.\n\n## Official Sources and Verification\n\n- [DOL](https://www.dol.gov/), DOL.").length, 0);
+});
