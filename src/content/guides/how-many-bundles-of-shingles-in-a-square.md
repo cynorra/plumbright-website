@@ -3,7 +3,7 @@ title: "How Many Bundles of Shingles in a Square?"
 description: "Most asphalt shingles come 3 bundles to a 100 sq ft square; some heavier lines take 4 or 5. A bundle chart by roof size, with waste, ridge cap and starter."
 published: 2026-11-02
 tool: roofing
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **Most asphalt shingles, both 3-tab and architectural, come 3 bundles to a square, and a square covers 100 sq ft of roof.** Some heavier designer shingles are packed 4 or even 5 bundles to a square; GAF, for example, notes its Woodland line comes 4 bundles per square. The wrapper on each bundle states its coverage, and that's the number to trust.
@@ -55,13 +55,13 @@ A bundle is sized so one person can carry it up a ladder. Heavier shingles, with
 - **Underlayment** goes under the shingles; synthetic rolls often cover 10 squares.
 - **Drip edge, flashing and vents**, plus roofing nails: four per shingle on a standard installation, more in high-wind areas, following the manufacturer's instructions.
 
-## Fastener Specifications and High-Wind Nailing Codes
+## Nailing and ice barrier
 
-Proper nailing is what prevents entire squares of shingles from blowing off in high winds:
+The shingle wrapper and your local building code set the fastening, and both can be stricter than a general guide. Points common to most installations:
 
-- **Nail Type and Length:** Use only **11- or 12-gauge hot-dipped galvanized barbed or ring-shank roofing nails** with a minimum 3/8-inch diameter head. Standard nail length is 1-1/4 inches for new decks; use 1-1/2 to 1-3/4 inches when installing hip and ridge caps or reroofing over existing layer. Never use staples or electro-galvanized drywall screws.
-- **Nailing Pattern (4 vs. 6 Nails per Shingle):** For standard slopes up to 60 mph wind ratings, install **4 nails per architectural shingle** driven along the designated nail line. In high-wind coastal or mountain zones (IRC requirements for 110+ mph zones), building codes mandate **6 nails per shingle** and hand-sealing tabs with roofing cement.
-- **Ice & Water Shield Barrier (IRC R905.1.2):** In regions where winter temperatures drop below freezing, local building codes mandate installing a self-adhering waterproof ice-and-water barrier along all eaves. The membrane must extend from the roof edge up the slope to a point at least **24 inches inside the interior heated wall line** to stop winter ice dams from backing water under shingles.
+- **Nails:** corrosion-resistant roofing nails (hot-dipped galvanized or stainless) with a wide head, long enough to go through the roof sheathing. The wrapper lists the length. Staples are not allowed unless the shingle maker says so.
+- **Nails per shingle:** many makers call for 4 on standard slopes and 6 on steep slopes or in high-wind areas. Follow the wrapper and local code.
+- **Ice barrier:** in cold climates the International Residential Code calls for a self-adhering ice barrier along the eaves, running from the roof edge to at least 24 in inside the exterior wall line (IRC R905.1.2). Local amendments vary, so check with your building department.
 
 ## Leftover bundles
 

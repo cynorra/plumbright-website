@@ -2,7 +2,7 @@
 title: "How Much Mulch Do I Need? Cubic Yards and Bags by Area"
 description: "Square feet × depth in inches ÷ 324 gives cubic yards of mulch. Charts by area for 2, 3 and 4 inch depths, bag counts and a whole-yard example."
 published: 2026-11-10
-updated: 2026-11-18
+updated: 2026-12-09
 tool: mulch
 ---
 
@@ -67,14 +67,12 @@ Most beds aren't rectangles. Three quick ways to get close:
 
 Total: **379 sq ft**. At 3 inches: 379 × 3 ÷ 324 = **3.51 cubic yards**. That's 48 bags of 2 cu ft or 32 bags of 3 cu ft, so bulk delivery of 4 yards makes more sense.
 
-## Bulk Delivery Logistics and Spreading Physics
+## Bulk delivery: moving the pile
 
-When shifting from bags to commercial bulk delivery, preparation saves hours of grueling physical labor:
-
-- **Wheelbarrow Trip Math:** A standard contractor wheelbarrow holds 2.5 to 3 cubic feet of loose material when heaped. One cubic yard (27 cu ft) equals approximately **9 to 11 full wheelbarrow loads**. If you order 4 cubic yards, plan on making 40 wheelbarrow trips from the driveway to your garden beds.
-- **Driveway Tarp Placement:** Always lay a large heavy-duty poly tarp on your asphalt or concrete driveway before the dump truck drops the load. Dyed mulches (carbon black or red iron oxide) contain soluble colorants that permanently stain concrete driveways if rained on before spreading. A tarp also prevents abrasive shovel scraping against driveway surfaces.
-- **The Spaded Edge Trench (Natural Border):** Professional landscapers rarely install cheap plastic edging. Instead, use an edging spade to cut a crisp 3-inch deep by 4-inch wide V-shaped trench along the boundary between the turfgrass lawn and garden bed. Mulch fills the bottom of the trench, catching stray wood chips and preventing lawn mowers from flinging mulch into the grass.
-- **Dyed vs. Natural Triple-Shredded Bark:** Carbon-dyed black or brown mulch retains its deep color for up to 12 months because the vegetable-based dyes resist UV bleaching. However, natural undyed triple-shredded cedar or hemlock decomposes into rich dark humus much faster, actively feeding beneficial earthworms and soil bacteria.
+- **Wheelbarrow trips:** barrows vary. Many homeowner barrows hold about 3 to 4 cubic feet level, and contractor barrows 5 to 6. One cubic yard is 27 cubic feet, so at 3 cu ft a barrow it takes 9 loads per yard, and at 6 cu ft it takes 4.5. For the 4 yards in the example above, that is about 36 loads with a 3 cu ft barrow.
+- **Protect the driveway:** dyed mulch can stain light concrete if it gets wet, so many people put a tarp down before the delivery.
+- **Edging:** a spade-cut edge between lawn and bed is a common alternative to plastic edging, and it keeps mulch from spilling onto the grass.
+- **Dyed or natural:** dyed mulch holds its color for a season or more before it fades; natural mulch darkens and breaks down at its own pace. Neither changes the quantity you need.
 
 ## Before you order
 

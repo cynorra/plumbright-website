@@ -97,7 +97,7 @@ Example with made-up prices, to show the method: 80 lb bags at $326 per cubic ya
 </table>
 </div>
 
-Price is not the only factor. A cubic yard is 45 bags of 80 lb, which is 3,600 lb of dry mix to carry, load and mix by hand. A standard 6 cubic foot wheelbarrow holds the equivalent of 10 bags of 80 lb mix once wet, so a full yard is 4.5 barrow loads of finished concrete, and it has to be placed before it stiffens. For slabs and footings that need one continuous pour, a truck also avoids cold joints between batches.
+Price is not the only factor. A cubic yard is 45 bags of 80 lb, which is 3,600 lb of dry mix to carry, load and mix by hand. A contractor wheelbarrow of 6 cubic feet (many homeowner barrows hold 3 to 4) carries the yield of about 10 bags of 80 lb mix once wet, so a full yard is 4.5 loads of finished concrete in a 6 cu ft barrow, and it has to be placed before it stiffens. For slabs and footings that need one continuous pour, a truck also avoids cold joints between batches.
 
 ## Sources
 

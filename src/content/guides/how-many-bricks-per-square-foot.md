@@ -2,7 +2,7 @@
 title: "How Many Bricks per Square Foot? Modular, Queen and King"
 description: "About 6.75 modular bricks cover a square foot of wall with 3/8 inch joints. Bricks per sq ft for common sizes, the math behind it and wall examples."
 published: 2026-11-12
-updated: 2026-11-18
+updated: 2026-12-09
 tool: brick
 ---
 
@@ -65,13 +65,13 @@ Real windows vary a lot in size; measure yours rather than relying on the 15 sq 
 - **Double walls.** A two-wythe wall needs twice the bricks plus ties or header courses.
 - **Ties, flashing and weeps** for veneer, which the building code governs.
 
-## Wall Ties and Cavity Airspace Code Requirements
+## Wall ties, air space and flashing
 
-When estimating exterior brick veneer anchored to wood or steel framing, brick count is only half the material specification. Building codes (IRC Section R703.8) strictly enforce moisture drainage and anchoring hardware:
+Brick veneer on a wood or steel frame needs more than bricks. The International Residential Code (section R703.8) governs how veneer is attached and drained, and local code can differ:
 
-- **1-Inch Clear Airspace:** Never lay brick veneer directly against wood sheathing. Building codes mandate a minimum 1-inch continuous drainage cavity between the back of the brick and the weather-resistive barrier (housewrap). This gap prevents wind-driven rain from bridging into interior wall framing.
-- **Corrugated Wall Ties:** Fasten 22-gauge galvanized metal veneer ties into wood studs using hot-dipped galvanized ring-shank nails or exterior screws. Space ties so that each tie supports no more than **2.67 square feet of wall area** (maximum spacing: 16 inches vertically and 24 inches horizontally on center). For every 1,000 modular bricks, purchase approximately 375 to 400 corrugated wall ties.
-- **Base Flashing and Weep Holes:** Water inevitably penetrates porous brick and mortar joints. Install self-adhering membrane flashing extending 8 inches up the backup sheathing and across the concrete foundation ledge. Place open head-joint weep vents or cotton rope wicks directly above the flashing ledge to let drained moisture escape. The IRC (R703.8.6) allows weep holes up to 33 inches apart on center; many masons space them closer, around 24 inches, so follow your local code and the brick maker.
+- **Air space:** the veneer sits off the weather-resistant barrier with a drainage cavity, typically at least 1 in wide, so water that gets behind the brick can run down and out.
+- **Wall ties:** corrugated galvanized ties are fastened to the studs, each supporting no more than 2.67 sq ft of wall. That equals 16 in horizontally (stud spacing) by 24 in vertically. 1,000 modular bricks cover about 148 sq ft at 6.75 per sq ft, so at that limit they need about 56 ties, plus extras around openings and at the top and ends of the wall.
+- **Flashing and weeps:** flashing at the base directs water out, and weep holes above it let it drain. The IRC allows weeps up to 33 in apart on center; many masons space them closer.
 
 ## Buying tips
 

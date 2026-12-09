@@ -3,7 +3,7 @@ title: "How Many Fence Pickets Do I Need? Count per Section and per Foot"
 description: "Divide the fence length in inches by picket width plus gap. Picket counts per 6 and 8 ft section for 1×4 and 1×6 boards, with a full-fence example."
 published: 2026-11-11
 tool: fence
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **Pickets = fence length in inches ÷ (picket width + gap).** For a privacy fence of 1×6 pickets (actual width 5.5 in) with no gap, an 8 ft section takes 96 ÷ 5.5 = 17.5, so **18 pickets**; a 100 ft run takes about 219. Add about 5% for split and warped boards.
@@ -50,14 +50,12 @@ The [fence calculator](/fence-calculator/) produces the whole list, including fa
 
 A shadowbox fence alternates pickets on each side of the rails, so it looks the same from both sides and lets air through. With 1×6 pickets and a 3 1/2 in gap between pickets on each side, each side takes 96 ÷ (5.5 + 3.5) = 10.7, so 11 pickets, and an 8 ft section takes **22**, about 20% more than the 18 of a plain privacy fence. Board-on-board with a 1 in overlap works out about the same. Narrow the gaps for more privacy and the count climbs quickly.
 
-## Fastener Sizing, Nail Gun Specs, and Ground Clearance
+## Fasteners and ground clearance
 
-Selecting the right nails and spacing them correctly ensures your fence pickets don't cup, twist, or tear off during storms:
-
-- **Fastener Count Formula:** Attach each picket using **two fasteners per horizontal rail**. On a 6-foot privacy fence with 3 rails, that requires **6 nails per picket**. For an 80-foot fence using 175 pickets, order at least **1,050 to 1,200 exterior nails**.
-- **Ring-Shank Nails vs. Smooth Wire:** Never use smooth-shank framing nails. Pickets expand and contract with summer humidity, working smooth nails loose within 12 months. Use **1-3/4 inch to 2-inch hot-dipped galvanized (HDG) or Grade 304 stainless steel ring-shank nails**. Ring threads bite permanently into the 2x4 rail fibers.
-- **Ground Clearance Mandate (The 2-Inch Rule):** Never install pickets touching the soil or lawn grass. Cut or snap a chalk line 2 inches above finished grade, aligning the bottom edge of every picket along this line. Direct earth contact wicks groundwater upward into end-grain wood pores, causing rot and insect infestation within 3 to 4 years.
-- **Western Red Cedar vs. Treated Pine Shrinkage:** Wet pressure-treated pine pickets arrive saturated with chemical preservatives. When installed tight, they shrink by 1/4 to 3/8 inch across a 5.5-inch board as they bake in the sun, creating unintentional sight gaps. Western Red Cedar pickets are kiln-dried and dimensionally stable, shrinking less than 1/8 inch.
+- **Fastener count:** two fasteners per picket at every rail. With 3 rails, that is 6 per picket, so 175 pickets need 1,050 fasteners; buy about 10% extra, near 1,150.
+- **Type:** ring-shank nails or exterior screws hold better than smooth-shank nails as the wood swells and shrinks. Use fasteners rated for exterior use and for your lumber: pressure-treated wood can corrode plain steel, so check the treatment maker's fastener requirements (hot-dipped galvanized or stainless is the usual answer).
+- **Ground clearance:** keep the bottom of the pickets off the soil, with a gap of about 2 in a common choice. Pickets resting on the ground stay wet at the end grain and rot sooner.
+- **Shrinkage:** freshly treated pickets are wet and shrink as they dry, which can open gaps in a fence that was built tight. Kiln-dried boards and cedar move less.
 
 ## Installation Tips
 

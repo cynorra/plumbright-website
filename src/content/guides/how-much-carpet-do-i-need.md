@@ -3,7 +3,7 @@ title: "How Much Carpet Do I Need? Square Yards from a 12 ft Roll"
 description: "Room square feet divided by 9 gives square yards, but carpet is cut from 12 ft rolls, so you buy more. How to work out what you will pay for, with a chart."
 published: 2026-11-14
 tool: carpet
-updated: 2026-11-18
+updated: 2026-12-09
 ---
 
 **Measure the room, multiply length × width for square feet and divide by 9 for square yards. Then remember that carpet is cut from a roll, usually 12 ft wide, so you pay for full-width pieces plus a few inches of trim at each end.** A 12 × 15 ft room is 20 sq yd, but the piece you buy is 12 ft × 15.5 ft = **20.67 sq yd**.
@@ -50,14 +50,14 @@ The 2 ft strip trimmed off the 10 ft wide room is 2 × 10.5 ft: enough for a clo
 - **Tack strip** goes around the perimeter, except across doorways: a 12 × 15 ft room with one door needs about 51 ft.
 - **Transitions**: a metal or wood strip where carpet meets another floor at each doorway.
 
-## Staircase Yardage Calculations and Pile Direction Rules
+## Stairs: yardage and pile direction
 
-Staircases consume significantly more carpet per square foot than flat rooms and require specialized cutting:
+Stairs use more carpet per square foot than a flat room, because the carpet also covers each riser and wraps the nosing.
 
-- **The Tread-Riser-Nosing Formula:** Each individual stair step requires more than just the flat step surface. Calculate: 10-inch tread + 7.5-inch riser + 1.5 inches for nosing wrap and staple tuck = **19 linear inches per step**. For a standard 13-step residential staircase measuring 3 feet wide, you need a continuous runner strip: 13 × 19 in = 247 inches (20.6 feet).
-- **Stair Yardage from a 12-ft Roll:** A 12-foot wide roll can be slit lengthwise into three 3-foot wide strips or three 3.5-foot wide strips. A single 7-foot cut from a 12-ft roll produces three 7-foot runners (21 total linear feet), enough to carpet an entire 13-step flight (approx. 9.33 sq yds).
-- **Pile Direction Mandate (The 'Smile Rule'):** Carpet pile has a natural lay direction (nap). On stairs, the pile fibers MUST always point down the slope toward the bottom landing. If installed with pile brushing upward, foot traffic quickly bends the fibers backward, causing premature crushing, balding, and severe glare shading. In connecting hallways and rooms, ensure pile direction flows toward the front entryway.
-- **Doorway Threshold Transitions:** At doorways where carpet terminates against tile or hardwood, specify the proper metal transition hardware. Use a **tuck-under Z-bar** with embedded tack strip for ceramic tile transitions to prevent raw backing edges from fraying under vacuuming.
+- **Per step:** a 10 in tread, a 7.5 in riser and about 1.5 in for the nosing wrap and tuck make **19 in of carpet per step**.
+- **A 13-step flight, 3 ft wide:** 13 × 19 = 247 in, or 20.6 ft. At 3 ft wide that is 61.8 sq ft, about **6.9 sq yd** before waste. Stair carpet is cut in pieces and seamed, so installers usually add more than for a flat room; ask the installer for the number.
+- **Pile direction:** carpet pile leans one way. On stairs it is generally laid with the pile pointing down the flight, toward the bottom landing, and the maker's installation sheet confirms it.
+- **Doorways:** where carpet meets tile or hardwood, a transition strip or tuck-under metal edge protects the cut edge of the carpet backing.
 
 ## Comparing quotes
 
