@@ -3,7 +3,7 @@ title: "How Much Does a Cubic Yard of Gravel Weigh?"
 description: "A cubic yard of gravel weighs about 1.3 to 1.5 tons. See weights for crushed stone, crusher run, pea gravel, sand and topsoil, and convert yards to tons."
 published: 2026-10-20
 tool: gravel
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **A cubic yard of gravel or crushed stone weighs about 2,600 to 3,000 pounds, or 1.3 to 1.5 tons.** Clean crushed stone like #57 is around 2,700 to 2,800 lb per yard. Crusher run, which includes stone dust, can reach about 3,000 lb. Wet material weighs more than dry.
@@ -56,6 +56,21 @@ The [gravel calculator](/gravel-calculator/) runs this for any size and depth, w
 
 Weight is the reason most people get gravel delivered. A cubic yard of stone is roughly the weight of a small car. Many half-ton pickups have a payload rating well under one ton, which means half a yard of stone can be a full load. Check the payload sticker on the driver's door jamb before you have a yard drop stone in your truck bed, and don't count on the bed's volume: a full bed of gravel would far exceed the payload.
 
+## Hauling it yourself: trips for 3 cubic yards
+
+At 2,700 lb per yard, 3 cubic yards is 8,100 lb. The payload on your door sticker, minus passengers and gear, sets the number of trips:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Usable payload</th><th>Most stone per trip</th><th>Trips for 3 yd³</th></tr></thead>
+<tbody>
+<tr><td>1,000 lb</td><td>0.37 yd³</td><td>9</td></tr>
+<tr><td>1,500 lb</td><td>0.56 yd³</td><td>6</td></tr>
+<tr><td>2,000 lb</td><td>0.74 yd³</td><td>5</td></tr>
+</tbody>
+</table></div>
+
+Add your time and fuel for that many round trips before comparing with a delivery fee. To compare a per-ton quote with a per-yard quote for this stone, multiply the ton price by 1.35: a made-up $40 per ton is $54 per yard.
+
 ## Bags
 
 A 0.5 cu ft bag of pea gravel weighs about 48 lb at the weight we use, and it takes 54 such bags to make one cubic yard. Bags make sense for a few square feet of decorative stone; for anything past about a yard, bulk delivery is cheaper and much less work.
@@ -74,5 +89,3 @@ Quarries bill from the weight on the scale ticket, which is the weight of the lo
 - [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.
 
 For related coverage, see our guide on [French Drain Gravel Depth and Trench Volume](/guides/french-drain-gravel-depth-and-trench-volume/).
-
-For related coverage, see our guide on [French Drain Gravel Depth & Trench Volume Calculation Guide](/guides/french-drain-gravel-depth-and-trench-volume/).

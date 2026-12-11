@@ -2,7 +2,7 @@
 title: "Fence Post Depth & Frost Line Rules: How Deep to Dig"
 description: "How deep to set fence posts: the one-third rule, the local frost line, and how much concrete, gravel and post length that means for a stable fence."
 published: 2026-10-31
-updated: 2026-12-09
+updated: 2026-12-11
 tool: fence
 ---
 
@@ -182,6 +182,21 @@ A 10-inch hole is 0.833 feet across, so its cross-section is π × (0.833 / 2)²
 `80 lb bags = 1.50 / 0.60 = 2.5, so 3 bags per post`
 
 For a run of 10 posts with these dimensions you need about 40 bags of 50 lb concrete (or 30 bags of 80 lb) and 3 cu ft of gravel. The figures are upper estimates because the post itself displaces some concrete.
+
+## Hole width costs more than hole depth
+
+Concrete grows with the square of the diameter, so the auger you pick matters more than a few inches of depth. Ten posts, each with 30 in of concrete above the gravel, 10% extra included and the post's own volume ignored:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Hole diameter</th><th>Concrete per hole</th><th>80 lb bags for 10 posts</th><th>50 lb bags for 10 posts</th></tr></thead>
+<tbody>
+<tr><td>8 in</td><td>0.96 cu ft</td><td>16</td><td>26</td></tr>
+<tr><td>10 in</td><td>1.50 cu ft</td><td>25</td><td>40</td></tr>
+<tr><td>12 in</td><td>2.16 cu ft</td><td>36</td><td>58</td></tr>
+</tbody>
+</table></div>
+
+Going from an 8 in to a 12 in hole more than doubles the order. By comparison, digging a 10 in hole 6 in deeper adds about 0.30 cu ft, half an 80 lb bag per post. If your frost line forces a deeper hole, check whether you were also about to drill wider than the post needs.
 
 ## Common Mistakes to Avoid
 

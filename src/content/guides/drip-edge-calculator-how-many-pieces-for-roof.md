@@ -2,7 +2,7 @@
 title: "Drip Edge Calculator: How Many 10 ft Pieces for Eaves and Rakes"
 description: "How many 10-foot drip edge pieces your roof needs: measure eaves and rakes, allow for the lap at each joint, add 10% waste and round up."
 published: 2026-11-07
-updated: 2026-11-18
+updated: 2026-12-11
 tool: roofing
 ---
 
@@ -52,6 +52,21 @@ Each separate run wastes a part of its last piece, so a roof with many short run
 5. **Waste:** 13.94 × 1.10 = 15.33, rounded up to **16 pieces**.
 
 For the shingles, underlayment and the rest of the roof, use the [roofing calculator](/roofing-calculator/). The [roof pitch multiplier chart](/guides/roof-pitch-multiplier-chart/) lists the multiplier for any pitch, and [how many bundles of shingles in a square](/guides/how-many-bundles-of-shingles-in-a-square/) covers the shingles.
+
+## The same roof counted run by run
+
+The total-length formula assumes every offcut gets used. Count the 40 × 25 ft roof above as if each run starts with a fresh piece:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Run</th><th>Number of runs</th><th>Pieces per run</th><th>Pieces</th></tr></thead>
+<tbody>
+<tr><td>Eave, 40 ft</td><td>2</td><td>5</td><td>10</td></tr>
+<tr><td>Rake, 13.98 ft</td><td>4</td><td>2</td><td>8</td></tr>
+<tr><td>Total</td><td>6</td><td></td><td>18</td></tr>
+</tbody>
+</table></div>
+
+That is 18 pieces against 16 by total length. The gap is the offcuts: each eave needs only 1 ft or so of its fifth piece, and each rake about 4 ft of its second. You can close the gap by cutting rake pieces from eave leftovers, remembering the lap at every joint. If you would rather not plan cuts on the roof, buy 18.
 
 ## Installation notes
 

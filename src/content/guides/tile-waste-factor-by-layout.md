@@ -3,7 +3,7 @@ title: "Tile Waste Factor by Layout: Straight, Diagonal, Herringbone"
 description: "How much extra tile to buy for straight, offset, diagonal and herringbone layouts, why small rooms waste more, and how waste changes the box count."
 published: 2026-10-16
 tool: tile
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **Buy 10% extra tile for a straight or offset layout, 15% for a diagonal layout and 20% for herringbone.** Add a few more percent for small rooms, rooms with many corners, and large-format tile, where one bad cut costs a big piece.
@@ -38,6 +38,23 @@ A 10 × 12 ft floor (120 sq ft) in 12 × 24 in porcelain with 1/8 in joints, sol
 </div>
 
 Going from straight to herringbone on this floor costs about one extra box. That difference is worth knowing before you fall in love with a pattern at the showroom. The [tile calculator](/tile-calculator/) sets the waste automatically when you pick a layout.
+
+## What you really get after rounding to boxes
+
+You cannot buy part of a box, so the allowance you pay for is rarely the one you chose. A 10% straight layout with 15.5 sq ft boxes:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Floor</th><th>Area with 10%</th><th>Boxes</th><th>You receive</th><th>Real allowance</th></tr></thead>
+<tbody>
+<tr><td>40 sq ft</td><td>44 sq ft</td><td>3</td><td>46.5 sq ft</td><td>16%</td></tr>
+<tr><td>60 sq ft</td><td>66 sq ft</td><td>5</td><td>77.5 sq ft</td><td>29%</td></tr>
+<tr><td>120 sq ft</td><td>132 sq ft</td><td>9</td><td>139.5 sq ft</td><td>16%</td></tr>
+<tr><td>200 sq ft</td><td>220 sq ft</td><td>15</td><td>232.5 sq ft</td><td>16%</td></tr>
+<tr><td>300 sq ft</td><td>330 sq ft</td><td>22</td><td>341 sq ft</td><td>14%</td></tr>
+</tbody>
+</table></div>
+
+On the 60 sq ft floor the box step turns 10% into 29%, enough to cover a herringbone layout with no extra purchase. On the 300 sq ft floor it adds much less. Work out your real allowance before deciding that a diagonal or herringbone pattern costs more: sometimes it fits inside the boxes you were already buying.
 
 ## Why small rooms waste more
 

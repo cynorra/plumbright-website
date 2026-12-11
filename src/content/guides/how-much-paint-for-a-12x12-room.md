@@ -3,7 +3,7 @@ title: "How Much Paint for a 12x12 Room? Coverage Chart by Room Size"
 description: "A 12x12 room with 8 ft walls takes about 2 gallons of paint for two coats. See the coverage chart for 10x10 to 20x20 rooms, with and without the ceiling."
 published: 2026-10-15
 tool: paint
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons of paint for two coats, so buy 2 gallons.** That assumes a typical 350 sq ft per gallon coverage. The ceiling, if you paint it, takes another 1 gallon of ceiling paint.
@@ -42,6 +42,23 @@ Two coats, 350 sq ft per gallon, one door and one window per room:
 </div>
 
 For your own room, the [paint calculator](/paint-calculator/) lets you set the number of doors and windows, the coverage on your can and whether to include the ceiling and primer.
+
+## Several rooms in one color
+
+When rooms share a color, add the gallons first and round once. For identical 12 × 12 rooms like the one above:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Rooms</th><th>Gallons for two coats</th><th>What to buy</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1.99</td><td>2 one-gallon cans</td></tr>
+<tr><td>2</td><td>3.98</td><td>4 one-gallon cans</td></tr>
+<tr><td>3</td><td>5.97</td><td>one 5-gallon pail + 1 gallon</td></tr>
+<tr><td>4</td><td>7.95</td><td>8 one-gallon cans, or two 5-gallon pails if the pail price is low</td></tr>
+<tr><td>5</td><td>9.94</td><td>two 5-gallon pails</td></tr>
+</tbody>
+</table></div>
+
+Three rooms is the point where a 5-gallon pail starts to make sense. Whether it saves money depends on the shelf price, so compare the pail with five single cans of the same product. A pail also gives you one batch, which avoids shade differences between walls.
 
 ## Coverage changes the answer more than you'd think
 

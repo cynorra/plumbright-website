@@ -3,7 +3,7 @@ title: "How Many Rolls of Wallpaper Do I Need? Count Strips, Not Square Feet"
 description: "Count wallpaper the way installers do: strips around the room, and strips per roll from the wall height and pattern repeat. Charts by room and an example."
 published: 2026-11-13
 tool: wallpaper
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **Divide the width you're papering by the roll width to get the number of strips, divide the roll length by the strip length to get strips per roll, and divide the first by the second.** A 12 × 11 ft bedroom with 8 ft walls, one door and an 18 in pattern repeat needs 26 strips; a 20.5 in × 33 ft double roll yields 3 strips, so you need **9 double rolls**.
@@ -50,6 +50,23 @@ The 12 × 11 ft bedroom:
 - Strips per roll: 396 ÷ 108 = 3.67 → **3**.
 - Rolls: 26 ÷ 3 = 8.67 → **9 double rolls**.
 
+## Two inches of wall height can cost two rolls
+
+Strips per roll is always rounded down, so the roll count jumps at certain heights. For 26 strips from 33 ft rolls with no pattern repeat:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Wall height</th><th>Strip length</th><th>Strips per roll</th><th>Rolls for 26 strips</th><th>Left on each roll</th></tr></thead>
+<tbody>
+<tr><td>7 ft 10 in</td><td>98 in</td><td>4</td><td>7</td><td>4 in</td></tr>
+<tr><td>8 ft</td><td>100 in</td><td>3</td><td>9</td><td>96 in</td></tr>
+<tr><td>9 ft</td><td>112 in</td><td>3</td><td>9</td><td>60 in</td></tr>
+<tr><td>10 ft</td><td>124 in</td><td>3</td><td>9</td><td>24 in</td></tr>
+<tr><td>11 ft</td><td>136 in</td><td>2</td><td>13</td><td>124 in</td></tr>
+</tbody>
+</table></div>
+
+With the usual 4 in of trim, four strips fit on a 33 ft roll only up to a strip length of 99 in, a wall of 7 ft 11 in. Measure the height in several places before ordering. If you are right at a threshold, do not reduce the trim to squeeze out another strip unless you are sure the ceiling and floor are level.
+
 ## Check how rolls are sold
 
 In the US, wallpaper is often priced per single roll but sold only in double rolls. European rolls (about 20.9 in × 32.8 ft) are sold singly but hold about as much as a US double roll. Roll sizes vary by maker, so read the label for the actual width and length before counting.
@@ -74,5 +91,3 @@ Subtract only doors from the width, as in step 1. Over and under a window you st
 For related coverage, see our guide on [Wallpaper Accent Wall Pattern Drop & Waste Guide](/guides/wallpaper-accent-wall-pattern-drop-waste-guide/).
 
 For related coverage, see our guide on [Square Feet vs Linear Feet vs Board Feet: What Each Measures](/guides/square-feet-vs-linear-feet-vs-board-feet/).
-
-For related coverage, see our guide on [Wallpaper for Accent Walls: Calculate Pattern Drops & Rolls Without Waste](/guides/wallpaper-accent-wall-pattern-drop-waste-guide/).
