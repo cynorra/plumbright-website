@@ -3,7 +3,7 @@ title: "How Much Paint Do You Need for Kitchen Cabinets?"
 description: "Most kitchens need about a gallon of primer and one to two gallons of cabinet paint for two coats. Estimate by linear feet of cabinets, with a chart."
 published: 2026-11-09
 tool: paint
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **A medium kitchen, about 20 linear feet of base cabinets and 16 feet of upper cabinets, has roughly 197 sq ft of surface to paint once you count both sides of the doors, the face frames and the exposed ends. That takes about 1 gal of primer and 1 gal + 1 qt of cabinet paint for two coats.** Small kitchens often need just a gallon of paint; large ones, two or more.
@@ -81,6 +81,22 @@ Count doors and drawer fronts the same way and add the face frames and exposed e
 </div>
 
 A cabinet-enamel can lists the coverage for a thin, even coat, which is what two coats on cabinets should be. Work from one batch of paint so the color stays even across doors, and keep a little for touch-ups: a scratch a year from now is easier to repair with the original paint than to match again.
+
+## What to put in the cart: brush or sprayer
+
+Two coats at 350 sq ft per gallon, with a third more paint for spraying:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Cabinet area</th><th>Brush: needed</th><th>Brush: buy</th><th>Spray: needed</th><th>Spray: buy</th></tr></thead>
+<tbody>
+<tr><td>38 sq ft (vanity)</td><td>0.22 gal</td><td>1 qt</td><td>0.29 gal</td><td>2 qt</td></tr>
+<tr><td>127 sq ft (small)</td><td>0.73 gal</td><td>1 gal</td><td>0.97 gal</td><td>1 gal</td></tr>
+<tr><td>197 sq ft (medium)</td><td>1.13 gal</td><td>1 gal + 1 qt</td><td>1.50 gal</td><td>1 gal + 2 qt</td></tr>
+<tr><td>295 sq ft (large)</td><td>1.69 gal</td><td>2 gal</td><td>2.24 gal</td><td>2 gal + 1 qt</td></tr>
+</tbody>
+</table></div>
+
+Watch the small kitchen: spraying needs 0.97 gal, which one gallon covers on paper with almost nothing left for touch-ups or a heavy first pass. Add a quart there. In the medium kitchen, check the shelf price of a second gallon against two quarts before you pay.
 
 ## Sources
 

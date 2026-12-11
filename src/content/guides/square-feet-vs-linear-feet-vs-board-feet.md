@@ -2,7 +2,7 @@
 title: "Square Feet vs Linear Feet vs Board Feet: What Each Measures"
 description: "Square feet measure area, linear feet measure length and board feet measure lumber volume. How to convert between them, with charts for boards and lumber."
 published: 2026-10-24
-updated: 2026-12-09
+updated: 2026-12-11
 tool: area
 ---
 
@@ -106,6 +106,22 @@ Deck boards show how all three units appear in a single purchase. The deck surfa
 </div>
 
 Prices make the units easy to mix up: if one yard quotes $1.45 per linear foot and another quotes $2.32 per board foot for the same 5/4 × 6 board, they are the same price ($2.32 × 0.625 = $1.45). Convert both to the same unit before comparing, and ask whether a price is per piece, per linear foot or per board foot.
+
+## What a per-linear-foot price means per square foot
+
+Two boards at the same price per linear foot are not the same deal if their widths differ:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Actual width</th><th>Cost per sq ft if the board is $1.50 per LF</th><th>Price per LF that equals $3.00 per sq ft</th></tr></thead>
+<tbody>
+<tr><td>3.5 in</td><td>$5.14</td><td>$0.88</td></tr>
+<tr><td>5.5 in</td><td>$3.27</td><td>$1.38</td></tr>
+<tr><td>7.25 in</td><td>$2.48</td><td>$1.81</td></tr>
+<tr><td>11.25 in</td><td>$1.60</td><td>$2.81</td></tr>
+</tbody>
+</table></div>
+
+The conversion is price per sq ft = price per LF × 12 ÷ width in inches. The prices here are only examples. Use actual width, and if boards are laid with a gap, add the gap to the width first. Wider boards cover more per foot, but they also cost more per foot and may move more with moisture, so compare the converted figure, not the shelf tag.
 
 ## Sources
 

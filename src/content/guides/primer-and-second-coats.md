@@ -3,7 +3,7 @@ title: "Primer and Second Coats: When Paint Coverage Changes"
 description: "When you need primer, when one coat is enough and when to plan three. How each choice changes the gallons for a room, with a decision table and an example."
 published: 2026-11-04
 tool: paint
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **Plan on two coats of paint for almost every wall. Add a coat of primer over new drywall, patches, stains, glossy surfaces and big color changes. Skip primer only when you're repainting sound, clean walls in a similar color.** One coat is enough only for a same-color refresh on walls in good shape.
@@ -81,15 +81,31 @@ Primer looks like an extra expense, but on new drywall it can be cheaper than sk
 <table>
 <thead><tr><th>Plan</th><th>Gallons needed</th><th>Cost (example prices)</th><th>Result</th></tr></thead>
 <tbody>
-<tr><td>Primer + two coats</td><td>1.16 gal primer, 1.99 gal paint</td><td>$25 + $80 = $105</td><td>Even color, seams sealed</td></tr><tr><td>Three coats, no primer</td><td>2.98 gal paint</td><td>3 gal × $40 = $120</td><td>Raw drywall still absorbs unevenly; seams can show through</td></tr>
+<tr><td>Primer + two coats</td><td>1.16 gal primer, 1.99 gal paint</td><td>$25 + $12 (quart) + $80 = $117</td><td>Even color, seams sealed</td></tr><tr><td>Three coats, no primer</td><td>2.98 gal paint</td><td>3 gal × $40 = $120</td><td>Raw drywall still absorbs unevenly; seams can show through</td></tr>
 </tbody>
-<caption>Primer rounded to 1 gal plus a quart in practice; paint rounded up to whole gallons.</caption>
+<caption>Primer bought as 1 gal plus a quart (example price $12); paint rounded up to whole gallons.</caption>
 </table>
 </div>
 
 The primer plan uses less finish paint because the primed surface no longer soaks it up. Follow the recoat time on each can: many water-based products can be recoated in a few hours, while oil-based and some cabinet enamels need much longer, and recoating too early can lift the first coat.
 
 **A quick test for whether you need primer:** wet a small area with a damp cloth. If the water darkens and soaks in within a few seconds, the surface is porous and needs primer; if it beads, the surface is sealed or glossy and needs a bonding primer or sanding first.
+
+## How much the coverage figure matters
+
+The same 348 sq ft of wall, two coats, at different real-world coverage rates:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Coverage per gallon</th><th>Gallons needed</th><th>What to buy</th></tr></thead>
+<tbody>
+<tr><td>400 sq ft</td><td>1.74</td><td>2 gal</td></tr>
+<tr><td>350 sq ft</td><td>1.99</td><td>2 gal</td></tr>
+<tr><td>300 sq ft</td><td>2.32</td><td>2 gal + 2 qt</td></tr>
+<tr><td>250 sq ft</td><td>2.78</td><td>3 gal</td></tr>
+</tbody>
+</table></div>
+
+At 350 sq ft per gallon, two gallons is only just enough: 1.99 gallons needed. Any texture or porosity pushes the room past it. If your wall is rough or unprimed, plan with 300 or lower, and buy all the paint in one batch so a late extra can doesn't leave a visible color difference.
 
 ## Sources
 

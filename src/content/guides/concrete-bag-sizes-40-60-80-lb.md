@@ -2,7 +2,7 @@
 title: "40 lb vs 60 lb vs 80 lb Concrete Bags: Yield and Cost"
 description: "How much concrete each bag size makes, how many bags fill a cubic yard, how to compare cost per cubic foot, and when 80 lb bags are worth the weight."
 published: 2026-10-26
-updated: 2026-12-09
+updated: 2026-12-11
 tool: concrete
 ---
 
@@ -98,6 +98,22 @@ Example with made-up prices, to show the method: 80 lb bags at $326 per cubic ya
 </div>
 
 Price is not the only factor. A cubic yard is 45 bags of 80 lb, which is 3,600 lb of dry mix to carry, load and mix by hand. A contractor wheelbarrow of 6 cubic feet (many homeowner barrows hold 3 to 4) carries the yield of about 10 bags of 80 lb mix once wet, so a full yard is 4.5 loads of finished concrete in a 6 cu ft barrow, and it has to be placed before it stiffens. For slabs and footings that need one continuous pour, a truck also avoids cold joints between batches.
+
+## On small jobs, rounding can beat the unit price
+
+The 80 lb bag is cheapest per cubic foot at the example prices above, but you can't buy part of a bag. Here are the same example prices with whole bags counted:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Concrete needed</th><th>40 lb at $4.50</th><th>60 lb at $6.25</th><th>80 lb at $7.25</th></tr></thead>
+<tbody>
+<tr><td>1.27 cu ft (one post)</td><td>5 bags, $22.50</td><td>3 bags, $18.75</td><td>3 bags, $21.75</td></tr>
+<tr><td>3.46 cu ft</td><td>12 bags, $54.00</td><td>8 bags, $50.00</td><td>6 bags, $43.50</td></tr>
+<tr><td>5.87 cu ft</td><td>20 bags, $90.00</td><td>14 bags, $87.50</td><td>10 bags, $72.50</td></tr>
+<tr><td>23.47 cu ft</td><td>79 bags, $355.50</td><td>53 bags, $331.25</td><td>40 bags, $290.00</td></tr>
+</tbody>
+</table></div>
+
+For a single post hole, three 60 lb bags cost less than three 80 lb bags, because the third 80 lb bag is mostly left over. From a few cubic feet upward the 80 lb bag wins. When you set many posts, add up the volume of all the holes first and round once, not hole by hole.
 
 ## Sources
 

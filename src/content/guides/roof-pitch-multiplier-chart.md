@@ -3,7 +3,7 @@ title: "Roof Pitch Factor Chart & Multiplier: Slopes from 1/12 to 18/12"
 description: "Complete roof pitch factor chart and multiplier table from 1/12 to 18/12. Convert footprint area to actual sloped roof area with hip and valley factors."
 published: 2026-10-23
 tool: roofing
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **To find the area of a sloped roof using a pitch factor chart, multiply the horizontal footprint area (overhangs included) by the pitch multiplier: √(1 + (rise ÷ 12)²).** A 6/12 roof has a pitch factor multiplier of 1.118, meaning a 1,176 sq ft flat footprint requires 1,315 sq ft of roofing shingles.
@@ -94,6 +94,23 @@ The multiplier gives roof area, but shingles are ordered in squares (100 sq ft) 
 The number of bundles per square depends on the product, so check the wrapper. The [bundles in a square guide](/guides/how-many-bundles-of-shingles-in-a-square/) covers that.
 
 **Two other ways to get the multiplier.** If you know the roof angle instead of the pitch, the multiplier is 1 ÷ cos(angle): at 26.6° that is 1.118, matching the 6/12 row. And pitches that are not whole numbers work with the same formula: a 5.5/12 roof has √(1 + (5.5 ÷ 12)²) = **1.100**. To turn an angle into a pitch, rise per 12 in of run is 12 × tan(angle), so 30° is 6.93, close to 7/12.
+
+## What a wrong pitch does to the order
+
+Same 1,176 sq ft footprint, gable roof, 10% waste, 3 bundles per square:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Pitch</th><th>Roof area</th><th>Bundles</th></tr></thead>
+<tbody>
+<tr><td>4/12</td><td>1,240 sq ft</td><td>41</td></tr>
+<tr><td>6/12</td><td>1,315 sq ft</td><td>44</td></tr>
+<tr><td>8/12</td><td>1,413 sq ft</td><td>47</td></tr>
+<tr><td>10/12</td><td>1,531 sq ft</td><td>51</td></tr>
+<tr><td>12/12</td><td>1,663 sq ft</td><td>55</td></tr>
+</tbody>
+</table></div>
+
+Misjudging the pitch by 2/12 moves this order by 3 or 4 bundles. Guessing 6/12 on a roof that is really 10/12 leaves you 7 bundles short, in the middle of a job on a steep roof. Measure the pitch rather than estimating it by eye, and note that the effect grows as roofs get steeper.
 
 ## Sources
 

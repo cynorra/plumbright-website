@@ -3,7 +3,7 @@ title: "Deck Joist Spacing: 12, 16 or 24 Inches?"
 description: "Joist spacing depends on the decking: 16 in suits most 5/4 boards and composites, 12 in diagonals, 24 in 2x decking. IRC span limits and joist counts."
 published: 2026-11-03
 tool: deck
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **Space deck joists 16 in on center for 5/4 wood boards and most composite boards laid square to the joists. Use 12 in for diagonal decking and for composites that call for it. 24 in works only with 2× (1 1/2 in thick) wood decking or products rated for it.** The deck boards set the spacing; the joist size then has to span the distance from ledger to beam at that spacing.
@@ -52,7 +52,7 @@ For a deck 12 ft deep (joists 12 ft long), by deck length along the house:
 <table>
 <thead><tr><th>Deck length</th><th>Joists at 12 in</th><th>Joists at 16 in</th><th>Joists at 24 in</th></tr></thead>
 <tbody>
-<tr><td>10 ft</td><td>11</td><td>8</td><td>6</td></tr>
+<tr><td>10 ft</td><td>11</td><td>9</td><td>6</td></tr>
 <tr><td>12 ft</td><td>13</td><td>10</td><td>7</td></tr>
 <tr><td>16 ft</td><td>17</td><td>13</td><td>9</td></tr>
 <tr><td>20 ft</td><td>21</td><td>16</td><td>11</td></tr>
@@ -92,6 +92,26 @@ The lumber volume is almost the same, so price per board foot decides it. The ti
 
 **Where boards meet end to end,** each board needs bearing on its joist. A single joist is 1 1/2 in wide, which does not leave room for two board ends and a gap, so these seams are normally built on a doubled joist or on two joists side by side. Plan for the extra joists when counting.
 
+## When the deck length doesn't divide evenly
+
+At 16 in on center, most deck lengths leave a shorter last bay. You still need the joist that closes it:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Deck length</th><th>Joists at 16 in</th><th>Last bay</th></tr></thead>
+<tbody>
+<tr><td>10 ft</td><td>9</td><td>8 in</td></tr>
+<tr><td>11 ft</td><td>10</td><td>4 in</td></tr>
+<tr><td>12 ft</td><td>10</td><td>16 in (even)</td></tr>
+<tr><td>13 ft</td><td>11</td><td>12 in</td></tr>
+<tr><td>14 ft</td><td>12</td><td>8 in</td></tr>
+<tr><td>15 ft</td><td>13</td><td>4 in</td></tr>
+<tr><td>16 ft</td><td>13</td><td>16 in (even)</td></tr>
+<tr><td>18 ft</td><td>15</td><td>8 in</td></tr>
+</tbody>
+</table></div>
+
+A 4 in last bay means buying and hanging a whole joist for almost no deck. If the design is still on paper, lengths that are multiples of 16 in (such as 12 ft or 16 ft) use every joist fully. If the length is fixed, you can split the leftover between the first and last bays so both look alike. Never widen a bay past the decking's limit to save a joist.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
@@ -101,5 +121,3 @@ The lumber volume is almost the same, so price per board foot decides it. The ti
 For related coverage, see our guide on [Deck Beam Span Rules and Sizing Joists](/guides/deck-beam-span-rules-and-sizing-joists/).
 
 For related coverage, see our guide on [How Many Deck Blocks for a Floating Deck? Spacing & Layout Guide](/guides/how-many-deck-blocks-do-i-need-floating-deck/).
-
-For related coverage, see our guide on [Deck Beam Span Rules and Sizing: How to Find the Right Beam](/guides/deck-beam-span-rules-and-sizing-joists/).

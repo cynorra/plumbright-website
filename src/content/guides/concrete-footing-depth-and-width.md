@@ -2,7 +2,7 @@
 title: "Concrete Footing Depth and Width: Frost Line and Load Sizing"
 description: "How to size a concrete footing from the post load and soil bearing capacity, how deep to dig below the frost line, and how much concrete it takes."
 published: 2026-10-29
-updated: 2026-11-18
+updated: 2026-12-11
 tool: concrete
 ---
 
@@ -65,6 +65,24 @@ Avoid burying wooden posts directly in concrete. Wood in contact with concrete c
 - **Curing Time Before Loading:** Let pier concrete cure before loading it. Many builders wait at least 3 days before setting posts and about a week before loading with beams and joists; follow the mix manufacturer's guidance.
 
 To calculate concrete volume and bag counts for any cylindrical sonotube or square pad, use our [concrete calculator](/concrete-calculator/). For slab thickness (patios, driveways, sheds), see the [concrete slab thickness guide](/guides/concrete-slab-thickness/).
+
+## If the soil is weaker than you assumed, or the footing is round
+
+A footing sized for one soil can be overloaded on another. A 3,000 lb post load on a 16 in square footing (1.78 sq ft) presses with about 1,690 psf. That is within 2,000 psf soil, but about 13% over 1,500 psf clay, which is why the clay column calls for 18 in.
+
+Round holes also need a bigger number than square ones, because a circle holds less area than a square of the same width:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Required area</th><th>Square footing</th><th>Round footing, minimum diameter</th></tr></thead>
+<tbody>
+<tr><td>1 sq ft</td><td>12 in</td><td>14 in</td></tr>
+<tr><td>2 sq ft</td><td>18 in</td><td>20 in</td></tr>
+<tr><td>3 sq ft</td><td>22 in</td><td>24 in</td></tr>
+<tr><td>4 sq ft</td><td>24 in</td><td>28 in</td></tr>
+</tbody>
+</table></div>
+
+Do not read the square sizes from the table above as diameters. A 16 in round footing has only 1.40 sq ft, against 1.78 sq ft for a 16 in square.
 
 ## Sources
 

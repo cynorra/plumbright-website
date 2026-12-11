@@ -3,7 +3,7 @@ title: "How Many Boxes of Vinyl Plank Flooring Do I Need?"
 description: "Work out boxes of vinyl plank flooring from your square footage and the coverage on the box, with a chart for common box sizes and a worked example."
 published: 2026-10-17
 tool: flooring
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **Measure the floor in square feet, add 10%, divide by the square feet printed on one box, and round up.** A 200 sq ft room with boxes that cover 23.64 sq ft needs 200 × 1.10 ÷ 23.64 = 9.3, so **10 boxes**. Use 15% instead of 10% for diagonal layouts, small rooms and rooms with closets or many doorways.
@@ -81,6 +81,22 @@ Example: a 14 × 16 ft room, a 3 × 6 ft closet and a 3.5 × 12 ft hall, planks 
 - Boxes: 312.4 ÷ 23.64 = 13.21, so **14 boxes**
 
 Here the answer lands just past 13 boxes. If a measurement is off by a few inches the count could still stay at 14, but in a close case like this it is cheaper to take the extra box than to risk a mismatched lot later. Also set aside time for the plank manufacturer's steps before installing: most call for the planks to rest in the room for a period (commonly 24 to 48 hours) and for an expansion gap along the walls, usually between 1/4 and 1/2 in. The baseboard or quarter round hides that gap, so measure its length in linear feet too.
+
+## Same room, different box, different leftover
+
+For a 200 sq ft room with 10% waste, the box size changes how much you actually pay for:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Box coverage</th><th>Boxes</th><th>Sq ft bought</th><th>Beyond the 200 sq ft floor</th></tr></thead>
+<tbody>
+<tr><td>18.7 sq ft</td><td>12</td><td>224.4</td><td>24.4</td></tr>
+<tr><td>20.1 sq ft</td><td>11</td><td>221.1</td><td>21.1</td></tr>
+<tr><td>23.64 sq ft</td><td>10</td><td>236.4</td><td>36.4</td></tr>
+<tr><td>26.5 sq ft</td><td>9</td><td>238.5</td><td>38.5</td></tr>
+</tbody>
+</table></div>
+
+So compare products on total cost for your room, not on price per square foot alone. At the same price per square foot, the 20.1 sq ft box costs about 7% less here than the 26.5 sq ft box (221.1 against 238.5 sq ft bought). The larger leftover is not all lost: it covers cutting mistakes and later repairs.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "Drywall Joint Compound Per Sheet: Gallons and Pails to Buy"
 description: "How much joint compound a drywall sheet needs: about 0.29 gallon per 4x8 sheet, how to turn that into pails, and why finish level and seams change it."
 published: 2026-12-06
-updated: 2026-12-09
+updated: 2026-12-11
 tool: "drywall"
 ---
 
@@ -69,6 +69,21 @@ Round the pail column up, and keep the numbers for a smoother finish separate: a
 - **Outside corners:** these take corner bead, sold in lengths such as 8 and 10 ft, plus compound to cover it. Count each outside corner's height and round up to whole pieces.
 - **Premixed compound** should be kept in its closed pail, away from freezing temperatures, and stirred before use. Keep the surface smooth and covered with a little water or the lid on between sessions so it does not skin over.
 - **Setting-type powder** cannot be saved once mixed: it hardens in the time on the bag, so mix only what you can apply in that time.
+
+## How far whole pails go once waste is counted
+
+With the 10% extra included, this is the most board each number of 4.5-gallon pails covers:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Pails</th><th>Largest wall + ceiling area</th><th>About equal to</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>454 sq ft</td><td>a 10 × 10 ft room with ceiling (420)</td></tr>
+<tr><td>2</td><td>909 sq ft</td><td>a 16 × 20 ft room with ceiling (896)</td></tr>
+<tr><td>3</td><td>1,363 sq ft</td><td>two mid-size rooms</td></tr>
+</tbody>
+</table></div>
+
+The two-pail limit leaves only 13 sq ft of slack on the 16 × 20 ft example, so treat it as a three-pail job if the room has many corners or you are new to finishing. A useful check mid-job: after taping and the first coat, if more than one pail of two is gone, buy the third before starting the next coat.
 
 ## Sources
 

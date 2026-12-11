@@ -2,7 +2,7 @@
 title: "Concrete for Solid Stairs: Cubic Yards and Bags by Number of Steps"
 description: "How much concrete a solid concrete staircase takes: the stacked-step formula, a table for 2 to 7 steps and a worked example in cubic yards and bags."
 published: 2026-11-17
-updated: 2026-12-09
+updated: 2026-12-11
 tool: stairs
 ---
 
@@ -76,6 +76,23 @@ The landing holds more than twice the concrete of the three steps. In 80 lb bags
 ## Related guides and tools
 
 Use the [stair calculator](/stair-calculator/) to lay out the riser and tread. The [rise and run guide](/guides/stair-rise-and-run/) explains the code limits. For bag counts of any other pour, use the [concrete calculator](/concrete-calculator/).
+
+## What small design changes cost in bags
+
+Four steps, 10% extra included, 80 lb bags:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Change</th><th>Cubic feet</th><th>80 lb bags</th><th>Added</th></tr></thead>
+<tbody>
+<tr><td>36 in wide, 7 in riser, 11 in tread</td><td>17.65</td><td>30</td><td>base case</td></tr>
+<tr><td>Tread 12 in instead of 11</td><td>19.25</td><td>33</td><td>3 bags</td></tr>
+<tr><td>Riser 7 1/2 in instead of 7</td><td>18.91</td><td>32</td><td>2 bags</td></tr>
+<tr><td>42 in wide</td><td>20.59</td><td>35</td><td>5 bags</td></tr>
+<tr><td>48 in wide</td><td>23.53</td><td>40</td><td>10 bags</td></tr>
+</tbody>
+</table></div>
+
+Width, riser and tread each multiply the whole volume, so the percentage change in any one of them is the percentage change in concrete. Width is usually the one with the most slack: going from 48 in down to 36 in saves a quarter of the order. A taller riser also raises the finished stair, 2 in higher over four steps, so check it against the door threshold before treating it as a free choice.
 
 ## Sources
 

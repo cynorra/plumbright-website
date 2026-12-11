@@ -3,7 +3,7 @@ title: "How Many Tiles in a Box? Coverage by Tile Size"
 description: "Tiles per box vary by brand, but the label gives pieces and square feet. Convert between them and see per-tile coverage by size, with and without grout."
 published: 2026-10-27
 tool: tile
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **There's no standard number of tiles in a box. The label on the box lists both the number of pieces and the square feet they cover, and those are the numbers to plan with.** As a rough guide, one 12 × 12 in tile covers 1 sq ft, a 12 × 24 in tile covers 2 sq ft and a 24 × 24 in tile covers 4 sq ft; boxes are packed so they stay liftable, which is why large tiles come only a few to a box.
@@ -89,6 +89,22 @@ Example: a 90 sq ft floor, 10% waste, so 99 sq ft of tile to cover.
 </div>
 
 Two things change the comparison in real projects. Large tiles need flatter floors and often more prep, which can cost more than the tile saves. And on a floor with many small cuts, large tiles waste more at the edges. Keep one spare box of the same lot number for repairs when the pattern or color is discontinued.
+
+## The largest floor each box count covers
+
+Using a box that holds 15.5 sq ft, this is where you tip into one more box:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Boxes</th><th>Largest floor with 10% waste</th><th>Largest floor with 15% waste</th></tr></thead>
+<tbody>
+<tr><td>4</td><td>56 sq ft</td><td>53 sq ft</td></tr>
+<tr><td>6</td><td>84 sq ft</td><td>80 sq ft</td></tr>
+<tr><td>8</td><td>112 sq ft</td><td>107 sq ft</td></tr>
+<tr><td>10</td><td>140 sq ft</td><td>134 sq ft</td></tr>
+</tbody>
+</table></div>
+
+For your own box, divide boxes × coverage by 1.10 or 1.15. If your floor sits just under a limit, one wrong measurement or a few broken tiles puts you over it. A floor of 83 sq ft technically fits in 6 boxes at 10%, but it leaves no room for error, so a seventh box that can be returned unopened is the safer order.
 
 ## Sources
 
