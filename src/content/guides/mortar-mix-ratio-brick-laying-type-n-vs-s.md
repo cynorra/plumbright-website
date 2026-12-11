@@ -1,148 +1,69 @@
 ---
 title: "Mortar Mix Ratio for Brick Laying: Type N vs Type S Proportions"
-description: "Mortar for brick laying with Type N (1:1:6) or Type S (1:0.5:4.5) ratios: how much cement, lime and sand per 1,000 bricks, with a 10% waste allowance."
+description: "Type N (1:1:6) and Type S (1:0.5:4.5) mortar for brick walls, with ready quantities for four wall sizes: bagged mix versus cement, lime and sand."
 published: 2026-11-01
-updated: 2026-11-18
+updated: 2026-12-11
 tool: brick
 ---
-**For brick laying, Type N mortar typically uses a 1:1:6 ratio (1 part Portland cement, 1 part hydrated lime, 6 parts sand by volume) for non-load-bearing exterior walls, while Type S mortar uses a 1:0.5:4.5 ratio for load-bearing or below-grade applications requiring higher strength.** Understanding these precise volumetric proportions and accounting for project-specific factors like wall dimensions, joint thickness, and a crucial 10% waste allowance is essential for accurate material estimation, as detailed in the comprehensive table and calculations below.
+**Type N mortar is 1 part Portland cement, 1 part hydrated lime and 6 parts sand by volume. Type S is 1 : 0.5 : 4.5.** For modular brick with 3/8 in joints, the Brick Industry Association (BIA) puts the net mortar at 8.1 cu ft per 1,000 brick, before 15 to 25% waste.
 
-## Type N vs Type S: What Changes in the Mix
+## Sand sets the volume
 
-Mortar is the binding agent that holds bricks together, forming a strong, durable masonry structure. It consists primarily of Portland cement, hydrated lime, and sand, mixed with water. The specific proportions of these dry ingredients determine the mortar's strength, flexibility, and workability, leading to different "types" suitable for various applications. For brick laying, Type N and Type S are the most common choices for site-mixed mortar.
+Do not add the three parts together to find how much material makes a cubic foot of mortar. Cement and lime mostly fill the gaps between sand grains, and BIA gives the working rule that 1 cu ft of loose, damp sand yields about 1 cu ft of mortar. So the sand you buy roughly equals the mortar you need, and the cement and lime are fractions of that volume.
 
-*   **Portland Cement:** Provides the primary strength and binding properties.
-*   **Hydrated Lime:** Improves workability, water retention, and flexibility, reducing cracking.
-*   **Sand:** Acts as the aggregate, providing bulk, reducing shrinkage, and contributing to compressive strength.
-
-The ratios are always expressed as Cement:Lime:Sand by volume.
-
-### Type N Mortar (Normal Strength)
-
-Type N mortar is a general-purpose mortar suitable for most above-grade, non-load-bearing exterior walls and interior applications. It offers good workability and moderate compressive strength (typically 750 psi or 5.2 MPa). Its balanced composition makes it ideal for chimneys, garden walls, and veneers where extreme structural demands are not present.
-
-*   **Volumetric Ratio:** 1 part Portland cement : 1 part hydrated lime : 6 parts sand
-
-### Type S Mortar (Structural Strength)
-
-Type S mortar is a higher-strength mortar designed for applications requiring superior bonding and compressive strength (typically 1800 psi or 12.4 MPa). It is recommended for load-bearing walls, below-grade masonry, foundations, and areas subjected to high wind or seismic activity. The reduced lime content and increased cement content contribute to its enhanced structural properties.
-
-*   **Volumetric Ratio:** 1 part Portland cement : 0.5 parts hydrated lime : 4.5 parts sand
-
-## From Wall Area to Bags of Mortar
-
-Accurately estimating mortar quantities begins with determining the total number of bricks required for your project, as mortar consumption is often calculated per 1000 bricks. For standard bricks (approximately 7 5/8" L x 2 1/4" H x 3 5/8" W) with typical 3/8-inch mortar joints, approximately 7 cubic feet of mixed mortar are needed per 1000 bricks.
-
-Here's a step-by-step breakdown for calculating your material needs:
-
-1.  **Determine Total Bricks:**
-    *   Calculate the total square footage of your wall(s): `Wall Length (ft) x Wall Height (ft) = Total Wall Area (sq ft)`.
-    *   For standard bricks with 3/8-inch mortar joints, approximately 6.75 bricks cover 1 square foot.
-    *   `Total Bricks = Total Wall Area (sq ft) x 6.75 bricks/sq ft`. Round up to the nearest whole brick.
-    *   For a precise brick count, use our [brick calculator](/brick-calculator/).
-
-2.  **Calculate Total Mortar Volume:**
-    *   `Total Mortar Volume (cu ft) = (Total Bricks / 1000) x 7 cu ft/1000 bricks`.
-
-3.  **Apply Mortar Ratio to Volume:**
-    *   Based on your chosen mortar type (N or S), use the volumetric ratios to determine the required cubic feet of cement, lime, and sand.
-    *   **For Type N (1:1:6 = 8 total parts):**
-        *   `Cement (cu ft) = (1/8) x Total Mortar Volume (cu ft)`
-        *   `Lime (cu ft) = (1/8) x Total Mortar Volume (cu ft)`
-        *   `Sand (cu ft) = (6/8) x Total Mortar Volume (cu ft)`
-    *   **For Type S (1:0.5:4.5 = 6 total parts):**
-        *   `Cement (cu ft) = (1/6) x Total Mortar Volume (cu ft)`
-        *   `Lime (cu ft) = (0.5/6) x Total Mortar Volume (cu ft)`
-        *   `Sand (cu ft) = (4.5/6) x Total Mortar Volume (cu ft)`
-
-4.  **Convert to Bags and Cubic Feet:**
-    *   **Portland Cement:** 1 bag (94 lb) = 1 cubic foot.
-    *   **Hydrated Lime:** 1 bag (50 lb) = 1.25 cubic feet.
-    *   **Sand:** Measured in cubic feet.
-    *   Divide the calculated cubic feet of cement and lime by their respective bag yields, then round up to the nearest whole bag for purchase.
-
-5.  **Add Waste Allowance:**
-    *   Always add a 10% waste allowance to your final material quantities to account for spillage, mixing errors, and variations in joint thickness.
-    *   `Final Material Quantity = Calculated Quantity x 1.10`.
-
-## Mortar per 100 Bricks and per Block Course
-
-The following table provides approximate material quantities for site-mixed Type N and Type S mortar, based on a yield of 7 cubic feet of mortar per 1000 standard bricks with 3/8-inch joints. Quantities are rounded up for practical purchasing.
+For each 1 cu ft of mortar:
 
 <div class="table-wrap"><table>
-<thead>
-<tr>
-<th>Mortar Type</th>
-<th>Application</th>
-<th>Cement (94 lb bags) per 1000 Bricks</th>
-<th>Hydrated Lime (50 lb bags) per 1000 Bricks</th>
-<th>Sand (cu ft) per 1000 Bricks</th>
-<th>Approx. Mortar Yield per 1000 Bricks (cu ft)</th>
-</tr>
-</thead>
+<thead><tr><th>Type</th><th>Sand</th><th>Portland cement</th><th>Hydrated lime</th></tr></thead>
 <tbody>
-<tr>
-<td>**Type N** (1:1:6)</td>
-<td>Non-load-bearing, above-grade exterior, interior walls, chimneys, garden walls</td>
-<td>1</td>
-<td>1</td>
-<td>6</td>
-<td>7</td>
-</tr>
-<tr>
-<td>**Type S** (1:0.5:4.5)</td>
-<td>Load-bearing, below-grade, foundations, high-wind areas</td>
-<td>2</td>
-<td>1</td>
-<td>6</td>
-<td>7</td>
-</tr>
+<tr><td><strong>N</strong> (1 : 1 : 6)</td><td>1 cu ft</td><td>0.17 cu ft</td><td>0.17 cu ft</td></tr>
+<tr><td><strong>S</strong> (1 : 0.5 : 4.5)</td><td>1 cu ft</td><td>0.22 cu ft</td><td>0.11 cu ft</td></tr>
 </tbody>
 </table></div>
 
-*Note: These quantities include a slight rounding up for practical purchase and do not yet include the 10% waste allowance.*
+A 94 lb bag of Portland cement is counted as 1 cu ft and a 50 lb bag of hydrated lime as 1.25 cu ft.
 
-## Mixing for a Garden Wall
+## Four walls, worked out
 
-This example estimates the materials for a garden wall that is 20 feet long and 3 feet high, using standard bricks and Type N mortar. The wall will be built on a proper footing, as detailed in guides like our Concrete Footing Depth and Width: Frost Line & Load Sizing Rules.
+Each row is a single-wythe wall of modular brick (6.75 per sq ft). Mortar includes 20% waste, the middle of BIA's range.
 
-1.  **Determine Total Bricks:**
-    *   Wall Area = 20 ft (length) x 3 ft (height) = 60 sq ft.
-    *   Total Bricks = 60 sq ft x 6.75 bricks/sq ft = 405 bricks.
+<div class="table-wrap"><table>
+<thead><tr><th>Wall</th><th>Brick (before brick waste)</th><th>Mortar</th><th>Type N: cement / lime bags, sand</th><th>Type S: cement / lime bags, sand</th><th>80 lb Mason Mix bags (Type S)</th></tr></thead>
+<tbody>
+<tr><td>10 × 3 ft</td><td>203</td><td>2.0 cu ft</td><td>1 / 1, 2 cu ft</td><td>1 / 1, 2 cu ft</td><td>7</td></tr>
+<tr><td>20 × 3 ft</td><td>405</td><td>3.9 cu ft</td><td>1 / 1, 4 cu ft</td><td>1 / 1, 4 cu ft</td><td>14</td></tr>
+<tr><td>30 × 4 ft</td><td>810</td><td>7.9 cu ft</td><td>2 / 2, 8 cu ft</td><td>2 / 1, 8 cu ft</td><td>27</td></tr>
+<tr><td>50 × 6 ft</td><td>2,025</td><td>19.7 cu ft</td><td>4 / 3, 20 cu ft</td><td>5 / 2, 20 cu ft</td><td>66</td></tr>
+</tbody>
+</table></div>
 
-2.  **Calculate Total Mortar Volume:**
-    *   Total Mortar Volume = (405 bricks / 1000) x 7 cu ft/1000 bricks = 0.405 x 7 = 2.835 cu ft.
+Bag counts are rounded up to whole bags. Order brick separately with at least 5% added.
 
-3.  **Apply Type N Mortar Ratio (1:1:6 = 8 total parts):**
-    *   Cement (cu ft) = (1/8) x 2.835 cu ft = 0.354 cu ft
-    *   Lime (cu ft) = (1/8) x 2.835 cu ft = 0.354 cu ft
-    *   Sand (cu ft) = (6/8) x 2.835 cu ft = 2.126 cu ft
+## Bagged mix or your own batch?
 
-4.  **Convert to Bags and Cubic Feet (before waste):**
-    *   **Cement:** 0.354 cu ft / 1 cu ft/bag = 0.354 bags. Round up to **1 bag (94 lb)**.
-    *   **Lime:** 0.354 cu ft / 1.25 cu ft/bag = 0.283 bags. Round up to **1 bag (50 lb)**.
-    *   **Sand:** 2.126 cu ft. Round up to **3 cu ft**.
+QUIKRETE states that one 80 lb bag of Mason Mix lays up to 37 standard brick. "Up to" is a best case, so the table applies the same 20% allowance to it.
 
-5.  **Add 10% Waste Allowance:**
-    *   **Cement:** 1 bag x 1.10 = 1.1 bags. Purchase **2 bags (94 lb)**.
-    *   **Lime:** 1 bag x 1.10 = 1.1 bags. Purchase **2 bags (50 lb)**.
-    *   **Sand:** 3 cu ft x 1.10 = 3.3 cu ft. Purchase **4 cu ft**.
+- **Check the type first.** The standard Mason Mix formulation is Type S, and QUIKRETE lists other types as special request. If your drawings call for Type N, that bag is not automatically what you need.
+- **On a small wall, site mixing leaves most of the bag behind.** The 10 × 3 ft wall in Type N uses about a third of a bag of cement, so you carry home roughly two thirds more than you need, plus a part bag of lime and a separate sand purchase.
+- **On a long wall, the bag count becomes the problem.** The 50 × 6 ft wall takes 66 bags of 80 lb mix, over 5,000 lb to move and mix, against about 9 bags of cement and lime combined for Type N or Type S, plus bulk sand.
 
-For this 20 ft x 3 ft garden wall, you would need to purchase 2 bags of 94 lb Portland cement, 2 bags of 50 lb hydrated lime, and 4 cubic feet of sand.
+Compare local prices for both before deciding; they change too much by region to quote here. For another wall size, use the [brick calculator](/brick-calculator/).
 
-## Mixing, Tempering and Working Time
+## Which type to use
 
+Type N is the general-purpose choice for above-grade walls that carry little load, such as veneers, chimneys and garden walls. It has a minimum compressive strength of 750 psi. Type S, at 1,800 psi minimum, is used where the wall is below grade, carries load, or faces high wind or seismic forces. Stronger is not automatically better: follow the drawings or your building department where they name a type.
 
+## Mixing and laying
 
-*   **Dry Mix First:** Always combine all dry ingredients (cement, lime, sand) thoroughly in a wheelbarrow or mixer before adding water. This ensures a consistent blend and uniform strength throughout the mortar.
-*   **Add Water Gradually:** Slowly add clean water while mixing, aiming for a workable, plastic consistency. The mortar should be stiff enough to hold its shape on the trowel but pliable enough to spread easily. Avoid making it too wet, as this weakens the mortar and can lead to excessive shrinkage.
-*   **Work in Batches:** Mix only as much mortar as you can use within 1 to 1.5 hours. Mortar begins to set once water is added, and remixing old, stiffened mortar by adding more water (re-tempering) significantly reduces its strength.
-*   **Joint Thickness:** Maintain consistent 3/8-inch mortar joints for both horizontal (bed joints) and vertical (head joints). This not only looks professional but also ensures the structural integrity of the wall.
-*   **Tooling:** Tool the mortar joints when they are thumbprint hard. This compacts the mortar, improves its weather resistance, and creates a finished appearance.
-*   **Waste Allowance:** As demonstrated, always factor in a 10% waste allowance. This buffer saves a second trip to the store.
+- Blend the dry materials before adding water, so every batch has the same color and strength.
+- Add water gradually until the mortar holds its shape on the trowel but spreads easily.
+- Mix only what you can lay within the working time printed on the product or allowed by your specification.
+- Keep the same joint thickness throughout. Moving from 3/8 in to 1/2 in joints raises BIA's modular figure from 8.1 to 10.3 cu ft per 1,000 brick.
+- Tool the joints when they are thumbprint hard.
+- Use the same proportions for the whole wall; a measured bucket is more consistent than shovel counts.
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-- [Brick Industry Association, Technical Note 10: Dimensioning and Estimating Brick Masonry](https://gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf), Brick Industry Association. Units per square foot and mortar per 1,000 units.
-- [Quikrete, Mason Mix 1136 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Mason%20Mix%201136.pdf), Quikrete. Yield and coverage of a bagged masonry mortar mix.
+- [Brick Industry Association, Technical Note 10: Dimensioning and Estimating Brick Masonry](https://gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf), Brick Industry Association. Brick and mortar quantities, the sand yield rule and waste allowances.
+- [Quikrete, Mason Mix 1136 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Mason%20Mix%201136.pdf), Quikrete. Brick per bag, standard type and minimum strengths.
+- [Material Guides methodology](/methodology/), Material Guides. Rounding rules used in the calculators and worked examples.
