@@ -6,19 +6,9 @@ updated: 2026-12-11
 tool: tile
 ---
 
-**Grout volume = joint length × joint width × tile thickness. For 12 × 12 in tile, 3/8 in thick with 1/8 in joints, that's about 9 lb of sanded grout per 100 sq ft, so a 25 lb bag covers roughly 267 sq ft.** Small tiles and wide joints need much more: a 2 × 2 in mosaic takes about four times as much grout per square foot as 12 × 12 tile.
+**For 12 × 12 in tile, 3/8 in thick with 1/8 in joints, plan about 9 lb of sanded grout per 100 sq ft, so one 25 lb bag covers roughly 267 sq ft before waste.** Mosaic needs several times more.
 
-## The formula
-
-Grout fills the joints to the depth of the tile. Per square foot of floor:
-
-1. **Joint length** (in inches) = 144 × (tile width + tile length) ÷ (tile width × tile length). For 12 × 12 tile that's 24 in of joint per square foot.
-2. **Volume** = joint length × joint width × tile thickness. 24 × 1/8 × 3/8 = 1.125 cubic inches per square foot.
-3. **Weight**: we assume one pound of dry sanded cement grout fills about 12 cubic inches of joint once mixed. That's the low end of typical values, so our estimates lean toward a little extra.
-
-## Pounds per 100 sq ft
-
-No waste added:
+## Grout per 100 sq ft
 
 <div class="table-wrap">
 <table>
@@ -35,7 +25,7 @@ No waste added:
 </table>
 </div>
 
-## Square feet per 25 lb bag
+The same figures as coverage per 25 lb bag:
 
 <div class="table-wrap">
 <table>
@@ -52,43 +42,13 @@ No waste added:
 </table>
 </div>
 
-Why the huge spread? Joint length per square foot depends on how many tiles there are. A square foot of 2 × 2 mosaic has 144 in of joint; a square foot of 24 × 24 tile has 12 in. Joint width scales the result directly, so going from 1/16 to 3/16 in triples the grout.
+## Why the range is so wide
 
-## Worked example: a bathroom
+Grout fills the joint to the depth of the tile, so the amount is joint length × width × thickness. A square foot of 12 × 12 tile has 24 in of joint: 24 × 0.125 × 0.375 = 1.125 cubic inches. We assume a pound of dry grout fills about 12 cubic inches, a cautious figure. A 2 × 2 mosaic has 144 in of joint in the same square foot, and tripling joint width triples the grout.
 
-- **Floor:** 40 sq ft of 12 × 24 in porcelain, 3/8 in thick, 1/8 in joints, 10% extra: about **3.1 lb**, one 25 lb bag with plenty left over.
-- **Shower walls:** 75 sq ft of 3 × 6 in subway tile, 5/16 in thick, 1/16 in joints, 10% extra: about **9.7 lb**. That's 1 bag of 10 lb unsanded grout, since joints under 1/8 in usually call for unsanded.
+## Thickness counts too
 
-You can also run tile counts in the [tile calculator](/tile-calculator/); for how many boxes of tile to buy, see [how many tiles are in a box](/guides/how-many-tiles-in-a-box/).
-
-## Sanded or unsanded?
-
-- **Unsanded grout** for joints narrower than about 1/8 in, and for polished stone or glass tile that sand could scratch.
-- **Sanded grout** for joints about 1/8 in and wider. The sand keeps it from shrinking and cracking in wider joints.
-- **Epoxy and urethane grouts** for showers and kitchens where stain resistance matters. They cost more and cover differently.
-
-Always check the grout maker's stated joint-width range.
-
-## Tips
-
-- **Mix in small batches.** Cement grout has a limited working time. Mix what you can use in 20 to 30 minutes.
-- **Buy one color lot.** Grout color varies between batches, just like tile.
-- **Keep a little extra** for repairs. A small bag of the same color makes future fixes invisible.
-
-## Check the 12 × 12 number yourself
-
-You can verify the chart with the formula. A square foot of 12 × 12 in tile has 24 in of joint. At 1/8 in wide and 3/8 in deep that is 24 × 0.125 × 0.375 = 1.125 cubic inches of grout. Over 100 sq ft that is 112.5 cubic inches, and at about 12 cubic inches per pound it comes to 9.4 lb, matching the 1/8 in column in the table. Doing this for your own tile takes a minute and shows why wide joints and small tiles change the answer so much: joint width multiplies the volume directly, and smaller tiles put more joint into every square foot.
-
-## What changes the amount in practice
-
-- **Rectified tile.** Tile with precisely cut edges can be set with narrower joints, often down to 1/16 in, which uses far less grout than the 1/8 in default.
-- **Textured or uneven edges.** Natural stone, handmade and pressed tile have irregular edges and surface, so the joints take more grout than the formula says. Add more than 10%.
-- **Tile thickness.** Thicker tile means deeper joints. Check the actual thickness of your tile, not the typical value.
-- **Wasted mix.** Cement grout that sets in the bucket is lost. Mixing in small batches avoids it.
-
-## Tile thickness and the one-bag limit
-
-Most grout charts are read by tile face size, but thickness changes the answer just as much. With 1/8 in joints:
+With 1/8 in joints:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Tile</th><th>Thickness</th><th>lb per 100 sq ft</th><th>Largest floor one 25 lb bag covers, 10% extra</th></tr></thead>
@@ -102,7 +62,25 @@ Most grout charts are read by tile face size, but thickness changes the answer j
 </tbody>
 </table></div>
 
-Use the last column as a shopping check. A 200 sq ft floor of 3/8 in thick 12 × 12 tile fits inside one bag; the same floor in 1/2 in stone does not. If your floor is within a few square feet of a limit, buy the second bag from the same color lot rather than stretching the first with extra water, which weakens cement grout and can shift its color.
+A 200 sq ft floor of 3/8 in tile fits in one bag; the same floor in 1/2 in stone does not. Near a limit, buy a second bag of the same lot. Stretching the first with extra water weakens the grout and can change its colour.
+
+## A bathroom
+
+A 40 sq ft floor of 12 × 24 porcelain with 1/8 in joints needs about 3.1 lb with 10% extra. Another 75 sq ft of 3 × 6 subway wall tile with 1/16 in joints needs about 9.7 lb. The two usually take different grout: unsanded for the narrow wall joints, sanded on the floor.
+
+## Choosing the type
+
+Unsanded suits joints under about 1/8 in and surfaces that sand could scratch, such as polished stone and some glass. Sanded suits wider joints. Epoxy and urethane resist stains better, cost more and cover differently. The bag states the joint widths each product is made for.
+
+## What changes the amount on site
+
+Rectified tile can take narrow joints and uses less. Handmade tile and rough stone have irregular edges and take more than the formula, so allow well over 10%. Mix only what you can place and clean within the working time, and keep a little dry grout from the same lot for repairs.
+
+Count the tile with [how many tiles are in a box](/guides/how-many-tiles-in-a-box/) and the [tile calculator](/tile-calculator/).
+
+## Before you open the bag
+
+Check that the thinset has cured for the time on its label, and rake out any mortar that has squeezed into the joints, or the grout will show light patches where it is too thin. Dry the joints and pull spacers. On porous stone, ask whether it needs sealing before grouting so the pigment does not stain the face.
 
 ## Sources
 

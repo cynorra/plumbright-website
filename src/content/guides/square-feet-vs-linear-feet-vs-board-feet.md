@@ -6,7 +6,7 @@ updated: 2026-12-11
 tool: area
 ---
 
-**Square feet measure a surface (length × width). Linear feet measure length only, like a run of baseboard or a board laid end to end. Board feet measure the volume of lumber: thickness (in) × width (in) × length (ft) ÷ 12.** You can only convert between them when you know the missing dimension, such as the width of the boards.
+**Square feet measure a surface, linear feet measure a length, and board feet measure a volume of wood: thickness (in) × width (in) × length (ft) ÷ 12.** To move between them you need the missing dimension, usually the board width.
 
 <div class="table-wrap">
 <table>
@@ -19,19 +19,13 @@ tool: area
 </table>
 </div>
 
-## Square feet
+## Which one you are buying
 
-Area of a flat surface. For a rectangle it's length × width, both in feet. A room that isn't a rectangle can be split into rectangles and added up; see our guide to [measuring an L-shaped room](/guides/how-to-measure-an-l-shaped-room/), or use the [square footage calculator](/square-footage-calculator/), which also converts to square yards, square meters and acres.
+Flooring and tile are labelled in square feet. Baseboard, crown, gutters and fencing go by the linear foot: a 12 × 14 ft room has 52 ft of perimeter, and after a 3 ft door needs about 49 ft of baseboard plus mitre allowance. Hardwood is often priced by the board foot.
 
-## Linear feet
+## Square feet into linear feet of boards
 
-Just length, ignoring width. Baseboard, crown molding, gutters, fence and countertop edges are sold or priced this way. For trim, the linear footage of a room is its perimeter minus the doorways. A 12 × 14 ft room has a perimeter of 52 ft; take off a 3 ft door and you need about **49 linear feet** of baseboard, plus a little extra for miter cuts.
-
-## From square feet to linear feet of boards
-
-To cover an area with boards (decking, shiplap, flooring sold by the piece), divide by the width each board covers, in feet:
-
-**Linear feet = square feet ÷ (board width in inches ÷ 12)**
+Linear feet = square feet ÷ (covered width in inches ÷ 12). Per 100 sq ft with no gap:
 
 <div class="table-wrap">
 <table>
@@ -47,13 +41,11 @@ To cover an area with boards (decking, shiplap, flooring sold by the piece), div
 </table>
 </div>
 
-Add your gap to the board width if there is one, and a waste allowance on top. The [deck calculator](/deck-calculator/) handles both.
+Use the actual width, not the nominal name, and add the gap if there is one.
 
 ## Board feet
 
-A board foot is a piece of wood 12 in × 12 in × 1 in: 144 cubic inches. Hardwood lumberyards price by the board foot, and some framing lumber is quoted that way too. The formula uses nominal sizes:
-
-**Board feet = thickness (in) × width (in) × length (ft) ÷ 12**
+Board feet use nominal sizes:
 
 <div class="table-wrap">
 <table>
@@ -73,27 +65,11 @@ A board foot is a piece of wood 12 in × 12 in × 1 in: 144 cubic inches. Hardwo
 </table>
 </div>
 
-So a 2×6 that is 12 ft long is 2 × 6 × 12 ÷ 12 = 12 board feet. If a yard quotes $1.10 per board foot, that board costs $13.20.
+At $1.10 per board foot, a 12 ft 2×6 (12 BF) costs $13.20.
 
-## Quick conversions
+## One deck, three units
 
-- **Square feet to square yards:** divide by 9 (carpet is often sold by the square yard).
-- **Square inches to square feet:** divide by 144.
-- **Cubic feet to cubic yards:** divide by 27 (concrete, gravel, mulch).
-- **Linear feet to board feet:** multiply by thickness × width ÷ 12. For a 2×4, each linear foot is 0.667 board feet.
-
-## Which one do you need?
-
-Look at how the material is sold. Flooring and tile come in boxes labeled in square feet. Trim comes in pieces of a set length, so you need linear feet and then round up to whole pieces. Hardwood for a project comes by the board foot, and you should add 20 to 30% for defects and cutting when buying rough stock.
-
-## One order, three units: a 12 × 16 ft deck
-
-Deck boards show how all three units appear in a single purchase. The deck surface is 12 × 16 = **192 sq ft**, covered with 5/4 × 6 boards (5.5 in actual width) laid with a 1/8 in gap.
-
-1. **Coverage per linear foot:** each board covers (5.5 + 0.125) ÷ 12 = 0.469 sq ft for every foot of its length.
-2. **Linear feet:** 192 ÷ 0.469 = 409.6 LF. With 10% for cuts and defects: 450.6 LF.
-3. **Boards:** 450.6 ÷ 16 ft = 28.2, so **29 boards** of 16 ft.
-4. **Board feet:** a 5/4 × 6 board counts as 1.25 × 6 × 16 ÷ 12 = 10 BF, so 29 boards are 290 BF, or 0.625 BF per linear foot.
+A 12 × 16 ft deck is 192 sq ft. With 5/4 × 6 boards, 5.5 in wide and gapped 1/8 in, each linear foot covers 0.469 sq ft, so you need 409.6 ft, or 450.6 with 10% extra. That is 29 boards of 16 ft. By volume each board is 10 BF, 290 in total.
 
 <div class="table-wrap">
 <table>
@@ -105,11 +81,9 @@ Deck boards show how all three units appear in a single purchase. The deck surfa
 </table>
 </div>
 
-Prices make the units easy to mix up: if one yard quotes $1.45 per linear foot and another quotes $2.32 per board foot for the same 5/4 × 6 board, they are the same price ($2.32 × 0.625 = $1.45). Convert both to the same unit before comparing, and ask whether a price is per piece, per linear foot or per board foot.
+A quote of $1.45 per linear foot and one of $2.32 per board foot are the same price for this board. Convert before comparing.
 
-## What a per-linear-foot price means per square foot
-
-Two boards at the same price per linear foot are not the same deal if their widths differ:
+## When widths differ
 
 <div class="table-wrap"><table>
 <thead><tr><th>Actual width</th><th>Cost per sq ft if the board is $1.50 per LF</th><th>Price per LF that equals $3.00 per sq ft</th></tr></thead>
@@ -121,7 +95,13 @@ Two boards at the same price per linear foot are not the same deal if their widt
 </tbody>
 </table></div>
 
-The conversion is price per sq ft = price per LF × 12 ÷ width in inches. The prices here are only examples. Use actual width, and if boards are laid with a gap, add the gap to the width first. Wider boards cover more per foot, but they also cost more per foot and may move more with moisture, so compare the converted figure, not the shelf tag.
+Price per square foot is price per linear foot × 12 ÷ actual width. The prices shown are examples. A wider board covers more for each foot bought, but it can also cup and move more with moisture.
+
+## Other conversions
+
+Divide square feet by 9 for square yards, square inches by 144 for square feet and cubic feet by 27 for cubic yards. For a 2×4, each linear foot is about 0.667 board feet.
+
+Rooms that are not rectangles are covered in [measuring an L-shaped room](/guides/how-to-measure-an-l-shaped-room/). The [square footage calculator](/square-footage-calculator/) converts areas, and the [deck calculator](/deck-calculator/) counts boards.
 
 ## Sources
 

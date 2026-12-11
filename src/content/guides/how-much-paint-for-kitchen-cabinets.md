@@ -6,22 +6,11 @@ tool: paint
 updated: 2026-12-11
 ---
 
-**A medium kitchen, about 20 linear feet of base cabinets and 16 feet of upper cabinets, has roughly 197 sq ft of surface to paint once you count both sides of the doors, the face frames and the exposed ends. That takes about 1 gal of primer and 1 gal + 1 qt of cabinet paint for two coats.** Small kitchens often need just a gallon of paint; large ones, two or more.
+**A medium kitchen with about 20 ft of base cabinets and 16 ft of uppers has roughly 197 sq ft to paint. That is about 1 gallon of bonding primer and 1 gallon plus 1 quart of cabinet enamel for two coats.**
 
-## Estimating cabinet area by the linear foot
+## By kitchen size
 
-Measuring every door is tedious, so we use a simple model based on the length of your cabinet runs:
-
-1. **Front face area** = run length × cabinet height. We use 34 1/2 in for base cabinets (without the countertop) and 30 in for standard uppers.
-2. **Doors and drawer fronts** cover about 85% of that face. Both sides of doors get painted, so count them twice. Drawer fronts are painted on the front only, but the backs of doors make up for it.
-3. **Face frames** are the remaining 15% or so of the front.
-4. **Exposed end panels**: about 2 ft × 34 1/2 in per base end and 1 ft × 30 in per upper end.
-
-The model ignores cabinet interiors, which are rarely painted. It's an estimate; if your doors are unusually large or small, measure them instead.
-
-## Paint and primer by kitchen size
-
-Primer at 300 sq ft per gallon, two topcoats at 350:
+Primer at 300 sq ft per gallon and paint at 350:
 
 <div class="table-wrap">
 <table>
@@ -36,55 +25,15 @@ Primer at 300 sq ft per gallon, two topcoats at 350:
 </table>
 </div>
 
-The [paint calculator](/paint-calculator/) works for walls; for cabinets, take the area from the table, or your own measurements, and divide by your paint's coverage.
+The area counts both faces of the doors, the face frames and the exposed end panels, using 34 1/2 in base cabinets and 30 in uppers. Interiors are left out.
 
-## Worked example: a medium kitchen
+## Counting your own doors
 
-- Front face: 20 ft × 2.875 ft + 16 ft × 2.5 ft = **97.5 sq ft**
-- Doors and drawer fronts, both sides: 97.5 × 0.85 × 2 = **165.8 sq ft**
-- Face frames: 97.5 × 0.15 = **14.6 sq ft**
-- Two base ends and two upper ends: **16.5 sq ft**
-- Total: **197 sq ft**. Primer: 197 ÷ 300 = 0.66 gal. Paint: 197 × 2 ÷ 350 = 1.13 gal.
+A linear-foot estimate is rough if your doors are unusual. One 15 × 30 in door, 3/4 in thick, is 6.25 sq ft for two faces plus 0.47 sq ft of edges, 6.72 in all. Do the same for each door and drawer front, add frames and ends, and divide by the coverage on your can.
 
-Three quarts cost about as much as a gallon, so the primer rounds to a gallon. For the paint, a gallon plus a quart is the minimum; many people buy two gallons to have touch-up paint for years of kitchen use.
+## Brush or sprayer
 
-## Choose the right products
-
-- **Primer:** a bonding primer made for glossy or factory-finished surfaces. Many cabinets have a slick lacquer or thermofoil finish that ordinary primer won't grip. Shellac-based or stain-blocking primer stops wood tannins and old grease stains from bleeding through.
-- **Paint:** a cabinet or trim enamel, often a waterborne alkyd or urethane-modified acrylic, in satin or semi-gloss. These level out brush marks and cure harder than wall paint.
-- **Thin coats:** two thin topcoats look better and wear better than one heavy coat. Allow the full recoat time on the label; cabinet enamels can take days to fully cure.
-
-## Prep takes longer than painting
-
-Remove the doors and hardware, label everything, degrease thoroughly (kitchen grease ruins adhesion), scuff-sand, vacuum and wipe down, then prime. The paint quantity is small; the surface prep is what makes the finish last.
-
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">When sanding old cabinets, assume older finishes could contain lead if the home was built before 1978. Test first, and follow EPA lead-safe practices if the test is positive.</div>
-
-## Measuring piece by piece, and adjusting for a sprayer
-
-The linear-foot model is quick, but doors and drawers vary. Counting each piece is more accurate and takes about ten minutes. For one door 15 × 30 in, painted on both faces and all four edges (3/4 in thick):
-
-- Both faces: 2 × 15 × 30 ÷ 144 = **6.25 sq ft**
-- Edges: 2 × (15 + 30) × 0.75 ÷ 144 = **0.47 sq ft**
-- Door total: **6.72 sq ft**
-
-Count doors and drawer fronts the same way and add the face frames and exposed ends, then apply the coverage on the can.
-
-<div class="table-wrap">
-<table>
-<thead><tr><th>Method</th><th>Paint multiplier</th><th>Medium kitchen, two coats (197 sq ft)</th></tr></thead>
-<tbody>
-<tr><td>Brush and roller</td><td>1.0</td><td>197 × 2 ÷ 350 = 1.13 gal</td></tr><tr><td>Sprayer, a third more paint</td><td>1.33</td><td>1.13 × 1.33 = 1.50 gal</td></tr>
-</tbody>
-<caption>The spraying allowance is a planning figure; waste varies with the sprayer and the technique.</caption>
-</table>
-</div>
-
-A cabinet-enamel can lists the coverage for a thin, even coat, which is what two coats on cabinets should be. Work from one batch of paint so the color stays even across doors, and keep a little for touch-ups: a scratch a year from now is easier to repair with the original paint than to match again.
-
-## What to put in the cart: brush or sprayer
-
-Two coats at 350 sq ft per gallon, with a third more paint for spraying:
+A sprayer loses paint to overspray; this guide allows a third more.
 
 <div class="table-wrap"><table>
 <thead><tr><th>Cabinet area</th><th>Brush: needed</th><th>Brush: buy</th><th>Spray: needed</th><th>Spray: buy</th></tr></thead>
@@ -96,7 +45,25 @@ Two coats at 350 sq ft per gallon, with a third more paint for spraying:
 </tbody>
 </table></div>
 
-Watch the small kitchen: spraying needs 0.97 gal, which one gallon covers on paper with almost nothing left for touch-ups or a heavy first pass. Add a quart there. In the medium kitchen, check the shelf price of a second gallon against two quarts before you pay.
+A small kitchen sprayed needs 0.97 gal, which leaves nearly nothing in a one gallon can, so add a quart. For the medium kitchen, compare a second gallon with two quarts on the shelf. Spare enamel from the same batch is worth having: cabinets get chipped.
+
+## The part that decides whether it lasts
+
+Take off doors and hardware and number them, with the number repeated inside the hinge mortise. Degrease thoroughly, since paint will not hold to cooking film. Scuff the old finish, clear the dust and use a primer sold for glossy or factory surfaces. Thermofoil and some lacquers are hard to coat, so test a hidden spot and try to scratch it off after it has cured.
+
+Brush or roll thin coats and let each one dry for the time on the label. Dry to the touch is far from cured. Cabinet enamels can take days or weeks to harden, so hang doors gently and put bumpers back late.
+
+## Older homes
+
+In a home built before 1978, test for lead before sanding, and follow EPA lead-safe practice if it is there.
+
+## Space to work
+
+Doors dry flat, and a medium kitchen has a lot of them. Set up racks or supports in a clean room before removing the first one, and expect to paint one face, wait and turn. For walls in the same project use the [paint calculator](/paint-calculator/); for a single passage door see [paint for a door](/guides/how-much-paint-to-paint-a-door-quart-vs-gallon/).
+
+## Is painting the right choice?
+
+Paint suits sound doors with a surface that can be sanded or primed. Swollen particleboard, peeling thermofoil or broken hinges will still be there under a new colour, so repair or replace those doors first and price that against refacing.
 
 ## Sources
 

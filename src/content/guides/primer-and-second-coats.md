@@ -6,29 +6,9 @@ tool: paint
 updated: 2026-12-11
 ---
 
-**Plan on two coats of paint for almost every wall. Add a coat of primer over new drywall, patches, stains, glossy surfaces and big color changes. Skip primer only when you're repainting sound, clean walls in a similar color.** One coat is enough only for a same-color refresh on walls in good shape.
+**Plan two coats of paint on almost every wall, and prime new drywall, patches, stains, glossy surfaces and big colour changes first.** One coat is for refreshing sound walls in the same colour.
 
-## What each plan takes for a 12 × 12 room
-
-8 ft walls, one door and one window (348 sq ft of wall), paint at 350 sq ft per gallon, primer at 300:
-
-<div class="table-wrap">
-<table>
-<thead><tr><th>Plan</th><th>Paint to buy</th><th>Primer to buy</th></tr></thead>
-<tbody>
-<tr><td>One coat, same color refresh</td><td>1 gal</td><td>none</td></tr>
-<tr><td>Two coats, no primer</td><td>2 gal</td><td>none</td></tr>
-<tr><td>Primer + one coat</td><td>1 gal</td><td>1 gal + 1 qt</td></tr>
-<tr><td>Primer + two coats</td><td>2 gal</td><td>1 gal + 1 qt</td></tr>
-<tr><td>Three coats (strong color change, no primer)</td><td>3 gal</td><td>none</td></tr>
-</tbody>
-<caption>Primer typically covers fewer square feet per gallon than finish paint on porous surfaces. Check both labels.</caption>
-</table>
-</div>
-
-The [paint calculator](/paint-calculator/) has a primer switch and a coats field, so you can run your own room. For room-by-room totals, see [how much paint a 12 × 12 room needs](/guides/how-much-paint-for-a-12x12-room/).
-
-## When you need primer
+## Does this surface need primer?
 
 <div class="table-wrap">
 <table>
@@ -46,36 +26,31 @@ The [paint calculator](/paint-calculator/) has a primer switch and a coats field
 </table>
 </div>
 
-## What about "paint and primer in one"?
+A damp cloth helps with an unknown wall. If the spot darkens quickly, the surface is porous. If water beads, it is sealed or glossy and needs sanding or a bonding primer.
 
-These products are thicker, higher-solids paints. On previously painted walls in decent shape they can save a coat. They aren't a substitute for a real primer over new drywall, stains, glossy surfaces or bare wood, and their labels often say so. Their stated coverage per gallon is frequently lower than ordinary paint, because they go on heavier.
+"Paint and primer in one" can save a coat on a previously painted wall in good shape. It does not replace a real primer over bare drywall, stains or slick finishes; read what its own label excludes.
 
-## Why the second coat matters
+## What each plan takes
 
-A single coat rarely reaches the film thickness the manufacturer designed for. The first coat soaks into the surface and leaves thin spots, and roller marks and lap lines show. The second coat evens out the color and sheen and gives the durability the label promises. On a same-color refresh with quality paint, one coat can be fine; anywhere else, plan two and be pleasantly surprised if you don't need the second gallon.
+A 12 × 12 ft room, walls only, 8 ft high, one door and window, 348 sq ft:
 
-## Coverage drops on rough and porous surfaces
+<div class="table-wrap">
+<table>
+<thead><tr><th>Plan</th><th>Paint to buy</th><th>Primer to buy</th></tr></thead>
+<tbody>
+<tr><td>One coat, same color refresh</td><td>1 gal</td><td>none</td></tr>
+<tr><td>Two coats, no primer</td><td>2 gal</td><td>none</td></tr>
+<tr><td>Primer + one coat</td><td>1 gal</td><td>1 gal + 1 qt</td></tr>
+<tr><td>Primer + two coats</td><td>2 gal</td><td>1 gal + 1 qt</td></tr>
+<tr><td>Three coats (strong color change, no primer)</td><td>3 gal</td><td>none</td></tr>
+</tbody>
+<caption>Primer typically covers fewer square feet per gallon than finish paint on porous surfaces. Check both labels.</caption>
+</table>
+</div>
 
-Label coverage (often 350 to 400 sq ft per gallon) assumes a smooth, sealed surface. Expect less on:
+## Primer or a third coat?
 
-- **Unprimed drywall and plaster**, which soak up the first coat.
-- **Textured walls and ceilings**, which have more actual surface than their flat area.
-- **Masonry and stucco**, which can cut coverage by half or more.
-
-A primer coat seals the surface so the topcoats spread at their rated coverage. That's why primer + two coats often uses less finish paint than three coats on raw surfaces.
-
-## Worked example: a new drywall room
-
-A 12 × 12 ft room just drywalled, walls and ceiling: about 492 sq ft. Primer at 300 sq ft per gallon, then two coats at 350:
-
-- Primer: 492 ÷ 300 = 1.64 gal → **2 gal**
-- Paint: 492 × 2 ÷ 350 = 2.81 gal → **3 gal** (ceiling and wall paint bought separately in practice)
-
-Tint the primer toward your wall color if the store offers it. It helps the first topcoat cover evenly.
-
-## What primer costs compared with an extra coat
-
-Primer looks like an extra expense, but on new drywall it can be cheaper than skipping it. Example, using made-up prices for illustration: finish paint at $40 per gallon, primer at $25 per gallon, the 348 sq ft of walls from the table above, and a gallon of paint covering 350 sq ft.
+On raw drywall the choice affects both cost and finish. With made-up prices of $40 for paint and $25 for primer:
 
 <div class="table-wrap">
 <table>
@@ -87,13 +62,9 @@ Primer looks like an extra expense, but on new drywall it can be cheaper than sk
 </table>
 </div>
 
-The primer plan uses less finish paint because the primed surface no longer soaks it up. Follow the recoat time on each can: many water-based products can be recoated in a few hours, while oil-based and some cabinet enamels need much longer, and recoating too early can lift the first coat.
+The money is close. The result is not, because unprimed joint compound and paper absorb differently and can show through all three coats.
 
-**A quick test for whether you need primer:** wet a small area with a damp cloth. If the water darkens and soaks in within a few seconds, the surface is porous and needs primer; if it beads, the surface is sealed or glossy and needs a bonding primer or sanding first.
-
-## How much the coverage figure matters
-
-The same 348 sq ft of wall, two coats, at different real-world coverage rates:
+## Coverage is the soft number
 
 <div class="table-wrap"><table>
 <thead><tr><th>Coverage per gallon</th><th>Gallons needed</th><th>What to buy</th></tr></thead>
@@ -105,7 +76,17 @@ The same 348 sq ft of wall, two coats, at different real-world coverage rates:
 </tbody>
 </table></div>
 
-At 350 sq ft per gallon, two gallons is only just enough: 1.99 gallons needed. Any texture or porosity pushes the room past it. If your wall is rough or unprimed, plan with 300 or lower, and buy all the paint in one batch so a late extra can doesn't leave a visible color difference.
+Labels often quote 350 to 400 sq ft per gallon on smooth sealed walls. Texture, plaster and masonry take much more. At 350 this room needs 1.99 gallons, which is no margin at all, so buy a quart extra if the surface is anything but smooth, and buy it in the same batch.
+
+## Example: a newly drywalled room
+
+Walls and ceiling together come to about 492 sq ft. Primer at 300 sq ft per gallon is 1.64 gal, so 2 gallons. Two coats at 350 is 2.81 gal, so 3 gallons, split between wall and ceiling paint if they differ.
+
+## Timing
+
+Recoat when the can says, not when the wall feels dry. Water-based products are often ready in hours; oil-based ones take much longer, and a second coat too early can pull up the first. Cool, damp weather stretches every time on the label.
+
+Run your own room in the [paint calculator](/paint-calculator/), or see totals for a [12×12 room](/guides/how-much-paint-for-a-12x12-room/). Cabinets need a different primer and enamel: see [paint for kitchen cabinets](/guides/how-much-paint-for-kitchen-cabinets/).
 
 ## Sources
 

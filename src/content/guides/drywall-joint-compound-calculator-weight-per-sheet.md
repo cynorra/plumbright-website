@@ -6,11 +6,7 @@ updated: 2026-12-11
 tool: "drywall"
 ---
 
-**A 4 × 8 sheet of drywall takes about 0.29 gallon of premixed joint compound to finish, which comes from USG's planning figure of about 9 gallons per 1,000 sq ft.** In weight that is roughly 3 to 4 lb, but pounds per gallon differ widely between products, so plan in gallons and check the label of the product you buy. The [drywall calculator](/drywall-calculator/) does the sheet count and the compound total for you.
-
-## From sheets to gallons
-
-USG, the maker of Sheetrock, estimates about two 4.5-gallon pails of its premixed all-purpose compound for 1,000 sq ft of board. That works out to 0.009 gallon per square foot, so:
+**Plan about 0.29 gallon of premixed compound for each 4 × 8 sheet. That comes from USG's figure of roughly two 4.5 gallon pails per 1,000 sq ft of board.** Think in gallons, since weight per gallon differs between products.
 
 <div class="table-wrap">
 <table>
@@ -22,34 +18,11 @@ USG, the maker of Sheetrock, estimates about two 4.5-gallon pails of its premixe
 </table>
 </div>
 
-To size a whole job:
+## For a whole room
 
-1. **Count the board:** wall plus ceiling area ÷ the sheet area (32 sq ft for 4 × 8, 48 for 4 × 12), rounded up.
-2. **Multiply by the compound per sheet** from the table, or the total area × 0.009 gal.
-3. **Add 10%** for spills, sanding loss and cleaning the knife.
-4. **Round up to the container sizes sold:** boxes of about 3.5 qt, 1 gal tubs, 3.5 gal and 4.5 gal pails. Pails are the cheaper way to buy for a whole room.
+Add wall and ceiling area, multiply by 0.009 gallon, add 10% for spills and sanding, then round up to containers.
 
-## What makes the real number higher or lower
-
-- **Finish level.** The figure above matches a typical job. A garage-quality Level 2 finish uses less; a Level 5 skim coat over the whole surface uses a lot more. See the finish-level table in our [drywall screws, mud and tape guide](/guides/drywall-screws-mud-and-tape/).
-- **Butt joints and corners.** Butt joints have no factory taper, so they need a wider feathered coat than a tapered edge. Rooms cut up by many short walls, corner bead and openings use more compound per square foot than large plain walls.
-- **Technique.** A beginner sands more compound off than a professional applies, so expect to use more.
-- **Product type.** Ready-mixed compound dries by evaporation and suits the final coats; lightweight versions shrink less and sand easier. Setting-type powder is mixed with water, hardens by a chemical reaction in a set time (for example 20, 45 or 90 minutes), and is often used for the first coat and for deep fills.
-
-## Worked example: a 16 × 20 ft room
-
-Walls 8 ft high, ceiling included, 4 × 8 sheets:
-
-1. **Area:** perimeter 72 ft × 8 ft = 576 sq ft of wall, plus 16 × 20 = 320 sq ft of ceiling, which is **896 sq ft**.
-2. **Sheets:** 896 ÷ 32 = **28 sheets**.
-3. **Compound:** 896 × 0.009 = **8.1 gallons**. With 10% extra, **8.9 gallons**.
-4. **Pails:** 8.9 ÷ 4.5 = 1.98, so **two 4.5-gallon pails** is just enough. Buying a third pail or a 1-gallon tub as a reserve is cheap insurance, because a mid-job store trip costs more than the leftover.
-
-For a finish smoother than Level 4, or a room with many corners, plan on more. For how many sheets a room takes, see [how many sheets of drywall for a 12 × 12 room](/guides/how-many-sheets-of-drywall-for-a-12x12-room/).
-
-## Quick totals by room size
-
-Walls 8 ft high with the ceiling included, gross area (door and window openings not subtracted, which roughly covers the extra compound that openings and corners use), 10% extra on the compound:
+A 16 × 20 ft room with 8 ft walls has 576 sq ft of wall and 320 of ceiling, 896 in all. That is 8.1 gallons, 8.9 with the allowance, or two 4.5 gallon pails with very little to spare.
 
 <div class="table-wrap">
 <table>
@@ -61,18 +34,9 @@ Walls 8 ft high with the ceiling included, gross area (door and window openings 
 </table>
 </div>
 
-Round the pail column up, and keep the numbers for a smoother finish separate: a Level 5 skim coat is a separate job on top of these totals.
+Openings are not subtracted here, which roughly pays for the extra compound around them.
 
-## Tape, corner bead and storage
-
-- **Tape:** about 370 ft of paper tape per 1,000 sq ft of board covers the flat seams and inside corners. Rolls are commonly 250 or 500 ft.
-- **Outside corners:** these take corner bead, sold in lengths such as 8 and 10 ft, plus compound to cover it. Count each outside corner's height and round up to whole pieces.
-- **Premixed compound** should be kept in its closed pail, away from freezing temperatures, and stirred before use. Keep the surface smooth and covered with a little water or the lid on between sessions so it does not skin over.
-- **Setting-type powder** cannot be saved once mixed: it hardens in the time on the bag, so mix only what you can apply in that time.
-
-## How far whole pails go once waste is counted
-
-With the 10% extra included, this is the most board each number of 4.5-gallon pails covers:
+## How far whole pails go
 
 <div class="table-wrap"><table>
 <thead><tr><th>Pails</th><th>Largest wall + ceiling area</th><th>About equal to</th></tr></thead>
@@ -83,7 +47,29 @@ With the 10% extra included, this is the most board each number of 4.5-gallon pa
 </tbody>
 </table></div>
 
-The two-pail limit leaves only 13 sq ft of slack on the 16 × 20 ft example, so treat it as a three-pail job if the room has many corners or you are new to finishing. A useful check mid-job: after taping and the first coat, if more than one pail of two is gone, buy the third before starting the next coat.
+If more than one of your two pails is gone after taping and the first coat, buy the third before starting the next.
+
+## What pushes the number up
+
+**Finish level:** a garage finish uses less, a full skim coat far more; the levels are listed in [screws, mud and tape](/guides/drywall-screws-mud-and-tape/). **Butt joints** have no recess and need a wider feather. **Many short walls and corners** use more per square foot than big plain ones. **A new hand** applies more and sands more off.
+
+## Which compound
+
+Ready-mixed compound dries as water leaves it and suits finish coats. Lightweight versions sand more easily. Setting powder hardens chemically in 20, 45 or 90 minutes and suits first coats and deep fills; mix only what you can use in that time.
+
+## Between sessions
+
+Scrape the pail sides down, keep the surface level, cover it and close the lid. Keep it from freezing and stir before use. Do not return dried crumbs to the pail, where they drag lines through the next coat.
+
+Count the board first with [sheets for a 12×12 room](/guides/how-many-sheets-of-drywall-for-a-12x12-room/) or the [drywall calculator](/drywall-calculator/).
+
+## Drying between coats
+
+Premixed compound has to dry right through before the next coat; a coat that still looks darker in places is not ready. Thick fills, cold rooms and humid weather stretch that from hours to days. Coating over damp compound traps water and can leave shrinking, cracked seams that use still more material to repair. Thin, wide coats dry faster and sand less than heavy ones.
+
+## Checking your own rate
+
+After the first room, divide the gallons you used by the square feet you finished. That number reflects your product, finish level and hand, and is a better guide for the next room than any published average.
 
 ## Sources
 

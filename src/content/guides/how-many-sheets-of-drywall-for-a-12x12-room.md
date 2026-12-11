@@ -6,29 +6,15 @@ tool: drywall
 updated: 2026-12-11
 ---
 
-**A 12 × 12 ft room with 8 ft walls takes 12 sheets of 4 × 8 drywall for the walls and 5 for the ceiling: 17 sheets in total.** That includes one door and one window subtracted and 10% added for cutting waste. With 4 × 12 sheets it's 12.
+**A 12 × 12 ft room with 8 ft walls takes about 12 sheets of 4 × 8 drywall for the walls and 5 for the ceiling, 17 in total,** with one door and one window taken out and 10% added for cuts. With 4 × 12 sheets the total is 12.
 
-## The calculation
+## Counting by area and by layout
 
-1. **Wall area:** 4 walls × 12 ft × 8 ft = 384 sq ft.
-2. **Subtract openings:** a door (about 21 sq ft) and a window (about 15 sq ft) leave **348 sq ft**.
-3. **Add 10% waste:** 348 × 1.10 = 382.8 sq ft.
-4. **Divide by the sheet:** a 4 × 8 sheet is 32 sq ft. 382.8 ÷ 32 = 11.96 → **12 sheets**.
-5. **Ceiling:** 144 sq ft × 1.10 ÷ 32 = 4.95 → **5 sheets**.
+By area: 384 sq ft of wall less about 36 sq ft of openings leaves 348. With 10% that is 382.8 sq ft, or 12 sheets of 32 sq ft. The ceiling is 144 sq ft, or 5 sheets.
 
-## Check it sheet by sheet
+By layout: each 12 ft wall takes three 4 × 8 sheets hung sideways in two rows, so 12 for the room. Hangers usually run board over the openings and cut them out afterwards, and those cutouts are what the 10% pays for.
 
-The area method is quick, but drywall gets hung in whole sheets, so it's worth checking against a layout. Sheets are usually hung horizontally, two rows high on an 8 ft wall:
-
-- Each 12 ft wall is 1 1/2 sheets long and 2 sheets high: **3 sheets of 4 × 8** per wall, or exactly **2 sheets of 4 × 12**.
-- Four walls: **12 sheets** of 4 × 8, or **8 sheets** of 4 × 12, before any openings.
-- Ceiling: 12 × 12 ft is 4.5 sheets of 4 × 8, so **5 sheets**, or 3 sheets of 4 × 12.
-
-The layout gives 12 + 5 = 17 sheets of 4 × 8, the same as the area method. In the layout, full sheets run right over the door and window and the openings are cut out afterward; those cutouts are the waste the 10% allowance pays for. That's why the area method subtracts openings and still adds 10%.
-
-## Sheets by wall height and sheet size
-
-12 × 12 ft room, one door, one window, 10% waste:
+## Other heights and sheet lengths
 
 <div class="table-wrap">
 <table>
@@ -44,29 +30,9 @@ The layout gives 12 + 5 = 17 sheets of 4 × 8, the same as the area method. In t
 </table>
 </div>
 
-For other room sizes, the [drywall calculator](/drywall-calculator/) counts sheets, screws, joint compound and tape.
+## Choosing the sheet
 
-## Wall height changes the best sheet
-
-With 9 ft walls, two rows of 4 ft sheets leave a 1 ft gap. You can fill it with strips, but that adds a seam the full length of the wall. Two better options: hang 4 × 9 or 4 × 10 sheets vertically, or use 54 in wide board, which is made for 9 ft walls hung horizontally in two rows. With 10 ft walls, vertical 4 × 10s avoid a third row.
-
-## The rest of the shopping list
-
-For the 8 ft room with the ceiling, 17 sheets of 4 × 8:
-
-- **Screws:** about 28 per wall sheet and 35 per ceiling sheet, so roughly **511**. 1 1/4 in coarse-thread screws suit 1/2 in board on wood studs.
-- **Joint compound:** about **4.9 gallons**, so 2 pails of premixed all-purpose compound.
-- **Paper tape:** about **201 ft**, one 500 ft roll, plus metal or paper-faced corner bead for outside corners.
-
-## Ceiling board is different
-
-Many builders use 1/2 in sag-resistant board or 5/8 in board on ceilings, especially with joists 24 in apart. Regular 1/2 in board can sag between framing members over time. Check what your framing and local code call for before buying the ceiling sheets with the wall sheets.
-
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">If the room is a garage or shares a wall with one, the code may require fire-rated (Type X) board on that wall or ceiling. Check with your building department.</div>
-
-## Weight, handling and butt joints
-
-Sheet size changes more than the count. It also changes how heavy each sheet is to lift and how many butt joints you will have to finish. Approximate weight for 1/2 in regular board is about 1.6 to 1.8 lb per sq ft; 5/8 in board is heavier, near 2.2 lb per sq ft. Check the weight printed for the product you buy.
+Longer board means fewer butt joints, the hardest seams to hide because the ends are not tapered. A 4 × 12 covers a 12 ft wall in one piece. It is also heavier and harder to get indoors:
 
 <div class="table-wrap">
 <table>
@@ -78,11 +44,13 @@ Sheet size changes more than the count. It also changes how heavy each sheet is 
 </table>
 </div>
 
-For the 12 × 12 room with 8 ft walls, a 4 × 8 sheet is a single-person lift on the walls but an awkward one overhead, and the 4 × 12 sheets are a two-person job at any height. The trade-off is on the finishing side. Each 12 ft wall hung with 4 × 8 sheets has one butt joint per row, and butt joints are harder to hide than the tapered edges because they have no recess. Hanging 4 × 12 sheets gives full-length walls with no butt joints at all (8 sheets for the four walls, as above). When the board is hung in two rows, stagger the end joints by at least one stud bay so that the seams do not line up from top to bottom.
+Measure the stair turn and doorways before ordering 12 ft board, and plan on two people. If you stay with 4 × 8, stagger the end joints between the upper and lower row.
+
+At 9 ft, two rows of 4 ft board leave a 1 ft gap. Board 54 in wide closes it in two rows; vertical 4 × 9 or 4 × 10 sheets are the other way round it.
 
 ## Nearby room sizes
 
-If your room isn't quite 12 × 12, here are walls plus ceiling at 8 ft, one door, one window, 10% waste:
+Walls and ceiling at 8 ft, one door, one window, 10% waste:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Room</th><th>Wall area</th><th>Ceiling</th><th>4 × 8 sheets</th><th>4 × 12 sheets</th></tr></thead>
@@ -94,7 +62,19 @@ If your room isn't quite 12 × 12, here are walls plus ceiling at 8 ft, one door
 </tbody>
 </table></div>
 
-These are area-based counts. A room with a 14 or 16 ft wall may need more butt joints or a few extra sheets once you lay it out wall by wall, so sketch the long walls before ordering 4 × 12 sheets, and check that sheets that long can get through your doors and stairwell.
+These are area counts. Sketch the long walls before ordering for a 14 or 16 ft side.
+
+## What else goes on the order
+
+For the 17 sheet room: about 511 screws, roughly 4.9 gallons of premixed compound (two pails) and about 201 ft of paper tape, plus corner bead for any outside corner. The details are in [screws, mud and tape per sheet](/guides/drywall-screws-mud-and-tape/).
+
+## Check the board type
+
+Ceilings, especially with joists 24 in apart, often get sag-resistant 1/2 in or 5/8 in board. Walls and ceilings shared with a garage may need fire-rated Type X. Ask your building department before you buy. For longer sheets compared in detail, see [4×8 vs 4×12](/guides/4x8-vs-4x12-drywall/), and the [drywall calculator](/drywall-calculator/) for other rooms.
+
+## Before delivery
+
+Have board delivered close to hanging day and stacked flat on supports in a dry room, not leaned against a wall, where it takes a bow. Run wiring, plumbing and insulation inspections first, because once a wall is closed any correction means cutting new board.
 
 ## Sources
 

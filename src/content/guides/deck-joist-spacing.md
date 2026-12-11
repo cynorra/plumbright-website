@@ -6,11 +6,11 @@ tool: deck
 updated: 2026-12-11
 ---
 
-**Space deck joists 16 in on center for 5/4 wood boards and most composite boards laid square to the joists. Use 12 in for diagonal decking and for composites that call for it. 24 in works only with 2× (1 1/2 in thick) wood decking or products rated for it.** The deck boards set the spacing; the joist size then has to span the distance from ledger to beam at that spacing.
+**Space joists 16 in on center for 5/4 wood and most composite boards laid square to them. Use 12 in for diagonal decking and where the board maker asks, and 24 in only under 2x decking or boards rated for it.**
 
-## IRC limits for deck boards
+## The decking sets the limit
 
-From the 2021 International Residential Code, Table R507.7, maximum joist spacing for wood decking:
+The 2021 International Residential Code, Table R507.7, for wood decking:
 
 <div class="table-wrap">
 <table>
@@ -23,11 +23,11 @@ From the 2021 International Residential Code, Table R507.7, maximum joist spacin
 </table>
 </div>
 
-A diagonal board crosses the joists at an angle, so the distance it spans between joists is longer than the joist spacing. That's why diagonal layouts need joists closer together.
+A diagonal board crosses a longer gap between joists, hence the tighter figure. Composite and PVC boards follow their maker's rating, which can be shorter for stairs and angled layouts and is tied to the warranty.
 
-## Joist span depends on spacing too
+## The joist must still make the span
 
-Closer joists each carry less load, so they can span farther. For southern pine joists at a 40 psf live load, the same code lists:
+Maximum spans for southern pine at 40 psf live load:
 
 <div class="table-wrap">
 <table>
@@ -42,11 +42,27 @@ Closer joists each carry less load, so they can span farther. For southern pine 
 </table>
 </div>
 
-So the choice is a trade-off. A 12 ft span from ledger to beam needs 2 × 10s at 16 in, but at 12 in on center a 2 × 8 would work (13 ft 1 in). More joists of a smaller size, or fewer of a larger size.
+A 12 ft run from ledger to beam needs a 2×10 at 16 in, while a 2×8 works at 12 in.
 
-## How spacing changes the joist count
+## Two ways to cross 12 ft
 
-For a deck 12 ft deep (joists 12 ft long), by deck length along the house:
+For a deck 16 ft long:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th></th><th>2×10 at 16 in</th><th>2×8 at 12 in</th></tr></thead>
+<tbody>
+<tr><td>Joists, 16 ft deck length</td><td>13</td><td>17</td></tr><tr><td>Board feet per 12 ft joist</td><td>20</td><td>16</td></tr><tr><td>Total board feet</td><td>260</td><td>272</td></tr><tr><td>Joist hangers</td><td>13 at the ledger, 13 at the beam</td><td>17 at the ledger, 17 at the beam</td></tr><tr><td>Joists crossed by each full-length 16 ft board</td><td>13</td><td>17</td></tr>
+</tbody>
+<caption>Board feet = thickness × width × length in ft ÷ 12, nominal sizes. Rim joists excluded.</caption>
+</table>
+</div>
+
+Lumber volume is nearly equal. The tighter frame costs more hangers, screws and time and feels stiffer.
+
+## Counting joists
+
+For joists 12 ft long:
 
 <div class="table-wrap">
 <table>
@@ -62,39 +78,9 @@ For a deck 12 ft deep (joists 12 ft long), by deck length along the house:
 </table>
 </div>
 
-For a 16 × 12 ft deck, going from 16 in to 12 in spacing adds 4 joists, and the screw count rises from about 676 to 884, since every board is fastened at every joist. The [deck calculator](/deck-calculator/) shows joists, boards and screws for any spacing, and our guide to [counting deck boards](/guides/how-many-deck-boards-do-i-need/) covers the board side.
+Going from 16 to 12 in on a 16 × 12 ft deck adds four joists and raises the screw count from about 676 to 884.
 
-## Which spacing should you choose?
-
-- **16 in:** the default for most decks with 5/4 wood or composite boards laid straight.
-- **12 in:** diagonal or herringbone decking, most composite boards on stairs, and when you want a stiffer, less bouncy feel. Many composite makers specify 12 in for stair treads and diagonal installs.
-- **24 in:** only with 2× wood decking or boards rated for it. Saves joists but feels springier.
-
-Ask the board maker, not just the code: composite and PVC decking warranties often depend on following their span rating, and those ratings sometimes drop in hot climates or for diagonal layouts.
-
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Joist size, span, beam, footing and ledger attachment are set by your local building code, and most decks need a permit. Have your plan checked by your building department before you build.</div>
-
-## Fewer, bigger joists or more, smaller ones?
-
-The span table allows two ways to cross the same 12 ft from ledger to beam: 2×10 joists at 16 in, or 2×8 joists at 12 in on center (southern pine, 40 psf live load). For a deck 16 ft long, the counts and the lumber compare like this:
-
-<div class="table-wrap">
-<table>
-<thead><tr><th></th><th>2×10 at 16 in</th><th>2×8 at 12 in</th></tr></thead>
-<tbody>
-<tr><td>Joists, 16 ft deck length</td><td>13</td><td>17</td></tr><tr><td>Board feet per 12 ft joist</td><td>20</td><td>16</td></tr><tr><td>Total board feet</td><td>260</td><td>272</td></tr><tr><td>Joist hangers</td><td>13 at the ledger, 13 at the beam</td><td>17 at the ledger, 17 at the beam</td></tr><tr><td>Joists crossed by each full-length 16 ft board</td><td>13</td><td>17</td></tr>
-</tbody>
-<caption>Board feet = thickness × width × length in ft ÷ 12, nominal sizes. Rim joists excluded.</caption>
-</table>
-</div>
-
-The lumber volume is almost the same, so price per board foot decides it. The tighter layout uses more hangers and screws and takes more time, and it makes a stiffer floor; the wider layout is fewer pieces to handle. Both are within the same code table, so the choice comes down to the deck boards, the budget and how the deck should feel underfoot.
-
-**Where boards meet end to end,** each board needs bearing on its joist. A single joist is 1 1/2 in wide, which does not leave room for two board ends and a gap, so these seams are normally built on a doubled joist or on two joists side by side. Plan for the extra joists when counting.
-
-## When the deck length doesn't divide evenly
-
-At 16 in on center, most deck lengths leave a shorter last bay. You still need the joist that closes it:
+## Short last bays
 
 <div class="table-wrap"><table>
 <thead><tr><th>Deck length</th><th>Joists at 16 in</th><th>Last bay</th></tr></thead>
@@ -110,7 +96,15 @@ At 16 in on center, most deck lengths leave a shorter last bay. You still need t
 </tbody>
 </table></div>
 
-A 4 in last bay means buying and hanging a whole joist for almost no deck. If the design is still on paper, lengths that are multiples of 16 in (such as 12 ft or 16 ft) use every joist fully. If the length is fixed, you can split the leftover between the first and last bays so both look alike. Never widen a bay past the decking's limit to save a joist.
+A 4 in bay uses a whole joist for almost no deck. While the design is on paper, a length that divides by 16 in uses every joist well. If it is fixed, share the leftover between the two end bays, never stretching a bay past the decking limit.
+
+## Seams and picture frames
+
+Where board ends meet, one 1 1/2 in joist gives little bearing for two ends and a gap. Double the joist there or set two side by side, and include them in the lumber order. A border board running around the edge needs its own blocking underneath.
+
+## Before building
+
+Joist size, beam, footing and ledger attachment are all set by the local code, and most decks need a permit. See [beam span and sizing](/guides/deck-beam-span-rules-and-sizing-joists/), [counting deck boards](/guides/how-many-deck-boards-do-i-need/), [floating deck blocks](/guides/how-many-deck-blocks-do-i-need-floating-deck/) and the [deck calculator](/deck-calculator/).
 
 ## Sources
 

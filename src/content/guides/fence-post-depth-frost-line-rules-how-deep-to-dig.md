@@ -6,43 +6,18 @@ updated: 2026-12-11
 tool: fence
 ---
 
-**A common rule is to bury a fence post one-third to one-half of its exposed height, and below the local frost line where the ground freezes, whichever is deeper.** This table and example use one-third as the minimum; go toward one-half for tall fences, wind-exposed sites and soft soil. The depth helps stability against wind loads and prevents frost heave, which can lift and misalign posts over time. Always account for a 6-inch gravel base for drainage and add a 10% waste buffer to material estimates for concrete and gravel.
+**Bury a fence post about one-third to one-half of its height above ground, and where the ground freezes, go below the local frost line if that is deeper.** Then add about 6 inches of gravel under the post. Fence post depth is not set by the International Residential Code, so your local rules and soil decide.
 
-## The 1/3 Rule and Frost Line Calculation Method
+## Which of the two rules wins
 
-Proper fence post depth is critical for the longevity and stability of any fence. Two primary rules dictate how deep a post hole must be: the "1/3 rule" and the "frost line rule." The greater of these two depths, plus a gravel base, determines the total excavation required.
+Work out both depths and take the larger one.
 
-1.  **The 1/3 rule:** a widely repeated guideline puts the buried depth at one-third to one-half of the exposed height. One-third is the minimum used below. For example, a 6-foot (72-inch) exposed post gets at least 2 feet (24 inches) buried, and 3 feet (36 inches) if you use one-half, which is the safer choice in wind or soft soil. Some sources apply the one-third to the post's total length instead, which gives a similar or deeper result.
+- **Height rule:** a 6 ft fence needs at least 2 ft in the ground at one-third, or 3 ft at one-half. Use the higher figure for solid panels, windy sites and soft soil.
+- **Frost line:** your building department can tell you how deep the ground freezes. In cold areas this number often decides the matter, even for a short fence.
 
-    *   **Formula:** `Minimum Buried Depth (1/3 Rule) = Exposed Post Height / 3`
+## Depth, post length and concrete
 
-2.  **The Frost Line Rule:** In regions with freezing temperatures, the bottom of the post footing must extend below the average maximum frost penetration depth for your area. This prevents "frost heave," a phenomenon where freezing and thawing soil expands and contracts, pushing posts upwards and out of alignment. Local building codes or agricultural extension offices can provide specific frost line depths.
-
-    *   **Formula:** `Minimum Buried Depth (Frost Line Rule) = Local Frost Line Depth`
-
-3.  **Determining the Required Post Depth:** The actual buried depth for your post will be the *greater* of the depth calculated by the 1/3 rule or the local frost line depth.
-
-    *   **Formula:** `Required Post Depth = MAX(Minimum Buried Depth (1/3 Rule), Minimum Buried Depth (Frost Line Rule))`
-
-4.  **Calculating Total Hole Depth:** To ensure proper drainage and prevent the post from sitting in standing water, a 6-inch (0.5-foot) gravel base is recommended at the bottom of each hole. This base is added to the required post depth.
-
-    *   **Formula:** `Total Hole Depth = Required Post Depth + 0.5 feet (for gravel base)`
-
-5.  **Calculating Required Post Length:** The total length of the post needed is the sum of its exposed height and the required buried depth.
-
-    *   **Formula:** `Required Post Length = Exposed Post Height + Required Post Depth`
-
-6.  **Calculating Concrete Volume:** Concrete is typically used to secure fence posts. The volume of concrete needed for a cylindrical hole is calculated using the formula for the volume of a cylinder. Remember to subtract the gravel base depth from the total hole depth when calculating concrete volume.
-
-    *   **Formula:** `Concrete Volume (cu ft) = π * (Hole Diameter in feet / 2)² * (Required Post Depth)`
-    *   Standard hole diameters for fence posts are commonly 8, 10, or 12 inches.
-    *   Standard concrete bag yields: 50 lb bag ≈ 0.375 cubic feet; 80 lb bag ≈ 0.60 cubic feet.
-
-You can quickly estimate your materials using our [fence calculator](/fence-calculator/).
-
-## Fence Post Hole Dimensions and Concrete Bags Matrix
-
-The following table provides common scenarios for fence post installation, factoring in both the 1/3 rule and typical frost line depths. All calculations include a 6-inch (0.5 ft) gravel base and assume a 10% waste allowance for both gravel and concrete.
+The table uses one-third as the minimum, a 6 in gravel base and 10% extra concrete. The post's own volume is ignored, so the bag counts lean high.
 
 <div class="table-wrap"><table>
 <thead>
@@ -142,50 +117,17 @@ The following table provides common scenarios for fence post installation, facto
 </tbody>
 </table></div>
 
-*Note: Post lengths are approximate; always round up to the nearest standard lumber length (e.g., 8 ft, 10 ft, 12 ft).*
+Post lengths are minimums. Buy the next standard length up.
 
-## Worked Example: 6-Foot Privacy Fence Post Installation
+## Worked example: 6 ft privacy fence, 30 in frost line
 
-This example calculates the materials for a fence post with the following specifications:
+One-third of 6 ft is 2 ft. The frost line is 30 in, which is deeper, so the post goes 2.5 ft down. With the gravel the hole is 3 ft deep, and the post needs to be at least 8.5 ft, so buy 10 ft stock or shorten the fence design.
 
-*   **Exposed Post Height:** 6 feet (72 inches)
-*   **Local Frost Line Depth:** 30 inches (2.5 feet)
-*   **Post Type:** 4x4 pressure-treated lumber
-*   **Hole Diameter:** 10 inches
+In a 10 in hole, the concrete is 0.545 sq ft × 2.5 ft = 1.36 cu ft, or 1.50 with waste. That is 4 bags of 50 lb or 3 bags of 80 lb. Ten such posts take 40 bags of 50 lb, or 25 bags of 80 lb when you round once for the whole job.
 
-**Step 1: Determine Minimum Buried Depth (1/3 Rule)**
-`Minimum Buried Depth (1/3 Rule) = 6 feet / 3 = 2 feet`
+## Hole width costs more than depth
 
-**Step 2: Determine Minimum Buried Depth (Frost Line Rule)**
-`Minimum Buried Depth (Frost Line Rule) = 30 inches = 2.5 feet`
-
-**Step 3: Determine Required Post Depth**
-Compare the two depths: 2 feet (1/3 rule) vs. 2.5 feet (frost line). The greater depth is 2.5 feet.
-`Required Post Depth = MAX(2 feet, 2.5 feet) = 2.5 feet`
-
-**Step 4: Calculate Total Hole Depth**
-`Total Hole Depth = 2.5 feet + 0.5 feet (gravel base) = 3.0 feet (36 inches)`
-
-**Step 5: Calculate Required Post Length**
-`Required Post Length = 6 feet + 2.5 feet = 8.5 feet`
-Round up to the next standard length and buy a 10-foot post.
-
-**Step 6: Calculate Gravel Volume**
-A 10-inch hole is 0.833 feet across, so its cross-section is π × (0.833 / 2)² ≈ 0.545 sq ft.
-`Gravel Volume = 0.545 × 0.5 feet = 0.27 cu ft; with 10% waste = 0.30 cu ft per hole`
-
-**Step 7: Calculate Concrete Volume**
-`Concrete Volume = 0.545 × 2.5 feet = 1.36 cu ft; with 10% waste = 1.50 cu ft per hole`
-
-**Step 8: Convert to Bags**
-`50 lb bags = 1.50 / 0.375 = 4.0, so 4 bags per post`
-`80 lb bags = 1.50 / 0.60 = 2.5, so 3 bags per post`
-
-For a run of 10 posts with these dimensions you need about 40 bags of 50 lb concrete (or 30 bags of 80 lb) and 3 cu ft of gravel. The figures are upper estimates because the post itself displaces some concrete.
-
-## Hole width costs more than hole depth
-
-Concrete grows with the square of the diameter, so the auger you pick matters more than a few inches of depth. Ten posts, each with 30 in of concrete above the gravel, 10% extra included and the post's own volume ignored:
+For ten posts with 30 in of concrete each:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Hole diameter</th><th>Concrete per hole</th><th>80 lb bags for 10 posts</th><th>50 lb bags for 10 posts</th></tr></thead>
@@ -196,16 +138,17 @@ Concrete grows with the square of the diameter, so the auger you pick matters mo
 </tbody>
 </table></div>
 
-Going from an 8 in to a 12 in hole more than doubles the order. By comparison, digging a 10 in hole 6 in deeper adds about 0.30 cu ft, half an 80 lb bag per post. If your frost line forces a deeper hole, check whether you were also about to drill wider than the post needs.
+Going from an 8 in auger to a 12 in one more than doubles the order, while digging a 10 in hole 6 in deeper adds about 0.30 cu ft per post. Check your auger size before you buy concrete.
 
-## Common Mistakes to Avoid
+## Digging in difficult ground
 
-*   **Using the 1/3 rule alone in cold climates.** If your frost line is deeper than one-third of the exposed height, the frost line decides the depth.
-*   **Skipping the gravel base.** Concrete poured directly onto soil holds water against the post bottom and speeds up rot.
-*   **Digging holes too narrow.** A hole should be about three times the post width, so a 4x4 post (3.5 in actual) fits a 10 to 12 inch hole.
-*   **Rounding down bags.** Always round up; a half-filled hole is a weak footing.
+**Rock or hardpan** may stop you short of the target. Do not simply cut the post: widen the hole, break the layer with a digging bar, or ask the fence supplier about a surface-mounted base rated for the load. **Water in the hole** means the gravel needs somewhere to drain; in heavy clay a gravel pocket can act as a cup, so some installers run the concrete to the bottom instead. **Loose fill** near a new house settles, so dig through it into firm soil where you can.
 
-Use the [fence calculator](/fence-calculator/) to run these numbers for your own post height, hole size and frost line.
+## Corners, ends and gates
+
+These posts carry more than line posts. Corner and end posts take the pull of the fence from one side, and a gate post carries a swinging weight every day. Give them the deeper figure in your range, and a wider hole for a heavy gate. Set them first, run a string between them and set the line posts to it.
+
+Call 811 before digging. Then use the [fence calculator](/fence-calculator/) for your own height, hole size and number of posts, and see [concrete for fence posts](/guides/concrete-for-fence-posts/) for bag counts by hole.
 
 ## Sources
 

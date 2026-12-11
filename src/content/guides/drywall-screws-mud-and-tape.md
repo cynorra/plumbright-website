@@ -6,9 +6,7 @@ tool: drywall
 updated: 2026-12-11
 ---
 
-**A 4 × 8 sheet of drywall on walls framed 16 in on center takes about 28 screws, about 0.3 gallons of joint compound and about 12 ft of paper tape.** On a ceiling the same sheet takes about 35 screws, because screws go closer together overhead. Per 1,000 sq ft of board, plan on about 9 gallons of premixed compound and 370 ft of tape.
-
-## Per-sheet quantities
+**For one 4 × 8 sheet on walls framed at 16 in: about 28 screws, 0.3 gallons of joint compound and 12 ft of paper tape.** The same sheet on a ceiling takes about 35 screws.
 
 <div class="table-wrap">
 <table>
@@ -22,39 +20,23 @@ updated: 2026-12-11
 </table>
 </div>
 
-## Where the screw counts come from
+## Why the screw counts are what they are
 
-Screw spacing for single-layer drywall is set by ASTM C840 and the Gypsum Association's GA-216. In summary, as published by the trade magazine Walls & Ceilings: screws at most 12 in apart on ceilings, and 16 in apart on walls when studs are 16 in on center (12 in when studs are 24 in apart).
+A sideways 4 × 8 sheet crosses 7 studs. With screws 16 in apart on walls there are 4 per stud: 28. Overhead the spacing drops to 12 in, 5 per joist: 35. These limits come from ASTM C840 and GA-216 as summarised by Walls & Ceilings. Wider framing changes the count less than expected, because the screws on each stud go closer:
 
-A 4 × 8 sheet hung horizontally on a wall crosses 7 studs (at 0, 16, 32 ... 96 in). Along each stud, the 48 in sheet height gets a screw every 16 in: 4 screws. **7 × 4 = 28.** On a ceiling, the same 7 joists each get a screw every 12 in: 5 screws, so **35**. Many hangers add an extra screw near each edge, so real counts run a little higher; buy screws by the box with some to spare.
+<div class="table-wrap"><table>
+<thead><tr><th>Sheet</th><th>Wall, 16 in studs</th><th>Wall, 24 in studs</th><th>Ceiling, 16 in joists</th><th>Ceiling, 24 in joists</th></tr></thead>
+<tbody>
+<tr><td>4 × 8</td><td>28</td><td>25</td><td>35</td><td>25</td></tr>
+<tr><td>4 × 12</td><td>40</td><td>35</td><td>50</td><td>35</td></tr>
+</tbody>
+</table></div>
 
-Use 1 1/4 in coarse-thread screws for 1/2 in board on wood framing and 1 5/8 in for 5/8 in board. Steel studs take fine-thread screws.
+Use 1 1/4 in coarse screws for 1/2 in board on wood, 1 5/8 in for 5/8 in board and fine thread for steel studs. Local code or a fire-rated assembly can require closer spacing, so check it.
 
-## Joint compound
+## Compound
 
-USG, the maker of Sheetrock, estimates about two 4.5-gallon pails of its premixed all-purpose compound to finish 1,000 sq ft of board. That's roughly 0.29 gallons per 4 × 8 sheet. Your usage will vary with:
-
-- **Finish level.** A smooth wall for flat paint under raking light (Level 5) takes far more than a garage wall (Level 2).
-- **Seam count.** More butt joints and corners mean more compound. Longer sheets reduce butt joints.
-- **Skill.** Beginners use more, and sand more of it back off.
-
-Compound comes in three common forms: **all-purpose** (one product for every coat), **lightweight** (easier to sand, slightly less durable) and **setting-type powder** (mixed with water, hardens by chemical reaction in a set time like 20 or 45 minutes; good for filling deep gaps and first coats).
-
-## Tape and corner bead
-
-About 370 ft of paper tape per 1,000 sq ft covers flat seams and inside corners. Rolls are commonly 250 or 500 ft. Outside corners need corner bead, sold in 8 and 10 ft lengths: count each outside corner's height and round up to whole pieces. Mesh tape is self-adhesive and handy for patches, but on new work it should be used with setting-type compound.
-
-## Worked examples
-
-**Ten sheets on walls:** 10 sheets of 4 × 8 on 16 in studs = 320 sq ft. Screws: 10 × 28 = **280**. Compound: 320 × 9 ÷ 1,000 = **2.9 gal**, one pail. Tape: about **118 ft**.
-
-**A basement:** 1,100 sq ft of walls and a 600 sq ft ceiling in 4 × 12 sheets, 10% waste: 26 wall sheets and 14 ceiling sheets, 40 in total. That's about **1,740 screws**, **17.3 gallons** of compound (4 pails) and **710 ft of tape** (2 rolls of 500 ft).
-
-The [drywall calculator](/drywall-calculator/) totals all of this for any room. For a single room, see [how many sheets a 12 × 12 room takes](/guides/how-many-sheets-of-drywall-for-a-12x12-room/).
-
-## Finish levels decide how much compound you use
-
-The compound figure above assumes a typical job. The real quantity depends on the finish level you choose, defined in the Gypsum Association's GA-214:
+USG's planning figure is about two 4.5 gallon pails of premixed all-purpose compound per 1,000 sq ft. The finish level moves it most:
 
 <div class="table-wrap">
 <table>
@@ -66,23 +48,27 @@ The compound figure above assumes a typical job. The real quantity depends on th
 </table>
 </div>
 
-Most rooms are finished to Level 4. Level 5 adds a coat over the entire surface, which can add a large share to the compound total. Each coat needs to dry before the next one is applied; premixed compound commonly needs about a day per coat, while setting-type powder hardens in the time on the bag, which allows several coats in a day. Sanding between coats and a final sanding set how smooth the wall looks under paint.
+**All-purpose** does every coat. **Lightweight** sands more easily. **Setting-type powder** hardens in the time printed on the bag, useful for deep fills and for fitting more than one coat into a day.
 
-**Counting corner bead.** Each outside corner takes a bead as tall as the wall. A room with four outside corners and 8 ft walls needs 4 pieces of 8 ft bead; if the bead is sold in 10 ft lengths, trimming to 8 ft leaves offcuts that can be used on short returns such as window reveals.
+## Tape and bead
 
-## Framing at 24 in changes the screw count less than you'd expect
+Allow about 370 ft of paper tape per 1,000 sq ft. Self-adhesive mesh is handy for patches; on new seams pair it with setting compound. Count corner bead by the piece: four outside corners on 8 ft walls need four lengths.
 
-Wider framing means fewer studs, but screws on each stud go closer (12 in). Using the same crossing-count method as above:
+## Two examples
 
-<div class="table-wrap"><table>
-<thead><tr><th>Sheet</th><th>Wall, 16 in studs</th><th>Wall, 24 in studs</th><th>Ceiling, 16 in joists</th><th>Ceiling, 24 in joists</th></tr></thead>
-<tbody>
-<tr><td>4 × 8</td><td>28</td><td>25</td><td>35</td><td>25</td></tr>
-<tr><td>4 × 12</td><td>40</td><td>35</td><td>50</td><td>35</td></tr>
-</tbody>
-</table></div>
+**Ten wall sheets** (320 sq ft): 280 screws, about 2.9 gallons of compound, 118 ft of tape.
 
-On walls the saving is only 3 screws per 4 × 8 sheet, about 10%. On ceilings it is 10, because ceiling screws were already at 12 in. Check the board thickness allowed on 24 in framing before you plan around it, especially overhead, where regular 1/2 in board can sag.
+**A basement** with 1,100 sq ft of wall and 600 of ceiling in 4 × 12 board, 10% waste: 26 wall and 14 ceiling sheets, about 1,740 screws, 17.3 gallons (4 pails) and 710 ft of tape.
+
+## Buying
+
+Screws are cheap and get dropped, stripped and doubled at edges, so buy well over the count by the box. Opened compound keeps if the lid is sealed and the surface kept clean; discard anything with mould or a sour smell.
+
+For one room see [sheets for a 12×12 room](/guides/how-many-sheets-of-drywall-for-a-12x12-room/), or enter your own sizes in the [drywall calculator](/drywall-calculator/). Sheet choice is compared in [4×8 vs 4×12](/guides/4x8-vs-4x12-drywall/).
+
+## Setting the screws
+
+Drive each screw so the head sits just below the surface without tearing the paper. A torn face holds almost nothing, so add another screw beside it. Run a taping knife across the wall before the first coat; if it clicks on a head, turn that screw in a little further.
 
 ## Sources
 

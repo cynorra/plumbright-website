@@ -6,7 +6,7 @@ updated: 2026-12-11
 tool: concrete
 ---
 
-**A 40 lb bag of standard concrete mix makes about 0.30 cubic feet, a 60 lb bag about 0.45 and an 80 lb bag about 0.60. It takes 90, 60 and 45 bags respectively to make one cubic yard.** Weight for weight, every size yields the same: about 133 lb of dry mix per cubic foot of concrete. The only real differences are price per cubic foot and how much you can lift.
+**An 80 lb bag of standard concrete mix makes about 0.60 cu ft, a 60 lb bag 0.45 and a 40 lb bag 0.30. A cubic yard takes 45, 60 or 90 of them.** The mix is the same by weight; what differs is price per cubic foot and what you can lift.
 
 <div class="table-wrap">
 <table>
@@ -23,7 +23,7 @@ tool: concrete
 
 ## Bags for common jobs
 
-With 10% added for waste and spillage:
+With 10% for spills and uneven ground:
 
 <div class="table-wrap">
 <table>
@@ -38,15 +38,9 @@ With 10% added for waste and spillage:
 </table>
 </div>
 
-For your own sizes, the [concrete calculator](/concrete-calculator/) gives all four bag counts at once. For fence posts specifically, see [how many bags of concrete per fence post](/guides/concrete-for-fence-posts/).
+## Compare by the cubic foot
 
-## Comparing cost: divide by yield
-
-Shelf prices vary by store and region, so compare bags by cost per cubic foot, not per bag:
-
-**Cost per cubic foot = bag price ÷ bag yield**
-
-With these example prices (not current quotes, just to show the method):
+Divide the bag price by its yield. With made-up prices:
 
 <div class="table-wrap">
 <table>
@@ -61,47 +55,9 @@ With these example prices (not current quotes, just to show the method):
 </table>
 </div>
 
-Smaller bags usually cost more per cubic foot, because packaging and handling cost the same per bag. Past roughly a cubic yard, ready-mix delivered by truck is often cheaper per cubic yard than bags, and a lot less work. Compare local quotes, because short-load fees apply to small orders.
+## Except on very small jobs
 
-## 80 lb bags: fewer trips, heavier lifts
-
-The 80 lb bag is the default for a reason: fewer bags to buy, carry, open and mix. A 10 × 10 ft patio is 62 bags of 80 lb mix instead of 123 bags of 40 lb mix. But 80 lb is a heavy, awkward lift, repeated dozens of times. Consider:
-
-- **40 or 50 lb bags** if you're carrying them far, up steps, or working alone and want to avoid back strain.
-- **60 lb bags** as a middle ground; some stores stock them in more mix types.
-- **80 lb bags** when you have a mixer, a helper and a wheelbarrow route.
-
-## Mixing tips that affect yield
-
-- **Use the water the bag calls for.** Extra water makes the mix easier to place but weaker, and it doesn't make more concrete.
-- **Mix full bags.** Splitting a bag invites wrong ratios. If you need a half bag, mix it carefully by weight.
-- **Fast-setting post mix** is poured dry and soaked in the hole. Its yield per bag can be lower than standard mix, so check the label before counting bags.
-
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Wet concrete is caustic and can burn skin. Wear gloves, eye protection and long sleeves, and a dust mask when opening and pouring dry mix.</div>
-
-## Bags or a ready-mix truck: finding the break-even
-
-Ready-mix concrete is billed per cubic yard, usually with a delivery charge or a short-load fee on small orders. Bags have no such fee, so they win on small jobs and lose on large ones. The crossover is:
-
-**Break-even yards = delivery or short-load fee ÷ (bag cost per yard − ready-mix price per yard)**
-
-Example with made-up prices, to show the method: 80 lb bags at $326 per cubic yard (from the table above), ready-mix at $175 per yard and a $100 short-load fee.
-
-<div class="table-wrap">
-<table>
-<thead><tr><th>Job size</th><th>Bags</th><th>Ready-mix</th><th>Cheaper</th></tr></thead>
-<tbody>
-<tr><td>0.5 cu yd</td><td>$163</td><td>$187.50</td><td>Bags</td></tr><tr><td>0.66 cu yd</td><td>about $215</td><td>about $215</td><td>Break-even: 100 ÷ (326 − 175)</td></tr><tr><td>2 cu yd</td><td>$652</td><td>$450</td><td>Ready-mix</td></tr>
-</tbody>
-<caption>Example prices only; get local quotes.</caption>
-</table>
-</div>
-
-Price is not the only factor. A cubic yard is 45 bags of 80 lb, which is 3,600 lb of dry mix to carry, load and mix by hand. A contractor wheelbarrow of 6 cubic feet (many homeowner barrows hold 3 to 4) carries the yield of about 10 bags of 80 lb mix once wet, so a full yard is 4.5 loads of finished concrete in a 6 cu ft barrow, and it has to be placed before it stiffens. For slabs and footings that need one continuous pour, a truck also avoids cold joints between batches.
-
-## On small jobs, rounding can beat the unit price
-
-The 80 lb bag is cheapest per cubic foot at the example prices above, but you can't buy part of a bag. Here are the same example prices with whole bags counted:
+You cannot buy part of a bag:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Concrete needed</th><th>40 lb at $4.50</th><th>60 lb at $6.25</th><th>80 lb at $7.25</th></tr></thead>
@@ -113,7 +69,31 @@ The 80 lb bag is cheapest per cubic foot at the example prices above, but you ca
 </tbody>
 </table></div>
 
-For a single post hole, three 60 lb bags cost less than three 80 lb bags, because the third 80 lb bag is mostly left over. From a few cubic feet upward the 80 lb bag wins. When you set many posts, add up the volume of all the holes first and round once, not hole by hole.
+For one post, three 60 lb bags are cheaper than three 80 lb ones because much of the third large bag is left over. From a few cubic feet upward the 80 lb bag wins. Add up all your holes and round once.
+
+## When a truck is cheaper
+
+Ready-mix is priced by the yard, usually with a short-load or delivery fee. The break-even is that fee divided by the difference between bag cost and truck price per yard:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Job size</th><th>Bags</th><th>Ready-mix</th><th>Cheaper</th></tr></thead>
+<tbody>
+<tr><td>0.5 cu yd</td><td>$163</td><td>$187.50</td><td>Bags</td></tr><tr><td>0.66 cu yd</td><td>about $215</td><td>about $215</td><td>Break-even: 100 ÷ (326 − 175)</td></tr><tr><td>2 cu yd</td><td>$652</td><td>$450</td><td>Ready-mix</td></tr>
+</tbody>
+<caption>Example prices only; get local quotes.</caption>
+</table>
+</div>
+
+Money is not the whole story. A yard is 3,600 lb of dry mix to carry and mix by hand, and it has to be placed before it stiffens. A continuous truck pour also avoids cold joints.
+
+## Lifting and mixing
+
+Take 40 or 50 lb bags up steps, over long carries or when working alone. Keep 80 lb bags for a day with a helper, a mixer and a clear barrow route. Use the water stated on the bag: extra water makes weaker concrete, not more of it. Fast-setting post mix can yield less per bag, so read its label before counting.
+
+Wet concrete burns skin. Wear gloves, eye protection and long sleeves, and a dust mask while pouring dry mix.
+
+Run your sizes in the [concrete calculator](/concrete-calculator/). Posts have their own guide, [bags per fence post](/guides/concrete-for-fence-posts/), and flat work is covered in [slab thickness](/guides/concrete-slab-thickness/).
 
 ## Sources
 

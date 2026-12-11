@@ -6,9 +6,9 @@ tool: tile
 updated: 2026-12-11
 ---
 
-**There's no standard number of tiles in a box. The label on the box lists both the number of pieces and the square feet they cover, and those are the numbers to plan with.** As a rough guide, one 12 × 12 in tile covers 1 sq ft, a 12 × 24 in tile covers 2 sq ft and a 24 × 24 in tile covers 4 sq ft; boxes are packed so they stay liftable, which is why large tiles come only a few to a box.
+**There is no standard box. The label gives both the number of pieces and the square feet they cover, and those are the figures to plan with.**
 
-## Coverage per tile by size
+## What one tile covers
 
 <div class="table-wrap">
 <table>
@@ -28,18 +28,11 @@ updated: 2026-12-11
 </table>
 </div>
 
-## Converting between pieces and square feet
+If a label shows only one number: square feet = pieces × width × length in inches ÷ 144. Eight 12 × 24 tiles come to 16 sq ft by nominal size. A label reading 15.5 means the tiles are slightly under nominal, so trust the label.
 
-If a box shows only one of the two numbers, you can work out the other:
+## The grout joint stretches a box
 
-- **Sq ft per box = pieces × tile width (in) × tile length (in) ÷ 144**
-- **Pieces per box = sq ft per box ÷ (width × length ÷ 144)**
-
-A box of 8 pieces of 12 × 24 in tile covers 8 × 12 × 24 ÷ 144 = **16 sq ft** by face area. If the box says 15.5 sq ft, the tiles are slightly under nominal size, which is common. Trust the printed figure.
-
-## The grout joint makes a box go further
-
-Box coverage is based on the tile faces. On the floor, every tile also "owns" half the grout joint around it, so each tile covers a little more than its face. The smaller the tile, the bigger the effect:
+Each tile also covers half of the joint around it:
 
 <div class="table-wrap">
 <table>
@@ -54,45 +47,11 @@ Box coverage is based on the tile faces. On the floor, every tile also "owns" ha
 </table>
 </div>
 
-With mosaic-size tile and wide joints, that's a meaningful bonus. With large-format tile it's about 1%. The [tile calculator](/tile-calculator/) includes the joint, so its tile count is slightly lower than area ÷ face area would give. Read more on how much extra to buy in our [tile waste factor guide](/guides/tile-waste-factor-by-layout/).
+For mosaic and wide joints this is real; for large tile it is around 1%.
 
-## Worked example: count boxes two ways
+## Where boxes tip over
 
-An 85 sq ft floor in 12 × 24 in tile, 1/8 in joints, 10% waste. The box says 8 pieces, 15.5 sq ft.
-
-- **By pieces:** you need 47 tiles. 47 ÷ 8 = 5.88 → **6 boxes**.
-- **By square feet:** 85 × 1.10 = 93.5 sq ft ÷ 15.5 = 6.03 → **7 boxes**.
-
-The two methods differ by a box, because the piece count includes the grout joint bonus and the square-foot method doesn't. When in doubt, buy the higher number.
-
-## Buying tips
-
-- **Check the lot and shade number on every box.** Tiles from different production runs can differ visibly.
-- **Open a box before you leave the store** if you can, to check for breakage and the actual size.
-- **Ask about returns.** Many stores take back unopened boxes, which makes rounding up nearly free.
-- **Mosaic sheets** are sold by the sheet, with the sheet size (often about 12 × 12 in) and sq ft per carton on the label. Count sheets, not individual tiles.
-
-## Comparing two boxes: cost per square foot of floor, not per box
-
-A larger tile can come in a box that looks pricier and still cost less on the floor, because you pay for whole boxes and the leftover is wasted money. Compare in three steps: divide each box price by its coverage, work out how many whole boxes the job needs, then divide the total cost by the floor area.
-
-Example: a 90 sq ft floor, 10% waste, so 99 sq ft of tile to cover.
-
-<div class="table-wrap">
-<table>
-<thead><tr><th></th><th>Box A: 12 × 24 in</th><th>Box B: 24 × 24 in</th></tr></thead>
-<tbody>
-<tr><td>In the box</td><td>8 pieces, 15.5 sq ft</td><td>5 pieces, 20 sq ft</td></tr><tr><td>Box price (example)</td><td>$62</td><td>$70</td></tr><tr><td>Price per sq ft on the label</td><td>$4.00</td><td>$3.50</td></tr><tr><td>Boxes for 99 sq ft</td><td>99 ÷ 15.5 = 6.39, so 7</td><td>99 ÷ 20 = 4.95, so 5</td></tr><tr><td>Total cost</td><td>$434</td><td>$350</td></tr><tr><td>Tile bought / left over</td><td>108.5 sq ft / 9.5 sq ft</td><td>100 sq ft / 1.0 sq ft</td></tr><tr><td>Cost per sq ft of floor</td><td>$4.82</td><td>$3.89</td></tr>
-</tbody>
-<caption>Prices are examples to show the method, not quotes.</caption>
-</table>
-</div>
-
-Two things change the comparison in real projects. Large tiles need flatter floors and often more prep, which can cost more than the tile saves. And on a floor with many small cuts, large tiles waste more at the edges. Keep one spare box of the same lot number for repairs when the pattern or color is discontinued.
-
-## The largest floor each box count covers
-
-Using a box that holds 15.5 sq ft, this is where you tip into one more box:
+With a 15.5 sq ft box:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Boxes</th><th>Largest floor with 10% waste</th><th>Largest floor with 15% waste</th></tr></thead>
@@ -104,7 +63,31 @@ Using a box that holds 15.5 sq ft, this is where you tip into one more box:
 </tbody>
 </table></div>
 
-For your own box, divide boxes × coverage by 1.10 or 1.15. If your floor sits just under a limit, one wrong measurement or a few broken tiles puts you over it. A floor of 83 sq ft technically fits in 6 boxes at 10%, but it leaves no room for error, so a seventh box that can be returned unopened is the safer order.
+A floor of 83 sq ft technically fits in six boxes at 10%, with nothing in hand for a wrong measurement or a cracked tile. Buy the seventh if it can be returned unopened.
+
+## Two ways to count, two answers
+
+For 85 sq ft of 12 × 24 with 1/8 in joints and 10% extra: counting pieces gives 47 tiles, or 6 boxes of 8; dividing 93.5 sq ft by 15.5 gives 6.03, or 7 boxes. The difference is the joint. Take the higher figure.
+
+## Compare cost per job
+
+<div class="table-wrap">
+<table>
+<thead><tr><th></th><th>Box A: 12 × 24 in</th><th>Box B: 24 × 24 in</th></tr></thead>
+<tbody>
+<tr><td>In the box</td><td>8 pieces, 15.5 sq ft</td><td>5 pieces, 20 sq ft</td></tr><tr><td>Box price (example)</td><td>$62</td><td>$70</td></tr><tr><td>Price per sq ft on the label</td><td>$4.00</td><td>$3.50</td></tr><tr><td>Boxes for 99 sq ft</td><td>99 ÷ 15.5 = 6.39, so 7</td><td>99 ÷ 20 = 4.95, so 5</td></tr><tr><td>Total cost</td><td>$434</td><td>$350</td></tr><tr><td>Tile bought / left over</td><td>108.5 sq ft / 9.5 sq ft</td><td>100 sq ft / 1.0 sq ft</td></tr><tr><td>Cost per sq ft of floor</td><td>$4.82</td><td>$3.89</td></tr>
+</tbody>
+<caption>Prices are examples to show the method, not quotes.</caption>
+</table>
+</div>
+
+Prices are examples. The comparison can flip: large tile asks for a flatter floor, which may mean extra preparation, and rooms full of small cuts waste more of it.
+
+## Before you leave the store
+
+Match the lot and shade numbers on every box, open one to check for breakage and confirm the return rules. Mosaic is counted by the sheet, with sheet size and carton coverage on the label. Keep a spare box after the job, because patterns are discontinued.
+
+How much extra to allow depends on the layout: see [tile waste factor](/guides/tile-waste-factor-by-layout/). The [tile calculator](/tile-calculator/) includes the joint in its count, and [grout quantity](/guides/how-much-grout-do-i-need/) and [thinset coverage](/guides/thinset-mortar-coverage-per-bag-trowel-notch-guide/) cover the rest of the order.
 
 ## Sources
 

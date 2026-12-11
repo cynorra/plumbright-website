@@ -6,7 +6,7 @@ updated: 2026-12-11
 tool: gravel
 ---
 
-**Pavers are laid on a screeded layer of coarse bedding sand about 1 inch thick, which works out to about 0.31 cubic yards (roughly 8.3 cubic feet) per 100 sq ft.** The sand sits on a thicker layer of compacted crushed stone base, and that base is where most of the material and work goes.
+**A paver patio takes about 1 inch of coarse bedding sand, which is 8.3 cubic feet or 0.31 cubic yards per 100 sq ft.** Under the sand goes a compacted crushed stone base, which is where most of the material is.
 
 <figure class="my-6">
 <svg viewBox="-70 0 500 200" role="img" aria-labelledby="paver-t" class="w-full max-w-lg">
@@ -29,7 +29,7 @@ tool: gravel
 
 ## Sand and base by patio size
 
-1 in of bedding sand, plus 4 in of compacted crusher run base (with 15% added for compaction):
+One inch of sand, plus 4 in of compacted base with 15% added for compaction:
 
 <div class="table-wrap">
 <table>
@@ -45,50 +45,21 @@ tool: gravel
 </table>
 </div>
 
-Change any depth in the [gravel calculator](/gravel-calculator/), which has sand, crusher run and other materials preset.
+## Do not use the sand layer to fix the base
 
-## How thick should each layer be?
+It is tempting to add sand where the stone is low. A deep spot of sand compresses more than the rest, and the pavers settle there. Fix levels with stone and keep the sand even.
 
-- **Bedding sand: 1 in**, screeded flat and not compacted before the pavers go down. Use coarse, sharp concrete sand, not fine play sand or stone dust that holds water. Thicker sand isn't better: a deep sand layer lets pavers shift and rut.
-- **Base: depends on use and soil.** A step-by-step installation guide published by Landscape Management suggests about 3 to 4 in of compacted base for foot traffic, 4 to 5 in for cars and 6 to 8 in for heavy vehicles. Many installers go deeper on clay soil and in freeze-thaw climates, where 6 in under a patio is common.
-- **Joint sand:** swept into the joints after the pavers are laid and compacted. Polymeric sand hardens when wetted; coverage depends on joint width and paver size, so use the chart on the bag.
+The cost of a thick layer is easy to see. Per 100 sq ft, 3/4 in of sand is 0.23 yd³, 1 in is 0.31 yd³ and 1 1/2 in is 0.46 yd³. The last one uses half again as much and gives a worse patio.
 
-## Worked example: a 14 × 12 ft patio
+Use coarse, sharp concrete sand. Fine play sand and stone dust hold water. Screed it flat, leave it loose and do not walk on it.
 
-1. **Bedding sand:** 14 × 12 × 1 ÷ 12 = 14 cu ft = **0.52 yd³**, about 0.7 tons, or 28 bags of 0.5 cu ft. At this size, bags are workable, but a half yard of bulk sand is often cheaper; compare local prices and delivery fees.
-2. **Base:** extend the base 6 in past the patio on every side so the edge pavers are supported: 15 × 13 ft. At 4 in compacted, with 15% extra: **2.77 yd³**, about 4.15 tons.
-3. **Excavation:** pavers (often about 2 3/8 in) + 1 in sand + 4 in base = about 7 1/2 in below the finished surface, deeper if your base is thicker.
+## Worked example: 14 × 12 ft
 
-## Why the base matters more than the sand
+- **Sand:** 14 cu ft, which is 0.52 yd³, about 0.7 tons or 28 bags of 0.5 cu ft.
+- **Base:** extended 6 in past every edge, 15 × 13 ft, 4 in deep with 15% extra: 2.77 yd³, about 4.15 tons.
+- **Dig depth:** a 2 3/8 in paver plus 1 in sand plus 4 in base is about 7 1/2 in below the finished surface.
 
-The sand only gives the pavers a bed to settle into. Loads spread through the compacted base to the soil below, and a thin or poorly compacted base is the most common reason patios sink and heave. Compact the base in lifts of a few inches with a plate compactor, wetting it slightly, rather than all at once.
-
-## Mistakes to avoid
-
-- **Using sand to fix low spots.** Fix the base instead; sand should stay a consistent 1 in.
-- **Walking on screeded sand.** Lay pavers from the paver side, working outward.
-- **No edge restraint.** Without a restraint along the edges, the pavers and sand slowly spread.
-- **Skipping drainage slope.** Build the base with a slight fall away from the house so water runs off.
-
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Call 811 before you dig, even for a shallow patio. Utility lines are sometimes closer to the surface than you'd expect.</div>
-
-## What a thicker sand layer costs
-
-The 1 in layer is a target, not a minimum you can casually exceed. Because the sand is spread over the whole patio, every extra fraction of an inch adds up. Per 100 sq ft:
-
-- **3/4 in** of sand is 6.25 cu ft, about 0.23 yd³.
-- **1 in** is 8.33 cu ft, about 0.31 yd³.
-- **1 1/2 in** is 12.5 cu ft, about 0.46 yd³.
-
-Going from 1 in to 1 1/2 in uses half again as much sand, and it does not help: a deep layer compresses unevenly under traffic and lets the pavers settle out of level. If the base is flat enough, a uniform 1 in layer is both cheaper and better.
-
-## Bags or bulk
-
-Bagged sand is convenient for a small repair or a walkway. For the 14 × 12 ft example above you would need 28 bags of 0.5 cu ft, and each bag has to be carried and cut open. Bulk sand by the half yard is delivered in one load and costs less per cubic foot, but you need a place to keep it dry and a way to move it. Cover the pile with a tarp so rain does not turn it into a heavy, wet mass before you screed it.
-
-## Order for the dug area, not the patio
-
-The size table above covers the paved surface only. If the base runs 6 in past every edge, as in the worked example, a small patio needs proportionally much more stone, and all of the soil has to go somewhere:
+## Order for the area you dig, not the area you see
 
 <div class="table-wrap"><table>
 <thead><tr><th>Patio</th><th>Dug area</th><th>Base for patio only</th><th>Base with 6 in margin</th><th>Soil to dig out</th></tr></thead>
@@ -99,7 +70,17 @@ The size table above covers the paved surface only. If the base runs 6 in past e
 </tbody>
 </table></div>
 
-The margin adds about 21% to the base of a 10 × 10 ft patio and about 10% to a 20 × 20 ft one. Soil volume assumes a 7 1/2 in dig and is measured in the ground; once loosened it takes up more room, so tell the hauler it is an in-place figure. On most small patios you will move more dirt out than stone and sand in. Also note that our gravel calculator's sand preset adds 10%, so it will show a little more bedding sand than the table here.
+The margin adds about a fifth to the base of a small patio and a tenth to a large one. The soil volume is measured in the ground; it swells once dug, so tell whoever hauls it. On many small patios more dirt leaves the yard than stone and sand come in.
+
+## Bags or bulk
+
+Bags suit repairs and short walkways. For the example above they mean carrying and cutting 28 of them. Bulk sand arrives in one drop and usually costs less per cubic foot, but needs a tarp and somewhere to sit. Ask about the delivery minimum and fee before you compare prices.
+
+## Base depth and joint sand
+
+An installation guide from Landscape Management suggests about 3 to 4 in of compacted base for foot traffic, 4 to 5 in for cars and 6 to 8 in for heavy vehicles, and many installers go deeper on clay or freezing ground. After laying, sweep joint sand into the gaps. Polymeric sand sets when wetted; follow the bag for coverage and watering, since both depend on the joint width.
+
+Fit edge restraint, keep a slight fall away from the house and call 811 before you dig. The [gravel calculator](/gravel-calculator/) handles other depths. Its sand preset adds 10%, so it shows a little more than the table here.
 
 ## Sources
 

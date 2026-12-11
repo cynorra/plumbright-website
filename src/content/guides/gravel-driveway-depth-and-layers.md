@@ -6,7 +6,7 @@ tool: gravel
 updated: 2026-12-11
 ---
 
-**A new gravel driveway is usually built 8 to 12 inches deep in three layers: large crushed stone at the bottom, a middle layer of #57 stone, and a top layer of crusher run or similar dense-graded gravel that packs hard.** Each layer is about 4 inches, compacted before the next goes on. Over firm, well-drained soil you can sometimes go thinner; over soft clay, go deeper and use geotextile fabric.
+**A new gravel driveway is usually 8 to 12 inches deep, built in three compacted layers: large crushed stone, then #57 stone, then crusher run or another dense-graded top that packs hard.**
 
 <figure class="my-6">
 <svg viewBox="0 0 420 210" role="img" aria-labelledby="drive-t" class="w-full max-w-lg">
@@ -24,9 +24,9 @@ updated: 2026-12-11
 <figcaption class="text-sm text-muted-foreground mt-2">A typical three-layer build. The crown sheds water to the sides.</figcaption>
 </figure>
 
-## Tons per layer for common driveways
+## How much stone
 
-Three 4 in layers; compaction allowance 10% for clean stone and 15% for crusher run:
+Three 4 in layers, with 10% extra on the clean stone and 15% on the crusher run:
 
 <div class="table-wrap">
 <table>
@@ -41,48 +41,15 @@ Three 4 in layers; compaction allowance 10% for clean stone and 15% for crusher 
 </table>
 </div>
 
-Stone names vary by region. "#3" and "#57" are common grading numbers; your supplier may call them something else, like ballast, clean stone, CA-6, road base, crush-and-run or "dense grade." Tell them what each layer is for, and they'll match it.
+For a 12 × 80 ft lane, each layer is 320 cu ft before the allowance: about 17.6 tons for each lower layer and 20.4 tons for the top. Order the layers separately, so each truck can spread its load where it belongs. Names such as #3, #57, CA-6 or road base differ by region, so tell the supplier what each layer has to do.
 
-## Worked example: a 12 × 80 ft driveway
+## Which depth for your ground
 
-- **Base: large crushed stone (#3 or similar):** 80 × 12 × 4 ÷ 12 = 320 cu ft, plus 10% for compaction = **13 yd³, about 17.6 tons**
-- **Middle: #57 crushed stone:** 80 × 12 × 4 ÷ 12 = 320 cu ft, plus 10% for compaction = **13 yd³, about 17.6 tons**
-- **Top: crusher run / road base:** 80 × 12 × 4 ÷ 12 = 320 cu ft, plus 15% for compaction = **13.6 yd³, about 20.4 tons**
+Dig a test hole where the lane will go. Firm soil that drains, carrying only cars, can take the shallow end. Soft clay, standing water or regular delivery and garbage trucks call for the deeper end with geotextile fabric underneath, which keeps stone from sinking into mud.
 
-That's roughly 56 tons in all, which is a few dump-truck loads. Order each layer separately so the truck can spread it where you need it. The [gravel calculator](/gravel-calculator/) handles any size, depth and material; for how weight and volume relate, see [how much a cubic yard of gravel weighs](/guides/how-much-does-a-cubic-yard-of-gravel-weigh/).
+## Where to save, and where not to
 
-## Why layers instead of one stone?
-
-- **Large stone at the bottom** spreads load and lets water drain away from the subgrade.
-- **The middle layer** locks into the base and fills its gaps partially.
-- **The top layer** has fines that bind into a hard surface when compacted and wetted, so it doesn't roll under tires like loose round gravel.
-
-Pea gravel and river rock are round and roll under wheels. They look nice in garden paths but make a poor driving surface.
-
-## Preparing the ground
-
-1. **Strip topsoil and organic material.** It compresses and holds water.
-2. **Grade and compact the subgrade**, with a crown or cross-slope so water runs off to the sides, not down the middle.
-3. **Lay geotextile fabric** over soft or clay soils. It keeps the stone from sinking into the mud, which is the main reason driveways need constant topping up.
-4. **Add drainage** where water crosses the driveway: a culvert or a ditch alongside.
-
-## Maintenance
-
-Even a well-built gravel driveway needs a fresh top layer every few years, usually an inch or two of crusher run. Rake or grade out potholes when they appear; small ones grow quickly once water starts pooling in them.
-
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Call 811 before excavating, and check whether your town requires a permit for a new driveway or a curb cut onto the street.</div>
-
-## Matching the depth to your soil and traffic
-
-The 8 to 12 inch range depends on what is underneath and what drives over it. Firm, well-drained soil under a driveway used by cars can sit at the shallow end. Soft or clay soil, wet ground, and delivery or garbage trucks call for the deeper end plus geotextile fabric, because the stone has to spread the load over a weak subgrade. If you are unsure, dig a test hole where the driveway will go and look at what the soil is like at the bottom.
-
-## Crown, turnarounds and pads
-
-A crown that drops about 1/4 inch per foot from the center to each edge (about a 2% slope) is a common target; it sheds water without making the surface feel tilted. If your driveway has a turnaround, a parking pad or a wider apron at the street, treat each as its own rectangle, calculate it with the same three layers, and add the tons together. Curves are easiest to estimate by measuring the center line length and multiplying by the average width.
-
-## Depth or width: where the tonnage goes
-
-Total stone for an 80 ft driveway, built as three equal layers, with the same compaction allowances and weights as the table above:
+On an 80 ft lane built as three equal layers:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Width</th><th>Total depth</th><th>Total stone</th></tr></thead>
@@ -95,9 +62,23 @@ Total stone for an 80 ft driveway, built as three equal layers, with the same co
 </tbody>
 </table></div>
 
-On a 12 ft driveway, 2 in less depth and 2 ft less width save the same 9.3 tons, so they are not equal trades. Cut width if you can live with a narrower lane. Cut depth only where the soil test hole shows firm, draining ground, because a lane that ruts has to be topped up again and again.
+Taking 2 in off the depth or 2 ft off the width of a 12 ft lane saves the same 9.3 tons. They are not equal trades. A narrower lane stays sound; a shallow lane on weak soil ruts and has to be fed new stone for years.
 
-Budget the top-ups too: one fresh inch of crusher run on this 12 × 80 ft driveway is about 5.1 tons, and 2 in is about 10.2 tons. Note that our gravel calculator adds no compaction allowance to clean stone by default; the 10% used here for the lower layers is an extra margin, so set it yourself if you want the same totals.
+## Building it
+
+Strip all topsoil, grade the subgrade and compact it. Shape a crown of about 1/4 in per foot from the centre to each edge so water leaves sideways. Where water crosses the line of the drive, plan a ditch or culvert before the stone arrives. Compact each layer before the next goes on.
+
+Avoid pea gravel and river rock for the driving surface. Rounded stones roll under tyres; angular stone with fines locks together.
+
+## Keeping it up
+
+Fill potholes while they are small, and pull stone back from the edges with a rake or grader. Every few years the top wants fresh crusher run: one inch on a 12 × 80 ft lane is about 5.1 tons. The [gravel calculator](/gravel-calculator/) adds no compaction allowance to clean stone by default, so set it yourself to match the figures above.
+
+Call 811 before excavating, and ask your town whether a new drive or curb cut needs a permit. For ordering by volume, see [what a cubic yard of gravel weighs](/guides/how-much-does-a-cubic-yard-of-gravel-weigh/). The same layering idea at a smaller scale is in the [paver base guide](/guides/paver-base-depth-sand-and-crushed-stone-layers/).
+
+## Receiving the delivery
+
+Ask how the driver will place the stone. Spreading from a moving truck saves hours of shovelling but needs room to drive forward and no overhead wires or branches under the raised bed. A pile dumped at the street has to be moved by tractor or barrow, so arrange that before the truck is booked. Keep loaded trucks off septic tanks, drain fields and the edges of existing concrete.
 
 ## Sources
 

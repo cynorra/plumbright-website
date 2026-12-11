@@ -6,11 +6,11 @@ updated: 2026-12-11
 tool: flooring
 ---
 
-**Use 10% for a straight plank layout in an ordinary room. Use 15% for small rooms, hallways and closets, rooms with many corners or doorways, and diagonal layouts; about 20% for herringbone. Reserve 5% for large, plain rectangular rooms laid by an experienced installer.**
+**Use 10% extra for a straight plank layout in an ordinary room, 15% for small or busy rooms and diagonal layouts, and about 20% for herringbone.** A large, plain room laid by an experienced installer can manage with 5 to 7%.
 
 ## What cutting alone wastes
 
-To see where the allowance goes, we modeled a straight layout row by row. Rules from typical installation instructions: end joints in neighboring rows at least 8 in apart, no piece shorter than 8 in, offcuts of 8 in or more reused to start a later row, and the last row ripped to width. The rooms are plain rectangles with no doorways or obstacles.
+We modelled a straight layout row by row: joints in neighbouring rows at least 8 in apart, no piece under 8 in, longer offcuts reused and the last row ripped to fit.
 
 <div class="table-wrap">
 <table>
@@ -29,11 +29,11 @@ To see where the allowance goes, we modeled a straight layout row by row. Rules 
 </table>
 </div>
 
-Two things stand out. In big rooms, the cuts themselves waste only a few percent, because nearly every offcut starts another row. In small rooms, waste jumps, because the room is short and narrow: every row ends in a cut, offcuts are often too short to reuse, and the ripped last row is a big share of the floor.
+Large rooms waste very little because nearly every offcut starts another row. Small ones waste more: every row ends in a cut and the ripped row is a big share of the floor.
 
-## A foot of room length can matter more than room size
+## Why a few inches can matter
 
-We ran the same row-by-row model for a 12 ft wide room, with planks running along the length, and changed only the length and the shortest piece allowed. Some plank makers ask for longer end pieces than 8 in, so check your instructions.
+The same model for a 12 ft wide room, changing only length and the shortest piece allowed:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Room length</th><th>48 in plank, 8 in minimum</th><th>48 in plank, 16 in minimum</th><th>72 in plank, 8 in minimum</th></tr></thead>
@@ -48,23 +48,15 @@ We ran the same row-by-row model for a 12 ft wide room, with planks running alon
 </tbody>
 </table></div>
 
-At 11 ft, the stricter minimum triples the cutting waste, because the offcut left at the end of a row is too short to start the next one. At 12 ft it makes no difference. The 0.0% at 15 ft is a clean fit in the model, not a reason to order with no spare.
+At 11 ft, a 16 in minimum triples the waste compared with 8 in. Check which minimum your planks ask for.
 
-## So why not buy 3% extra?
+## Why you still buy more than the model says
 
-Because the model is the best case. Real installations also lose material to:
+The model is a best case. Real jobs lose planks to chipped tongues and off shades, notches at door jambs, tapered rips along crooked walls and the occasional wrong cut. You will also want spares for repairs. That is where 10% comes from.
 
-- **Damaged planks.** Chipped tongues, cracked corners and off-shade boards get set aside.
-- **Doorways and jambs.** Each doorway adds notches and undercuts, and often a short piece.
-- **Out-of-square walls.** A room that's 1/2 in out of square over its length means tapered rips along one wall.
-- **Mistakes.** A miscut long board can't be uncut.
-- **Repairs later.** Keeping a few planks, ideally a full box, lets you replace a damaged board years from now with a perfect match.
+## When the percentage does not matter
 
-Add those to the cutting waste and you land at the familiar 10% for ordinary rooms and 15% for small or busy ones.
-
-## The cost of each choice
-
-A 14 × 12 ft bedroom (168 sq ft), boxes of 22 sq ft:
+For a 14 × 12 ft room and boxes of 22 sq ft:
 
 <div class="table-wrap">
 <table>
@@ -78,9 +70,9 @@ A 14 × 12 ft bedroom (168 sq ft), boxes of 22 sq ft:
 </table>
 </div>
 
-Here all three percentages round up to the same 9 boxes, so arguing between them changes nothing. Do this rounding for your own room before you pick a number. If your store takes back unopened boxes, an extra box costs almost nothing. Running short costs a lot more: a second trip, and possibly a different production lot that doesn't quite match.
+All three land on 9 boxes. Work out the boxes for your own room before debating the number.
 
-## Choosing your number
+## Picking one
 
 <div class="table-wrap">
 <table>
@@ -96,22 +88,17 @@ Here all three percentages round up to the same 9 boxes, so arguing between them
 </table>
 </div>
 
-The [flooring calculator](/flooring-calculator/) sets these automatically from the layout and a "complex room" switch. For box counts by room size, see [how many boxes of vinyl plank flooring you need](/guides/how-many-boxes-of-vinyl-plank-flooring/).
+## Combined floors
 
-## Ways to waste less
+When rooms share one floor, calculate on the total. A 168 sq ft bedroom, 42 sq ft hall and 24 sq ft closet come to 234 sq ft, or about 258 with 10%. Counting them separately, with 15% for the two tight spaces, gives about 261. The gap grows when tight spaces make up more of the job.
 
-- **Plan the first and last rows.** Measure the room width and adjust the first row's rip so the last row isn't a thin sliver.
-- **Start rows with offcuts.** The cut end of one row usually starts the next, as long as the joints stay staggered.
-- **Lay out from the longest straight wall.**
-- **Open several boxes at once** and mix planks, so color and pattern variation spreads evenly and you spot damaged pieces early.
+## Wasting less
 
-## Whole house or room by room?
+Check the room width first, so the last row is not a sliver. Lay from the longest straight wall, start rows with the offcut from the previous one while keeping joints staggered, and mix planks from several boxes so shade differences spread out and damaged pieces show up while you can still return them. Solid wood with knots and splits usually needs the upper end of each range.
 
-When several rooms get the same flooring, calculate waste on the combined floor area rather than room by room, unless one room is clearly harder than the rest. For a 12 × 14 ft bedroom (168 sq ft), a 3.5 × 12 ft hallway (42 sq ft) and a 4 × 6 ft closet (24 sq ft), the total is 234 sq ft. Ordering 10% on the total gives 234 × 1.10 = 257.4, so about **258 sq ft**. Room by room, at 10% for the bedroom and 15% for the hallway and closet, you would order 184.8 + 48.3 + 27.6 = 260.7, so about **261 sq ft**. The two answers are close; the room-by-room figure only matters when the tight rooms are a large share of the job.
+See [boxes of vinyl plank by room size](/guides/how-many-boxes-of-vinyl-plank-flooring/) or let the [flooring calculator](/flooring-calculator/) apply the percentage for your layout.
 
-## Material matters too
-
-The percentages above assume a plank that is cut cleanly and every piece is usable. Solid hardwood is graded, and boards with knots, splits or color mismatches are often set aside, so many installers lean toward the upper end of the range. Click-lock vinyl, laminate and engineered boards that are consistent from box to box are closer to the cutting-waste numbers in the table. Whatever you choose, open a few boxes before you start and check for damage while returns are still possible.
+Write the percentage you used on the order, so a later top-up starts from the same assumption.
 
 ## Sources
 

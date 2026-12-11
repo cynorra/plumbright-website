@@ -6,11 +6,11 @@ tool: flooring
 updated: 2026-12-11
 ---
 
-**Measure the floor in square feet, add 10%, divide by the square feet printed on one box, and round up.** A 200 sq ft room with boxes that cover 23.64 sq ft needs 200 × 1.10 ÷ 23.64 = 9.3, so **10 boxes**. Use 15% instead of 10% for diagonal layouts, small rooms and rooms with closets or many doorways.
+**Divide the floor area plus waste by the square feet printed on one box, and round up.** A 200 sq ft room with 23.64 sq ft boxes: 220 ÷ 23.64 = 9.3, so 10 boxes.
 
-## Boxes by area and box size
+## Boxes by room area
 
-Vinyl plank boxes vary a lot in coverage, from under 20 to more than 30 sq ft, depending on plank size and thickness. Never assume: the coverage is printed on the end of every box and on the product page. With 10% waste:
+With 10% waste:
 
 <div class="table-wrap">
 <table>
@@ -27,42 +27,7 @@ Vinyl plank boxes vary a lot in coverage, from under 20 to more than 30 sq ft, d
 </table>
 </div>
 
-The [flooring calculator](/flooring-calculator/) does this for any box size and adds cost and underlayment rolls.
-
-## Worked example: a living room and hallway
-
-A living room is 18 × 14 ft. A hallway off it is 3.5 × 14 ft. The planks come 23.64 sq ft to a box at $2.49 per sq ft.
-
-1. **Living room:** 18 × 14 = 252 sq ft. With 10%: 277.2 sq ft ÷ 23.64 = 11.73 → **12 boxes**.
-2. **Hallway:** 3.5 × 14 = 49 sq ft. A narrow hall is nearly all edge cuts, so use 15%: 56.35 ÷ 23.64 = 2.38 → **3 boxes**.
-3. **Total: 15 boxes.** Treating both spaces as one 301 sq ft area at 10% gives the same 15 here. With other sizes the two methods can differ by a box. When the floor runs continuously from room to room, offcuts from one space get used in the other and the combined figure is fine; when the rooms are separate, count them separately.
-4. **Cost:** 12 boxes for the living room cover 283.68 sq ft × $2.49 = $706.36. You pay for whole boxes, not for the square footage of the room.
-
-## Box price vs square-foot price
-
-Stores list vinyl plank by the square foot, but you buy it by the box. A box priced at $59.97 that holds 23.64 sq ft works out to $2.54 per sq ft. When comparing two products, divide box price by box coverage so you compare like with like; a cheaper-looking box may simply hold less.
-
-## Do you need underlayment?
-
-Many vinyl plank products have a foam or cork pad attached to the back. Most of those say not to add another pad, because a soft layer under a click joint lets it flex and break. Products without a pad usually need a specific underlayment. The installation instructions tell you which, and following them matters for the warranty. If you do need it, underlayment comes in rolls, often 100 sq ft, and is laid without overlap, so divide the room area by the roll size and round up.
-
-## What else to buy
-
-- **Transition strips** at each doorway where the floor meets another surface.
-- **Quarter round or new baseboard** to cover the expansion gap, measured in linear feet around the room.
-- **A spare box.** Keep one unopened box for repairs. Rigid core vinyl planks can be replaced individually, but only if you have a match from the same lot.
-
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Check the lot or run number on every box before you leave the store. Planks from different runs can differ slightly in color, which shows up as a patch on the floor.</div>
-
-## Common mistakes
-
-- **Using the room's footprint from a listing.** Measure the actual floor, wall to wall, including closets you'll floor.
-- **Forgetting the waste allowance.** Every row ends in a cut, and some planks arrive with damaged edges.
-- **Buying exactly the rounded-up count for several rooms separately and together.** Pick one method. Counting each room separately, then adding, gives the safer number.
-
-## Waste by layout, and a room that sits close to a box boundary
-
-The 10% rule is a starting point. How much you cut off depends on the plank direction and the room shape:
+## How much waste to allow
 
 <div class="table-wrap">
 <table>
@@ -74,17 +39,15 @@ The 10% rule is a starting point. How much you cut off depends on the plank dire
 </table>
 </div>
 
-Example: a 14 × 16 ft room, a 3 × 6 ft closet and a 3.5 × 12 ft hall, planks at 23.64 sq ft per box.
+## Worked example: living room and hall
 
-- Area: 224 + 18 + 42 = 284 sq ft
-- With 10% waste: 312.4 sq ft
-- Boxes: 312.4 ÷ 23.64 = 13.21, so **14 boxes**
+The living room is 18 × 14 ft, 252 sq ft, which with 10% is 277.2 and takes 12 boxes of 23.64. The hall is 3.5 × 14 ft, mostly edge cuts, so give it 15%: 56.35 sq ft or 3 boxes. Total 15. At $2.49 per sq ft, the 12 living room boxes cover 283.68 sq ft and cost $706.36: you pay for whole boxes.
 
-Here the answer lands just past 13 boxes. If a measurement is off by a few inches the count could still stay at 14, but in a close case like this it is cheaper to take the extra box than to risk a mismatched lot later. Also set aside time for the plank manufacturer's steps before installing: most call for the planks to rest in the room for a period (commonly 24 to 48 hours) and for an expansion gap along the walls, usually between 1/4 and 1/2 in. The baseboard or quarter round hides that gap, so measure its length in linear feet too.
+When the floor runs unbroken between spaces, offcuts carry over and one combined count is fine. When rooms are separated by thresholds, count them one at a time.
 
-## Same room, different box, different leftover
+## Compare boxes, not shelf prices
 
-For a 200 sq ft room with 10% waste, the box size changes how much you actually pay for:
+Box sizes differ, which changes your leftover:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Box coverage</th><th>Boxes</th><th>Sq ft bought</th><th>Beyond the 200 sq ft floor</th></tr></thead>
@@ -96,7 +59,29 @@ For a 200 sq ft room with 10% waste, the box size changes how much you actually 
 </tbody>
 </table></div>
 
-So compare products on total cost for your room, not on price per square foot alone. At the same price per square foot, the 20.1 sq ft box costs about 7% less here than the 26.5 sq ft box (221.1 against 238.5 sq ft bought). The larger leftover is not all lost: it covers cutting mistakes and later repairs.
+At an equal price per square foot, the 20.1 sq ft box costs about 7% less for this room than the 26.5 sq ft one. Divide each box price by its coverage before comparing products.
+
+## Underlayment and trim
+
+Planks with an attached pad usually should not get a second one, because extra cushion lets click joints flex. Bare planks may need a specific underlayment. The installation sheet settles it, and the warranty depends on following it. The same sheet gives the acclimation time and expansion gap, commonly 1/4 to 1/2 in.
+
+Add transitions at doorways and baseboard or quarter round, measured in feet, to cover that gap.
+
+## At the store
+
+Check that lot numbers match across your boxes, since shades drift between runs. Keep one sealed box for repairs. If your count lands just past a whole number, as 13.21 boxes does, take the extra box now; buying it later may mean a different lot.
+
+For the reasoning behind the percentages see [flooring waste factor](/guides/flooring-waste-factor/). The [flooring calculator](/flooring-calculator/) handles other box sizes and adds cost.
+
+## Measuring the room
+
+Measure each wall run at floor level and note the longest figure, since few rooms are perfectly square. Include closet floors and the strip that runs under doorways to the transition. Subtract only fixed items that planks will stop against, such as kitchen islands; appliances that move usually have flooring beneath them. Check the subfloor for flatness while you are down there, because the installation sheet states how much unevenness the product tolerates, and levelling compound is a separate purchase.
+
+## Planning the first and last rows
+
+Divide the room width by the plank width. If the last row would come out as a thin sliver, trim the first row too so both edges get a respectable strip. That changes where cuts fall, not much the box count.
+
+Write the final count on the box lid with the room name, so a leftover box can be matched to its floor years later.
 
 ## Sources
 

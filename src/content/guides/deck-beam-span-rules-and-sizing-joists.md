@@ -6,31 +6,17 @@ updated: 2026-12-11
 tool: deck
 ---
 
-**The allowed span of a deck beam depends on the beam size, the lumber species and grade, and how long the joists are that it carries, and it must be read from a code table, not guessed.** In the International Residential Code that table is R507.5; the American Wood Council's deck guide DCA 6 publishes the same prescriptive values. This guide shows the part you can calculate yourself: how much deck area each beam carries, the load on each post and the footing it needs.
+**Read the allowed beam span from a code table (IRC R507.5, or the American Wood Council's DCA 6) using your lumber species, beam size and joist length.** What you can calculate yourself is how much deck each beam carries, the load on each post and the footing it needs.
 
-## Why this guide does not list beam spans
+We do not copy the beam table here. Spans change with species, grade, plies, joist length, cantilever and local design loads, and a shortened copy is easy to misread.
 
-Beam spans change with species (Southern Pine and Douglas Fir-Larch differ), grade, the number of plies, joist length, cantilever and the design loads your jurisdiction uses. A short table copied out of context is easy to misread and can be wrong for your deck, so the span lookup is left to the code tables linked in the sources below. Take the numbers from your building department's adopted code and the permit drawings.
+## Tributary width
 
-## Step 1: Find the joist span
+A beam carries half the joist span on each side of it. A beam at the outer end of joists hung from a ledger carries half that span plus any overhang beyond it. A middle beam adds half of the span on one side to half of the span on the other.
 
-The joist span is the distance the joists run from the ledger to the beam, or from one beam to the next. A deck that is 12 ft deep with joists from the ledger to a single beam has a 12 ft joist span, less any overhang you leave as a cantilever.
+## Loads
 
-## Step 2: Find the tributary width
-
-The tributary width is the strip of deck the beam carries. A beam carries half of the joist span on each side of it.
-
-- **Beam at the end of joists that run from a ledger:** half of the joist span, plus the cantilever if the joists overhang the beam.
-- **Mid-span beam with joists on both sides:** half of each joist span, added together.
-
-## Step 3: Turn the width into a load
-
-Residential decks are designed for a 40 psf live load and a 10 psf dead load, 50 psf in total, as a baseline (check your local requirements, because snow load can be higher).
-
-1. **Line load on the beam** = tributary width (ft) × 50 psf, in pounds per linear foot.
-2. **Load on one post** = line load × post spacing (ft).
-
-### Post loads at 50 psf
+A common residential design figure is 40 psf live plus 10 psf dead, 50 in total; snow country can require more. Load per foot of beam is tributary width × 50. Multiply by the post spacing for the load on an interior post. End posts take about half.
 
 <div class="table-wrap">
 <table>
@@ -47,34 +33,13 @@ Residential decks are designed for a 40 psf live load and a 10 psf dead load, 50
 </table>
 </div>
 
-Line load = tributary width × 50 psf; post load = line load × post spacing. Interior posts carry these values; end posts carry about half. Use them to size footings, and read the allowed beam span from the code table.
+## Worked example: 16 × 12 ft deck
 
-### Worked example
+Joists run 10 ft from the ledger to the beam and overhang it 2 ft. The tributary width is 5 + 2 = 7 ft, or 350 lb per foot. With posts 8 ft apart, each interior post takes 2,800 lb. On 2,000 psf soil that needs 1.4 sq ft of footing, a square a little over 14 in on a side, so build at least 15 or 16 in. Then check in the table that your beam can span 8 ft while carrying 10 ft joists, and that the overhang is allowed.
 
-A deck 16 ft wide and 12 ft deep. Joists run 10 ft from the ledger to a beam, then overhang the beam by 2 ft.
+## What moving the beam does
 
-1. Tributary width = 10 ft ÷ 2 + 2 ft cantilever = **7 ft**.
-2. Line load = 7 ft × 50 psf = **350 lb per linear foot**.
-3. With posts 8 ft apart, the load on one interior post = 350 × 8 = **2,800 lb**.
-4. A footing on 2,000 psf soil needs 2,800 ÷ 2,000 = 1.4 sq ft, which is a square about 14 in on a side (1.4 sq ft = 202 sq in; the square root is about 14.2 in, so 16 in square in practice). See [concrete footing depth and width](/guides/concrete-footing-depth-and-width/) for the table and the frost-depth rule.
-
-Next, look up in IRC Table R507.5 or DCA 6 the beam size and species that can span 8 ft while carrying 10 ft joists. If the table does not allow 8 ft with the beam you picked, use closer posts or a larger beam. The same table also gives the maximum cantilever, so check the 2 ft overhang there too.
-
-## Cantilevers
-
-Joists may overhang a beam, and a beam may overhang its end post, but both are limited by the code table. As a rule of thumb the IRC limits the overhang to a fraction of the span, so confirm the limit for your members rather than assuming a number. Long cantilevers also make the deck bounce, which the table does not measure.
-
-## Building the beam
-
-Multi-ply beams are fastened so the plies work as one member. Nailing patterns and any structural screws are specified in the code or by the screw manufacturer; follow them rather than a general rule. Rim and beam hardware must be rated for exterior use with pressure-treated lumber.
-
-## Waste and planning
-
-Add a margin for cuts and defects when you buy lumber; 10% is a common planning figure. Your joist spacing sets how many joists the beam carries, and the [deck joist spacing guide](/guides/deck-joist-spacing/) and the [deck calculator](/deck-calculator/) show how many pieces the deck frame and boards need. The [board count guide](/guides/how-many-deck-boards-do-i-need/) covers the decking itself.
-
-## How the cantilever changes the post load
-
-A longer overhang means a shorter joist span but more load on the beam. For a deck 12 ft deep with one beam, posts 8 ft apart and 50 psf:
+On a 12 ft deep deck with posts 8 ft apart:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Overhang past the beam</th><th>Joist span</th><th>Tributary width</th><th>Interior post load</th></tr></thead>
@@ -85,7 +50,21 @@ A longer overhang means a shorter joist span but more load on the beam. For a de
 </tbody>
 </table></div>
 
-Moving the beam 2 ft toward the house shortens the joists, which may let you use a smaller joist, but it puts 400 lb more on each interior post. Check both sides in the code table. On a 16 ft beam, adding a fourth post (three spans of 5 ft 4 in) at the 7 ft tributary width drops the interior load from 2,800 to about 1,870 lb, at the price of one more hole to dig.
+Pulling the beam toward the house shortens the joists but loads the beam more. Adding a fourth post to a 16 ft beam, giving three spans of 5 ft 4 in, lowers the interior load at 7 ft tributary width to about 1,870 lb, for one more hole.
+
+## Building it
+
+The plies of a built-up beam must be fastened on the schedule in the code or from the screw maker, and splices have to fall where the drawing allows. Use connectors rated for treated lumber. Long cantilevers also feel bouncy, which no span table measures.
+
+Next steps: [footing depth and width](/guides/concrete-footing-depth-and-width/), [joist spacing](/guides/deck-joist-spacing/), [counting deck boards](/guides/how-many-deck-boards-do-i-need/) and the [deck calculator](/deck-calculator/). Have the drawing approved before you dig.
+
+## What to bring to the plan check
+
+A simple drawing saves a second visit: deck length and depth, ledger position, joist size and spacing, beam position and overhang, post spacing, post height and the footing size you worked out. Mark the lumber species and grade, since the allowed span depends on them, and note any hot tub, roof or stair landing that adds load. Those need design beyond the figures here.
+
+## Where loads are not typical
+
+The 50 psf figure assumes an ordinary deck. Heavy planters, an outdoor kitchen or deep drifting snow concentrate weight on part of the frame, and the post nearest that spot carries far more than the table shows.
 
 ## Sources
 

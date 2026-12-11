@@ -6,7 +6,7 @@ updated: 2026-12-11
 tool: stairs
 ---
 
-**Under the International Residential Code, a riser can be at most 7 3/4 in tall and a tread at least 10 in deep. For a comfortable stair, aim for risers around 7 to 7 1/2 in and treads around 10 1/2 to 11 in, so that twice the riser plus the tread comes to about 24 to 25 in.** Within one flight, risers and treads may not vary by more than 3/8 in.
+**Under the International Residential Code a riser can be at most 7 3/4 in and a tread at least 10 in, and risers or treads in one flight may not differ by more than 3/8 in.** A comfortable stair is gentler: about 7 in of rise and 11 in of tread.
 
 <figure class="my-6">
 <svg viewBox="0 0 420 260" role="img" aria-labelledby="stair-t" class="w-full max-w-lg">
@@ -43,17 +43,11 @@ tool: stairs
 </table>
 </div>
 
-A stair at the code limits, 7 3/4 in by 10 in, is legal but steep. It's what you find in many basements. Anything you use every day deserves something gentler.
+Your local code may differ, so confirm these before cutting a stringer.
 
-## Three rules of thumb for comfort
+## A quick comfort check
 
-Stair designers use simple formulas that match the length of a normal stride:
-
-- **2 × riser + tread = 24 to 25 in.** The oldest rule, attributed to the French architect Blondel.
-- **Riser + tread = 17 to 18 in.**
-- **Riser × tread = 70 to 75.**
-
-The first two agree closely in the normal range. The third is stricter: gentle stairs, including the popular 7 by 11, land a little above 75. Here's what the first rule gives with 2R + T = 25 in:
+Add twice the riser to the tread. A result of about 24 to 25 in matches a normal stride. Here is what that produces:
 
 <div class="table-wrap">
 <table>
@@ -70,36 +64,21 @@ The first two agree closely in the normal range. The third is stricter: gentle s
 </table>
 </div>
 
-The 7 1/2 in riser with a 10 in tread passes all three rules and is about the steepest comfortable combination. The 7 in riser with an 11 in tread is a classic, easy stair.
+At 7 3/4 in by 10 in a stair is legal but steep, the kind found in many basements. For stairs used every day, work toward the middle rows.
 
-## Worked example: floor to floor of 105 1/2 in
+## Worked example: 105 1/2 in floor to floor
 
-Measure the total rise from finished floor to finished floor: here 105 1/2 in.
+Dividing by a 7 1/2 in target gives 14.07, so use **15 risers** of 7.033 in, about 7 1/16 in. There is one tread fewer than risers: 14 treads at 10 1/2 in give a run of 147 in. The check is 2 × 7.03 + 10.5 = 24.57 in. Fourteen risers would also be legal, at 7 9/16 in each, and would save one tread of floor space.
 
-1. Divide by a target riser of 7 1/2 in: 105.5 ÷ 7.5 = 14.07, so round up to **15 risers**.
-2. Exact riser: 105.5 ÷ 15 = 7.033 in, about **7 1/16 in**.
-3. Treads: one fewer than risers, **14**. At 10 1/2 in each, the total run is 147 in, or 12 ft 3 in.
-4. Comfort: 2 × 7.03 + 10.5 = **24.57 in**. Right in the comfortable band.
+## Measure to finished floors
 
-With 14 risers instead, each would be 7 9/16 in, which is legal, and the stair would be shorter by one tread. The [stair calculator](/stair-calculator/) runs these checks for any rise.
+If the top floor will get 3/4 in hardwood and the bottom tile on mortar, the finished rise is not the framing rise. Ignore that and the first or last step comes out different from the others, which people trip on.
 
-## Measure the rise last, and to finished floors
+The same thing affects the stringer. Its bottom riser must be cut shorter by the thickness of one tread: in the example, 6.033 in with 1 in treads, or 5.533 in with 1 1/2 in treads. Once the treads are on, every step matches.
 
-The single most common stair mistake is building to the subfloor. If the top floor gets 3/4 in hardwood and the bottom gets tile on a mortar bed, the finished rise differs from the framing rise, and the first or last step ends up a different height from the rest. That's both a trip hazard and a code violation, since all risers must be within 3/8 in of each other.
+## The stairwell opening
 
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Stairs are inspected closely. Confirm riser, tread, headroom, handrail and guard requirements with your local building department before you cut stringers.</div>
-
-## Outdoor and deck stairs
-
-Deck stairs follow the same IRC rules for risers, treads and handrails. Outside, slightly shallower risers and deeper treads (around 6 to 7 in by 11 to 12 in) feel safer in wet weather, and the bottom step needs a solid, level landing rather than soft ground.
-
-## Trimming the first riser and sizing the stairwell opening
-
-Two layout details are easy to miss on paper and expensive to fix after the stringers are cut.
-
-**The bottom riser is shorter than the rest.** The floor under the first step is lower than the top of the tread by the tread's own thickness, so the stringer's first riser is cut short by that amount. In the example above, the finished riser is 7.033 in. With 1 in thick treads, the bottom of the stringer is trimmed to 6.033 in; with 1 1/2 in treads it is 5.533 in. Once the treads are on, every riser measures the same, which is what the 3/8 in variation rule checks. At the top, the stringer is set so the top tread surface lines up with the upper floor.
-
-**The opening in the upper floor must be long enough for the headroom rule.** Headroom of 6 ft 8 in (80 in) is measured straight up from the line of the nosings. Take the example's 105 1/2 in floor-to-floor height and a floor system 10 1/2 in thick (joists, subfloor and ceiling finish), which leaves a 95 in ceiling below it:
+Headroom is 6 ft 8 in, measured straight up from the line of the nosings. With the example stair and a floor system 10 1/2 in thick, the ceiling below the upper floor is 95 in:
 
 <div class="table-wrap">
 <table>
@@ -111,11 +90,9 @@ Two layout details are easy to miss on paper and expensive to fix after the stri
 </table>
 </div>
 
-Tread 3 is the first nosing that fails, so the opening has to reach back to it. Tread 3 sits 12 runs from the face of the top riser (15 risers minus 3), so with 10 1/2 in treads the opening must be at least 12 × 10.5 = **126 in, or 10 ft 6 in**, long. A floor system that is thicker, or a lower ceiling, pushes that number up. Check it before the floor joists are framed, not after.
+The third tread is the first one without enough room. It sits 12 runs from the top riser, so the opening needs to be at least 126 in, or 10 ft 6 in, long. Settle this before the joists are framed.
 
-## Common floor heights, two ways
-
-The same total rise can be split into the fewest legal risers or into gentler ones. Total run uses 10 1/2 in treads.
+## Typical floor heights
 
 <div class="table-wrap"><table>
 <thead><tr><th>Total rise</th><th>Fewest risers (7 3/4 in cap)</th><th>Run</th><th>Gentler (7 1/4 in target)</th><th>Run</th></tr></thead>
@@ -128,7 +105,11 @@ The same total rise can be split into the fewest legal risers or into gentler on
 </tbody>
 </table></div>
 
-Each extra riser costs exactly one more tread of floor space, 10 1/2 in here. If the hallway has that much to spare, the gentler stair is usually worth it.
+Each extra riser costs one more tread of floor space. Where the hall can spare 10 1/2 in, the gentler stair is usually the better buy.
+
+## Outdoor stairs
+
+Deck stairs follow the same basic limits. Shallower risers and deeper treads are easier in wet weather, and the bottom step needs a solid level landing, not soft soil. Open risers, handrails and guards have their own rules, so show your drawing to the building department. The [stair calculator](/stair-calculator/) runs these checks for any rise.
 
 ## Sources
 
