@@ -36,7 +36,7 @@ For a 4 in perforated pipe (4.5 in outside, 0.11 cu ft per foot) and 10% waste. 
 
 ## The slope adds gravel
 
-A drain needs a steady fall, commonly at least 1% (1 ft per 100 ft), so the far end is deeper than the start. If you fill with stone up to the same distance below the surface, a 12 in wide trench takes this much extra on level ground, before waste:
+A drain needs a steady fall, commonly at least 1% (1 ft per 100 ft), and some suppliers suggest 2% for corrugated pipe, so the far end is deeper than the start. If you fill with stone up to the same distance below the surface, a 12 in wide trench takes this much extra on level ground, before waste:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Run</th><th>Extra depth at the low end</th><th>Extra gravel</th></tr></thead>
@@ -81,5 +81,6 @@ Put a vertical clean-out pipe at the high end so the line can be flushed. Keep t
 
 ## Sources
 
+- [The Home Depot: how to install a French drain](https://www.homedepot.com/c/ah/how-to-install-a-french-drain/9ba683603be9fa5395fab9012cc2665), minimum slope of about 1%.
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.

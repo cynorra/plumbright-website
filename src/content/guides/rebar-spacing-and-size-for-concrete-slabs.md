@@ -70,4 +70,5 @@ None of these stops concrete from cracking. Steel holds a crack tight; control j
 
 ## Sources
 
+- [American Concrete Institute: FAQ on concrete cover](https://www.concrete.org/tools/frequentlyaskedquestions.aspx?faqid=903), cover for concrete cast against ground.
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

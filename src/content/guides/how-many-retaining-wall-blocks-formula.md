@@ -78,7 +78,7 @@ Use the face size of the block you are actually buying; nominal sizes differ bet
 
 ## Drainage stone behind the wall
 
-This is often the largest stone order and the easiest to forget. Many block systems call for a column of clean drainage stone about 12 in wide behind the blocks, with a drain pipe at the bottom. For this wall, 1 ft × 3 ft × 20 ft = 60 cu ft, or about **2.4 cu yd with 10% waste**, roughly four times the base gravel. Check your system's detail for the width and fabric.
+This is often the largest stone order and the easiest to forget. Many block systems call for a column of clean drainage stone at least 12 in wide behind the blocks (some makers say 14 in), with a drain pipe at the bottom. For this wall, 1 ft × 3 ft × 20 ft = 60 cu ft, or about **2.4 cu yd with 10% waste**, roughly four times the base gravel. Check your system's detail for the width and fabric.
 
 ## The buried course weighs more on low walls
 
@@ -97,7 +97,7 @@ On a 1 ft garden wall, leaving the buried course out leaves you a third short. R
 
 ## Geogrid and permits
 
-Geogrid is usually required on taller walls (many makers start around 3 to 4 ft, some lower) and where the wall holds a slope or a driveway; short walls often need none. Spacing and length come from the block maker or an engineer. As a counting illustration only: 4 layers on a 20 ft wall, reaching 4 ft back, is 80 linear ft of a 4 ft roll. Walls over 4 ft are often regulated and may need a permit or an engineered design.
+Geogrid is usually required on taller walls (many makers start around 3 to 4 ft, some lower) and where the wall holds a slope or a driveway; short walls often need none. Spacing and length come from the block maker or an engineer. As a counting illustration only: 4 layers on a 20 ft wall, reaching 4 ft back, is 80 linear ft of a 4 ft roll. The International Residential Code exempts walls from a permit only up to 4 ft, measured from the bottom of the footing, and only with no surcharge; many places are stricter.
 
 ## Getting the base right
 
@@ -117,4 +117,6 @@ Dig for the gravel plus the buried course, compact the soil, then compact and le
 
 ## Sources
 
+- [City of Walnut Creek: retaining walls](https://www.walnutcreekca.gov/government/community-development-department/permits/building-permits/building-and-land-use-regulations/retaining-walls), an example of the 4 ft and surcharge permit rule.
+- [Unilock: how to build a retaining wall](https://contractor.unilock.com/hardscape-education-documents/how-to-build-a-retaining-wall/), drainage gravel behind the wall.
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

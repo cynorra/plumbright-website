@@ -74,4 +74,5 @@ Ripples that appear in the weeks after installation can come from poor stretchin
 
 ## Sources
 
+- [Carpet and Rug Institute: selecting the right carpet](https://carpet-rug.org/?p=29768), cushion thickness and density guidance.
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

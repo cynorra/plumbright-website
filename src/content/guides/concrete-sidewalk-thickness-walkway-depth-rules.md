@@ -82,7 +82,7 @@ For a 3 ft wide walk, with 10% waste:
 
 ## Control joints
 
-Joints decide where the slab cracks. For a 3 to 5 ft walk, 4 to 5 ft panels are usual. With 5 ft panels a 20 ft walk needs 3 joints, a 50 ft walk 9 and a 100 ft walk 19. Cut or groove them about a quarter of the slab depth, and put an expansion joint where the walk meets a house, driveway or curb.
+Joints decide where the slab cracks. A general upper limit is 2 to 3 times the slab thickness in inches, read as feet, so 8 to 12 ft for a 4 in slab. Walks 3 to 5 ft wide are usually jointed much closer, in 4 to 5 ft panels, so each panel stays near square. With 5 ft panels a 20 ft walk needs 3 joints, a 50 ft walk 9 and a 100 ft walk 19. Cut or groove them about a quarter of the slab depth, and put an expansion joint where the walk meets a house, driveway or curb.
 
 ## Base and curing
 
@@ -107,5 +107,6 @@ Ask whether the walk is on your property or in the public right-of-way. A public
 
 ## Sources
 
+- [Quikrete: building a sidewalk](https://www.quikrete.com/AtHome/sidewalk.pdf), control joint depth and spacing.
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Quikrete, Concrete Mix 1101 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf), Quikrete. The manufacturer's yield per bag of standard concrete mix, which the bag counts use.

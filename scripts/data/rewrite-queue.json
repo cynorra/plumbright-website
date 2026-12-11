@@ -1,6 +1,7 @@
 {
   "lastPushed": "2026-12-11",
   "queue": [
+    "thinset-mortar-coverage-per-bag-trowel-notch-guide",
     "deck-mud-calculator-coverage-chart-shower-pan",
     "wallpaper-accent-wall-pattern-drop-waste-guide",
     "rebar-spacing-and-size-for-concrete-slabs",
@@ -10,7 +11,11 @@
     "mulch-vs-wood-chips-cubic-yard-weight-and-coverage",
     "how-much-paint-to-paint-a-door-quart-vs-gallon",
     "paver-base-depth-sand-and-crushed-stone-layers",
-    "carpet-padding-thickness-and-density-rebond-guide"
+    "carpet-padding-thickness-and-density-rebond-guide",
+    "how-many-gallons-of-paint-for-15x15-room",
+    "exterior-paint-gallons-per-1000-sq-ft-siding-stucco",
+    "how-to-calculate-square-feet-and-yardage-for-carpet",
+    "how-many-deck-blocks-do-i-need-floating-deck"
   ],
   "ready": [
     "deck-mud-calculator-coverage-chart-shower-pan",
@@ -22,7 +27,12 @@
     "mulch-vs-wood-chips-cubic-yard-weight-and-coverage",
     "how-much-paint-to-paint-a-door-quart-vs-gallon",
     "paver-base-depth-sand-and-crushed-stone-layers",
-    "carpet-padding-thickness-and-density-rebond-guide"
+    "carpet-padding-thickness-and-density-rebond-guide",
+    "thinset-mortar-coverage-per-bag-trowel-notch-guide",
+    "how-many-gallons-of-paint-for-15x15-room",
+    "exterior-paint-gallons-per-1000-sq-ft-siding-stucco",
+    "how-to-calculate-square-feet-and-yardage-for-carpet",
+    "how-many-deck-blocks-do-i-need-floating-deck"
   ],
   "nextDate": "2026-12-11",
   "step": 0

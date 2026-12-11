@@ -107,7 +107,7 @@ For quantities by bed size, see [how much mulch you need](/guides/how-much-mulch
 
 ## Checking a load before you spread it
 
-Bulk mulch varies more than bagged. Look at it before the truck leaves if you can. A sharp vinegar or rotten-egg smell means it has been sitting packed without air; spread it thin and let it air out before it goes near plants. Lots of soil or sawdust in the pile means it will mat and shed water. Painted or treated wood scraps do not belong near vegetables.
+Bulk mulch varies more than bagged. Look at it before the truck leaves if you can. A sharp vinegar or rotten-egg smell means it has been sitting packed without air; spread it thin, water it and let it air out before it goes near plants. Lots of soil or sawdust in the pile means it will mat and shed water. Painted or treated wood scraps do not belong near vegetables.
 
 To check the quantity, level the pile into a rough rectangle or cone and measure it. A load that is well short of what you paid for is easier to raise on the day.
 
@@ -117,5 +117,7 @@ Tree services sometimes give away chipped branches. They are fine on paths and a
 
 ## Sources
 
+- [UMass Extension: sour mulch](https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/sour-mulch), how to recognize it.
+- [Oregon State University Extension: mulching woody ornamentals](https://extension.oregonstate.edu/catalog/ec-1629-mulching-woody-ornamentals-organic-materials), wood mulch and nitrogen.
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Iowa State University Extension: how deep should the mulch layer be around trees and shrubs](https://yardandgarden.extension.iastate.edu/faq/how-deep-should-mulch-layer-be-around-trees-and-shrubs), Iowa State University Extension and Outreach. Recommended mulch depths.

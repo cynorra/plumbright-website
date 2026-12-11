@@ -6,25 +6,11 @@ updated: 2026-12-11
 tool: paint
 ---
 
-**For every 1,000 square feet of exterior surface, one coat takes about 2.5 to 2.9 gallons on smooth siding and about 4 to 5 gallons on smooth stucco (up to roughly 6.7 gallons on rough, porous stucco), before a second coat or waste.** Actual use varies with surface texture, porosity, existing color and the number of coats, so divide your own area by the coverage printed on your can.
+**For every 1,000 sq ft of exterior wall, one coat takes about 2.5 to 2.9 gallons on smooth siding and 4 to 5 gallons on smooth stucco, before waste.** Rough or porous stucco can take well over 6. The coverage figure on your can overrides these planning ranges.
 
-## Calculating Exterior Paint Coverage for Diverse Surfaces
+## Gallons per 1,000 sq ft
 
-Estimating the correct amount of exterior paint requires more than a simple square footage calculation; it demands an understanding of how different surface materials absorb and hold paint. Smooth, non-porous surfaces like pre-primed cedar lap siding or vinyl siding will yield higher coverage rates per gallon compared to highly porous and textured materials such as unprimed stucco, brick, or rough-sawn wood. The key is to determine the total paintable area and then divide it by the specific coverage rate of your chosen paint on your particular surface type.
-
-To begin, calculate the total square footage of the exterior walls. Measure the length of each wall and multiply it by its height. Sum these values for all walls. Next, subtract the square footage of any non-paintable areas, such as windows, doors, and garage doors. A general rule of thumb for subtracting these openings is to measure their width and height, multiply them, and subtract the total from your wall area. For instance, a standard 3-foot by 7-foot door is 21 square feet, and a 3-foot by 4-foot window is 12 square feet.
-
-The fundamental formula for determining paint quantity is:
-
-`Total Gallons Needed = (Total Paintable Square Footage / Paint Coverage Rate per Gallon) * Number of Coats * Waste Factor`
-
-For example, if a wall measures 20 feet long by 10 feet high, its area is 200 square feet. If there is a 3x4 foot window (12 sq ft), the paintable area becomes 188 square feet. If the paint covers 350 square feet per gallon and two coats are desired, the calculation for this section would be: (188 sq ft / 350 sq ft/gallon) * 2 coats = 1.07 gallons. Adding a 10% waste factor (for spills, roller saturation, touch-ups) brings the total to 1.07 * 1.10 = 1.18 gallons for that specific wall section. This methodical approach ensures accuracy, especially when dealing with varying surface types on a single structure. For interior projects, a similar approach is used, as detailed in our [paint calculator](/paint-calculator/) and guides like [how much paint for a 12x12 room?](/guides/how-much-paint-for-a-12x12-room/).
-
-## Exterior Paint Coverage Rates: Siding, Stucco, and Trim
-
-The porosity and texture of an exterior surface are the primary determinants of paint coverage. Smooth, sealed surfaces allow paint to spread further, while rough, absorbent materials require more paint to achieve adequate coverage and color uniformity. New, unprimed surfaces, especially masonry like stucco or concrete, will often require a dedicated primer coat to seal the surface and ensure proper paint adhesion and coverage for the finish coats. For details on primer application, refer to our guide on [primer and second coats](/guides/primer-and-second-coats/).
-
-The following table provides typical coverage rates for common exterior surfaces, along with the estimated gallons needed per 1,000 square feet for both one and two coats, including a standard 10% waste allowance. These figures assume a quality exterior acrylic latex paint.
+With 10% waste:
 
 <div class="table-wrap">
 <table>
@@ -77,41 +63,12 @@ The following table provides typical coverage rates for common exterior surfaces
 </table>
 </div>
 
-*Note: For new, unprimed stucco or masonry, a dedicated masonry primer is highly recommended before applying finish coats. Primer coverage rates can differ from finish paint.*
+## Measure the walls, then the gables
 
-## Project Example: Painting a 2,500 Sq Ft Home with Mixed Siding and Stucco
-
-Consider a single-story home with a total exterior paintable area of 2,500 square feet. This home features 1,800 square feet of smooth fiber cement lap siding and 700 square feet of moderately rough stucco. The project requires two coats of paint for both surfaces.
-
-**Step 1: Calculate Paint for Smooth Siding Area**
-*   **Siding Area:** 1,800 sq ft
-*   **Assumed Coverage Rate (Smooth Siding):** 375 sq ft per gallon (from table, within 350-400 range)
-*   **Paint needed for one coat:** 1,800 sq ft / 375 sq ft/gallon = 4.8 gallons
-*   **Paint needed for two coats:** 4.8 gallons * 2 = 9.6 gallons
-*   **Add 10% waste factor:** 9.6 gallons * 1.10 = 10.56 gallons
-
-**Step 2: Calculate Paint for Moderately Rough Stucco Area**
-*   **Stucco Area:** 700 sq ft
-*   **Assumed Coverage Rate (Moderately Rough Stucco):** 225 sq ft per gallon (the middle of the 200-250 range for sealed stucco in the table)
-*   **Paint needed for one coat:** 700 sq ft / 225 sq ft/gallon = 3.11 gallons
-*   **Paint needed for two coats:** 3.11 gallons * 2 = 6.22 gallons
-*   **Add 10% waste factor:** 6.22 gallons * 1.10 = 6.84 gallons
-
-**Step 3: Calculate Total Paint Required**
-*   **Total Paint:** 10.56 gallons (siding) + 6.84 gallons (stucco) = 17.40 gallons
-
-**Step 4: Determine Number of 1-Gallon Cans**
-*   Since paint is sold in full gallons, round up to the nearest whole gallon.
-*   **Total Gallons to Purchase:** 18 gallons
-
-This detailed breakdown ensures that enough paint is purchased for the entire project, accounting for the specific characteristics of each surface and providing a buffer for unforeseen circumstances. Always review the specific coverage rates listed on your chosen paint can, as these can vary slightly by manufacturer and product line. Every per-1,000 figure in the table is 1,000 ÷ coverage × 1.10 (10% waste).
-
-## Don't forget the gables
-
-Measuring "length × wall height" skips the triangles under the roof, and on a steep roof they are large. Paint for the **pair** of gable ends, two coats at 350 sq ft per gallon with 10% waste:
+Add up length × height for each wall and subtract large openings such as windows, doors and garage doors. Then add the triangles under the roof, which are easy to forget. For the **pair** of gable ends, two coats at 350 sq ft per gallon with 10% waste:
 
 <div class="table-wrap"><table>
-<thead><tr><th>House end width</th><th>6/12 roof: area, paint</th><th>12/12 roof: area, paint</th></tr></thead>
+<thead><tr><th>House end width</th><th>6/12 roof</th><th>12/12 roof</th></tr></thead>
 <tbody>
 <tr><td>24 ft</td><td>144 sq ft, 0.9 gal</td><td>288 sq ft, 1.8 gal</td></tr>
 <tr><td>30 ft</td><td>225 sq ft, 1.4 gal</td><td>450 sq ft, 2.8 gal</td></tr>
@@ -119,7 +76,37 @@ Measuring "length × wall height" skips the triangles under the roof, and on a s
 </tbody>
 </table></div>
 
-One gable's area is width × rise ÷ 2, where the rise is half the width × pitch ÷ 12. This applies to gable roofs only; a hip roof has no end triangles. If your gables have a different finish from the walls, such as shingles, use that coverage figure for them.
+One gable's area is width × rise ÷ 2, where the rise is half the width × pitch ÷ 12. A hip roof has no end triangles.
+
+## Worked example: 2,500 sq ft, two surfaces
+
+1,800 sq ft of smooth fiber cement siding at 375 sq ft per gallon and 700 sq ft of stucco at 225, two coats each.
+
+- Siding: 1,800 ÷ 375 × 2 × 1.10 = **10.56 gal**.
+- Stucco: 700 ÷ 225 × 2 × 1.10 = **6.84 gal**.
+- Total: 17.4 gal. If both take the same product and color, buy 18 gallons; otherwise round each up, to 11 and 7.
+
+Large jobs are often cheaper in 5 gallon pails. If you use more than one container of a color, mix them together so the shade stays even across a wall.
+
+## Trim is its own order
+
+Trim, doors and shutters usually take a different sheen or color. Measure them separately: for long narrow boards, multiply the length by the width of the face and edges.
+
+## What the surface does to your estimate
+
+Chalky old paint, bare wood and new masonry all take more than a sealed surface, and none of them is a good base without preparation. Wash the wall, let it dry, scrape what is loose and prime bare spots. Rub a hand on the old paint: a heavy chalky residue means it needs washing and possibly a binding primer. On homes built before 1978, test for lead before scraping or sanding.
+
+## Weather
+
+Paint labels give a temperature range and a drying time. Avoid painting in hot direct sun, just before rain or while the surface is damp with dew. A rushed coat that fails costs far more paint than an extra day of waiting.
+
+For indoor rooms use the [paint calculator](/paint-calculator/), and see [primer and second coats](/guides/primer-and-second-coats/) for when primer is worth it.
+
+## Read the can before multiplying
+
+Two products at the same price can state quite different coverage, and the label may give it as a range. Use the low end for rough or weathered walls. Check the recoat time and whether the maker asks for a particular primer on bare wood, fiber cement or masonry; skipping a required primer can void the product warranty.
+
+Buy the main color in one visit if you can, and keep the receipt. Many stores will not take back tinted paint, so for a large job it is reasonable to order slightly under, paint the first walls, and then buy the remainder once you have seen how far each gallon really went. Keep some back for repairs, sealed and stored away from freezing.
 
 ## Sources
 
@@ -127,5 +114,4 @@ One gable's area is width × rise ÷ 2, where the rise is half the width × pitc
 - [PPG Sico 383-50X technical data sheet](https://buyat.ppg.com/rep_pafpainttools_files/Sico/SC_3835XX_CAEN.pdf), PPG. An example of the spread rate printed on a manufacturer's data sheet; always use the figure for your own paint.
 
 For related coverage, see our guide on [How Much Paint Do You Need for Kitchen Cabinets?](/guides/how-much-paint-for-kitchen-cabinets/).
-
 For related coverage, see our guide on [How Much Paint to Paint a Door: Quart & Gallon Guide](/guides/how-much-paint-to-paint-a-door-quart-vs-gallon/).
