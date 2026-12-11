@@ -2,7 +2,7 @@
 title: "Flooring Waste Factor: 5%, 10% or 15%?"
 description: "How much extra laminate, vinyl plank or wood flooring to buy. We modeled cutting waste row by row to show when 5% is enough and when you need 15%."
 published: 2026-10-28
-updated: 2026-11-18
+updated: 2026-12-11
 tool: flooring
 ---
 
@@ -30,6 +30,25 @@ To see where the allowance goes, we modeled a straight layout row by row. Rules 
 </div>
 
 Two things stand out. In big rooms, the cuts themselves waste only a few percent, because nearly every offcut starts another row. In small rooms, waste jumps, because the room is short and narrow: every row ends in a cut, offcuts are often too short to reuse, and the ripped last row is a big share of the floor.
+
+## A foot of room length can matter more than room size
+
+We ran the same row-by-row model for a 12 ft wide room, with planks running along the length, and changed only the length and the shortest piece allowed. Some plank makers ask for longer end pieces than 8 in, so check your instructions.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Room length</th><th>48 in plank, 8 in minimum</th><th>48 in plank, 16 in minimum</th><th>72 in plank, 8 in minimum</th></tr></thead>
+<tbody>
+<tr><td>10 ft</td><td>3.1%</td><td>3.1%</td><td>1.3%</td></tr>
+<tr><td>11 ft</td><td>2.5%</td><td>7.8%</td><td>2.3%</td></tr>
+<tr><td>12 ft</td><td>3.7%</td><td>3.7%</td><td>3.1%</td></tr>
+<tr><td>13 ft</td><td>3.2%</td><td>4.7%</td><td>1.0%</td></tr>
+<tr><td>14 ft</td><td>2.8%</td><td>2.8%</td><td>1.8%</td></tr>
+<tr><td>15 ft</td><td>2.4%</td><td>6.3%</td><td>0.0%</td></tr>
+<tr><td>16 ft</td><td>3.3%</td><td>3.3%</td><td>0.8%</td></tr>
+</tbody>
+</table></div>
+
+At 11 ft, the stricter minimum triples the cutting waste, because the offcut left at the end of a row is too short to start the next one. At 12 ft it makes no difference. The 0.0% at 15 ft is a clean fit in the model, not a reason to order with no spare.
 
 ## So why not buy 3% extra?
 
@@ -59,7 +78,7 @@ A 14 × 12 ft bedroom (168 sq ft), boxes of 22 sq ft:
 </table>
 </div>
 
-Here the difference between 10% and 15% is one box. If your store takes back unopened boxes, rounding up costs almost nothing. Running short costs a lot more: a second trip, and possibly a different production lot that doesn't quite match.
+Here all three percentages round up to the same 9 boxes, so arguing between them changes nothing. Do this rounding for your own room before you pick a number. If your store takes back unopened boxes, an extra box costs almost nothing. Running short costs a lot more: a second trip, and possibly a different production lot that doesn't quite match.
 
 ## Choosing your number
 

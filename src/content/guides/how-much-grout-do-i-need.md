@@ -2,7 +2,7 @@
 title: "How Much Grout Do You Need? Pounds per 100 Sq Ft by Tile Size"
 description: "Grout depends on tile size, joint width and thickness. The formula, a chart in pounds per 100 sq ft, and why small tiles and wide joints take more grout."
 published: 2026-11-05
-updated: 2026-11-18
+updated: 2026-12-11
 tool: tile
 ---
 
@@ -85,6 +85,24 @@ You can verify the chart with the formula. A square foot of 12 × 12 in tile has
 - **Textured or uneven edges.** Natural stone, handmade and pressed tile have irregular edges and surface, so the joints take more grout than the formula says. Add more than 10%.
 - **Tile thickness.** Thicker tile means deeper joints. Check the actual thickness of your tile, not the typical value.
 - **Wasted mix.** Cement grout that sets in the bucket is lost. Mixing in small batches avoids it.
+
+## Tile thickness and the one-bag limit
+
+Most grout charts are read by tile face size, but thickness changes the answer just as much. With 1/8 in joints:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Tile</th><th>Thickness</th><th>lb per 100 sq ft</th><th>Largest floor one 25 lb bag covers, 10% extra</th></tr></thead>
+<tbody>
+<tr><td>12 × 12 in</td><td>1/4 in</td><td>6.3</td><td>363 sq ft</td></tr>
+<tr><td>12 × 12 in</td><td>3/8 in</td><td>9.4</td><td>242 sq ft</td></tr>
+<tr><td>12 × 12 in</td><td>1/2 in</td><td>12.5</td><td>181 sq ft</td></tr>
+<tr><td>2 × 2 in</td><td>1/4 in</td><td>37.5</td><td>60 sq ft</td></tr>
+<tr><td>2 × 2 in</td><td>3/8 in</td><td>56.3</td><td>40 sq ft</td></tr>
+<tr><td>2 × 2 in</td><td>1/2 in</td><td>75</td><td>30 sq ft</td></tr>
+</tbody>
+</table></div>
+
+Use the last column as a shopping check. A 200 sq ft floor of 3/8 in thick 12 × 12 tile fits inside one bag; the same floor in 1/2 in stone does not. If your floor is within a few square feet of a limit, buy the second bag from the same color lot rather than stretching the first with extra water, which weakens cement grout and can shift its color.
 
 ## Sources
 

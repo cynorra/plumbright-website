@@ -2,7 +2,7 @@
 title: "Stair Rise and Run: Code Limits and Comfortable Dimensions"
 description: "The IRC allows risers up to 7 3/4 in and treads down to 10 in, but comfortable stairs sit nearer 7 in by 11 in. Rules of thumb, a chart and an example."
 published: 2026-10-22
-updated: 2026-12-09
+updated: 2026-12-11
 tool: stairs
 ---
 
@@ -53,7 +53,7 @@ Stair designers use simple formulas that match the length of a normal stride:
 - **Riser + tread = 17 to 18 in.**
 - **Riser × tread = 70 to 75.**
 
-They agree closely in the normal range. Here's what the first rule gives with 2R + T = 25 in:
+The first two agree closely in the normal range. The third is stricter: gentle stairs, including the popular 7 by 11, land a little above 75. Here's what the first rule gives with 2R + T = 25 in:
 
 <div class="table-wrap">
 <table>
@@ -64,7 +64,7 @@ They agree closely in the normal range. Here's what the first rule gives with 2R
 <tr><td>7 in</td><td>11 in</td><td>18</td><td>77</td><td>32.5°</td></tr>
 <tr><td>7 1/4 in</td><td>10 1/2 in</td><td>17.75</td><td>76.1</td><td>34.6°</td></tr>
 <tr><td>7 1/2 in</td><td>10 in</td><td>17.5</td><td>75</td><td>36.9°</td></tr>
-<tr><td>7 3/4 in</td><td>9 1/2 in</td><td>17.25</td><td>73.6</td><td>39.2°</td></tr>
+<tr><td>7 3/4 in</td><td>9 1/2 in (below code)</td><td>17.25</td><td>73.6</td><td>39.2°</td></tr>
 </tbody>
 <caption>Taller risers call for shorter treads to keep the stride natural, and the stair gets steeper.</caption>
 </table>
@@ -112,6 +112,23 @@ Two layout details are easy to miss on paper and expensive to fix after the stri
 </div>
 
 Tread 3 is the first nosing that fails, so the opening has to reach back to it. Tread 3 sits 12 runs from the face of the top riser (15 risers minus 3), so with 10 1/2 in treads the opening must be at least 12 × 10.5 = **126 in, or 10 ft 6 in**, long. A floor system that is thicker, or a lower ceiling, pushes that number up. Check it before the floor joists are framed, not after.
+
+## Common floor heights, two ways
+
+The same total rise can be split into the fewest legal risers or into gentler ones. Total run uses 10 1/2 in treads.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Total rise</th><th>Fewest risers (7 3/4 in cap)</th><th>Run</th><th>Gentler (7 1/4 in target)</th><th>Run</th></tr></thead>
+<tbody>
+<tr><td>96 in</td><td>13 at 7.39 in</td><td>126 in</td><td>14 at 6.86 in</td><td>136 1/2 in</td></tr>
+<tr><td>105 1/2 in</td><td>14 at 7.54 in</td><td>136 1/2 in</td><td>15 at 7.03 in</td><td>147 in</td></tr>
+<tr><td>109 in</td><td>15 at 7.27 in</td><td>147 in</td><td>16 at 6.81 in</td><td>157 1/2 in</td></tr>
+<tr><td>114 in</td><td>15 at 7.60 in</td><td>147 in</td><td>16 at 7.13 in</td><td>157 1/2 in</td></tr>
+<tr><td>120 in</td><td>16 at 7.50 in</td><td>157 1/2 in</td><td>17 at 7.06 in</td><td>168 in</td></tr>
+</tbody>
+</table></div>
+
+Each extra riser costs exactly one more tread of floor space, 10 1/2 in here. If the hallway has that much to spare, the gentler stair is usually worth it.
 
 ## Sources
 

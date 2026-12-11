@@ -3,7 +3,7 @@ title: "Gravel Driveway Depth and Layers: How Much Stone to Order"
 description: "A durable gravel driveway is built in layers 8 to 12 inches deep in total. Layers, tons of stone per layer for common driveway sizes, and how to stop ruts."
 published: 2026-11-06
 tool: gravel
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **A new gravel driveway is usually built 8 to 12 inches deep in three layers: large crushed stone at the bottom, a middle layer of #57 stone, and a top layer of crusher run or similar dense-graded gravel that packs hard.** Each layer is about 4 inches, compacted before the next goes on. Over firm, well-drained soil you can sometimes go thinner; over soft clay, go deeper and use geotextile fabric.
@@ -79,6 +79,25 @@ The 8 to 12 inch range depends on what is underneath and what drives over it. Fi
 ## Crown, turnarounds and pads
 
 A crown that drops about 1/4 inch per foot from the center to each edge (about a 2% slope) is a common target; it sheds water without making the surface feel tilted. If your driveway has a turnaround, a parking pad or a wider apron at the street, treat each as its own rectangle, calculate it with the same three layers, and add the tons together. Curves are easiest to estimate by measuring the center line length and multiplying by the average width.
+
+## Depth or width: where the tonnage goes
+
+Total stone for an 80 ft driveway, built as three equal layers, with the same compaction allowances and weights as the table above:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Width</th><th>Total depth</th><th>Total stone</th></tr></thead>
+<tbody>
+<tr><td>12 ft</td><td>8 in</td><td>37.1 tons</td></tr>
+<tr><td>12 ft</td><td>10 in</td><td>46.3 tons</td></tr>
+<tr><td>10 ft</td><td>12 in</td><td>46.3 tons</td></tr>
+<tr><td>12 ft</td><td>12 in</td><td>55.6 tons</td></tr>
+<tr><td>14 ft</td><td>12 in</td><td>64.9 tons</td></tr>
+</tbody>
+</table></div>
+
+On a 12 ft driveway, 2 in less depth and 2 ft less width save the same 9.3 tons, so they are not equal trades. Cut width if you can live with a narrower lane. Cut depth only where the soil test hole shows firm, draining ground, because a lane that ruts has to be topped up again and again.
+
+Budget the top-ups too: one fresh inch of crusher run on this 12 × 80 ft driveway is about 5.1 tons, and 2 in is about 10.2 tons. Note that our gravel calculator adds no compaction allowance to clean stone by default; the 10% used here for the lower layers is an extra margin, so set it yourself if you want the same totals.
 
 ## Sources
 

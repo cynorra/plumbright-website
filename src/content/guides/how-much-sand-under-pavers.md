@@ -2,7 +2,7 @@
 title: "How Much Sand Do You Need Under Pavers?"
 description: "Pavers sit on a 1 inch layer of bedding sand over a compacted gravel base. How much sand and base to order for a patio, by size, in yards, tons and bags."
 published: 2026-10-30
-updated: 2026-11-18
+updated: 2026-12-11
 tool: gravel
 ---
 
@@ -85,6 +85,21 @@ Going from 1 in to 1 1/2 in uses half again as much sand, and it does not help: 
 ## Bags or bulk
 
 Bagged sand is convenient for a small repair or a walkway. For the 14 × 12 ft example above you would need 28 bags of 0.5 cu ft, and each bag has to be carried and cut open. Bulk sand by the half yard is delivered in one load and costs less per cubic foot, but you need a place to keep it dry and a way to move it. Cover the pile with a tarp so rain does not turn it into a heavy, wet mass before you screed it.
+
+## Order for the dug area, not the patio
+
+The size table above covers the paved surface only. If the base runs 6 in past every edge, as in the worked example, a small patio needs proportionally much more stone, and all of the soil has to go somewhere:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Patio</th><th>Dug area</th><th>Base for patio only</th><th>Base with 6 in margin</th><th>Soil to dig out</th></tr></thead>
+<tbody>
+<tr><td>10 × 10 ft</td><td>121 sq ft</td><td>2.13 tons</td><td>2.58 tons</td><td>2.8 yd³</td></tr>
+<tr><td>12 × 16 ft</td><td>221 sq ft</td><td>4.09 tons</td><td>4.71 tons</td><td>5.1 yd³</td></tr>
+<tr><td>20 × 20 ft</td><td>441 sq ft</td><td>8.52 tons</td><td>9.39 tons</td><td>10.2 yd³</td></tr>
+</tbody>
+</table></div>
+
+The margin adds about 21% to the base of a 10 × 10 ft patio and about 10% to a 20 × 20 ft one. Soil volume assumes a 7 1/2 in dig and is measured in the ground; once loosened it takes up more room, so tell the hauler it is an in-place figure. On most small patios you will move more dirt out than stone and sand in. Also note that our gravel calculator's sand preset adds 10%, so it will show a little more bedding sand than the table here.
 
 ## Sources
 

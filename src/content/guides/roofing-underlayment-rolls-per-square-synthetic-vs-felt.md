@@ -2,7 +2,7 @@
 title: "Roofing Underlayment Rolls per Square: Felt vs Synthetic"
 description: "How many rolls of 15 lb felt, 30 lb felt or synthetic underlayment you need: coverage after laps, rolls per square, waste and a worked 28 x 40 ft roof."
 published: 2026-11-11
-updated: 2026-11-18
+updated: 2026-12-11
 tool: roofing
 ---
 
@@ -62,6 +62,23 @@ Synthetic underlayment rolls are wider and cover more area per roll, and they ar
 ## Low slopes and special cases
 
 The method above assumes a conventional slope. Below 4:12 the code requires a different, more heavily lapped application, and valleys, eaves in cold climates and areas around chimneys may call for additional self-adhering membrane that is not part of this count. Add those areas separately and follow the product instructions and local code.
+
+## The same house at 3/12 takes twice the felt
+
+Roof pitch changes the roll count in two ways, and the second is the bigger one. For asphalt shingles on slopes from 2:12 up to 4:12, IRC underlayment rules call for a double layer of felt: a 19 in starter strip at the eave, then 36 in sheets that overlap the course below by 19 in. Each course then adds only 17 in of new coverage, so a 432 sq ft roll of 15 lb felt covers about 204 sq ft of roof, and a 30 lb roll about 102 sq ft.
+
+Take the same 28 × 40 ft footprint at 3/12. The roof area is 1,155 sq ft, smaller than the 1,297 sq ft at 7/12, and the order goes up anyway:
+
+<div class="table-wrap"><table>
+<thead><tr><th>15 lb felt</th><th>Roof area</th><th>Effective sq ft per roll</th><th>Rolls with 10% waste</th></tr></thead>
+<tbody>
+<tr><td>7/12, single layer</td><td>1,297 sq ft</td><td>408</td><td>4</td></tr>
+<tr><td>3/12, if wrongly counted as single</td><td>1,155 sq ft</td><td>408</td><td>4</td></tr>
+<tr><td>3/12, double layer</td><td>1,155 sq ft</td><td>204</td><td>7</td></tr>
+</tbody>
+</table></div>
+
+Synthetic products have their own low-slope instructions, often a wider lap, so take the figure from the label. Our roofing calculator counts rolls from area alone, without the double layer, so adjust by hand below 4:12.
 
 ## Sources
 
