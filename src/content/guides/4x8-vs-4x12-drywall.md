@@ -80,6 +80,18 @@ Keep butt joints away from the middle of a wall and from the corners of doors an
 
 A miscut 4 × 12 wastes more board than a miscut 4 × 8, and a cracked long sheet is harder to reuse. Measure twice for long pieces.
 
+## 4 × 12 sheets across 325 room sizes
+
+The count covers sheets for walls and ceiling of every room from 8 to 20 ft in 6 in steps, 8 ft high, walls hung horizontally, offcuts reused, doors and windows ignored.
+
+- 4 × 12 sheets used less board than 4 × 8 in 23% of rooms, the same in 11% and more in 66%.
+- In the typical room they used 48 sq ft more board.
+- Typical butt joint length fell from 72 ft to 28 ft.
+
+So in most of these rooms the long sheet does not save board. It buys less finishing work.
+
+This is a computer simulation of the cutting rules listed here, not a measurement from a job site. The code assumes square walls and counts no breakage or defects. Tapered edges and which end of an offcut was cut are not tracked.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

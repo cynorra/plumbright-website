@@ -94,6 +94,23 @@ The [tile calculator](/tile-calculator/) applies the factor for the layout you p
 
 Raise it when the tile is a clearance or end-of-line item, since you will not be able to buy more, or when several people will be cutting. You can lower it a little for a large, empty, square room laid in a straight grid by someone experienced, after a dry layout has shown where the cuts fall. A dry layout takes an hour: set out rows from the centre lines, shift the grid to avoid slivers at the walls, and count the cut pieces before opening the thinset. Check returns on unopened boxes before rounding up.
 
+## How often is 10% enough? A run over 3,721 room sizes
+
+The simulation laid a straight grid in every rectangle from 5 to 20 ft per side, in 3 in steps, with 1/8 in joints, starting in one corner and trying both tile directions. Offcuts are reused across the same wall when they are long enough.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Tile</th><th>Typical (median) waste</th><th>9 rooms in 10 stay under</th><th>Worst room</th><th>Rooms where 10% ran short</th></tr></thead>
+<tbody>
+<tr><td>12 × 12 in</td><td>3.2%</td><td>6.0%</td><td>11.6%</td><td>under 0.1%</td></tr><tr><td>12 × 24 in</td><td>3.8%</td><td>7.4%</td><td>25.3%</td><td>0.3%</td></tr><tr><td>24 × 24 in</td><td>7.1%</td><td>14.9%</td><td>35.5%</td><td>8.8%</td></tr>
+</tbody>
+</table>
+</div>
+
+For small tile, 10% covered the cuts in almost every room and the spare is your margin for breakage. For 24 × 24 in tile it did not cover them in about 1 room in 11, so lay out your own room before ordering.
+
+This is a computer simulation of the cutting rules listed here, not a measurement from a job site. The code assumes square walls and counts no breakage or defects. A directional or patterned tile reuses fewer offcuts than this.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

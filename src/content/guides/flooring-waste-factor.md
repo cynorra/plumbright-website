@@ -100,6 +100,23 @@ See [boxes of vinyl plank by room size](/guides/how-many-boxes-of-vinyl-plank-fl
 
 Write the percentage you used on the order, so a later top-up starts from the same assumption.
 
+## What room size does to plank waste
+
+The simulation covered the same 3,721 rooms with 48 × 7 in planks: offcuts start the next row when they are at least 8 in, end joints are staggered at least 8 in, and the last row is ripped from a whole plank.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Shorter side of room</th><th>Typical waste</th><th>9 rooms in 10 stay under</th><th>Rooms needing more than 7%</th></tr></thead>
+<tbody>
+<tr><td>5 to 8 ft</td><td>5.8%</td><td>9.8%</td><td>6.8%</td></tr><tr><td>8 to 12 ft</td><td>4.0%</td><td>6.7%</td><td>0.9%</td></tr><tr><td>12 to 20 ft</td><td>2.9%</td><td>4.6%</td><td>none</td></tr>
+</tbody>
+</table>
+</div>
+
+Small rooms waste a larger share. These figures cover cutting only, so add your own allowance for damaged boards and future repairs.
+
+This is a computer simulation of the cutting rules listed here, not a measurement from a job site. The code assumes square walls and counts no breakage or defects.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

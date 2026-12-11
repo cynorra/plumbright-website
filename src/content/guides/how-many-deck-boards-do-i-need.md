@@ -80,6 +80,14 @@ The [deck calculator](/deck-calculator/) plans rows, reuses offcuts of 2 ft or m
 
 Sight down each board and set aside the badly twisted ones while the store will still swap them. Check actual width on a few, because a nominal 6 in board can differ slightly between products and that changes the row count on a wide deck. For composite, order colour boards from one batch, ask how far it expands with heat and leave end gaps accordingly. Stack lumber flat and off the ground, and do not leave wrapped composite bent over an uneven pile.
 
+## If short stubs are not allowed
+
+The table above reuses any offcut of 2 ft or more. A second simulation was stricter: no piece in a row shorter than 32 in, so each one reaches three joists 16 in apart, joints staggered from row to row, and one stock length for the whole deck. It packed 26 rows for every deck length from 8 to 20 ft in whole feet.
+
+Under those rules, buying shorter boards than the deck is long never wasted less than buying the shortest board that spans it. On a 14 ft deck, the saving from 12 ft boards disappears, and 16 ft boards at 14% waste are as good as anything. Decide how short a piece you will accept before choosing the length.
+
+This is a computer simulation of those cutting rules, not a measurement from a job site, and a hand-planned layout may do better.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

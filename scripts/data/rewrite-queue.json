@@ -1,6 +1,10 @@
 {
   "lastPushed": "2026-12-11",
   "queue": [
+    "tile-waste-factor-by-layout",
+    "flooring-waste-factor",
+    "4x8-vs-4x12-drywall",
+    "how-many-deck-boards-do-i-need",
     "thinset-mortar-coverage-per-bag-trowel-notch-guide",
     "deck-mud-calculator-coverage-chart-shower-pan",
     "wallpaper-accent-wall-pattern-drop-waste-guide",
@@ -36,10 +40,8 @@
     "concrete-footing-depth-and-width",
     "roofing-underlayment-rolls-per-square-synthetic-vs-felt",
     "roof-pitch-multiplier-chart",
-    "tile-waste-factor-by-layout",
     "stair-baluster-spacing-how-many-balusters",
     "how-many-rolls-of-wallpaper-do-i-need",
-    "how-many-deck-boards-do-i-need",
     "how-to-calculate-stair-stringer-length",
     "drip-edge-calculator-how-many-pieces-for-roof",
     "how-many-bricks-per-square-foot",
@@ -51,13 +53,15 @@
     "how-much-mulch-do-i-need",
     "how-much-does-a-cubic-yard-of-gravel-weigh",
     "how-much-carpet-do-i-need",
-    "4x8-vs-4x12-drywall",
     "how-much-paint-for-kitchen-cabinets",
     "gravel-driveway-depth-and-layers",
-    "how-many-sheets-of-drywall-for-a-12x12-room",
-    "flooring-waste-factor"
+    "how-many-sheets-of-drywall-for-a-12x12-room"
   ],
   "ready": [
+    "tile-waste-factor-by-layout",
+    "flooring-waste-factor",
+    "4x8-vs-4x12-drywall",
+    "how-many-deck-boards-do-i-need",
     "deck-mud-calculator-coverage-chart-shower-pan",
     "wallpaper-accent-wall-pattern-drop-waste-guide",
     "rebar-spacing-and-size-for-concrete-slabs",
@@ -93,10 +97,8 @@
     "concrete-footing-depth-and-width",
     "roofing-underlayment-rolls-per-square-synthetic-vs-felt",
     "roof-pitch-multiplier-chart",
-    "tile-waste-factor-by-layout",
     "stair-baluster-spacing-how-many-balusters",
     "how-many-rolls-of-wallpaper-do-i-need",
-    "how-many-deck-boards-do-i-need",
     "how-to-calculate-stair-stringer-length",
     "drip-edge-calculator-how-many-pieces-for-roof",
     "how-many-bricks-per-square-foot",
@@ -108,11 +110,9 @@
     "how-much-mulch-do-i-need",
     "how-much-does-a-cubic-yard-of-gravel-weigh",
     "how-much-carpet-do-i-need",
-    "4x8-vs-4x12-drywall",
     "how-much-paint-for-kitchen-cabinets",
     "gravel-driveway-depth-and-layers",
-    "how-many-sheets-of-drywall-for-a-12x12-room",
-    "flooring-waste-factor"
+    "how-many-sheets-of-drywall-for-a-12x12-room"
   ],
   "nextDate": "2026-12-11",
   "step": 0
