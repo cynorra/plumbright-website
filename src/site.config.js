@@ -44,7 +44,7 @@ export const AUTHOR = {
   linkedin: "https://www.linkedin.com/in/ernsmsr/",
   github: "https://github.com/cynorra",
   shortBio:
-    "Computer engineer (M.Sc. student at Kocaeli University, B.Sc. Düzce University) with a double major in industrial engineering, and a former industrial engineer at a building and construction factory. Dedicated to developing accurate, open-formula construction calculators and technical planning guides.",
+    "Computer engineer (M.Sc. Kocaeli University, B.Sc. Düzce University) with a double major in industrial engineering, and a former industrial engineer at a building and construction factory. Dedicated to developing accurate, open-formula construction calculators and technical planning guides.",
 };
 
 export const NAV = [

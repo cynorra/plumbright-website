@@ -69,14 +69,14 @@ const principles = [
     </div>
   </section>
 
-  <!-- FEATURED EDITORIAL & FIELD GUIDES -->
+  <!-- FEATURED GUIDES -->
   {allGuides.length > 0 && (
     <section aria-labelledby="featured-guides-h" class="mx-auto max-w-6xl px-4 py-14">
       <div class="flex flex-wrap items-baseline justify-between gap-4 border-b pb-4">
         <div>
           <div class="flex items-center gap-2 mb-1">
             <span class="inline-block size-2 rounded-full bg-brand animate-pulse"></span>
-            <span class="text-xs font-bold uppercase tracking-wider text-brand">Featured Field Analysis</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand">Featured guides</span>
           </div>
           <h2 id="featured-guides-h" class="text-3xl font-extrabold">Latest guides</h2>
           <p class="text-muted-foreground mt-1 text-sm">Formulas, installation allowances and worked examples for common material estimates.</p>
@@ -99,7 +99,7 @@ const principles = [
                 loading="eager"
               />
               <div class="absolute top-3 left-3 bg-brand text-brand-foreground text-xs font-extrabold px-3 py-1 rounded-full shadow-xs uppercase tracking-wider">
-                Featured Lead Article
+                Latest guide
               </div>
               <div class="absolute bottom-3 right-3 bg-slate-950/80 backdrop-blur-xs text-white text-[11px] font-mono px-2.5 py-1 rounded border border-white/10">
                 {getReadTime(leadGuide.body)} min read
@@ -136,7 +136,7 @@ const principles = [
                   </div>
                 </div>
                 <a href={`/guides/${leadGuide.id}/`} class="text-sm font-bold text-brand group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
-                  Read complete analysis <span>→</span>
+                  Read guide <span>→</span>
                 </a>
               </div>
             </div>
@@ -396,7 +396,7 @@ const principles = [
       <div>
         <h2 id="who-h" class="text-2xl font-extrabold">Written & Maintained by {AUTHOR.name}</h2>
         <p class="text-muted-foreground mt-2 max-w-[68ch] text-sm leading-relaxed">
-          {SITE.name} is founded and written by <a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a>. Eren holds a B.Sc. in Computer Engineering from Düzce University, is an M.Sc. student in Computer Engineering at Kocaeli University, and is completing a double major in Industrial Engineering. He has also worked as an industrial engineer at a building and construction factory.
+          {SITE.name} is founded and written by <a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a>. Eren holds a B.Sc. from Düzce University in Computer Engineering with a double major in Industrial Engineering, and an M.Sc. in Computer Engineering from Kocaeli University. He has also worked as an industrial engineer at a building and construction factory, and has completed internships.
         </p>
         <div class="mt-3 flex gap-4 text-xs font-medium">
           <a href={`/author/${AUTHOR.slug}/`} class="text-brand hover:underline">Full Author Bio & Verification →</a>
