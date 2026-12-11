@@ -23,7 +23,7 @@ The 2021 International Residential Code, Table R507.7, for wood decking:
 </table>
 </div>
 
-A diagonal board crosses a longer gap between joists, hence the tighter figure. Composite and PVC boards follow their maker's rating, which can be shorter for stairs and angled layouts and is tied to the warranty.
+Those figures assume each board runs across at least three joists. A short board resting on only two, as can happen in a picture frame, a landing or a narrow step, is limited more tightly: county guides based on this table show 12 in square and 8 in diagonal for 5/4 wood, and 24 and 18 in for 2x. A diagonal board crosses a longer gap between joists, hence the tighter figure. Composite and PVC boards follow their maker's rating, which can be shorter for stairs and angled layouts and is tied to the warranty.
 
 ## The joist must still make the span
 
