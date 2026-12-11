@@ -5,50 +5,12 @@ published: 2026-11-08
 updated: 2026-12-11
 tool: concrete
 ---
-**Standard concrete sidewalks for residential foot traffic are typically 4 inches thick, requiring a minimum 4-inch compacted gravel base for drainage and stability.** Where the walk crosses a driveway or carries light vehicles, 6 inches is the common choice (the [slab thickness guide](/guides/concrete-slab-thickness/) lists thickness by use). Always account for a 10% waste factor in material calculations and check your local sidewalk specification for base depth.
 
-## Calculating Concrete Volume for Sidewalks
+**A residential sidewalk is typically 4 inches thick on about 4 inches of compacted gravel; where it crosses a driveway or carries vehicles, 6 inches is the common choice.** Your town's sidewalk specification overrides these figures, especially for a public walk.
 
-Accurately estimating the concrete and gravel needed for a sidewalk project begins with understanding volume calculations. Concrete is typically ordered by the cubic yard (cu yd) or purchased in bags, while gravel is often measured in cubic yards or tons.
+## Thickness and bags per 10 feet
 
-The fundamental formula for calculating volume is:
-
-**Volume = Length × Width × Thickness**
-
-To use this formula effectively for concrete, all dimensions must be in feet. If your measurements are in inches, convert them to feet by dividing by 12.
-
-1.  **Determine Dimensions:**
-    *   Measure the total **Length (L)** of your sidewalk in feet.
-    *   Measure the desired **Width (W)** of your sidewalk in feet.
-    *   Determine the required **Thickness (T)** of the concrete slab in inches, then convert to feet (e.g., 4 inches = 4/12 = 0.333 feet; 6 inches = 6/12 = 0.5 feet).
-
-2.  **Calculate Cubic Feet (cu ft):**
-    *   `Concrete Volume (cu ft) = L (ft) × W (ft) × T (ft)`
-
-3.  **Convert to Cubic Yards (cu yd):**
-    *   Since there are 27 cubic feet in 1 cubic yard, divide your total cubic feet by 27.
-    *   `Concrete Volume (cu yd) = Concrete Volume (cu ft) / 27`
-
-4.  **Calculate Gravel Base Volume:**
-    *   The gravel base calculation uses the same formula, but with the gravel depth. A minimum 4-inch (0.333 ft) compacted gravel base is recommended for most sidewalks.
-    *   `Gravel Volume (cu ft) = L (ft) × W (ft) × Gravel Depth (ft)`
-    *   `Gravel Volume (cu yd) = Gravel Volume (cu ft) / 27`
-
-5.  **Account for Waste:**
-    *   Always add a 10% waste factor to your total concrete and gravel volume to cover spills, uneven subgrades, and measurement discrepancies.
-    *   `Total Material Needed = Calculated Volume × 1.10`
-
-6.  **Determine Concrete Bags (if not ordering by cubic yard):**
-    *   Standard concrete bags yield different volumes:
-        *   50 lb bag ≈ 0.375 cu ft
-        *   60 lb bag ≈ 0.45 cu ft
-        *   80 lb bag ≈ 0.60 cu ft
-    *   `Number of Bags = Total Concrete Volume (cu ft, including waste) / Bag Yield (cu ft/bag)`
-    *   Always round up to the nearest whole bag. For more details on bag yields, refer to our guide on [40 lb vs 60 lb vs 80 lb Concrete Bags: Yield and Cost](/guides/concrete-bag-sizes-40-60-80-lb/).
-
-## Sidewalk Thickness & Base Requirements Decision Matrix
-
-The appropriate concrete thickness and gravel base depth depend on the intended use and expected loads. This matrix provides standard recommendations for common sidewalk applications, assuming a standard 3-foot wide path. All bag counts include a 10% waste factor.
+For a 3 ft wide walk, with 10% waste:
 
 <div class="table-wrap">
 <table>
@@ -95,83 +57,9 @@ The appropriate concrete thickness and gravel base depth depend on the intended 
 </table>
 </div>
 
-*Note: Concrete Volume (cu ft per linear foot) is calculated for a 3-foot wide sidewalk. For different widths, adjust accordingly. Bag counts are rounded up.*
+## Other widths
 
-## Worked Example: Residential Sidewalk with Driveway Crossing
-
-This example calculates the materials for a 50-foot long, 3-foot wide residential sidewalk that includes a 10-foot section crossing a driveway.
-
-**Project Specifications:**
-*   Total Length: 50 ft
-*   Width: 3 ft
-*   Standard Sidewalk Section: 40 ft (50 ft - 10 ft)
-    *   Thickness: 4 inches (0.333 ft)
-    *   Gravel Base: 4 inches (0.333 ft)
-*   Driveway Crossing Section: 10 ft
-    *   Thickness: 6 inches (0.5 ft)
-    *   Gravel Base: 6 inches (0.5 ft)
-
-**Step 1: Calculate Concrete Volume for Standard Section (40 ft)**
-*   `Volume (cu ft) = Length × Width × Thickness`
-*   `Volume = 40 ft × 3 ft × 0.333 ft = 39.96 cu ft` (approx. 40 cu ft)
-
-**Step 2: Calculate Concrete Volume for Driveway Crossing Section (10 ft)**
-*   `Volume (cu ft) = Length × Width × Thickness`
-*   `Volume = 10 ft × 3 ft × 0.5 ft = 15 cu ft`
-
-**Step 3: Calculate Total Concrete Volume (before waste)**
-*   `Total Concrete = 40 cu ft + 15 cu ft = 55 cu ft`
-
-**Step 4: Apply 10% Waste Factor to Concrete**
-*   `Concrete with Waste = 55 cu ft × 1.10 = 60.5 cu ft`
-
-**Step 5: Convert Total Concrete to Cubic Yards**
-*   `Concrete (cu yd) = 60.5 cu ft / 27 cu ft/cu yd = 2.24 cu yd`
-*   You would order **2.5 cubic yards** of ready-mix concrete.
-
-**Step 6: Calculate Number of Concrete Bags (if using 80 lb bags)**
-*   `Number of Bags = 60.5 cu ft / 0.60 cu ft/bag = 100.83 bags`
-*   Round up: You would need **101 (80 lb) bags** of concrete.
-
-**Step 7: Calculate Gravel Volume for Standard Section (40 ft)**
-*   `Gravel Volume (cu ft) = 40 ft × 3 ft × 0.333 ft = 39.96 cu ft` (approx. 40 cu ft)
-
-**Step 8: Calculate Gravel Volume for Driveway Crossing Section (10 ft)**
-*   `Gravel Volume (cu ft) = 10 ft × 3 ft × 0.5 ft = 15 cu ft`
-
-**Step 9: Calculate Total Gravel Volume (before waste)**
-*   `Total Gravel = 40 cu ft + 15 cu ft = 55 cu ft`
-
-**Step 10: Apply 10% Waste Factor to Gravel**
-*   `Gravel with Waste = 55 cu ft × 1.10 = 60.5 cu ft`
-
-**Step 11: Convert Total Gravel to Cubic Yards**
-*   `Gravel (cu yd) = 60.5 cu ft / 27 cu ft/cu yd = 2.24 cu yd`
-*   You would order **2.5 cubic yards** of gravel.
-
-**Step 12: Determine Total Excavation Depth**
-*   Standard Section: 4 inches concrete + 4 inches gravel = 8 inches total excavation.
-*   Driveway Section: 6 inches concrete + 6 inches gravel = 12 inches total excavation.
-*   Ensure your excavation accounts for the deepest section and local frost line requirements to prevent cracking and heaving. Frost depth also affects footings and posts; see [concrete footing depth and width](/guides/concrete-footing-depth-and-width/). A sidewalk slab on grade is not sized to the frost line, so follow your local sidewalk specification.
-
-For quick calculations, use our online [concrete calculator](/concrete-calculator/).
-
-## Essential Considerations for Durable Sidewalk Construction
-
-Beyond thickness, several factors contribute to a long-lasting concrete sidewalk:
-
-1.  **Subgrade Preparation:** Proper excavation and compaction of the underlying soil are critical. Remove all organic matter, level the area, and compact the subgrade thoroughly to prevent settling.
-2.  **Gravel Base:** A well-compacted gravel base (typically 4-6 inches of crushed stone) provides drainage, distributes loads evenly, and acts as a capillary break to prevent moisture from wicking up into the concrete.
-3.  **Reinforcement:** For sidewalks, especially those crossing driveways or in areas with expansive soils, reinforcement is a good idea. light reinforcement such as #3 rebar (3/8-inch diameter) at 18 to 24 inches on center, or welded wire mesh, is common practice and can help hold cracks tight; it does not prevent cracking. Ensure reinforcement is properly supported in the middle of the slab thickness. Learn more about [Rebar Spacing & Size for Concrete Slabs & Patios: #3 vs #4 Grid](/guides/rebar-spacing-and-size-for-concrete-slabs/).
-4.  **Formwork:** Use sturdy forms (e.g., 2x4s or 2x6s) securely staked and braced to hold the concrete's weight without bowing.
-5.  **Expansion and Control Joints:**
-    *   **Expansion joints:** Full-depth joints (typically 1/2-inch thick asphalt-impregnated fiberboard) should be placed where the sidewalk abuts existing structures (house, driveway, curb); long runs may need more, so follow your local specification.
-    *   **Control joints (contraction joints):** These are saw-cut or grooved into the concrete to create weakened planes, encouraging cracks to form neatly along these lines rather than randomly. A common rule is to space them no farther apart than 2 to 3 times the slab thickness in inches, expressed in feet (8 to 12 feet for a 4-inch slab), and sidewalks are often jointed about as far apart as they are wide, so 4 to 5 feet for a typical walk. The cut should be about 1/4 of the slab's thickness deep.
-6.  **Curing:** Proper curing is essential for concrete strength and durability. Keep the concrete moist for at least 7 days after pouring by covering it with plastic sheeting, wet burlap, or applying a liquid curing compound. This prevents rapid drying and allows the concrete to achieve its full strength.
-
-## Wider walks and joint counts
-
-The chart above is for a 3 ft walk. Here are 4 in thick walks of other widths per 10 linear feet, 10% waste included:
+4 in thick, per 10 linear feet, 10% waste:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Width</th><th>Concrete</th><th>80 lb bags</th></tr></thead>
@@ -182,7 +70,40 @@ The chart above is for a 3 ft walk. Here are 4 in thick walks of other widths pe
 </tbody>
 </table></div>
 
-Mark control joints on the forms before the truck or the first bag. With panels 5 ft long, a 20 ft walk needs 3 cut joints, a 50 ft walk 9 and a 100 ft walk 19. For a 3 ft walk, 4 ft panels sit closer to square, which means 4, 12 and 24 joints. Stretch or shrink the panels slightly so a joint lands where the walk changes width or meets a driveway.
+## Worked example: 50 ft walk with a driveway crossing
+
+40 ft at 4 in and 10 ft at 6 in, 3 ft wide.
+
+1. Concrete: 40 × 3 × 1/3 = 40 cu ft, plus 10 × 3 × 0.5 = 15 cu ft, for 55 cu ft.
+2. With 10% waste: 60.5 cu ft, or 2.24 cu yd.
+3. Order: about **2.5 cu yd** of ready-mix. In bags it would be 101 bags of 80 lb, which is a lot of hand mixing for one pour.
+4. Gravel at the same depths is also 55 cu ft before waste and compaction; order about 2.5 cu yd.
+5. Excavation: 8 in on the walk, 12 in at the crossing.
+
+## Control joints
+
+Joints decide where the slab cracks. For a 3 to 5 ft walk, 4 to 5 ft panels are usual. With 5 ft panels a 20 ft walk needs 3 joints, a 50 ft walk 9 and a 100 ft walk 19. Cut or groove them about a quarter of the slab depth, and put an expansion joint where the walk meets a house, driveway or curb.
+
+## Base and curing
+
+- Strip organic soil and compact the ground before the gravel goes in.
+- Slope the surface slightly, so water runs off and away from the house.
+- Mesh or #3 bar helps hold cracks tight at crossings; it does not prevent them. See the [rebar guide](/guides/rebar-spacing-and-size-for-concrete-slabs/).
+- Keep the concrete damp or covered for about 7 days.
+
+Compare bag sizes in the [concrete bag guide](/guides/concrete-bag-sizes-40-60-80-lb/) or run your own sizes in the [concrete calculator](/concrete-calculator/). Thickness for other uses is in the [slab thickness guide](/guides/concrete-slab-thickness/).
+
+## How the pour day goes
+
+Set forms to finished height and check the slope before any concrete arrives, because there is no time to fix them afterwards. Dampen the gravel so it does not draw water out of the mix. Place concrete from the far end, strike it off along the form tops, then float. Wait until surface water has gone before edging, jointing and giving it a broom texture for grip; finishing while water is still on top weakens the surface and can make it flake later.
+
+With ready-mix, have helpers and wheelbarrows ready, since a truck will not wait long without charging. With bags, pour one section at a time up to a joint, so that any pause falls where a joint was planned anyway.
+
+**Weather matters.** In hot, windy conditions the surface dries faster than you can finish it, so start early and cover it. Do not pour on frozen ground, and protect fresh concrete if freezing temperatures are expected.
+
+## Check before ordering
+
+Ask whether the walk is on your property or in the public right-of-way. A public sidewalk often needs a permit, a set width and slope, and an inspection of the forms before the pour.
 
 ## Sources
 

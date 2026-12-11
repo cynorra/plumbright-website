@@ -5,47 +5,10 @@ published: 2026-11-04
 updated: 2026-12-11
 tool: brick
 ---
-**To calculate the number of retaining wall blocks needed, determine the total face area of the wall (length x height), divide by the face area of a single block, and add one full course for the buried starter layer. Account for capstones separately by dividing the wall's linear length by the capstone's length. Always include a 10% waste factor for cuts and breakage, and estimate gravel and geogrid based on wall dimensions and manufacturer specifications.**
 
-Accurate material estimation for retaining walls requires more than just a simple area calculation. Factors like the essential buried starter course, distinct capstone dimensions, the volume of gravel for a stable base, and the linear footage of geogrid reinforcement for taller walls significantly impact the final material count. 
+**Blocks = (courses including one buried) × (blocks per course), plus about 10% for cuts and breakage. Capstones = wall length ÷ cap length.** A 20 ft wall with 3 ft exposed, in 16 × 6 in blocks, takes 7 courses of 15 blocks: 105, or **116 with 10% extra**, and 22 caps.
 
-## Counting Blocks by Course and Face Area
-
-Estimating retaining wall materials involves calculating the quantity of standard blocks, capstones, gravel for the base, and geogrid reinforcement. Each component requires a specific approach to ensure accuracy.
-
-1.  **Standard Retaining Wall Blocks:**
-    *   **Total Wall Face Area (sq ft):** Multiply the wall's total length (in feet) by its exposed height (in feet).
-    *   **Single Block Face Area (sq ft):** Convert the block's length and height from inches to feet, then multiply them. For example, a 16-inch long x 6-inch high block has a face area of (16/12) ft * (6/12) ft = 1.333 ft * 0.5 ft = 0.6665 sq ft.
-    *   **Blocks per Square Foot:** Divide 1 by the single block face area. (e.g., 1 / 0.6665 sq ft = 1.5 blocks/sq ft).
-    *   **Initial Block Count:** Multiply the total wall face area by the blocks per square foot.
-    *   **Buried Starter Course:** Add one full course of blocks to the initial count. This course is typically buried below grade for stability and is not part of the exposed height calculation. Calculate this by dividing the total wall length by the block length (in feet).
-    *   **Total Standard Blocks:** Sum the initial block count and the buried starter course blocks.
-    *   **Waste Allowance:** Add 10% to the total standard blocks for cuts, breakage, and future repairs.
-
-2.  **Capstones:**
-    *   **Linear Feet of Capstones:** This is simply the total length of the wall (in feet).
-    *   **Single Capstone Length (ft):** Convert the capstone's length from inches to feet (e.g., a 12-inch long capstone is 1 ft).
-    *   **Capstones Needed:** Divide the linear feet of capstones by the single capstone length.
-    *   **Waste Allowance:** Add 10% to the capstone count.
-
-3.  **Gravel Base:**
-    *   **Trench Dimensions:** Determine the desired width and depth of the gravel base. A common recommendation is 18 inches wide and 6 inches deep for a typical residential wall.
-    *   **Volume per Linear Foot (cu ft):** Multiply the trench width (in feet) by the trench depth (in feet) by 1 linear foot. (e.g., (18/12) ft * (6/12) ft * 1 ft = 1.5 ft * 0.5 ft * 1 ft = 0.75 cu ft/linear ft).
-    *   **Total Gravel Volume (cu ft):** Multiply the volume per linear foot by the total wall length (in feet).
-    *   **Convert to Cubic Yards:** Divide the total cubic feet by 27 (since 1 cubic yard = 27 cubic feet).
-    *   **Waste Allowance:** Add 10% to the total gravel volume.
-
-4.  **Geogrid Reinforcement:**
-    *   **Geogrid Spacing:** Consult the block manufacturer's specifications or local building codes. Where geogrid is required, it is typically installed every 2 to 3 courses; short walls often need none.
-    *   **Number of Geogrid Layers:** Divide the total wall height (including the buried course) by the geogrid spacing (in feet), then round up to the nearest whole number.
-    *   **Total Geogrid Length (linear feet):** Multiply the number of geogrid layers by the total wall length (in feet). Geogrid typically comes in rolls of specific widths (e.g., 4 ft, 6 ft). Ensure the calculated length accounts for the required embedment depth behind the wall.
-    *   **Waste Allowance:** Add 10% to the total geogrid length.
-
-For more complex projects or specific block types, consider using a dedicated [brick calculator](/brick-calculator/) to streamline these calculations.
-
-## Blocks, Caps and Gravel by Wall Height
-
-The following table provides common dimensions and calculation factors for typical retaining wall blocks and materials. Dimensions are nominal; always verify actual block sizes from your supplier.
+## Block and cap sizes
 
 <div class="table-wrap"><table>
 <thead>
@@ -103,55 +66,23 @@ The following table provides common dimensions and calculation factors for typic
 </tbody>
 </table></div>
 
-## Example: A 20 ft Wall, Three Feet Tall
+Use the face size of the block you are actually buying; nominal sizes differ between systems.
 
-This example estimates materials for a retaining wall that is 20 feet long and 3 feet exposed height, using standard 16" L x 8" D x 6" H blocks and 12" L x 8" D x 3" H capstones. We'll assume a 6-inch deep gravel base. A 3 ft wall often needs no geogrid, but this example includes it, spaced every 2 courses, to show the math; use your block maker's spacing, or skip this step if the instructions do not call for geogrid at this height.
+## Worked example: 20 ft long, 3 ft exposed
 
-**1. Standard Retaining Wall Blocks:**
-*   **Exposed Wall Face Area:** 20 ft (length) * 3 ft (height) = 60 sq ft.
-*   **Blocks per Square Foot (from table):** 1.5 blocks/sq ft.
-*   **Initial Block Count:** 60 sq ft * 1.5 blocks/sq ft = 90 blocks.
-*   **Buried Starter Course:** 20 ft (length) / (16/12 ft per block) = 20 ft / 1.333 ft = 15 blocks.
-*   **Subtotal Standard Blocks:** 90 + 15 = 105 blocks.
-*   **With 10% Waste:** 105 blocks * 1.10 = 115.5 blocks. **Round up to 116 standard blocks.**
+1. **Per course:** 20 ft × 12 ÷ 16 in = 15 blocks.
+2. **Courses:** 36 in ÷ 6 in = 6, plus 1 buried = 7.
+3. **Blocks:** 105, plus 10% = **116**.
+4. **Caps:** 20 caps of 12 in, plus 10% = **22**.
+5. **Base gravel:** 18 in wide × 6 in deep × 20 ft = 15 cu ft; with 10%, 0.61 cu yd.
 
-**2. Capstones:**
-*   **Linear Feet of Capstones:** 20 ft.
-*   **Capstones per Linear Foot (from table):** 1.0 capstone/linear ft.
-*   **Subtotal Capstones:** 20 ft * 1.0 capstone/linear ft = 20 capstones.
-*   **With 10% Waste:** 20 capstones * 1.10 = 22 capstones. **Round up to 22 capstones.**
+## Drainage stone behind the wall
 
-**3. Gravel Base:**
-*   **Trench Dimensions:** 18 inches wide (1.5 ft) x 6 inches deep (0.5 ft).
-*   **Gravel Volume per Linear Foot (from table):** 0.75 cu ft/linear ft.
-*   **Total Gravel Volume (cu ft):** 20 ft (length) * 0.75 cu ft/linear ft = 15 cu ft.
-*   **Convert to Cubic Yards:** 15 cu ft / 27 cu ft/yard = 0.555 cubic yards.
-*   **With 10% Waste:** 0.555 cubic yards * 1.10 = 0.61 cubic yards. **Round up to 0.75 cubic yards (or 1 cubic yard, as suppliers often sell in full or half-yard increments).**
-
-**4. Geogrid Reinforcement:**
-*   **Total Wall Height (including buried course):** 3 ft (exposed) + 0.5 ft (buried course height, assuming 6" block) = 3.5 ft.
-*   **Geogrid Spacing:** Every 2 courses. Since blocks are 6" high, 2 courses = 12" or 1 ft spacing.
-*   **Number of Geogrid Layers:** 3.5 ft (total height) / 1 ft (spacing) = 3.5 layers. **Round up to 4 layers.**
-*   **Total Geogrid Length (assuming 4 ft embedment):** 4 layers * 20 ft (wall length) * 4 ft (embedment) = 320 sq ft. If geogrid is sold by linear foot of roll (e.g., 4 ft wide roll), then 4 layers * 20 ft = 80 linear feet of 4 ft wide geogrid roll.
-*   **With 10% Waste:** 80 linear feet * 1.10 = 88 linear feet. **Round up to 90 linear feet of 4 ft wide geogrid.**
-
-**Summary of Materials for a 20 ft long, 3 ft high wall:**
-*   **Standard Retaining Wall Blocks:** 116
-*   **Capstones:** 22
-*   **Gravel Base:** 1 cubic yard
-*   **Geogrid (4 ft wide):** 90 linear feet
-
-## Buried Course, Geogrid and Spare Blocks
-
-A 10% waste allowance is a critical buffer for any construction project, especially with retaining walls. Blocks can chip or break during transport, handling, or cutting. It is always better to have a few extra blocks on hand than to halt a project waiting for a small reorder.
-
- The trench for the gravel base should be excavated to a depth that accommodates the gravel layer and the buried starter course, so the first course sits fully below grade. This depth helps prevent the wall from shifting or settling. For the gravel and sand layers under a block course, see the [paver base depth guide](/guides/paver-base-depth-sand-and-crushed-stone-layers/); for a wall that holds back soil, follow your block manufacturer's base specification. The gravel base itself must be compacted thoroughly and perfectly level to provide a uniform foundation for the first course of blocks.
-
-Geogrid reinforcement is usually required for taller walls (many manufacturers start at about 3 to 4 feet, some lower) or walls supporting a slope, a driveway or other loads. Walls over 4 feet are often regulated and may need a permit or an engineer. It is laid horizontally between courses and extends back into the compacted soil behind the wall, creating a reinforced soil mass that resists lateral pressure. Always follow the manufacturer's guidelines for geogrid type, spacing, and embedment length to ensure structural integrity.
+This is often the largest stone order and the easiest to forget. Many block systems call for a column of clean drainage stone about 12 in wide behind the blocks, with a drain pipe at the bottom. For this wall, 1 ft × 3 ft × 20 ft = 60 cu ft, or about **2.4 cu yd with 10% waste**, roughly four times the base gravel. Check your system's detail for the width and fabric.
 
 ## The buried course weighs more on low walls
 
-For a 20 ft wall of 16 × 6 in blocks, one course is 15 blocks:
+For a 20 ft wall of 16 × 6 in blocks:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Exposed height</th><th>Courses incl. buried</th><th>Blocks</th><th>With 10% extra</th><th>Share that is buried</th></tr></thead>
@@ -162,10 +93,28 @@ For a 20 ft wall of 16 × 6 in blocks, one course is 15 blocks:
 </tbody>
 </table></div>
 
-On a 1 ft garden wall, leaving the buried course out of the order leaves you a third short. Running bond also needs half blocks at the ends of every other course; if your system has no half unit, add one cut block for each of those courses and check that the 10% covers it.
+On a 1 ft garden wall, leaving the buried course out leaves you a third short. Running bond also needs half blocks at the ends of every other course.
+
+## Geogrid and permits
+
+Geogrid is usually required on taller walls (many makers start around 3 to 4 ft, some lower) and where the wall holds a slope or a driveway; short walls often need none. Spacing and length come from the block maker or an engineer. As a counting illustration only: 4 layers on a 20 ft wall, reaching 4 ft back, is 80 linear ft of a 4 ft roll. Walls over 4 ft are often regulated and may need a permit or an engineered design.
+
+## Getting the base right
+
+Dig for the gravel plus the buried course, compact the soil, then compact and level the base. Every error in the first course repeats up the wall. Call 811 before you dig. The [brick and block calculator](/brick-calculator/) helps with other block sizes, and the [paver base guide](/guides/paver-base-depth-sand-and-crushed-stone-layers/) covers compacting stone in layers.
+
+## Questions that change the design, not just the count
+
+**What sits above the wall?** A driveway, parked car, shed or a slope rising behind the wall adds load. A wall that is fine beside a flat lawn may need geogrid or an engineer there.
+
+**How tall is it really?** Many codes measure from the bottom of the footing or base, so the buried course counts. A wall that looks 3 1/2 ft tall can be over a 4 ft permit limit.
+
+**Where does the drain pipe go?** It has to come out somewhere lower, at an end or through the face. Without an outlet the stone column fills with water.
+
+**Does the ground slope along the wall?** Then the base is stepped in whole block heights, with each step still buried. Count the courses for each section separately instead of using one height for the whole length, and add a few blocks for the steps.
+
+**Two walls close together?** Terraces can load each other. Do not assume two short walls behave like two separate ones without checking the spacing rule for your block system.
 
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-- [Brick Industry Association, Technical Note 10: Dimensioning and Estimating Brick Masonry](https://gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf), Brick Industry Association. Units per square foot and mortar per 1,000 units.
-- [Quikrete, Mason Mix 1136 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Mason%20Mix%201136.pdf), Quikrete. Yield and coverage of a bagged masonry mortar mix.
