@@ -6,7 +6,7 @@ tool: mulch
 updated: 2026-12-11
 ---
 
-**Spread wood chip or shredded bark mulch 3 to 4 inches deep on well-drained soil and 2 to 3 inches on heavy clay, and keep it at least 6 inches away from tree trunks.** That's the guidance from Iowa State University Extension. Deeper than that keeps the soil too wet and cuts off air to the roots.
+**Spread wood chip or shredded bark mulch 3 to 4 inches deep on well-drained soil, 2 to 3 inches on heavy clay, and keep it at least 6 inches from tree trunks.** That is Iowa State University Extension's guidance.
 
 ## Depth by situation
 
@@ -22,19 +22,17 @@ updated: 2026-12-11
 </table>
 </div>
 
-Finer mulches, such as shredded leaves or compost used as mulch, pack down more and should go on thinner than coarse wood chips.
+Fine material such as shredded leaves packs tighter than coarse chips, so go thinner.
 
-## Why deeper isn't better
+## Why more is not better
 
-Mulch helps by holding moisture, keeping soil temperature even and blocking weed seeds from light. Past about 4 inches, the benefits flip:
+Mulch holds moisture, evens out soil temperature and shades weed seeds. Past about 4 in those gains turn into trouble: the soil under it stays soggy, especially on clay, and roots get less air. Piled against a trunk, the so-called mulch volcano, it keeps bark wet and shelters rodents. Iowa State links it to cankers and root rot.
 
-- **Soggy soil.** A thick layer holds water against the soil surface, especially on clay.
-- **Starved roots.** Roots need oxygen. Very deep mulch can push feeder roots up into the mulch itself, where they dry out in summer.
-- **Rot and pests at the trunk.** Mulch piled against a trunk, the "mulch volcano," keeps bark wet. Iowa State warns that it can encourage cankers, root rot and rodents that chew the bark.
+## Measure before topping up
 
-## What each inch costs
+Push a trowel down to the soil in several places. If 1 1/2 in remains and you want 3, add only the difference. Rake the old layer first to break any crust so water gets through.
 
-For 400 sq ft of beds:
+On 400 sq ft:
 
 <div class="table-wrap">
 <table>
@@ -51,35 +49,9 @@ For 400 sq ft of beds:
 </table>
 </div>
 
-Going from 3 to 5 inches adds two-thirds to the order and, past 4 inches, does the plants no favors.
+With a 3 in target, bare soil needs 3.7 cu yd, 1 in of old mulch cuts that to 2.47 and 2 in to 1.23.
 
-## Topping up an existing bed
-
-Most beds don't need a full new layer every year. Old mulch breaks down slowly, so:
-
-1. **Measure the layer.** Push a trowel or your finger down to the soil in a few spots and note the depth.
-2. **Fluff it.** Rake the old mulch to break up any matted crust so water can get through.
-3. **Add the difference.** If 1 1/2 inches remain and you want 3, add 1 1/2. The [mulch calculator](/mulch-calculator/) has an "already there" field that does this, and our [mulch quantity guide](/guides/how-much-mulch-do-i-need/) has charts by area.
-
-## Edges and slopes
-
-- **Pull mulch back from siding** a few inches so it doesn't hold moisture against the house or give insects a path.
-- **On slopes,** shredded bark knits together better than chips and nuggets, which wash downhill.
-- **Edging** keeps mulch from spreading onto lawn and paths and makes the depth easier to maintain.
-
-## Sour Mulch and Artillery Fungus Dangers
-
-Applying mulch improperly can introduce biological hazards to your garden beds and home exterior:
-
-- **Sour Mulch Syndrome:** When large mulch piles sit compacted at commercial landscape yards without oxygen, anaerobic bacteria produce acetic acid, alcohol, and hydrogen sulfide gas (giving off an acrid vinegar or rotten-egg odor). Applying sour mulch straight from an un-aerated pile can drop soil surface pH to 3.0, scorching tender plant foliage within hours. If a bag or bulk load smells like sour pickles or ammonia, spread it out in thin layers on the driveway and soak with a garden hose for 48 hours before placing around plants.
-- **Shotgun / Artillery Fungus (*Sphaerobolus stellatus*):** Light-colored decaying wood mulch often hosts artillery fungus, which shoots tiny, tar-like spore droplets up to 20 feet into the air. These black specks stick permanently to vinyl house siding and vehicle paint. To minimize artillery fungus, use bark mulch rather than wood chips, or blend at least 40% composted leaf mulch into landscape beds within 15 feet of building walls.
-- **Spring Application Timing:** Resist the urge to mulch during the first warm weekend of early spring. Thick mulch insulates cold winter soil, delaying the warming required for perennials to break dormancy. Wait until late spring when the ground has naturally warmed and soil moisture is balanced.
-
-Calculate your exact order with the [mulch calculator](/mulch-calculator/).
-
-## How far one cubic yard goes
-
-Planning from the yard backwards helps when you already have a delivery on the way, or a minimum order:
+## How far a yard goes
 
 <div class="table-wrap"><table>
 <thead><tr><th>Depth</th><th>Area one cubic yard covers</th></tr></thead>
@@ -91,7 +63,27 @@ Planning from the yard backwards helps when you already have a delivery on the w
 </tbody>
 </table></div>
 
-The same yard that tops up 324 sq ft of existing beds by 1 in covers only 108 sq ft of new bed at 3 in. So measure the old layer first: on 400 sq ft with a 3 in target, bare soil needs 3.7 yd³, 1 in of old mulch cuts that to 2.47 yd³ and 2 in cuts it to 1.23 yd³.
+## Smell the load
+
+Mulch stored in tall, packed piles can turn sour and smell of vinegar, ammonia or rotten egg. It can scorch tender plants. UMass Extension describes the signs. Spread a suspect load thin, wet it and let it air out before using it.
+
+## Walls, slopes and timing
+
+Pull mulch back a few inches from siding. Light-coloured decaying wood can carry artillery fungus, which flings black dots onto walls and cars, so keep an eye on beds beside the house. On slopes, shredded bark knits together better than nuggets, which wash down. A cut edge or edging strip keeps mulch off the lawn and makes depth easier to keep. In spring, wait until the soil has begun to warm before laying a fresh layer over perennials.
+
+For quantities by area see [how much mulch you need](/guides/how-much-mulch-do-i-need/), or use the [mulch calculator](/mulch-calculator/), which has a field for mulch already in place.
+
+## Around trees
+
+Think wide and shallow. A broad ring protects roots from mowers and trimmers and cuts competition from grass, and it does far more good than a tall collar. Start the layer a hand's width or more out from the bark, so the flare at the base of the trunk stays visible. If that flare is already buried under years of old mulch, pull the excess back gently by hand. Where roots have grown up into a thick old layer, remove it in stages over more than one season instead of scraping everything away in midsummer.
+
+## When the bed stays weedy
+
+Depth does not replace weeding. Pull or cut perennial weeds before spreading, since many push straight through. If new seedlings appear on top, they are usually growing in the decomposed fines at the surface, and a light raking disturbs them.
+
+## Keep a note
+
+Write down the date and depth for each bed. It tells you next spring whether the layer is breaking down quickly or barely changed.
 
 ## Sources
 

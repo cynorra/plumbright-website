@@ -6,9 +6,9 @@ tool: roofing
 updated: 2026-12-11
 ---
 
-**Most asphalt shingles, both 3-tab and architectural, come 3 bundles to a square, and a square covers 100 sq ft of roof.** Some heavier designer shingles are packed 4 or even 5 bundles to a square; GAF, for example, notes its Woodland line comes 4 bundles per square. The wrapper on each bundle states its coverage, and that's the number to trust.
+**Most asphalt shingles come 3 bundles to a square, which covers 100 sq ft of roof.** Some heavy designer lines take 4 or 5; GAF notes that its Woodland line is 4. The wrapper is the figure to trust.
 
-## Bundles by roof area
+## By roof area
 
 <div class="table-wrap">
 <table>
@@ -25,28 +25,13 @@ updated: 2026-12-11
 </table>
 </div>
 
-## From the footprint to bundles
+## Starting from the footprint
 
-You rarely know the roof area directly. Measure the house footprint including overhangs, then multiply by the pitch multiplier (see the [pitch multiplier chart](/guides/roof-pitch-multiplier-chart/)). Then:
+Multiply the footprint, overhangs included, by the pitch factor, add waste and convert to bundles. Waste is about 10% for a simple gable and 15% with hips and valleys. A 44 × 30 ft gable at 6/12 is 1,476 sq ft, 16.23 squares with 10%, so **49 bundles**. It also needs about 44 ft of ridge cap and 155 ft of starter.
 
-1. **Squares** = roof area ÷ 100
-2. **Add waste:** about 10% for a simple gable roof, 15% for hips, valleys and dormers. GAF suggests adding 10 to 15% for trim and waste.
-3. **Bundles** = squares with waste × bundles per square, rounded up
+## Pitch matters more than roof style
 
-### Example: a 6/12 gable roof
-
-The footprint with overhangs is 44 × 30 ft.
-
-- Roof area: 44 × 30 × 1.118 = **1,476 sq ft**, or 14.76 squares.
-- With 10% waste: 16.23 squares.
-- Bundles at 3 per square: 16.23 × 3 = 48.7 → **49 bundles**.
-- Ridge: 44 ft of ridge cap. Starter: 155 ft along eaves and rakes.
-
-The [roofing calculator](/roofing-calculator/) does this for gable and hip roofs, including ridge cap, starter strip, drip edge and underlayment.
-
-## Same footprint, different pitch
-
-Pitch changes the order more than most people expect. Here is one 44 × 30 ft footprint (overhangs included) at five pitches, with 3 bundles per square, 10% waste on a gable roof and 15% on a hip roof:
+The same 44 × 30 ft footprint:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Pitch</th><th>Multiplier</th><th>Roof area</th><th>Gable bundles</th><th>Hip bundles</th></tr></thead>
@@ -59,34 +44,33 @@ Pitch changes the order more than most people expect. Here is one 44 × 30 ft fo
 </tbody>
 </table></div>
 
-Going from a 4/12 to a 12/12 roof on the same house adds 16 bundles to the gable order, more than five squares. Switching from gable to hip at one pitch adds only 2 or 3. If you are estimating from a footprint, get the pitch right first and argue about waste second.
+From 4/12 to 12/12 adds 16 bundles. Changing gable to hip at one pitch adds 2 or 3. Get the pitch right first, using the [multiplier chart](/guides/roof-pitch-multiplier-chart/).
 
-## Why some shingles take more bundles
+## What bundles do not include
 
-A bundle is sized so one person can carry it up a ladder. Heavier shingles, with thicker laminated layers or extra-large exposure, weigh more per square, so the manufacturer splits a square into 4 or 5 bundles to keep each one manageable. More bundles per square doesn't mean more roof coverage per dollar; compare price per square, not per bundle.
+Starter strip, hip and ridge cap, underlayment, drip edge, flashing, vents and nails are separate items. Heavier shingles are split into more bundles so one person can carry each, so compare prices per square rather than per bundle.
 
-## Accessories that aren't in the bundle count
+## Fixing that affects the order
 
-- **Starter strip** along the eaves (and often the rakes) gives the first course a sealed edge.
-- **Hip and ridge cap** covers ridges and hips. Some people cut cap from 3-tab shingles; most architectural lines have a matching cap product, sold by the linear foot per bundle.
-- **Underlayment** goes under the shingles; synthetic rolls often cover 10 squares.
-- **Drip edge, flashing and vents**, plus roofing nails: four per shingle on a standard installation, more in high-wind areas, following the manufacturer's instructions.
+Many makers call for 4 nails per shingle, and 6 on steep or windy sites, using corrosion-resistant roofing nails long enough to pass through the sheathing. In cold climates the code asks for a self-adhering ice barrier from the eave to at least 24 in inside the exterior wall (R905.1.2), which is another roll on the list.
 
-## Nailing and ice barrier
+## Delivery and spares
 
-The shingle wrapper and your local building code set the fastening, and both can be stricter than a general guide. Points common to most installations:
+Ask about rooftop delivery and make sure all bundles share a production lot. Keep one or two for repairs, stored flat and dry. Heat softens stacked shingles, and colours are discontinued.
 
-- **Nails:** corrosion-resistant roofing nails (hot-dipped galvanized or stainless) with a wide head, long enough to go through the roof sheathing. The wrapper lists the length. Staples are not allowed unless the shingle maker says so.
-- **Nails per shingle:** many makers call for 4 on standard slopes and 6 on steep slopes or in high-wind areas. Follow the wrapper and local code.
-- **Ice barrier:** in cold climates the International Residential Code calls for a self-adhering ice barrier along the eaves, running from the roof edge to at least 24 in inside the exterior wall line (IRC R905.1.2). Local amendments vary, so check with your building department.
+Roof work is dangerous. Measure from the ground or attic where possible, and use fall protection or hire a licensed roofer. The [roofing calculator](/roofing-calculator/) counts the accessories as well.
 
-## Leftover bundles
+## Measuring a roof in parts
 
-Keep one or two unopened bundles for repairs after storms. Store them flat in a dry place. Shingle colors change between production runs and get discontinued, so a matching bundle years later is hard to find.
+A house with a porch, a garage wing or dormers is several roofs. Sketch each plane, give it its own footprint and pitch, and total the areas before applying waste. Dormer roofs are small but cut-up, so they use more than their size suggests. Subtracting skylights and chimneys rarely changes the bundle count, since the cuts around them waste about what they save.
 
-To calculate your exact roof pitch, squares, and all flashing accessories, use our [roofing calculator](/roofing-calculator/).
+## Tear-off or overlay
 
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Roof work is dangerous. Measure from the ground and the attic where you can, and use proper fall protection, or hire a licensed roofer, for any work on the roof itself.</div>
+The bundle count is the same for either, but the rest of the job is not. A tear-off lets you inspect the deck, replace soft boards and install fresh underlayment. Laying new shingles over old adds weight, hides damage and is limited by code, often to a single existing layer, and some manufacturers restrict warranty cover. Ask before ordering which your roof allows.
+
+## Matching an existing roof
+
+For a repair, take a sample or the wrapper to the supplier. Even the same product name can look different after years of sun, so a patch on a visible slope may stand out.
 
 ## Sources
 

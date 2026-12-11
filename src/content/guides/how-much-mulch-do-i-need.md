@@ -6,9 +6,9 @@ updated: 2026-12-11
 tool: mulch
 ---
 
-**Cubic yards of mulch = square feet × depth in inches ÷ 324.** (324 is 12 inches per foot × 27 cubic feet per yard.) A 200 sq ft bed at 3 inches deep needs 200 × 3 ÷ 324 = **1.85 cubic yards**, or 25 bags of 2 cu ft.
+**Cubic yards of mulch = square feet × depth in inches ÷ 324.** A 200 sq ft bed at 3 in needs 1.85 cu yd, or 25 bags of 2 cu ft.
 
-## Cubic yards by area and depth
+## Yards by area and depth
 
 <div class="table-wrap">
 <table>
@@ -41,34 +41,11 @@ tool: mulch
 </table>
 </div>
 
-The [mulch calculator](/mulch-calculator/) handles rectangles, circles and top-ups on beds that already have mulch.
+## Measuring beds that are not rectangles
 
-## Bags or bulk: where the leftover and the money go
+Cut a curved bed into rectangles and triangles. For a long border, measure the width every few feet, average it and multiply by the length down the middle. A tree ring is a circle: 3.1416 × radius², so a 6 ft ring is 28.3 sq ft. The [square footage calculator](/square-footage-calculator/) adds shapes together.
 
-Bulk yards usually sell in half-yard steps, bags in 2 cu ft steps, so each leaves a different surplus. At 3 inches deep:
-
-<div class="table-wrap"><table>
-<thead><tr><th>Area</th><th>Mulch needed</th><th>Bulk order</th><th>Bulk leftover</th><th>2 cu ft bags</th><th>Bag leftover</th></tr></thead>
-<tbody>
-<tr><td>100 sq ft</td><td>25 cu ft</td><td>1 yd</td><td>2 cu ft</td><td>13</td><td>1 cu ft</td></tr>
-<tr><td>200 sq ft</td><td>50 cu ft</td><td>2 yd</td><td>4 cu ft</td><td>25</td><td>none</td></tr>
-<tr><td>300 sq ft</td><td>75 cu ft</td><td>3 yd</td><td>6 cu ft</td><td>38</td><td>1 cu ft</td></tr>
-<tr><td>379 sq ft</td><td>94.75 cu ft</td><td>4 yd</td><td>13 cu ft</td><td>48</td><td>1 cu ft</td></tr>
-<tr><td>500 sq ft</td><td>125 cu ft</td><td>5 yd</td><td>10 cu ft</td><td>63</td><td>1 cu ft</td></tr>
-</tbody>
-</table></div>
-
-To compare cost, note that one cubic yard equals 13.5 bags of 2 cu ft. Bulk is cheaper once **yards × (13.5 × bag price − yard price)** is larger than the delivery fee. With made-up round numbers (a $4 bag, a $40 yard and $75 delivery), each yard saves $14, so delivery pays for itself above about 5.4 yards. Put your local prices in the same formula; with a pickup truck and no delivery fee, the answer can flip.
-
-## Measuring odd-shaped beds
-
-Most beds aren't rectangles. Three quick ways to get close:
-
-- **Split it up.** Break a curved bed into a few rectangles and triangles and add them. Our [square footage calculator](/square-footage-calculator/) adds and subtracts up to four shapes.
-- **Average the width.** For a long, curving border, measure the width every few feet, average those numbers and multiply by the length along the middle.
-- **Tree rings are circles.** Area = 3.1416 × radius². A ring 6 ft across is 28.3 sq ft.
-
-## Worked example: a whole front yard
+## A front yard
 
 <div class="table-wrap">
 <table>
@@ -82,23 +59,36 @@ Most beds aren't rectangles. Three quick ways to get close:
 </table>
 </div>
 
-Total: **379 sq ft**. At 3 inches: 379 × 3 ÷ 324 = **3.51 cubic yards**. That's 48 bags of 2 cu ft or 32 bags of 3 cu ft, so bulk delivery of 4 yards makes more sense.
+That is 379 sq ft, 3.51 cu yd at 3 in: 48 bags of 2 cu ft, or 4 yards delivered.
 
-## Bulk delivery: moving the pile
+## Bags or a load
 
-- **Wheelbarrow trips:** barrows vary. Many homeowner barrows hold about 3 to 4 cubic feet level, and contractor barrows 5 to 6. One cubic yard is 27 cubic feet, so at 3 cu ft a barrow it takes 9 loads per yard, and at 6 cu ft it takes 4.5. For the 4 yards in the example above, that is about 36 loads with a 3 cu ft barrow.
-- **Protect the driveway:** dyed mulch can stain light concrete if it gets wet, so many people put a tarp down before the delivery.
-- **Edging:** a spade-cut edge between lawn and bed is a common alternative to plastic edging, and it keeps mulch from spilling onto the grass.
-- **Dyed or natural:** dyed mulch holds its color for a season or more before it fades; natural mulch darkens and breaks down at its own pace. Neither changes the quantity you need.
+<div class="table-wrap"><table>
+<thead><tr><th>Area</th><th>Mulch needed</th><th>Bulk order</th><th>Bulk leftover</th><th>2 cu ft bags</th><th>Bag leftover</th></tr></thead>
+<tbody>
+<tr><td>100 sq ft</td><td>25 cu ft</td><td>1 yd</td><td>2 cu ft</td><td>13</td><td>1 cu ft</td></tr>
+<tr><td>200 sq ft</td><td>50 cu ft</td><td>2 yd</td><td>4 cu ft</td><td>25</td><td>none</td></tr>
+<tr><td>300 sq ft</td><td>75 cu ft</td><td>3 yd</td><td>6 cu ft</td><td>38</td><td>1 cu ft</td></tr>
+<tr><td>379 sq ft</td><td>94.75 cu ft</td><td>4 yd</td><td>13 cu ft</td><td>48</td><td>1 cu ft</td></tr>
+<tr><td>500 sq ft</td><td>125 cu ft</td><td>5 yd</td><td>10 cu ft</td><td>63</td><td>1 cu ft</td></tr>
+</tbody>
+</table></div>
 
-## Before you order
+A yard equals 13.5 bags of 2 cu ft. Bulk wins when yards × (13.5 × bag price − yard price) exceeds the delivery fee. With invented prices of $4 a bag, $40 a yard and $75 delivery, each yard saves $14 and the break-even is about 5.4 yards.
 
-- **Measure what's already there.** Push a trowel into an existing bed. If 1 1/2 inches of old mulch remains, a 3 inch target only needs 1 1/2 inches of new mulch, half the order.
-- **Fresh mulch settles.** Shredded mulch fluffs up when spread and settles over a few weeks. Spread it a little thicker than your target if you're measuring right after.
-- **Don't bury trunks.** Iowa State University Extension advises keeping mulch at least 6 inches away from tree trunks.
-- **Bulk needs a place to land.** A delivered pile of several yards covers a big patch of driveway or lawn; plan where it goes and how you'll move it.
+## Moving it
 
-Calculate your exact square footage and material requirements with our [mulch calculator](/mulch-calculator/).
+A homeowner barrow holds about 3 to 4 cu ft level, a contractor's 5 to 6, so a yard is up to nine trips. Four yards can mean three dozen. Choose where the pile will land, and put a tarp under dyed mulch on light concrete.
+
+## Before ordering
+
+Subtract what is already there: with 1 1/2 in remaining and a 3 in target you need half as much. Fresh shredded mulch settles over the following weeks. Keep it off trunks. Depth choices are explained in [how deep mulch should be](/guides/how-deep-should-mulch-be/), and the [mulch calculator](/mulch-calculator/) handles circles and top-ups.
+
+## Which unit the yard sells
+
+Ask whether bulk is sold by the true cubic yard and measured how. A loader bucket is not always a full yard, and half-yard steps are common, so round to what the seller actually offers. Bags state volume on the label; some are 1.5 or 3 cu ft where you expect 2, which changes the count a good deal, so read it before loading the cart.
+
+If you are hauling bulk yourself, mulch is light for its size, so the truck bed usually fills before the weight limit is reached. Cover the load so it does not blow out on the road, and unload it soon, especially if it is damp.
 
 ## Sources
 

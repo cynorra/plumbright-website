@@ -6,9 +6,9 @@ tool: carpet
 updated: 2026-12-11
 ---
 
-**Measure the room, multiply length × width for square feet and divide by 9 for square yards. Then remember that carpet is cut from a roll, usually 12 ft wide, so you pay for full-width pieces plus a few inches of trim at each end.** A 12 × 15 ft room is 20 sq yd, but the piece you buy is 12 ft × 15.5 ft = **20.67 sq yd**.
+**Square feet ÷ 9 gives square yards of floor, but carpet comes off a roll, usually 12 ft wide, so you pay for full-width pieces plus trim.** A 12 × 15 ft room is 20 sq yd of floor and 20.67 to buy.
 
-## Room size vs carpet bought
+## Floor against purchase
 
 <div class="table-wrap">
 <table>
@@ -26,48 +26,11 @@ updated: 2026-12-11
 </table>
 </div>
 
-Rooms up to 12 ft wide fit one piece with very little waste. Past 12 ft, a second full-width piece is needed, so a 13 × 14 ft room buys almost twice its area. The [carpet calculator](/carpet-calculator/) works out the best direction, seams and waste for any room, and adds pad and tack strip.
+Up to 12 ft wide, one piece does it. A 13 × 14 ft room needs a second full-width piece and buys almost twice its area.
 
-## How to measure
+## A wider roll
 
-1. **Measure at the widest points,** wall to wall, into doorways to the middle of the door jamb where the carpet will end.
-2. **Include closets** that get carpet. A closet is often covered by an offcut from the main piece if the shapes line up; ask your installer.
-3. **Round each measurement up** to the next inch or two.
-4. **Sketch the room** with the measurements and the direction of the main window and door. Seams go where they'll show least.
-
-## Worked example: two bedrooms
-
-An 11 × 12 ft bedroom and a 10 × 10 ft bedroom, 12 ft roll:
-
-- Bedroom 1: one piece 12 × 11.5 ft = **15.33 sq yd** for a 14.67 sq yd room. The extra foot of width is trimmed off.
-- Bedroom 2: one piece 12 × 10.5 ft = **14 sq yd** for 11.11 sq yd.
-
-The 2 ft strip trimmed off the 10 ft wide room is 2 × 10.5 ft: enough for a closet floor, if it's in the same carpet and runs the same way.
-
-## Pad and tack strip
-
-- **Pad** is bought close to room size, since it has no pattern or pile direction and seams in it don't show. Room area + 5% covers trimming.
-- **Tack strip** goes around the perimeter, except across doorways: a 12 × 15 ft room with one door needs about 51 ft.
-- **Transitions**: a metal or wood strip where carpet meets another floor at each doorway.
-
-## Stairs: yardage and pile direction
-
-Stairs use more carpet per square foot than a flat room, because the carpet also covers each riser and wraps the nosing.
-
-- **Per step:** a 10 in tread, a 7.5 in riser and about 1.5 in for the nosing wrap and tuck make **19 in of carpet per step**.
-- **A 13-step flight, 3 ft wide:** 13 × 19 = 247 in, or 20.6 ft. At 3 ft wide that is 61.8 sq ft, about **6.9 sq yd** before waste. Stair carpet is cut in pieces and seamed, so installers usually add more than for a flat room; ask the installer for the number.
-- **Pile direction:** carpet pile leans one way. On stairs it is generally laid with the pile pointing down the flight, toward the bottom landing, and the maker's installation sheet confirms it.
-- **Doorways:** where carpet meets tile or hardwood, a transition strip or tuck-under metal edge protects the cut edge of the carpet backing.
-
-## Comparing quotes
-
-Retailers usually measure for free and price from their own seam plan, often including pad, installation and furniture moving. If a quote is much higher than your calculation, ask to see the seam diagram: extra square yards usually come from a seam plan that's easier to install, from matching a pattern, or from stairs.
-
-Calculate your exact square yards, roll waste, and cushion needs with our [carpet calculator](/carpet-calculator/).
-
-## Ask whether a 15 ft roll exists for your carpet
-
-Some carpet styles are also made 15 ft wide, which can remove the seam entirely in rooms between 12 and about 14 1/2 ft:
+Some styles are made 15 ft wide:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Room</th><th>12 ft roll</th><th>15 ft roll</th><th>Seams with 15 ft</th></tr></thead>
@@ -77,7 +40,37 @@ Some carpet styles are also made 15 ft wide, which can remove the seam entirely 
 </tbody>
 </table></div>
 
-Same 3 in trim per cut end as the table above. On the 13 × 14 ft room the wider roll buys 13.5 sq yd less. Compare total price, not price per square yard: a 15 ft style may cost more per yard and still be cheaper for the room. Not every style or store offers it, so ask before you fall for a particular sample.
+Ask before choosing a sample, and compare room totals, not prices per yard.
+
+## Measuring
+
+Take the widest points into doorways, round up and sketch each room with window and door marked. Include closets. For an 11 × 12 and a 10 × 10 ft bedroom, the 12 ft roll gives pieces of 15.33 and 14 sq yd. The 2 ft strip left from the second may floor a closet if the pile runs the same way.
+
+## Stairs
+
+Allow about 19 in of carpet for each step with a 10 in tread and 7.5 in riser. Thirteen steps 3 ft wide come to 61.8 sq ft, about 6.9 sq yd before waste. Pile normally points down the flight; the maker's sheet confirms it.
+
+## The rest of the job
+
+Pad is bought near room size, about 5% over: see [padding thickness and density](/guides/carpet-padding-thickness-and-density-rebond-guide/). Tack strip runs round the edge except at openings, about 51 ft for a 12 × 15 room with one door, and each doorway to a hard floor needs a transition.
+
+## Reading a quote
+
+Installers measure and price from their own seam plan. If it is far above yours, ask to see the drawing. Stairs, pattern repeat or a seam moved away from a doorway can explain the difference.
+
+The [carpet calculator](/carpet-calculator/) tests both directions, and [carpet yardage](/guides/how-to-calculate-square-feet-and-yardage-for-carpet/) works an L-shaped example.
+
+## Before the installer arrives
+
+Fix squeaking boards and any damp problem first, since carpet hides them without curing them. Clear the rooms or agree who moves furniture, and expect doors to need trimming if the new pad and pile are thicker than the old. Ask what happens to the old carpet and whether disposal is in the price.
+
+## Offcuts and care
+
+Ask to keep the usable offcuts and label them with the room and the pile direction. A burn or stain years later can often be patched from them, which is impossible if they left in the van. Keep the product name and dye lot with your receipt, as a later order from another lot may not match.
+
+## If the plan leaves a large leftover
+
+Check whether turning the cut direction changes the total, keeping in mind that all joined pieces need the same pile direction. A hallway may be cheaper cut from the leftover beside a bedroom piece, but a seam at the doorway has to be acceptable to you. Decide that with the installer before the roll is cut, because it cannot be undone.
 
 ## Sources
 

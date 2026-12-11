@@ -6,9 +6,9 @@ tool: fence
 updated: 2026-12-11
 ---
 
-**Most wood privacy and picket fences put posts 8 feet apart, on center, because rails are sold in 8 foot lengths and one rail spans exactly one section. Use 6 foot spacing for heavy boards, tall fences, windy or exposed sites and soft soil, or when the fence panels you're buying are made 6 feet wide.**
+**Wood fences usually have posts 8 ft apart on centre, matching 8 ft rails. Go to 6 ft for heavy boards, tall or windy fences, soft ground or 6 ft panels.**
 
-## What changes with spacing
+## What closer spacing costs
 
 <div class="table-wrap">
 <table>
@@ -23,17 +23,11 @@ updated: 2026-12-11
 </table>
 </div>
 
-On a 100 ft fence, closer spacing adds 4 posts and 7 bags of concrete, plus the extra holes to dig. Rail count rises too, but 6 ft rails are often cut from longer stock, which can waste wood unless you buy 12 ft rails and cut each in half.
+On 100 ft, 6 ft spacing means four more posts, seven more bags and four more holes.
 
-## Why 8 feet works
+## The extra foot that costs a post
 
-- **Lumber lengths.** An 8 ft 2×4 rail spans one section; there's no cutting except at the ends.
-- **Fewer holes.** Digging is the hardest part of building a fence. Each post you skip saves a hole, a post and about two bags of concrete.
-- **Stiff enough for most fences.** A 2×4 rail over 8 ft carries ordinary pickets on a 4 to 6 ft fence well, especially with three rails on taller fences.
-
-## The run length that costs you an extra post
-
-Posts come in whole numbers, so what matters is how your length divides. Compare four runs that are only a few feet apart:
+Posts come in whole numbers:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Run</th><th>Sections at 8 ft</th><th>Actual spacing</th><th>Posts</th><th>Sections at 6 ft</th><th>Actual spacing</th><th>Posts</th></tr></thead>
@@ -45,42 +39,39 @@ Posts come in whole numbers, so what matters is how your length divides. Compare
 </tbody>
 </table></div>
 
-At 8 ft spacing, a 97 ft fence needs the same 13 sections, 14 posts and 39 rails as a 104 ft fence. One foot past 96 costs a whole post, three rails and a hole. If you have freedom over where the fence ends, finishing at a multiple of 8 ft avoids both the extra post and the cut rails. If you don't, the extra post at least buys you tighter spacing.
+At 8 ft, a 97 ft fence needs the same posts and rails as a 104 ft one. If the end of the fence can move, stop at a multiple of 8.
 
-## When 6 feet is better
+## When to tighten up
 
-- **Wind.** A solid privacy fence acts like a sail. Shorter sections spread the load over more posts.
-- **Heavy infill.** Thick boards, board-on-board, or horizontal slats add weight and leverage on each post.
-- **Soft or wet soil** where posts tend to lean.
-- **Prebuilt panels** made 6 ft wide, common in vinyl and some wood panels; the posts must match the panel width exactly.
+A solid fence catches wind like a sail. Thick boards, board-on-board and horizontal slats add weight and leverage. Posts lean sooner in wet or loose soil. Prebuilt panels fix the spacing for you, and the posts must match their width.
 
-## Laying out the posts
+## Setting out
 
-Spacing is measured center to center. Set the end and corner posts first, stretch a string line between them, then divide the run evenly. If 8 ft doesn't divide the run, make all sections slightly shorter rather than leaving one short section at the end: a 100 ft run is 13 sections, and 100 ÷ 13 = **7.69 ft** each looks better than twelve 8 ft sections and one 4 ft section.
+Fix the end and corner posts, run a string, then divide each straight run evenly. For 100 ft use 13 sections of 7.69 ft rather than twelve of 8 and one of 4. On a slope, decide whether the panels step or follow the ground before marking holes, since stepping changes post lengths.
 
-Our [picket guide](/guides/how-many-fence-pickets-do-i-need/) covers the infill, and the [fence calculator](/fence-calculator/) shows posts, rails, pickets and concrete for either spacing.
+## Gate posts
 
-## Gate posts and heavy hinge loads
+The hinge post takes a swinging load every day. Many builders use a 6×6 there, set it deeper with more concrete and keep the neighbouring bay short. A gate kit's instructions override this.
 
-A gate hangs its weight on one post and swings repeatedly, so a hinge post is twisted far more than a line post. Common ways builders handle this:
+## Keeping the posts sound
 
-- **Use a bigger post on the hinge side,** often a 6×6 instead of a 4×4, especially for wide or heavy gates.
-- **Set the hinge post deeper and with more concrete** than the line posts around it.
-- **Keep the bay beside the gate short** rather than stretching it to the maximum spacing.
+Use lumber tagged for ground contact. Put crushed stone under the end of the post and finish the concrete a little above grade, sloped away, so water does not sit against the wood. Some builders tamp gravel instead of using concrete; local soil and frost decide which holds.
 
-For a prebuilt gate or a gate kit, the maker's installation sheet sets the post size and the hole depth.
+Call 811 before digging and check city and HOA rules on height and setback. Infill counts are in [fence pickets](/guides/how-many-fence-pickets-do-i-need/), holes in [concrete per post](/guides/concrete-for-fence-posts/), and the [fence calculator](/fence-calculator/) compares both spacings.
 
-## Concrete at grade and drainage
+## Check the rail, not just the post
 
-Wood that stays wet where it meets the ground rots there first, so how the top and bottom of the hole are finished matters:
+Spacing is also a question of sag. A rail laid flat droops more over 8 ft than one set on edge, and heavy pickets make it show sooner. Three rails help on a 6 ft fence. If you want 8 ft bays with heavy boards, ask whether the rail can be installed on edge using a suitable hanger, or choose a larger rail, before closing up the spacing across the whole fence.
 
-- **Finish the concrete slightly above grade** and slope it away from the post so rain runs off, instead of stopping the pour below the surface where water can pool against the wood.
-- **Put crushed gravel at the bottom of the hole** so water has a way to drain away from the end of the post, rather than sealing the post end in a concrete cup.
-- **Use posts rated for ground contact.** The treatment tag on the post shows the rating.
+Look over each rail before nailing it up and put any natural crown upward. Join rails only at posts, never mid-span.
 
-Some builders skip concrete and tamp gravel around the post for drainage. Which works better depends on soil and frost conditions, so check local practice.
+## Obstacles along the line
 
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Call 811 before you dig any post hole. Check your city and HOA rules on fence height, setback and permits before you set the first post.</div>
+A tree root, a drain or a buried pipe can force a hole to move. Shift the post and make the two neighbouring bays a little different rather than carrying the error down the whole run. If one bay would grow past the usual maximum, add a post instead. Mark every hole on the ground and walk the line before drilling, checking that gates sit where people actually pass and that mower access is wide enough.
+
+## Property lines
+
+Confirm where the boundary is before setting a post, from a survey if there is doubt. Moving a fence that sits a foot over the line costs far more than checking.
 
 ## Sources
 

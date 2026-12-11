@@ -6,9 +6,9 @@ tool: fence
 updated: 2026-12-11
 ---
 
-**Pickets = fence length in inches ÷ (picket width + gap).** For a privacy fence of 1×6 pickets (actual width 5.5 in) with no gap, an 8 ft section takes 96 ÷ 5.5 = 17.5, so **18 pickets**; a 100 ft run takes about 219. Add about 5% for split and warped boards.
+**Pickets = fence length in inches ÷ (picket width + gap).** A solid 8 ft section of 1×6 boards, really 5.5 in wide, takes 18. A 100 ft run takes about 219, before roughly 5% for bad boards.
 
-## Pickets per section
+## Per section
 
 <div class="table-wrap">
 <table>
@@ -27,28 +27,11 @@ updated: 2026-12-11
 </table>
 </div>
 
-## Use actual width, not nominal
+Measure your board. Working with 6 in for a 1×6 comes up about 8% short.
 
-Lumber is named by its rough size. A "1×6" picket is about 5 1/2 in wide and a "1×4" about 3 1/2 in. Using 6 in for a 1×6 undercounts by about 8%, which on a 100 ft fence is roughly 18 pickets short. Some dog-ear pickets are sold as 5 1/2 in or 5 5/8 in; measure one.
+## Let the gap follow the count
 
-## Gates
-
-Leave the gate openings out of the fence length; each gate is built as its own frame, usually with the same pickets. Count gate pickets separately: a 4 ft gate with 1×6 pickets and no gap needs 48 ÷ 5.5 = 8.7, so 9.
-
-## Worked example: an 80 ft privacy fence
-
-80 ft of 6 ft tall fence with one 4 ft gate, 1×6 pickets, no gap, posts 8 ft apart:
-
-1. Fence line: 80 − 4 = **76 ft** = 912 in.
-2. Pickets: 912 ÷ 5.5 = 165.8 → 166, plus 5% = **175**.
-3. Gate: **9 more**.
-4. Posts and rails, from the same plan: 12 posts, 30 rails, 21 bags of 80 lb concrete.
-
-The [fence calculator](/fence-calculator/) produces the whole list, including fasteners: 2 per picket at every rail, about 1,050 here.
-
-## Work backwards: pick the picket count, then the gap
-
-A tape-measure gap like 2 in rarely ends cleanly at a post. It is easier to choose a whole number of pickets and let the gap follow: **gap = (section length − pickets × picket width) ÷ pickets.** For an 8 ft (96 in) section of 5.5 in boards:
+A round gap seldom ends neatly at a post. Choose a whole number of pickets and work out the gap: (section − pickets × width) ÷ pickets. For 8 ft of 5.5 in boards:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Pickets per 8 ft</th><th>Gap between boards</th><th>How it reads</th></tr></thead>
@@ -63,26 +46,39 @@ A tape-measure gap like 2 in rarely ends cleanly at a post. It is easier to choo
 </tbody>
 </table></div>
 
-Cut a spacer to the gap in your row and every section finishes the same way. Each step down from 17 pickets saves one board per section, about 12 or 13 boards on a 100 ft fence. Remember that wet treated boards shrink, so a tight layout opens up later.
+Cut a spacer to that size and every section matches.
 
-## Shadowbox and board-on-board
+## Example: 80 ft with a gate
 
-A shadowbox fence alternates pickets on each side of the rails, so it looks the same from both sides and lets air through. With 1×6 pickets and a 3 1/2 in gap between pickets on each side, each side takes 96 ÷ (5.5 + 3.5) = 10.7, so 11 pickets, and an 8 ft section takes **22**, about 20% more than the 18 of a plain privacy fence. Board-on-board with a 1 in overlap works out about the same. Narrow the gaps for more privacy and the count climbs quickly.
+Take 4 ft for the gate, leaving 912 in. That is 166 pickets, 175 with 5%, plus 9 for the gate. With posts 8 ft apart the same plan needs 12 posts, 30 rails and 21 bags of 80 lb concrete.
 
-## Fasteners and ground clearance
+## Shadowbox
 
-- **Fastener count:** two fasteners per picket at every rail. With 3 rails, that is 6 per picket, so 175 pickets need 1,050 fasteners; buy about 10% extra, near 1,150.
-- **Type:** ring-shank nails or exterior screws hold better than smooth-shank nails as the wood swells and shrinks. Use fasteners rated for exterior use and for your lumber: pressure-treated wood can corrode plain steel, so check the treatment maker's fastener requirements (hot-dipped galvanized or stainless is the usual answer).
-- **Ground clearance:** keep the bottom of the pickets off the soil, with a gap of about 2 in a common choice. Pickets resting on the ground stay wet at the end grain and rot sooner.
-- **Shrinkage:** freshly treated pickets are wet and shrink as they dry, which can open gaps in a fence that was built tight. Kiln-dried boards and cedar move less.
+Pickets alternate on both faces of the rails. With a 3 1/2 in gap on each side, each side takes 11, so a section uses 22, about a fifth more than solid.
 
-## Installation Tips
+## Fasteners and wood
 
-- **Wood shrinks.** Green pressure-treated pickets shrink as they dry, opening small gaps. Many builders butt them tight for a privacy fence.
-- **Use a spacer block** cut to your gap width so the spacing stays even.
-- **Check the last picket early.** Lay out a section dry; if the last picket would be a sliver, adjust the gap slightly across the section.
+Allow two fasteners per picket per rail: 175 pickets on three rails is 1,050, so buy about 1,150. Use exterior screws or ring-shank nails approved for treated lumber, usually hot-dipped galvanized or stainless. Wet treated boards shrink as they dry, so a tight fence opens a little; kiln-dried and cedar move less.
 
-To calculate your complete fence bill of materials including posts, rails, and bags of concrete, use our [fence calculator](/fence-calculator/).
+## On site
+
+Keep the bottoms about 2 in off the soil so the end grain can dry. Run a string along the top height rather than following every bump. Lay one section out dry before fixing, and spread a narrow final gap across several boards instead of ripping a sliver. Check local height rules, since many differ between front and back yards.
+
+Post layout is covered in [fence post spacing](/guides/fence-post-spacing/), depth in [post depth](/guides/fence-post-depth-frost-line-rules-how-deep-to-dig/), and the [fence calculator](/fence-calculator/) produces the whole list.
+
+## Buying the boards
+
+Pickets are sold singly and in bundles or pallets, and the price per board can differ a lot, so check both. Look through the stack for splits at the top, large loose knots and boards that have cupped or twisted, and swap them before leaving. Dog-ear, flat-top and pointed tops cover the same width but change how a mistake shows, and mixing styles from two deliveries is easy to spot, so order the whole fence at once.
+
+Boards sold as 6 ft are for a fence of about that height plus the ground gap. If you want a taller finished fence, look at rail layout and a top cap before choosing longer stock, since local height limits apply to the finished structure.
+
+## Sloped ground
+
+On a slope, either step the sections, keeping each top level, or rake them to follow the ground. Stepped sections leave triangular gaps below that need trimmed boards; raked ones keep an even gap but the pickets stay plumb while the rails slant, which changes the length of rail you need. Neither alters the count much, but both change where you cut.
+
+## Storing them
+
+Keep the stack flat, off the ground and shaded until you fix them, or boards will cup in the sun before they reach the rail.
 
 ## Sources
 

@@ -6,22 +6,13 @@ tool: paint
 updated: 2026-12-11
 ---
 
-**A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons of paint for two coats, so buy 2 gallons.** That assumes a typical 350 sq ft per gallon coverage. The ceiling, if you paint it, takes another 1 gallon of ceiling paint.
+**A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons of wall paint for two coats at 350 sq ft per gallon.** The ceiling takes another gallon of ceiling paint.
 
-## The math for a 12 × 12 room
+## The working
 
-1. **Wall area:** perimeter × height = (12 + 12 + 12 + 12) × 8 = **384 sq ft**.
-2. **Openings:** a standard door is about 21 sq ft (3 × 7 ft) and an average window about 15 sq ft. 384 − 21 − 15 = **348 sq ft** to paint.
-3. **Two coats:** 348 × 2 = 696 sq ft of coverage needed.
-4. **Gallons:** 696 ÷ 350 = **1.99 gallons**.
+The walls are 48 ft around and 8 ft high, 384 sq ft. Take off about 21 for the door and 15 for the window to get 348. Two coats is 696 sq ft, or 1.99 gallons. That leaves no margin: buy an extra quart for touch-ups or a rough wall. With 9 ft walls it is 2.26 gallons.
 
-Notice how close that is to exactly 2 gallons. Leave out the door and window and it becomes 2.19 gallons, which tips the purchase to 2 gallons + 1 qt. In practice, two gallons does a 12 × 12 room with normal openings, and an extra quart covers touch-ups. With 9 ft walls it's 2.26 gallons: buy 2 gallons + 2 qt.
-
-One coat is 0.99 gallons, but a single coat rarely covers well unless you're repainting the same color. Plan on two.
-
-## Paint coverage chart by room size
-
-Two coats, 350 sq ft per gallon, one door and one window per room:
+## Other room sizes
 
 <div class="table-wrap">
 <table>
@@ -41,28 +32,7 @@ Two coats, 350 sq ft per gallon, one door and one window per room:
 </table>
 </div>
 
-For your own room, the [paint calculator](/paint-calculator/) lets you set the number of doors and windows, the coverage on your can and whether to include the ceiling and primer.
-
-## Several rooms in one color
-
-When rooms share a color, add the gallons first and round once. For identical 12 × 12 rooms like the one above:
-
-<div class="table-wrap"><table>
-<thead><tr><th>Rooms</th><th>Gallons for two coats</th><th>What to buy</th></tr></thead>
-<tbody>
-<tr><td>1</td><td>1.99</td><td>2 one-gallon cans</td></tr>
-<tr><td>2</td><td>3.98</td><td>4 one-gallon cans</td></tr>
-<tr><td>3</td><td>5.97</td><td>one 5-gallon pail + 1 gallon</td></tr>
-<tr><td>4</td><td>7.95</td><td>8 one-gallon cans, or two 5-gallon pails if the pail price is low</td></tr>
-<tr><td>5</td><td>9.94</td><td>two 5-gallon pails</td></tr>
-</tbody>
-</table></div>
-
-Three rooms is the point where a 5-gallon pail starts to make sense. Whether it saves money depends on the shelf price, so compare the pail with five single cans of the same product. A pail also gives you one batch, which avoids shade differences between walls.
-
-## Coverage changes the answer more than you'd think
-
-Labels quote anywhere from about 250 to 400 sq ft per gallon. Same 12 × 12 room, two coats:
+## The number that moves the answer
 
 <div class="table-wrap">
 <table>
@@ -77,22 +47,36 @@ Labels quote anywhere from about 250 to 400 sq ft per gallon. Same 12 × 12 room
 </table>
 </div>
 
-Read the coverage on the can you're buying, not a generic figure. Thick one-coat paints often claim *lower* square feet per gallon because they go on heavier.
+Use the coverage on your own can. Texture, bare patches and deep colours all push you toward the lower figures.
 
-## Ceilings are a separate purchase
+## Painting several rooms
 
-Ceiling paint is usually flat and formulated to resist spatter, so it's a different product from wall paint. A 12 × 12 ceiling is 144 sq ft: two coats at 350 sq ft per gallon is 0.82 gallons, so one gallon is enough.
+<div class="table-wrap"><table>
+<thead><tr><th>Rooms</th><th>Gallons for two coats</th><th>What to buy</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1.99</td><td>2 one-gallon cans</td></tr>
+<tr><td>2</td><td>3.98</td><td>4 one-gallon cans</td></tr>
+<tr><td>3</td><td>5.97</td><td>one 5-gallon pail + 1 gallon</td></tr>
+<tr><td>4</td><td>7.95</td><td>8 one-gallon cans, or two 5-gallon pails if the pail price is low</td></tr>
+<tr><td>5</td><td>9.94</td><td>two 5-gallon pails</td></tr>
+</tbody>
+</table></div>
 
-## Trim and doors
+For one colour in several rooms, add first and round once. Around three rooms a 5 gallon pail starts to make sense, depending on the shelf price, and it keeps a single batch on all walls. With separate cans, mix them in a bucket before starting.
 
-Baseboard, door casing and the door itself take very little paint by area. For one room, a quart of trim enamel is almost always enough, even for two coats.
+## Easy to forget
 
-## Tips that save a trip back
+A reach-in closet adds roughly 60 to 80 sq ft if you paint inside. Trim and the door usually take a different enamel, and a quart is plenty for one room. Large colour changes, new drywall and repairs need primer, which is a separate line; see [primer and second coats](/guides/primer-and-second-coats/).
 
-- **Buy it all at once.** Custom-tinted paint from two batches can differ slightly. If you need to mix batches, box them: pour all the cans into a bucket and stir.
-- **Keep a little.** Label a small jar with the room and color for touch-ups.
-- **Prime when the color changes a lot**, or over patched drywall. Primer makes the topcoat cover in fewer coats.
-- **Count closets.** A reach-in closet adds about 60 to 80 sq ft of wall if you paint inside it.
+## Before opening the can
+
+Fill holes, sand and wipe off dust, and take off switch covers. Cut in the corners and roll while that edge is still wet. Give the first coat the recoat time on the label, then look at it in daylight before deciding the second is only a touch-up. Label a small jar with the colour and room.
+
+For your own door and window count, use the [paint calculator](/paint-calculator/). A larger room is worked out in [paint for a 15×15 room](/guides/how-many-gallons-of-paint-for-15x15-room/).
+
+## Checking as you go
+
+After the first wall, look at how much of the can has gone. One wall is about a quarter of the room, so after one coat on it you should have used roughly a quarter gallon. If it is much more, the surface is drinking paint, and it is better to buy extra now, while the store can still match the batch.
 
 ## Sources
 
