@@ -2,7 +2,7 @@
 title: "Paver Base Depth: Excavation for Sand & Crushed Stone"
 description: "How deep to excavate for pavers: 4 to 6 inches of compacted crushed stone plus 1 inch of bedding sand, and the total dig depth for patios and walkways."
 published: 2026-11-02
-updated: 2026-11-18
+updated: 2026-12-11
 tool: gravel
 ---
 **For a durable paver installation, excavate a total depth that accommodates the paver thickness, a 1-inch bedding sand layer, and a 4-6 inch compacted crushed stone base.** This typically results in an excavation depth of 7 to 9 inches for common 2-inch to 3-inch thick pavers, ensuring proper drainage and structural integrity. Always account for a 10% waste factor when ordering materials.
@@ -104,7 +104,7 @@ This table provides estimated material quantities and total excavation depths fo
 
 *Note: These calculations include a 10% waste factor for both crushed stone and bedding sand. For larger projects or specific material types, use our [gravel calculator](/gravel-calculator/) for precise estimates.*
 
-## Example: A 12 x 16 ft Patio, Layer by Layer
+## Example: A 12 x 20 ft Patio, Layer by Layer
 
 This example calculates the excavation depth and material needs for a 12 ft x 20 ft patio using 2.5-inch thick pavers. We will use a 4-inch compacted crushed stone base and a 1-inch bedding sand layer.
 
@@ -139,7 +139,7 @@ This example calculates the excavation depth and material needs for a 12 ft x 20
 **Summary for 12 ft x 20 ft Patio:**
 *   **Total Excavation Depth:** 7.5 inches
 *   **Crushed Stone (Quarry Process):** Approximately 3.3 cubic yards
-*   **Bedding Sand:** Approximately 0.9 cubic yards
+*   **Bedding Sand:** Approximately 0.81 cubic yards
 
 ## Compaction Tips and How Much Extra to Order
 
@@ -151,9 +151,26 @@ This example calculates the excavation depth and material needs for a 12 ft x 20
 
 **Compaction is Key:** The crushed stone base must be thoroughly compacted in lifts (layers) of no more than 4 inches using a plate compactor. Proper compaction prevents settling and ensures a stable foundation for your pavers. Inadequate compaction is a primary cause of paver failure.
 
-**Drainage Considerations:** The crushed stone base, particularly quarry process, provides excellent drainage, allowing water to permeate through the paver system and into the subgrade. Ensure the subgrade itself is sloped away from any structures at a minimum of 1/8 inch per foot to prevent water pooling. For more information on material weights, consult our guide on [how much does a cubic yard of gravel weigh](/guides/how-much-does-a-cubic-yard-of-gravel-weigh/).
+**Drainage Considerations:** Quarry process is dense-graded: it compacts hard but is not a free-draining layer, so water has to be led off the surface by slope. Ensure the subgrade itself is sloped away from any structures at a minimum of 1/8 inch per foot to prevent water pooling. For more information on material weights, consult our guide on [how much does a cubic yard of gravel weigh](/guides/how-much-does-a-cubic-yard-of-gravel-weigh/).
 
 **Edge Restraints:** After the base and sand are laid, but before pavers are fully installed, consider installing rigid edge restraints around the perimeter of your paved area. These are critical for preventing the pavers from shifting or spreading over time, maintaining the integrity of your design.
+
+## Setting the slope with string lines
+
+Depths only work if every layer follows the same fall. At 1/8 in per foot away from the house, this is how much lower the far edge of the finished surface sits:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Patio reach from house</th><th>Drop at the far edge</th></tr></thead>
+<tbody>
+<tr><td>8 ft</td><td>1 in</td></tr>
+<tr><td>10 ft</td><td>1 1/4 in</td></tr>
+<tr><td>12 ft</td><td>1 1/2 in</td></tr>
+<tr><td>16 ft</td><td>2 in</td></tr>
+<tr><td>20 ft</td><td>2 1/2 in</td></tr>
+</tbody>
+</table></div>
+
+Set the string at the finished paver height next to the house, lower the far stake by the figure above, and measure down from the string at each stage. For a 2 1/2 in paver, 1 in of sand and 4 in of base, the soil should be 7 1/2 in below the string everywhere, and the compacted base 3 1/2 in below it. Measuring from one string keeps the slope in the base, so the sand never has to make it.
 
 ## Sources
 

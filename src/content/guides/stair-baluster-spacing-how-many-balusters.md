@@ -2,7 +2,7 @@
 title: "Stair Baluster Spacing: Code Rules and How Many Balusters You Need"
 description: "How to space balusters so no opening lets a 4-inch sphere through: the formula, a table for common rail lengths and a worked example."
 published: 2026-11-16
-updated: 2026-11-18
+updated: 2026-12-11
 tool: stairs
 ---
 
@@ -72,6 +72,21 @@ Buy 17 balusters plus a few spares for cutting mistakes. Set the first baluster 
 ## Related guides and tools
 
 To lay out the stairs themselves, use the [stair calculator](/stair-calculator/). The [rise and run guide](/guides/stair-rise-and-run/) covers the riser and tread limits, and [how to calculate stair stringer length](/guides/how-to-calculate-stair-stringer-length/) covers the stringer.
+
+## Marking balusters on a sloped rail
+
+On a stair, the gap that matters is measured **horizontally**, from face to face of plumb balusters, while you may be tempted to step off the spacing along the slanted rail. Run the formula with L as the horizontal clear distance between posts. To mark along the rail, divide the on-center spacing by the cosine of the stair angle. For the 5.083 in spacing in the example:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Stair (rise / run)</th><th>Angle</th><th>Mark along the rail every</th></tr></thead>
+<tbody>
+<tr><td>6 1/2 / 12 in</td><td>28.4°</td><td>5.78 in</td></tr>
+<tr><td>7 / 11 in</td><td>32.5°</td><td>6.02 in</td></tr>
+<tr><td>7 3/4 / 10 in</td><td>37.8°</td><td>6.43 in</td></tr>
+</tbody>
+</table></div>
+
+If you instead step off 5.083 in along a 32.5° rail, the horizontal spacing shrinks to about 4.29 in. That still passes, but you will run out of rail with balusters left over and need more than you bought. And if you measure L along the slope and then set balusters by level, the gaps come out too wide. Pick one reference and keep it.
 
 ## Sources
 

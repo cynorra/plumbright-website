@@ -2,7 +2,7 @@
 title: "Deck Beam Span Rules and Sizing: How to Find the Right Beam"
 description: "How deck beam loads work, how to find tributary width, post load and footing size, and where to read the allowed beam span for your lumber."
 published: 2026-11-03
-updated: 2026-11-18
+updated: 2026-12-11
 tool: deck
 ---
 
@@ -71,6 +71,21 @@ Multi-ply beams are fastened so the plies work as one member. Nailing patterns a
 ## Waste and planning
 
 Add a margin for cuts and defects when you buy lumber; 10% is a common planning figure. Your joist spacing sets how many joists the beam carries, and the [deck joist spacing guide](/guides/deck-joist-spacing/) and the [deck calculator](/deck-calculator/) show how many pieces the deck frame and boards need. The [board count guide](/guides/how-many-deck-boards-do-i-need/) covers the decking itself.
+
+## How the cantilever changes the post load
+
+A longer overhang means a shorter joist span but more load on the beam. For a deck 12 ft deep with one beam, posts 8 ft apart and 50 psf:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Overhang past the beam</th><th>Joist span</th><th>Tributary width</th><th>Interior post load</th></tr></thead>
+<tbody>
+<tr><td>none</td><td>12 ft</td><td>6 ft</td><td>2,400 lb</td></tr>
+<tr><td>1 ft</td><td>11 ft</td><td>6.5 ft</td><td>2,600 lb</td></tr>
+<tr><td>2 ft</td><td>10 ft</td><td>7 ft</td><td>2,800 lb</td></tr>
+</tbody>
+</table></div>
+
+Moving the beam 2 ft toward the house shortens the joists, which may let you use a smaller joist, but it puts 400 lb more on each interior post. Check both sides in the code table. On a 16 ft beam, adding a fourth post (three spans of 5 ft 4 in) at the 7 ft tributary width drops the interior load from 2,800 to about 1,870 lb, at the price of one more hole to dig.
 
 ## Sources
 

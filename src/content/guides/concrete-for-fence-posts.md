@@ -2,7 +2,7 @@
 title: "How Many Bags of Concrete Do You Need per Fence Post?"
 description: "Bags of concrete per fence post by hole size and depth, for 4x4 and 6x6 posts, with the formula, a worked example for a whole fence and setting tips."
 published: 2026-10-13
-updated: 2026-11-18
+updated: 2026-12-11
 tool: concrete
 ---
 
@@ -84,6 +84,22 @@ Standard mix is mixed in a wheelbarrow first. It takes longer to set but often c
 - **Buying exactly the calculated amount.** Holes are never perfect cylinders. Keep a spare bag or two.
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Call 811 before you dig. In the US it is free and marks buried gas, power and water lines so you do not hit them.</div>
+
+## Bags for a whole fence line
+
+For 4×4 posts at 8 ft spacing in 10 in holes, 36 in deep with 6 in of gravel, 10% extra included, no gates:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Fence length</th><th>Posts</th><th>Concrete</th><th>80 lb bags</th></tr></thead>
+<tbody>
+<tr><td>50 ft</td><td>8</td><td>10.1 cu ft</td><td>17</td></tr>
+<tr><td>100 ft</td><td>14</td><td>17.7 cu ft</td><td>30</td></tr>
+<tr><td>150 ft</td><td>20</td><td>25.3 cu ft</td><td>43</td></tr>
+<tr><td>200 ft</td><td>26</td><td>32.9 cu ft (1.22 cu yd)</td><td>55</td></tr>
+</tbody>
+</table></div>
+
+Add one post for each gate. Bags are rounded once for the whole line, which is why 8 posts take 17 bags rather than 16. At around 100 ft you are carrying more than a ton of dry mix (30 × 80 = 2,400 lb), so plan delivery and where the pallet will sit before you start digging.
 
 ## Sources
 

@@ -3,7 +3,7 @@ title: "4x8 vs 4x12 Drywall Sheets: Fewer Seams or Easier Handling?"
 description: "4x12 drywall cuts down on butt joints, the hardest seams to finish. 4x8 sheets are lighter and fit up stairs. Seam counts by wall length and how to choose."
 published: 2026-11-07
 tool: drywall
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **Use 4 × 12 sheets when you have help and room to carry them: they cover 50% more per sheet and leave fewer butt joints, which are the hardest seams to finish flat. Use 4 × 8 sheets when you're working alone, carrying board up stairs or into small rooms, or hanging ceilings without a lift.** The material cost per square foot is usually about the same; the difference is labor and finish quality.
@@ -70,6 +70,20 @@ Fewer sheets to hang, 6 fewer here, also means fewer edges to screw and tape. Th
 - **4 × 9** is sometimes stocked for 9 ft walls hung vertically.
 
 If you hire a pro to finish, ask which size they prefer; most will choose the longest sheet that fits the room.
+
+## Counting the butt joints in feet
+
+Linear feet of butt joint is a better measure of finishing work than sheet count. For the walls of the 14 × 12 ft room, hung horizontally in two courses, with each butt joint 4 ft tall:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Sheet</th><th>Butt joints on 14 ft walls</th><th>Butt joints on 12 ft walls</th><th>Total feet to feather</th></tr></thead>
+<tbody>
+<tr><td>4 × 8</td><td>4</td><td>4</td><td>32 ft</td></tr>
+<tr><td>4 × 12</td><td>4</td><td>0</td><td>16 ft</td></tr>
+</tbody>
+</table></div>
+
+The longer sheet halves the hardest finishing work on the walls. Rooms with every wall 12 ft or shorter gain the most; where every wall is 14 to 16 ft, both sizes leave one joint per course and the case for 4 × 12 weakens. Openings can swallow some joints, so draw the walls before deciding.
 
 ## Sources
 

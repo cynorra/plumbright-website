@@ -2,7 +2,7 @@
 title: "Wallpaper for Accent Walls: Calculate Pattern Drops & Rolls Without Waste"
 description: "Precisely calculate wallpaper rolls for accent walls. Learn strip count, pattern repeat alignment, and waste allowances for a perfect feature wall."
 published: 2026-11-15
-updated: 2026-11-18
+updated: 2026-12-11
 tool: wallpaper
 ---
 
@@ -23,7 +23,7 @@ Accurately measure the width and height of the accent wall in inches.
 **Step 2: Identify Wallpaper Roll Specifications**
 Consult your chosen wallpaper's product label or specifications for these critical details:
 *   **Wallpaper Width (WW):** Standard widths are often 20.5, 21, 27, or 36 inches.
-*   **Wallpaper Roll Length (RL):** Typically 33 feet (396 inches) for single rolls or 16.5 feet (198 inches) for double rolls. Note that many "single rolls" are sold as "double rolls" but priced per single roll length. Always confirm the actual linear footage.
+*   **Wallpaper Roll Length (RL):** Typically 16.5 feet (198 inches) for single rolls or 33 feet (396 inches) for double rolls. Note that many "single rolls" are sold as "double rolls" but priced per single roll length. Always confirm the actual linear footage.
 *   **Pattern Repeat (PR):** This is the vertical distance in inches before the pattern repeats. If the wallpaper is a "random match" or "free match," the pattern repeat is 0.
 
 **Step 3: Calculate the Total Number of Vertical Strips**
@@ -176,6 +176,22 @@ Beyond the mathematical calculations, several practical steps are critical for a
 *   **Tools:** Essential tools include a sharp utility knife with plenty of fresh blades, a smoothing tool (plastic smoother or brush), a plumb bob or laser level, a measuring tape, a bucket for paste (if using unpasted paper), and a damp sponge for cleanup.
 *   **Spare strip:** The spare strip in the last roll covers a damaged strip or a future repair. If the count leaves none, one extra roll is cheap insurance; buy all rolls from the same batch so the color matches.
 *   **Further Reading:** For a broader understanding of wallpaper estimation, including multiple walls and complex rooms, consult our guide on [How Many Rolls of Wallpaper Do I Need? Count Strips, Not Square Feet](/guides/how-many-rolls-of-wallpaper-do-i-need/). This resource provides additional context for larger projects.
+
+## Wall widths that tip you into another strip
+
+Each strip count has a hard width limit, before any allowance for out-of-square corners:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Strips</th><th>20.5 in paper</th><th>21 in paper</th><th>27 in paper</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>102.5 in</td><td>105 in</td><td>135 in</td></tr>
+<tr><td>6</td><td>123 in</td><td>126 in</td><td>162 in</td></tr>
+<tr><td>7</td><td>143.5 in</td><td>147 in</td><td>189 in</td></tr>
+<tr><td>8</td><td>164 in</td><td>168 in</td><td>216 in</td></tr>
+</tbody>
+</table></div>
+
+The 12 ft (144 in) wall in the example misses 7 strips of 20.5 in paper by half an inch, so it needs 8. If you centre the pattern on the wall, you may cut a narrow strip at both edges and use one more strip than the table says. Sketch the layout from the centre line before ordering, and measure the wall at the top, middle and bottom, using the widest figure.
 
 ## Sources
 

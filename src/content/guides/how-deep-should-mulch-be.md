@@ -3,7 +3,7 @@ title: "How Deep Should Mulch Be? 2 to 4 Inches, and Why Not More"
 description: "Wood chip and bark mulch works best 2 to 4 inches deep, kept clear of trunks. Depth by situation, what each extra inch costs and how to top up."
 published: 2026-11-16
 tool: mulch
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **Spread wood chip or shredded bark mulch 3 to 4 inches deep on well-drained soil and 2 to 3 inches on heavy clay, and keep it at least 6 inches away from tree trunks.** That's the guidance from Iowa State University Extension. Deeper than that keeps the soil too wet and cuts off air to the roots.
@@ -76,6 +76,22 @@ Applying mulch improperly can introduce biological hazards to your garden beds a
 - **Spring Application Timing:** Resist the urge to mulch during the first warm weekend of early spring. Thick mulch insulates cold winter soil, delaying the warming required for perennials to break dormancy. Wait until late spring when the ground has naturally warmed and soil moisture is balanced.
 
 Calculate your exact order with the [mulch calculator](/mulch-calculator/).
+
+## How far one cubic yard goes
+
+Planning from the yard backwards helps when you already have a delivery on the way, or a minimum order:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Depth</th><th>Area one cubic yard covers</th></tr></thead>
+<tbody>
+<tr><td>1 in</td><td>324 sq ft</td></tr>
+<tr><td>2 in</td><td>162 sq ft</td></tr>
+<tr><td>3 in</td><td>108 sq ft</td></tr>
+<tr><td>4 in</td><td>81 sq ft</td></tr>
+</tbody>
+</table></div>
+
+The same yard that tops up 324 sq ft of existing beds by 1 in covers only 108 sq ft of new bed at 3 in. So measure the old layer first: on 400 sq ft with a 3 in target, bare soil needs 3.7 yd³, 1 in of old mulch cuts that to 2.47 yd³ and 2 in cuts it to 1.23 yd³.
 
 ## Sources
 

@@ -3,7 +3,7 @@ title: "How Much Carpet Do I Need? Square Yards from a 12 ft Roll"
 description: "Room square feet divided by 9 gives square yards, but carpet is cut from 12 ft rolls, so you buy more. How to work out what you will pay for, with a chart."
 published: 2026-11-14
 tool: carpet
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **Measure the room, multiply length × width for square feet and divide by 9 for square yards. Then remember that carpet is cut from a roll, usually 12 ft wide, so you pay for full-width pieces plus a few inches of trim at each end.** A 12 × 15 ft room is 20 sq yd, but the piece you buy is 12 ft × 15.5 ft = **20.67 sq yd**.
@@ -64,6 +64,20 @@ Stairs use more carpet per square foot than a flat room, because the carpet also
 Retailers usually measure for free and price from their own seam plan, often including pad, installation and furniture moving. If a quote is much higher than your calculation, ask to see the seam diagram: extra square yards usually come from a seam plan that's easier to install, from matching a pattern, or from stairs.
 
 Calculate your exact square yards, roll waste, and cushion needs with our [carpet calculator](/carpet-calculator/).
+
+## Ask whether a 15 ft roll exists for your carpet
+
+Some carpet styles are also made 15 ft wide, which can remove the seam entirely in rooms between 12 and about 14 1/2 ft:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Room</th><th>12 ft roll</th><th>15 ft roll</th><th>Seams with 15 ft</th></tr></thead>
+<tbody>
+<tr><td>13 × 14 ft</td><td>36 sq yd, 1 seam</td><td>22.5 sq yd</td><td>0</td></tr>
+<tr><td>14 × 16 ft</td><td>38.67 sq yd, 1 seam</td><td>27.5 sq yd</td><td>0</td></tr>
+</tbody>
+</table></div>
+
+Same 3 in trim per cut end as the table above. On the 13 × 14 ft room the wider roll buys 13.5 sq yd less. Compare total price, not price per square yard: a 15 ft style may cost more per yard and still be cheaper for the room. Not every style or store offers it, so ask before you fall for a particular sample.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "French Drain Gravel Depth & Trench Volume Calculation Guide"
 description: "How much gravel a French drain trench takes per linear foot, with a volume table, a 50-foot worked example and the geotextile fabric you need."
 published: 2026-11-10
-updated: 2026-11-18
+updated: 2026-12-11
 tool: gravel
 ---
 **To estimate French drain gravel, multiply the trench width (ft) by the gravel depth (ft) to get cubic feet per linear foot, subtract the pipe, and multiply by the length. A 12-inch wide trench with 18 inches of gravel is 1.5 cu ft per foot before the pipe and 1.39 cu ft after it, which is 5.7 cubic yards per 100 linear feet with 10% waste.** Trench width, gravel depth and pipe size change the answer, so use the table below or the steps that follow.
@@ -135,6 +135,21 @@ This example calculates the materials for a 50-foot long French drain designed t
     *   Therefore, you would need a roll of geotextile fabric that is at least **6 feet wide and 55 feet long**.
 
 This detailed breakdown ensures all components are accounted for, minimizing material shortages and project delays. Remember the slope along the run (about 1% is a common minimum), which means the trench depth will gradually increase.
+
+## The slope adds gravel
+
+A 1% fall means the far end of the trench is deeper than the start. If you fill with stone up to the same distance below the surface all the way, on a 12 in wide trench the slope alone adds:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Run</th><th>Extra depth at the low end</th><th>Extra gravel (average depth)</th></tr></thead>
+<tbody>
+<tr><td>25 ft</td><td>3 in</td><td>about 3 cu ft</td></tr>
+<tr><td>50 ft</td><td>6 in</td><td>12.5 cu ft</td></tr>
+<tr><td>100 ft</td><td>12 in</td><td>50 cu ft (1.85 cu yd)</td></tr>
+</tbody>
+</table></div>
+
+This assumes level ground and comes before waste, on top of the table above. The extra grows with the square of the length, because both the run and the end depth increase. Ground that already falls toward the outlet needs less, so check levels at both ends before ordering.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "Rebar Spacing & Size for Concrete Slabs & Patios: #3 vs #4 Grid"
 description: "How to count rebar, chairs and ties for a slab: grid runs, 20 ft bars, #3 vs #4 spacing, lap splices and a worked 12 x 18 ft patio."
 published: 2026-10-31
-updated: 2026-11-18
+updated: 2026-12-11
 tool: concrete
 ---
 **A common residential choice for a patio slab up to 4 inches thick is #3 (3/8 in) rebar at 18 inches on center; heavier slabs such as driveways often use #4 (1/2 in) at 12 to 18 inches.** These are common practice, not a rule: the right size and spacing depend on your soil, loads and local code, so confirm them with your building department or an engineer. This guide shows how to turn a chosen spacing into a shopping list of bars, chairs and ties.
@@ -159,6 +159,21 @@ Proper installation of rebar is as crucial as accurate estimation. Following the
 *   **Cutting Rebar:** Rebar can be cut using an angle grinder with a metal cutting disc, heavy-duty bolt cutters (for #3 and sometimes #4), or a specialized rebar cutter. Always wear appropriate personal protective equipment, including safety glasses and gloves.
 *   **Sub-base Preparation:** Before placing rebar, ensure the sub-base is properly compacted and level. A well-prepared sub-base, often with a gravel layer and a vapor barrier, is critical for slab stability and drainage. For slab thickness by use, see [concrete slab thickness guide](/guides/concrete-slab-thickness/).
 *   **Waste Allowance:** It is standard practice to add a 10% waste factor to all material estimates, including rebar, chairs, and ties. This accounts for cutting errors, damaged pieces, and minor adjustments during installation, preventing project delays due to material shortages. For smaller projects or complex cuts, a 15% waste factor may be more prudent.
+
+## Cutting plan: why linear feet alone can mislead
+
+The 12 × 18 ft example comes to 360 linear feet, which looks like 18 bars of 20 ft. Real cuts don't divide that neatly. Using 3 in of cover at each end is simple to allow for: the long bars are 17 ft 9 in and the short ones 11 ft 9 in.
+
+<div class="table-wrap"><table>
+<thead><tr><th>Step</th><th>20 ft bars used</th><th>What you get</th></tr></thead>
+<tbody>
+<tr><td>Long runs</td><td>10</td><td>10 bars of 17 ft 9 in, scraps of about 2 ft</td></tr>
+<tr><td>Short runs, first 10</td><td>10</td><td>10 bars of 11 ft 9 in, offcuts of about 8 ft</td></tr>
+<tr><td>Short runs, last 5</td><td>0</td><td>5 made by lapping two 8 ft offcuts</td></tr>
+</tbody>
+</table></div>
+
+Two 8 ft offcuts lapped by 15 in make about 14 ft 9 in, enough for an 11 ft 9 in run. So 20 bars is enough only if you lap the offcuts. If you want every run in one piece, you need 10 + 15 = **25 bars**. Stagger the laps so they don't sit in one line, and decide which way you'll work before you buy.
 
 ## Sources
 

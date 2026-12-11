@@ -2,7 +2,7 @@
 title: "How Many Deck Boards Do I Need? Count by Rows, Not Area"
 description: "Count deck boards row by row: rows from board width plus gap, boards per row from board length, and a chart of the best board length for each deck size."
 published: 2026-10-21
-updated: 2026-11-18
+updated: 2026-12-11
 tool: deck
 ---
 
@@ -66,9 +66,25 @@ Butt joints where two boards meet must fall on a joist, and many builders add a 
 ## Don't forget
 
 - **Fascia and stair treads.** Rim joist fascia and stair treads are extra boards on top of the decking count.
-- **Fasteners.** Two screws per board at every joist. A 14 × 12 ft deck with joists 16 in apart has 11 joists and 26 rows: about 572 screws.
+- **Fasteners.** Two screws per board at every joist. A 14 × 12 ft deck with joists 16 in apart has 12 joists (11 spaces, the last one shorter, plus one) and 26 rows: about 624 screws.
 - **Hidden fastener clips** for grooved composite boards replace face screws; count clips per the maker's instructions.
 - **Gap.** Wood decking shrinks as it dries, so many builders install pressure-treated boards tight and let gaps open. Composite boards need the gap the manufacturer specifies.
+
+## Check the width of the last board before you build
+
+The row count rarely comes out whole, so the final board is ripped. With 5.5 in boards and 3/16 in gaps:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Deck depth</th><th>Rows</th><th>Width left for the last board</th></tr></thead>
+<tbody>
+<tr><td>10 ft</td><td>22</td><td>about 9/16 in</td></tr>
+<tr><td>12 ft</td><td>26</td><td>about 1 13/16 in</td></tr>
+<tr><td>14 ft</td><td>30</td><td>about 3 1/16 in</td></tr>
+<tr><td>16 ft</td><td>34</td><td>about 4 5/16 in</td></tr>
+</tbody>
+</table></div>
+
+A 9/16 in sliver will split and has nothing to screw into properly. Fix it before the first board goes down: widen or narrow the gaps slightly, rip two boards so each takes half the shortfall, or change the framing depth by a few inches so rows come out close to full. For example, spreading a sliver across the first and last rows gives two boards of about 3 in each on a 10 ft deck.
 
 ## Sources
 

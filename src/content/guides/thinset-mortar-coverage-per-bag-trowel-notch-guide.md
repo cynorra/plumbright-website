@@ -3,7 +3,7 @@ title: "Thinset Mortar Coverage per Bag: Trowel Notch Sizing Rules"
 description: "A 50 lb bag of thinset covers about 16 to 33 sq ft depending on trowel notch and tile size. How to estimate bags for a floor, with a kitchen example."
 published: 2026-11-09
 tool: tile
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **A 50 lb bag of thinset mortar typically covers between 16 and 33 square feet, while an 80 lb bag yields 26 to 52 square feet, depending on the trowel notch size used.** This range accounts for common trowel sizes from 1/4-inch square for smaller tiles to 1/2-inch square or larger U-notches for large format tiles. However, actual coverage is significantly impacted by substrate flatness, tile size, back-buttering practices, and a 10% waste allowance.
@@ -111,6 +111,21 @@ Always round up to ensure you have enough material.
 For more complex layouts or to double-check your tile quantity, you can use a [tile calculator](/tile-calculator/). Remember that the actual number of tiles you need will also depend on the specific tile dimensions and the waste factor for your chosen layout, as detailed in our guide on [Tile Waste Factor by Layout: Straight, Diagonal, Herringbone](/guides/tile-waste-factor-by-layout/). Understanding [How Many Tiles in a Box? Coverage by Tile Size](/guides/how-many-tiles-in-a-box/) can also help you plan your material purchases efficiently.
 
 By following these detailed calculations and considering the variables of trowel size, effective thickness, and waste, you can accurately estimate your thinset mortar needs, preventing costly project delays or material shortages.
+
+## What back-buttering adds
+
+The kitchen example calls for back-buttering but its bag count covers only the trowelled bed. A back coat uses mortar too. For 150 sq ft with a 1/2 in square notch, 50 lb bags and 10% waste:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Extra back coat</th><th>Total mortar thickness</th><th>Bags</th></tr></thead>
+<tbody>
+<tr><td>none</td><td>1/4 in</td><td>10</td></tr>
+<tr><td>about 1/32 in (a flat skim)</td><td>9/32 in</td><td>11</td></tr>
+<tr><td>about 1/16 in</td><td>5/16 in</td><td>12</td></tr>
+</tbody>
+</table></div>
+
+The extra thickness values are planning assumptions, since the amount left on the tile depends on how hard you scrape. In practice, mix a small batch, set a few tiles, and count how many square feet the first bag covers. Then buy the rest from that figure while there is still time to go back to the store.
 
 ## Sources
 

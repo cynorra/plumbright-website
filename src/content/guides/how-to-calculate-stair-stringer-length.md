@@ -3,7 +3,7 @@ title: "How to Calculate Stair Stringer Length"
 description: "Stringer length is the number of risers times one step's diagonal. The formula, a chart by total rise, board length to buy and the wood left after cutting."
 published: 2026-10-31
 tool: stairs
-updated: 2026-11-18
+updated: 2026-12-11
 ---
 
 **Stringer length = number of risers × √(riser² + tread²).** For a stair with 4 risers of 7 in and treads of 11 in, each step's diagonal is √(49 + 121) = 13.04 in, so the stringer is 4 × 13.04 = **52.2 in**, about 4 ft 4 in. Buy the next standard board length up. For short stairs that's usually an 8 ft 2 × 12, the shortest length most yards stock.
@@ -73,6 +73,23 @@ A deck sits 40 in above the patio. You'd like risers near 7 1/2 in and 11 in tre
 4. Cut the first stringer, test-fit it, then use it as a template for the rest.
 
 <div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Stair dimensions, stringer spans and attachment are checked at inspection. Confirm the design with your local building department before cutting.</div>
+
+## The most steps each board length can give
+
+Turning the formula around tells you where you tip into the next, longer board. For 7 in risers and 10 1/2 in treads (12.62 in of stringer per riser):
+
+<div class="table-wrap"><table>
+<thead><tr><th>Board</th><th>Most risers</th><th>Total rise at 7 in</th><th>Length used</th></tr></thead>
+<tbody>
+<tr><td>8 ft</td><td>7</td><td>49 in</td><td>7.36 ft</td></tr>
+<tr><td>10 ft</td><td>9</td><td>63 in</td><td>9.46 ft</td></tr>
+<tr><td>12 ft</td><td>11</td><td>77 in</td><td>11.57 ft</td></tr>
+<tr><td>14 ft</td><td>13</td><td>91 in</td><td>13.67 ft</td></tr>
+<tr><td>16 ft</td><td>15</td><td>105 in</td><td>15.77 ft</td></tr>
+</tbody>
+</table></div>
+
+When your layout lands at the very top of a row, the board has only a few inches to spare for a split end or a bad first cut. Inspect the ends, or buy the next length up. Do not shorten treads below the code minimum to squeeze onto a shorter board.
 
 ## Sources
 

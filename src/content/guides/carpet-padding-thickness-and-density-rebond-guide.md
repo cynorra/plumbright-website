@@ -2,7 +2,7 @@
 title: "Carpet Padding Thickness & Density: 7/16 vs 1/2 Inch Rebond"
 description: "Compare 7/16 vs 1/2 inch carpet padding thickness and 6 lb vs 8 lb rebond density. Learn how to calculate square yardage and meet warranty requirements."
 published: 2026-11-06
-updated: 2026-11-18
+updated: 2026-12-11
 tool: carpet
 ---
 **For most residential applications, a 7/16 inch thick, 8 lb density rebond carpet padding offers the optimal balance of comfort, durability, and support, often meeting manufacturer warranty requirements for medium to high-traffic carpets.** However, specific carpet types, expected traffic levels, and individual manufacturer stipulations may dictate a different thickness or density, making a detailed assessment crucial for both performance and warranty compliance.
@@ -143,6 +143,22 @@ The longevity and performance of your carpet are directly tied to the correct se
 For loop pile carpets, such as Berbers, a thinner, denser pad (e.g., 3/8 inch, 8 lb) is often recommended or required. This prevents the loops from crushing and maintains the carpet's structural integrity. Just as precise material calculations are essential for foundational projects, such as determining the correct [Concrete Slab Thickness Guide](/guides/concrete-slab-thickness/) for a patio, similar attention to detail ensures the longevity and comfort of interior finishes like carpet padding.
 
 Lay the padding flat, trim it accurately and seam it where needed. The padding should cover the entire subfloor area where the carpet will be installed, stopping just short of the tack strips to allow the carpet to be properly stretched and secured. Adhering to these guidelines ensures your carpet performs as intended, provides maximum comfort, and remains covered by its manufacturer's warranty for years to come.
+
+## Check the pad you're sold by its weight
+
+Density and thickness fix how much a square yard of pad weighs: 9 sq ft × thickness in feet × pounds per cubic foot. Use it to check a quote or a roll label:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Pad</th><th>Weight per sq yd</th><th>74 sq yd (the example above)</th></tr></thead>
+<tbody>
+<tr><td>3/8 in, 8 lb</td><td>2.25 lb</td><td>about 167 lb</td></tr>
+<tr><td>7/16 in, 6 lb</td><td>1.97 lb</td><td>about 146 lb</td></tr>
+<tr><td>7/16 in, 8 lb</td><td>2.63 lb</td><td>about 194 lb</td></tr>
+<tr><td>1/2 in, 8 lb</td><td>3.0 lb</td><td>about 222 lb</td></tr>
+</tbody>
+</table></div>
+
+These are nominal figures and real rolls vary a little. A gap of a quarter or more, though, such as a "7/16 in, 8 lb" pad weighing about 2 lb per square yard, suggests a lower density than quoted. Ask for the product label, which a warranty claim may also require.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "How to Measure an L-Shaped Room (and Other Odd Shapes)"
 description: "Measure the square footage of L-shaped and irregular rooms by splitting them into rectangles, with diagrams, formulas for odd shapes and a worked example."
 published: 2026-10-13
-updated: 2026-11-18
+updated: 2026-12-11
 tool: tile
 ---
 
@@ -94,6 +94,22 @@ Two quick checks catch most measuring mistakes. First, work the room both ways. 
 ## Add waste for the extra corners
 
 An L-shaped room has more wall segments and an inside corner, so it needs more cuts than a plain rectangle. A common rule of thumb is 10% extra for straight-lay tile or plank and about 15% for diagonal or patterned layouts. For the 138 sq ft example that is 138 × 1.10 = 151.8, so order for **152 sq ft**, or 138 × 1.15 = 158.7, so **159 sq ft** for a diagonal lay. The [flooring waste factor guide](/guides/flooring-waste-factor/) explains how to choose between them.
+
+## Check that the corners are square
+
+Splitting a room into rectangles assumes square corners. Test one with a diagonal: measure along each wall from the corner, then across between the two marks. For a square corner the diagonal should be:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Marks along the two walls</th><th>Diagonal</th></tr></thead>
+<tbody>
+<tr><td>3 ft and 4 ft</td><td>5 ft</td></tr>
+<tr><td>6 ft and 8 ft</td><td>10 ft</td></tr>
+<tr><td>8 ft and 10 ft</td><td>12 ft 9 11/16 in</td></tr>
+<tr><td>10 ft and 12 ft</td><td>15 ft 7 7/16 in</td></tr>
+</tbody>
+</table></div>
+
+The longer the marks, the easier it is to see an error. If your diagonal is off by more than about 1/2 in, measure both ends of every wall and use the larger figures for ordering. An out-of-square wall also means tapered cuts along that side, so keep your waste allowance at the higher end.
 
 ## Sources
 

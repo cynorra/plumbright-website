@@ -2,7 +2,7 @@
 title: "Calculate Carpet Square Feet & Yardage: Full Formula Guide"
 description: "Convert room square feet to square yards, then add what the roll width and trim cost you. A chart for 12 ft and 15 ft rolls and a worked L-shaped room."
 published: 2026-11-06
-updated: 2026-11-18
+updated: 2026-12-11
 tool: carpet
 ---
 
@@ -76,16 +76,30 @@ An L-shaped room is a main section 18 ft long × 12 ft wide plus an alcove 8 ft 
 1. **Room area:** 18 × 12 = 216 sq ft, plus 8 × 6 = 48 sq ft, so **264 sq ft** (29.33 sq yd).
 2. **Main section:** it is exactly the width of the roll, so one piece 12 ft wide and 18 ft + 6 in of trim = 18.5 ft long: 12 × 18.5 = **222 sq ft** (24.67 sq yd).
 3. **Alcove:** a separate piece from the same roll, 12 ft wide and 6 ft + 6 in = 6.5 ft long (the 8 ft side fits across the roll): 12 × 6.5 = **78 sq ft** (8.67 sq yd). The unused width is an offcut that your installer may be able to use.
-4. **Total to buy:** 222 + 78 = 300 sq ft, which is **33.34 sq yd**, compared with 29.33 sq yd of floor. Ask the installer for a seam diagram: if the alcove can be cut from an offcut of the main piece, the quote can come in lower.
+4. **Total to buy:** 222 + 78 = 300 sq ft, which is **33.33 sq yd**, compared with 29.33 sq yd of floor. Ask the installer for a seam diagram: here the main piece uses the full roll width, so the alcove needs its own cut, and the offcut beside it can only serve a closet or stairs.
 
 Add extra for patterned carpet, because the pattern must line up at every seam; the extra length depends on the size of the pattern repeat, which is on the sample.
 
 For further assistance with your project, you can use our [carpet calculator](/carpet-calculator/) to quickly estimate your material needs.
+
+## What you really pay per square yard of floor
+
+Waste is easier to judge as a price. If a carpet costs $30 per square yard (an example, not a quote), the cost per square yard of floor you actually cover is:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Room</th><th>12 ft roll</th><th>15 ft roll</th></tr></thead>
+<tbody>
+<tr><td>10 × 10 ft</td><td>$37.80</td><td>$47.25</td></tr>
+<tr><td>12 × 12 ft</td><td>$31.25</td><td>$39.06</td></tr>
+<tr><td>14 × 16 ft</td><td>$46.61</td><td>$33.15</td></tr>
+<tr><td>15 × 15 ft</td><td>$49.60</td><td>$31.00</td></tr>
+</tbody>
+</table></div>
+
+For a 15 × 15 ft room, a 15 ft style could cost about 60% more per yard and still match the 12 ft one. For rooms up to 12 ft wide the opposite holds: the wider roll is mostly waste.
 
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 
 For related coverage, see our guide on [How Much Carpet Do I Need?](/guides/how-much-carpet-do-i-need/).
-
-For related coverage, see our guide on [How Much Carpet Do I Need? Square Yards from a 12 ft Roll](/guides/how-much-carpet-do-i-need/).

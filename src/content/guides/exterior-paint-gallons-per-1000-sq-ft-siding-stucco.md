@@ -2,7 +2,7 @@
 title: "Exterior Paint Gallons per 1,000 Sq Ft: Siding & Stucco"
 description: "Calculate exterior paint needs for siding (350-400 sq ft/gal) and stucco (150-250 sq ft/gal). Learn how many gallons per 1,000 sq ft for 1-2 coats."
 published: 2026-11-12
-updated: 2026-11-18
+updated: 2026-12-11
 tool: paint
 ---
 
@@ -105,6 +105,21 @@ Consider a single-story home with a total exterior paintable area of 2,500 squar
 *   **Total Gallons to Purchase:** 18 gallons
 
 This detailed breakdown ensures that enough paint is purchased for the entire project, accounting for the specific characteristics of each surface and providing a buffer for unforeseen circumstances. Always review the specific coverage rates listed on your chosen paint can, as these can vary slightly by manufacturer and product line. Every per-1,000 figure in the table is 1,000 ÷ coverage × 1.10 (10% waste).
+
+## Don't forget the gables
+
+Measuring "length × wall height" skips the triangles under the roof, and on a steep roof they are large. Paint for the **pair** of gable ends, two coats at 350 sq ft per gallon with 10% waste:
+
+<div class="table-wrap"><table>
+<thead><tr><th>House end width</th><th>6/12 roof: area, paint</th><th>12/12 roof: area, paint</th></tr></thead>
+<tbody>
+<tr><td>24 ft</td><td>144 sq ft, 0.9 gal</td><td>288 sq ft, 1.8 gal</td></tr>
+<tr><td>30 ft</td><td>225 sq ft, 1.4 gal</td><td>450 sq ft, 2.8 gal</td></tr>
+<tr><td>36 ft</td><td>324 sq ft, 2.0 gal</td><td>648 sq ft, 4.1 gal</td></tr>
+</tbody>
+</table></div>
+
+One gable's area is width × rise ÷ 2, where the rise is half the width × pitch ÷ 12. This applies to gable roofs only; a hip roof has no end triangles. If your gables have a different finish from the walls, such as shingles, use that coverage figure for them.
 
 ## Sources
 

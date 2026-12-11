@@ -2,10 +2,10 @@
 title: "How Many Gallons of Paint for a 15x15 Room (Walls & Ceiling)?"
 description: "How many gallons of paint a 15 x 15 foot room takes for walls and ceiling: subtract doors and windows, count the coats, and add primer if you need it."
 published: 2026-10-30
-updated: 2026-11-18
+updated: 2026-12-11
 tool: paint
 ---
-**A 15 x 15 foot room with 8-foot ceilings, one door and one window, needs about 4 gallons of paint for two coats on the walls and ceiling (4.0 gallons with 10% waste), plus about 2 gallons of primer if the surface needs it.** This estimate accounts for typical door and window deductions and a 10% waste factor. However, actual quantities can vary significantly based on ceiling height, the number of doors and windows, surface porosity, and whether a color change requires multiple coats or a dedicated primer, making a detailed calculation essential.
+**A 15 x 15 foot room with 8-foot ceilings, one door and one window, needs about 4 gallons of paint for two coats on the walls and ceiling (4.0 gallons with 10% waste), plus 2 gallons and 1 quart of primer if the surface needs it.** This estimate accounts for typical door and window deductions and a 10% waste factor. However, actual quantities can vary significantly based on ceiling height, the number of doors and windows, surface porosity, and whether a color change requires multiple coats or a dedicated primer, making a detailed calculation essential.
 
 ## Calculating Paint Coverage: Step-by-Step Formula
 
@@ -101,9 +101,24 @@ This example calculates the paint and primer needed for a 15x15 foot room with a
 **Step 5: Estimate Primer Gallons (1 Coat)**
 *   **Primer for 1 coat:** `676.3 sq ft / 350 sq ft per gallon = 1.93 gallons`
 *   **Add 10% waste:** `1.93 gallons * 1.10 = 2.13 gallons`
-*   **Rounded primer needed:** about **2 gallons**, only if the walls and ceiling need priming.
+*   **Primer to buy:** **2 gallons and 1 quart** (2 gallons alone falls just short), only if the walls and ceiling need priming.
 
-**Summary:** the 15 x 15 ft room takes about **4 gallons of paint** for two coats (3.97 gallons with waste) and about **2 gallons of primer** for one coat. Buy a little extra of the paint color for touch-ups. A different ceiling height, door and window count, or a darker color change moves these numbers, so rerun the steps or use the [paint calculator](/paint-calculator/) with your own measurements.
+**Summary:** the 15 x 15 ft room takes about **4 gallons of paint** for two coats (3.97 gallons with waste) and **2 gallons plus 1 quart of primer** for one coat. Buy a little extra of the paint color for touch-ups. A different ceiling height, door and window count, or a darker color change moves these numbers, so rerun the steps or use the [paint calculator](/paint-calculator/) with your own measurements.
+
+## Buying walls and ceiling separately
+
+Most rooms get a different paint on the ceiling, and splitting the order changes what you buy. Same room, two coats, 375 sq ft per gallon, 10% waste:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Surface</th><th>Area</th><th>Needed</th><th>Buy</th></tr></thead>
+<tbody>
+<tr><td>Walls</td><td>451.3 sq ft</td><td>2.65 gal</td><td>3 gal</td></tr>
+<tr><td>Ceiling</td><td>225 sq ft</td><td>1.32 gal</td><td>1 gal + 2 qt</td></tr>
+<tr><td>Both, if one paint</td><td>676.3 sq ft</td><td>3.97 gal</td><td>4 gal</td></tr>
+</tbody>
+</table></div>
+
+Two colours mean about half a gallon more than one. The wall paint leaves roughly a third of a gallon for touch-ups, which is worth labelling with the room and date.
 
 ## Sources
 

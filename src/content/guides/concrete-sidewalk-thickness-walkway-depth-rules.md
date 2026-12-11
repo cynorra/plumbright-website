@@ -2,7 +2,7 @@
 title: "Concrete Sidewalk Thickness: Standard Depth for Walkways & Paths"
 description: "Standard concrete sidewalk thickness for residential walkways: 4 inches for foot traffic, 6 inches at driveway crossings, plus gravel base and bag counts."
 published: 2026-11-08
-updated: 2026-11-18
+updated: 2026-12-11
 tool: concrete
 ---
 **Standard concrete sidewalks for residential foot traffic are typically 4 inches thick, requiring a minimum 4-inch compacted gravel base for drainage and stability.** Where the walk crosses a driveway or carries light vehicles, 6 inches is the common choice (the [slab thickness guide](/guides/concrete-slab-thickness/) lists thickness by use). Always account for a 10% waste factor in material calculations and check your local sidewalk specification for base depth.
@@ -168,6 +168,21 @@ Beyond thickness, several factors contribute to a long-lasting concrete sidewalk
     *   **Expansion joints:** Full-depth joints (typically 1/2-inch thick asphalt-impregnated fiberboard) should be placed where the sidewalk abuts existing structures (house, driveway, curb); long runs may need more, so follow your local specification.
     *   **Control joints (contraction joints):** These are saw-cut or grooved into the concrete to create weakened planes, encouraging cracks to form neatly along these lines rather than randomly. A common rule is to space them no farther apart than 2 to 3 times the slab thickness in inches, expressed in feet (8 to 12 feet for a 4-inch slab), and sidewalks are often jointed about as far apart as they are wide, so 4 to 5 feet for a typical walk. The cut should be about 1/4 of the slab's thickness deep.
 6.  **Curing:** Proper curing is essential for concrete strength and durability. Keep the concrete moist for at least 7 days after pouring by covering it with plastic sheeting, wet burlap, or applying a liquid curing compound. This prevents rapid drying and allows the concrete to achieve its full strength.
+
+## Wider walks and joint counts
+
+The chart above is for a 3 ft walk. Here are 4 in thick walks of other widths per 10 linear feet, 10% waste included:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Width</th><th>Concrete</th><th>80 lb bags</th></tr></thead>
+<tbody>
+<tr><td>3 ft</td><td>11 cu ft</td><td>19</td></tr>
+<tr><td>4 ft</td><td>14.7 cu ft</td><td>25</td></tr>
+<tr><td>5 ft</td><td>18.3 cu ft</td><td>31</td></tr>
+</tbody>
+</table></div>
+
+Mark control joints on the forms before the truck or the first bag. With panels 5 ft long, a 20 ft walk needs 3 cut joints, a 50 ft walk 9 and a 100 ft walk 19. For a 3 ft walk, 4 ft panels sit closer to square, which means 4, 12 and 24 joints. Stretch or shrink the panels slightly so a joint lands where the walk changes width or meets a driveway.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "Retaining Wall Block Calculator: Trench, Capstone & Geogrid Math"
 description: "How many retaining wall blocks you need: wall face area, the buried starter course, capstones, the gravel base, geogrid and a 10% waste allowance."
 published: 2026-11-04
-updated: 2026-11-18
+updated: 2026-12-11
 tool: brick
 ---
 **To calculate the number of retaining wall blocks needed, determine the total face area of the wall (length x height), divide by the face area of a single block, and add one full course for the buried starter layer. Account for capstones separately by dividing the wall's linear length by the capstone's length. Always include a 10% waste factor for cuts and breakage, and estimate gravel and geogrid based on wall dimensions and manufacturer specifications.**
@@ -103,7 +103,7 @@ The following table provides common dimensions and calculation factors for typic
 </tbody>
 </table></div>
 
-## Example: A 30 ft Wall, Two Feet Tall
+## Example: A 20 ft Wall, Three Feet Tall
 
 This example estimates materials for a retaining wall that is 20 feet long and 3 feet exposed height, using standard 16" L x 8" D x 6" H blocks and 12" L x 8" D x 3" H capstones. We'll assume a 6-inch deep gravel base. A 3 ft wall often needs no geogrid, but this example includes it, spaced every 2 courses, to show the math; use your block maker's spacing, or skip this step if the instructions do not call for geogrid at this height.
 
@@ -148,6 +148,21 @@ A 10% waste allowance is a critical buffer for any construction project, especia
  The trench for the gravel base should be excavated to a depth that accommodates the gravel layer and the buried starter course, so the first course sits fully below grade. This depth helps prevent the wall from shifting or settling. For the gravel and sand layers under a block course, see the [paver base depth guide](/guides/paver-base-depth-sand-and-crushed-stone-layers/); for a wall that holds back soil, follow your block manufacturer's base specification. The gravel base itself must be compacted thoroughly and perfectly level to provide a uniform foundation for the first course of blocks.
 
 Geogrid reinforcement is usually required for taller walls (many manufacturers start at about 3 to 4 feet, some lower) or walls supporting a slope, a driveway or other loads. Walls over 4 feet are often regulated and may need a permit or an engineer. It is laid horizontally between courses and extends back into the compacted soil behind the wall, creating a reinforced soil mass that resists lateral pressure. Always follow the manufacturer's guidelines for geogrid type, spacing, and embedment length to ensure structural integrity.
+
+## The buried course weighs more on low walls
+
+For a 20 ft wall of 16 × 6 in blocks, one course is 15 blocks:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Exposed height</th><th>Courses incl. buried</th><th>Blocks</th><th>With 10% extra</th><th>Share that is buried</th></tr></thead>
+<tbody>
+<tr><td>1 ft</td><td>3</td><td>45</td><td>50</td><td>33%</td></tr>
+<tr><td>2 ft</td><td>5</td><td>75</td><td>83</td><td>20%</td></tr>
+<tr><td>3 ft</td><td>7</td><td>105</td><td>116</td><td>14%</td></tr>
+</tbody>
+</table></div>
+
+On a 1 ft garden wall, leaving the buried course out of the order leaves you a third short. Running bond also needs half blocks at the ends of every other course; if your system has no half unit, add one cut block for each of those courses and check that the 10% covers it.
 
 ## Sources
 

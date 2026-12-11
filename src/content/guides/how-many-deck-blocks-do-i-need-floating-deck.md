@@ -2,7 +2,7 @@
 title: "How Many Deck Blocks for a Floating Deck? Spacing & Layout Guide"
 description: "How many deck blocks a floating deck needs: one block every 5 to 6 feet along each beam, the layout grid, perimeter support and a material table."
 published: 2026-11-06
-updated: 2026-11-18
+updated: 2026-12-11
 tool: deck
 ---
 **For a typical floating deck, plan for one concrete deck block every 5 to 6 feet along each main support beam, including blocks at both ends of every beam.** This usually translates to supporting the perimeter beams and any intermediate beams. The exact number depends on the deck's dimensions, the span rating of your chosen lumber (e.g., 2x6, 2x8), and the required gravel base depth for proper drainage, which necessitates reviewing the full calculation guide and material table below.
@@ -48,54 +48,12 @@ This table provides estimated material quantities for common floating deck sizes
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>8 ft x 8 ft</td>
-<td>8</td>
-<td>2</td>
-<td>8</td>
-<td>26</td>
-<td>70</td>
-</tr>
-<tr>
-<td>10 ft x 10 ft</td>
-<td>10</td>
-<td>3</td>
-<td>12</td>
-<td>41</td>
-<td>110</td>
-</tr>
-<tr>
-<td>12 ft x 12 ft</td>
-<td>12</td>
-<td>3</td>
-<td>15</td>
-<td>59</td>
-<td>159</td>
-</tr>
-<tr>
-<td>12 ft x 16 ft</td>
-<td>16</td>
-<td>3</td>
-<td>21</td>
-<td>78</td>
-<td>211</td>
-</tr>
-<tr>
-<td>14 ft x 20 ft</td>
-<td>20</td>
-<td>4</td>
-<td>31</td>
-<td>128</td>
-<td>308</td>
-</tr>
-<tr>
-<td>16 ft x 20 ft</td>
-<td>20</td>
-<td>4</td>
-<td>31</td>
-<td>146</td>
-<td>352</td>
-</tr>
+<tr><td>8 ft x 8 ft</td><td>8</td><td>3</td><td>10</td><td>24</td><td>71</td></tr>
+<tr><td>10 ft x 10 ft</td><td>10</td><td>3</td><td>10</td><td>37</td><td>110</td></tr>
+<tr><td>12 ft x 12 ft</td><td>12</td><td>3</td><td>14</td><td>53</td><td>159</td></tr>
+<tr><td>12 ft x 16 ft</td><td>16</td><td>3</td><td>17</td><td>71</td><td>212</td></tr>
+<tr><td>14 ft x 20 ft</td><td>20</td><td>4</td><td>22</td><td>103</td><td>308</td></tr>
+<tr><td>16 ft x 20 ft</td><td>20</td><td>4</td><td>22</td><td>118</td><td>352</td></tr>
 </tbody>
 </table></div>
 
@@ -140,10 +98,24 @@ This example calculates the materials needed for a 12-foot by 16-foot floating d
 **Summary for a 12x16 Floating Deck:**
 
 *   **Deck Blocks:** 17 blocks
-*   **Gravel Base:** 71 cubic feet (or approximately 2.7 cubic yards)
+*   **Gravel Base:** 71 cubic feet (or approximately 2.6 cubic yards)
 *   **Weed Barrier:** 212 square feet
 
 Remember that these calculations provide a solid estimate. Always double-check your local building codes for specific requirements regarding floating deck foundations and consult the [deck calculator](/deck-calculator/) for further planning assistance.
+
+## Gravel everywhere, or only under the blocks
+
+The table prices gravel across the whole footprint. Some designs instead use a compacted pad under each block with fabric between, if local rules and drainage allow. For the 12 × 16 ft deck with 15 blocks and 16 × 16 in pads, 4 in deep:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Approach</th><th>Gravel with 10% waste</th></tr></thead>
+<tbody>
+<tr><td>Full 192 sq ft footprint</td><td>70.4 cu ft</td></tr>
+<tr><td>15 pads of 16 × 16 in</td><td>9.8 cu ft</td></tr>
+</tbody>
+</table></div>
+
+Pads save about 60 cubic feet, more than 2 cubic yards of hauling. The full bed is easier to keep level and drains the whole area, which matters on clay or where water stands after rain. Whichever you choose, each block needs firm ground beneath it, with the topsoil removed.
 
 ## Sources
 

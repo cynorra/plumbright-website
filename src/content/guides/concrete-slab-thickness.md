@@ -2,7 +2,7 @@
 title: "Concrete Slab Thickness Guide: Patio, Driveway, Shed, Garage"
 description: "How thick to pour a concrete patio, driveway, shed pad or garage floor, what each extra inch costs in concrete, and what goes under the slab."
 published: 2026-10-14
-updated: 2026-11-18
+updated: 2026-12-11
 tool: concrete
 ---
 
@@ -90,6 +90,21 @@ Slab edges carry more stress than the middle, especially under a shed wall or wh
 - **Ordering with no waste.** Uneven subgrade and spillage eat 5 to 10%. Running out mid-pour leaves a cold joint.
 - **Skipping the base on clay.** Clay swells and shrinks. A slab poured straight on it cracks sooner.
 - **Going thin to save money.** A 3 inch patio uses 25% less concrete than a 4 inch one, but it cracks far more easily and is below the code minimum for floor slabs.
+
+## What an uneven base does to the order
+
+A slab ordered at 4 in takes more if the base sits low. This is the extra concrete when the average depth is off:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Slab</th><th>Base 1/2 in low on average</th><th>Base 1 in low on average</th></tr></thead>
+<tbody>
+<tr><td>10 × 10 ft</td><td>4.2 cu ft, 7 bags</td><td>8.3 cu ft, 14 bags</td></tr>
+<tr><td>10 × 12 ft</td><td>5 cu ft, 9 bags</td><td>10 cu ft, 17 bags</td></tr>
+<tr><td>12 × 40 ft</td><td>0.74 cu yd</td><td>1.48 cu yd</td></tr>
+</tbody>
+</table></div>
+
+Bags are 80 lb. A 1 in average error is a quarter more concrete, well past a 10% waste allowance. Before ordering, stretch string lines across the forms and measure down at a dozen points, then use the average of those depths rather than the nominal 4 in.
 
 ## Sources
 

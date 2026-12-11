@@ -2,7 +2,7 @@
 title: "How Many Bricks per Square Foot? Modular, Queen and King"
 description: "About 6.75 modular bricks cover a square foot of wall with 3/8 inch joints. Bricks per sq ft for common sizes, the math behind it and wall examples."
 published: 2026-11-12
-updated: 2026-12-09
+updated: 2026-12-11
 tool: brick
 ---
 
@@ -79,6 +79,22 @@ Brick veneer on a wood or steel frame needs more than bricks. The International 
 - **Ask about pallet quantities.** Brick is usually sold by the pallet or banded "cube" containing between 500 and 530 modular bricks (approx. 75 to 78 square feet of wall area per cube). Partial cubes often carry surcharge restocking fees.
 
 For customizable wall dimensions, openings, and mortar estimates, use our [brick calculator](/brick-calculator/).
+
+## Plan the wall in whole courses and whole bricks
+
+With 3/8 in joints, three courses of modular brick make 8 in of height, and one brick plus its joint makes 8 in of length. Walls designed on that grid need far fewer cuts:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Wall height</th><th>Courses</th></tr></thead>
+<tbody>
+<tr><td>2 ft</td><td>9</td></tr>
+<tr><td>4 ft</td><td>18</td></tr>
+<tr><td>6 ft</td><td>27</td></tr>
+<tr><td>8 ft</td><td>36</td></tr>
+</tbody>
+</table></div>
+
+For length, a 10 ft wall is 15 bricks per course, and a 12 ft wall is 18. An 11 ft wall works out to 16 1/2 bricks, so every other course ends in a cut. If you can still move the end of a wall by a few inches, make the length a multiple of 8 in (allowing for the missing joint at one end) and check openings the same way.
 
 ## Sources
 
