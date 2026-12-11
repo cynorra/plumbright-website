@@ -6,30 +6,17 @@ updated: 2026-12-11
 tool: stairs
 ---
 
-**A solid concrete staircase poured on the ground holds width × tread depth × riser height × N(N + 1) ÷ 2 cubic inches of concrete, where N is the number of steps.** Each step is a full block from the ground up to its own tread, so step 1 is one riser tall, step 2 is two risers tall, and so on. Counting every step as a thin wedge, a common shortcut, leaves out most of the concrete.
+**A solid stair poured on the ground holds width × tread × riser × N(N + 1) ÷ 2 of concrete, where N is the number of steps.** Each step is a block reaching down to the ground, so the second is two risers tall and the fifth is five.
 
-## The formula
+## Using the formula
 
-Work in inches, then divide by 1,728 to get cubic feet and by 27 to get cubic yards:
+Work in inches, divide by 1,728 for cubic feet and add 10% for an uneven base. For five steps, 42 in wide, with 7 in risers and 11 in treads:
 
-**Cubic feet = width × tread × riser × N(N + 1) ÷ 2 ÷ 1,728**
+42 × 11 × 7 × 15 = 48,510 cubic inches, or 28.07 cu ft. With the allowance it is 30.88 cu ft, 1.14 cu yd. That is 103 bags of 40 lb, 69 of 60 lb or 52 of 80 lb, so order ready-mix.
 
-Add 10% for spillage and an uneven base, because the ground under a stair is never perfectly flat. This formula is for **solid stairs** poured on compacted ground or fill. A stair with a sloped slab underneath, a stair poured over a basement stairwell or one that rests on a structure uses much less concrete and needs a design for its reinforcement. Ask your building department before you pour.
+Treating each step as a thin wedge, a common shortcut, leaves most of this out.
 
-## Worked example: 5 steps, 42 in wide
-
-Riser 7 in, tread 11 in, width 42 in, 5 steps. Both numbers sit inside the International Residential Code limits of a 7 3/4 in maximum riser and a 10 in minimum tread.
-
-1. Stacked-step factor: 5 × 6 ÷ 2 = 15 risers' worth of height in total.
-2. Volume: 42 × 11 × 7 × 15 = 48,510 cubic inches, which is 28.07 cubic feet.
-3. With 10% extra: 28.07 × 1.10 = 30.88 cubic feet, or 1.14 cubic yards.
-4. In bags (yields of 0.30, 0.45 and 0.60 cubic feet per bag for 40, 60 and 80 lb): 30.88 ÷ 0.30 = 103 bags of 40 lb, 30.88 ÷ 0.45 = 69 bags of 60 lb, 30.88 ÷ 0.60 = 52 bags of 80 lb, each rounded up.
-
-At this size, 1.14 cubic yards is a job for a ready-mix truck, not for bags.
-
-## Concrete by number of steps
-
-Riser 7 in and tread 11 in, 10% waste included:
+## By number of steps
 
 <div class="table-wrap">
 <table>
@@ -46,20 +33,9 @@ Riser 7 in and tread 11 in, 10% waste included:
 </table>
 </div>
 
-Volume grows with the square of the step count, so a 6-step stair needs about 40% more concrete than a 5-step one. The height grows only by one riser.
+## If there is a landing
 
-## What the formula leaves out
-
-- **The landing.** A flat landing at the top is a plain slab: length × width × thickness. The [concrete slab thickness guide](/guides/concrete-slab-thickness/) covers how thick to pour it.
-- **The footing.** Stairs in freezing climates may need a footing below the frost line. Depth is set locally; see the [footing depth and width guide](/guides/concrete-footing-depth-and-width/).
-- **The top step.** If the top tread is the landing itself, count it as a step in N and do not add it again.
-- **Rebar and forms.** Reinforcement and form lumber are separate costs.
-
-## When the landing is a solid block
-
-The note above treats a landing as a flat slab. That holds only for a landing that sits on a frame or a thin slab. A landing poured solid on the ground, which is how most small stoops are built, is a block as tall as the last riser, not 4 in thick.
-
-Example: three steps rising to a 36 × 36 in landing. There are four risers of 7 in, so the landing surface is 28 in above the ground.
+A stoop landing poured solid on the ground is a tall block, not a thin slab. Three steps up to a 36 × 36 in landing, four risers in all:
 
 <div class="table-wrap">
 <table>
@@ -71,15 +47,11 @@ Example: three steps rising to a 36 × 36 in landing. There are four risers of 7
 </table>
 </div>
 
-The landing holds more than twice the concrete of the three steps. In 80 lb bags (0.60 cu ft each) the job is 56.15, so **57 bags**. In 60 lb bags (0.45 cu ft) it is 74.9, so 75 bags. Poured solid to the ground, this is a ready-mix job at 1.25 cubic yards, and the footing and any fill under the block are extra. A landing that bridges between walls or rests on a frame is a different structure; ask the building department how thick and how reinforced it must be.
+The landing holds more than twice what the steps do. The total is about 57 bags of 80 lb. A landing that rests on a frame or spans between walls is a different structure and needs its own design.
 
-## Related guides and tools
+## Where to trim the order
 
-Use the [stair calculator](/stair-calculator/) to lay out the riser and tread. The [rise and run guide](/guides/stair-rise-and-run/) explains the code limits. For bag counts of any other pour, use the [concrete calculator](/concrete-calculator/).
-
-## What small design changes cost in bags
-
-Four steps, 10% extra included, 80 lb bags:
+Four steps, 80 lb bags:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Change</th><th>Cubic feet</th><th>80 lb bags</th><th>Added</th></tr></thead>
@@ -92,7 +64,15 @@ Four steps, 10% extra included, 80 lb bags:
 </tbody>
 </table></div>
 
-Width, riser and tread each multiply the whole volume, so the percentage change in any one of them is the percentage change in concrete. Width is usually the one with the most slack: going from 48 in down to 36 in saves a quarter of the order. A taller riser also raises the finished stair, 2 in higher over four steps, so check it against the door threshold before treating it as a free choice.
+Width has the most room to give. A taller riser also lifts the top of the stair, so check it against the door threshold. The International Residential Code limits risers to 7 3/4 in and treads to at least 10 in.
+
+## Before you pour
+
+The ground under a stair must be firm and compacted, because settling cracks the junction with the house. Many builds put compacted stone or clean fill under the lower part of the block to save concrete, which changes the volume and should be on the drawing. Cold climates may need a footing below frost depth. Reinforcement, form lumber and bracing are separate purchases, and forms for solid steps must resist a lot of pressure, so brace them well.
+
+Ask the building department about permits, handrails and the landing size at the door. Pour in one go: stopping between steps leaves a weak joint.
+
+See [rise and run](/guides/stair-rise-and-run/), [footing depth](/guides/concrete-footing-depth-and-width/) and [slab thickness](/guides/concrete-slab-thickness/), or lay out the steps in the [stair calculator](/stair-calculator/).
 
 ## Sources
 

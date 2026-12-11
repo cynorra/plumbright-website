@@ -6,15 +6,15 @@ tool: stairs
 updated: 2026-12-11
 ---
 
-**Stringer length = number of risers × √(riser² + tread²).** For a stair with 4 risers of 7 in and treads of 11 in, each step's diagonal is √(49 + 121) = 13.04 in, so the stringer is 4 × 13.04 = **52.2 in**, about 4 ft 4 in. Buy the next standard board length up. For short stairs that's usually an 8 ft 2 × 12, the shortest length most yards stock.
+**Stringer length ≈ number of risers × √(riser² + tread²).** Four risers of 7 in with 11 in treads give 4 × 13.04 = 52.2 in. Buy the next standard board up.
 
-## Why multiply by risers, not treads?
+## Why risers, not treads
 
-A stair with *n* risers has *n − 1* treads, because the top floor or deck acts as the last step. The line through the nosings is therefore (*n* − 1) step diagonals long. But the stringer board is longer than that line: it needs material for the level cut where it sits on the ground and the plumb cut where it meets the deck or floor. Multiplying by the number of risers adds one step diagonal, which covers both. It's a slightly generous figure, which is what you want when buying lumber.
+A stair with n risers has n − 1 treads, since the upper floor is the last step. The extra diagonal in the formula covers the level cut at the bottom and the plumb cut at the top.
 
-## Stringer length chart
+## Chart
 
-Risers at no more than 7 1/2 in, treads 10 1/2 in:
+Risers up to 7 1/2 in, treads 10 1/2 in:
 
 <div class="table-wrap">
 <table>
@@ -34,11 +34,9 @@ Risers at no more than 7 1/2 in, treads 10 1/2 in:
 </table>
 </div>
 
-The [stair calculator](/stair-calculator/) gives the stringer length and board size for any rise and tread, along with code checks. If you haven't settled the rise and run yet, start with our guide to [comfortable stair dimensions](/guides/stair-rise-and-run/).
+## What is left of the board
 
-## How much wood is left: the throat
-
-Cutting the steps removes a triangle from the top of the board. What's left below the notches is called the throat, and it carries the load. The depth of each notch, measured square to the board's edge, is riser × tread ÷ step diagonal. On a 2 × 12 (11 1/4 in actual):
+The notches remove wood. The solid strip below them, the throat, carries the load:
 
 <div class="table-wrap">
 <table>
@@ -53,30 +51,19 @@ Cutting the steps removes a triangle from the top of the board. What's left belo
 </table>
 </div>
 
-That's why stringers are cut from 2 × 12s: a 2 × 10 (9 1/4 in) leaves only about 3 to 3 1/2 in of throat with typical steps. Minimum throat and maximum stringer span depend on your code and the stringer material; for deck stairs, the American Wood Council's DCA 6 guide covers the details. Long spans may need a middle support.
+A 2×10 would keep only around 3 to 3 1/2 in with these steps, which is why stringers are cut from 2×12. Allowed span and minimum throat depend on code and species; for decks see the American Wood Council's DCA 6. Long flights may need support in the middle.
 
-## Worked example: deck stairs
+## Example: a 40 in deck
 
-A deck sits 40 in above the patio. You'd like risers near 7 1/2 in and 11 in treads, and a 4 ft wide stair.
+Risers: 40 ÷ 7.5 rounds up to 6, each 6 11/16 in. Five 11 in treads make 55 in of run. The diagonal is 12.86 in and the stringer 77.2 in, so 8 ft 2×12 stock. A 4 ft wide stair with stringers about 16 in apart needs four.
 
-1. Risers: 40 ÷ 7.5 = 5.33 → **6 risers** of 40 ÷ 6 = **6 11/16 in**.
-2. Treads: **5** at 11 in = 55 in of run.
-3. Step diagonal: √(6.667² + 11²) = 12.86 in.
-4. Stringer: 6 × 12.86 = **77.2 in (6 ft 5 3/16 in)**, so 8 ft 2 × 12s.
-5. Stringers for 48 in of width at about 16 in apart: **4**.
+## Marking and cutting
 
-## Marking the stringer
+Clamp stops on a framing square at your rise and run and step along the board. Shorten the bottom riser by one tread thickness, so every finished step matches. Cut one stringer, try it in place, then trace it for the rest. Stop the saw at the corners and finish with a handsaw, because overcuts weaken the throat. Treat cut ends of treated lumber, and keep the feet off bare soil.
 
-1. Set stair gauges (or clamps) on a framing square at the riser and tread dimensions.
-2. Mark each step along the board, keeping the gauges tight to the edge.
-3. **Drop the bottom riser** by the thickness of one tread board, so that once treads are installed every riser is the same height.
-4. Cut the first stringer, test-fit it, then use it as a template for the rest.
+## Where board lengths run out
 
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Stair dimensions, stringer spans and attachment are checked at inspection. Confirm the design with your local building department before cutting.</div>
-
-## The most steps each board length can give
-
-Turning the formula around tells you where you tip into the next, longer board. For 7 in risers and 10 1/2 in treads (12.62 in of stringer per riser):
+At 7 in rise and 10 1/2 in tread:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Board</th><th>Most risers</th><th>Total rise at 7 in</th><th>Length used</th></tr></thead>
@@ -89,7 +76,9 @@ Turning the formula around tells you where you tip into the next, longer board. 
 </tbody>
 </table></div>
 
-When your layout lands at the very top of a row, the board has only a few inches to spare for a split end or a bad first cut. Inspect the ends, or buy the next length up. Do not shorten treads below the code minimum to squeeze onto a shorter board.
+Near the top of a row there is little spare for a split end. Buy longer instead of squeezing the treads.
+
+Check the rise and run against [stair limits](/guides/stair-rise-and-run/) first, have the drawing approved, and use the [stair calculator](/stair-calculator/) for your own figures.
 
 ## Sources
 

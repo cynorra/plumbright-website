@@ -6,23 +6,13 @@ updated: 2026-12-11
 tool: roofing
 ---
 
-**Add up the length of every eave and rake, divide by the usable length of one piece (a 10 ft piece covers about 9.75 ft once a 3 in lap is taken out), add 10% for cuts and round up.** A 40 × 25 ft gable roof at 6/12 has about 136 linear feet of edge and needs 16 pieces.
+**Add all eaves and rakes, divide by 9.75 ft (a 10 ft piece less a 3 in lap), add 10% and round up.** A 40 × 25 ft gable roof at 6/12 needs 16 pieces.
 
-## Measuring the edges
+## Measuring
 
-- **Eaves** are the low, horizontal edges where water leaves the roof. Add up the full length of each.
-- **Rakes** are the sloped edges of the gable ends. A rake is longer than the horizontal distance beneath it, by the pitch multiplier: √(1 + (rise ÷ 12)²). For 6/12 that is √1.25 = 1.118.
-- **Hips and ridges** do not take drip edge.
+Eaves are the level lower edges. Rakes are the sloped gable edges, longer than their footprint by the pitch factor, 1.118 at 6/12. Ridges and hips get none. The code asks for at least a 2 in lap; this guide uses 3.
 
-## The formula
-
-1. **Total length (LF)** = all eaves + all rakes.
-2. **Usable length per piece** = 10 ft − lap. The IRC calls for joints that are lapped at least 2 in; this guide uses 3 in, so each piece adds 9.75 ft to the run.
-3. **Pieces** = LF × 1.10 ÷ 9.75, rounded up. The 10% covers cuts at corners, miters and mistakes.
-
-Each separate run wastes a part of its last piece, so a roof with many short runs needs a few more pieces than one with a few long runs.
-
-## Pieces for common perimeters
+## Pieces by edge length
 
 <div class="table-wrap">
 <table>
@@ -43,19 +33,11 @@ Each separate run wastes a part of its last piece, so a roof with many short run
 </table>
 </div>
 
-## Worked example: 40 × 25 ft gable roof at 6/12
+## Example
 
-1. **Eaves:** two 40 ft eaves = **80 LF**.
-2. **Rakes:** each gable end has two sloped edges, each as long as half the 25 ft width times the pitch multiplier: 12.5 × 1.118 = 13.98 ft. Four rake edges = **55.9 LF**.
-3. **Total:** 80 + 55.9 = **135.9 LF**.
-4. **Usable per piece:** 10 − 0.25 = 9.75 ft, so 135.9 ÷ 9.75 = 13.94 pieces.
-5. **Waste:** 13.94 × 1.10 = 15.33, rounded up to **16 pieces**.
+Two 40 ft eaves make 80 ft. Four rake edges, each 12.5 × 1.118 = 13.98 ft, add 55.9. The 135.9 ft total ÷ 9.75 is 13.94, and with 10% that is 15.33, so 16.
 
-For the shingles, underlayment and the rest of the roof, use the [roofing calculator](/roofing-calculator/). The [roof pitch multiplier chart](/guides/roof-pitch-multiplier-chart/) lists the multiplier for any pitch, and [how many bundles of shingles in a square](/guides/how-many-bundles-of-shingles-in-a-square/) covers the shingles.
-
-## The same roof counted run by run
-
-The total-length formula assumes every offcut gets used. Count the 40 × 25 ft roof above as if each run starts with a fresh piece:
+## Run by run is safer
 
 <div class="table-wrap"><table>
 <thead><tr><th>Run</th><th>Number of runs</th><th>Pieces per run</th><th>Pieces</th></tr></thead>
@@ -66,25 +48,37 @@ The total-length formula assumes every offcut gets used. Count the 40 × 25 ft r
 </tbody>
 </table></div>
 
-That is 18 pieces against 16 by total length. The gap is the offcuts: each eave needs only 1 ft or so of its fifth piece, and each rake about 4 ft of its second. You can close the gap by cutting rake pieces from eave leftovers, remembering the lap at every joint. If you would rather not plan cuts on the roof, buy 18.
+Counting each run from a fresh piece gives 18, not 16, because offcuts are left over. You can reach 16 by cutting rake pieces from eave leftovers. If you do not want to plan cuts up on the roof, buy 18. Dormers and porch roofs add more short runs, so list each one.
 
-## Installation notes
+## Fitting order
 
-- **Eaves first, under the underlayment.** Water that gets under the shingles then runs out over the drip edge. **Rakes go over the underlayment.** This is the IRC order (R905.2.8.5).
-- **Lap and fasten.** Overlap joints at least 2 in. Fasten with corrosion-resistant roofing nails; the IRC allows a maximum spacing of 12 in on center. Do not overdrive nails.
-- **Materials.** Aluminum and galvanized steel are the usual choices. Do not mix dissimilar metals where they touch.
-- **Local rules.** Drip edge is required by the IRC at eaves and rakes of shingle roofs, but local amendments vary, so check yours.
+On eaves the metal goes under the underlayment; on rakes it goes over it (R905.2.8.5). Lap in the direction water flows, so the upper piece covers the lower. Fasten with corrosion-resistant roofing nails no more than 12 in apart, without crushing the flange.
 
-## Short runs and dormers
+## Material and profile
 
-The formula above assumes long runs. Every separate run ends in a cut, and the offcut is only useful if another run needs a piece that short. A 40 ft eave needs just over four pieces once the laps are counted, and a 5 ft dormer eave still consumes half a piece, with the other half wasted unless it can serve a second short run. If your roof has dormers, a porch roof or several levels, list each run separately, round each one up to whole pieces after allowing for the lap, and pair up short runs where you can. That is why a cut-up roof can need noticeably more pieces than the total length suggests.
+Aluminium and galvanized steel are usual. Avoid touching dissimilar metals, and check that fasteners suit the metal. Profiles differ in how far they step out from the fascia; match what your gutters need. The code requires drip edge on shingle roofs at eaves and rakes, subject to local amendments.
 
-## Common counting mistakes
+## Mistakes
 
-- **Counting the ridge or hips.** Neither takes drip edge; only the eaves and rakes do.
-- **Measuring rakes along the ground.** A rake runs up the slope, so use the sloped length from the pitch multiplier, not the horizontal width of the gable.
-- **Forgetting the lap.** Ordering by length ÷ 10 leaves you a piece or two short once each joint overlaps.
-- **Buying exactly the count.** Corner miters and one bad cut are normal; keep the 10% allowance or at least one spare piece.
+Counting ridges, measuring rakes flat and dividing by 10 instead of the usable length are the usual three. Buy a spare for a bad corner mitre.
+
+Work out rake length with the [pitch chart](/guides/roof-pitch-multiplier-chart/), then shingles with [bundles per square](/guides/how-many-bundles-of-shingles-in-a-square/) or the [roofing calculator](/roofing-calculator/).
+
+## Gutters and fascia
+
+Fit drip edge before gutters where you can. The lower leg should let water drop into the gutter instead of running behind it, so hold the gutter up against the profile before buying the full order. On an old roof, look at the fascia and the edge of the deck while the metal is off: soft or rotten wood will not hold a nail, and covering it only delays the repair. Replacing drip edge alone means lifting the lowest shingles, which can crack in cold weather or when old, so it is usually done together with a new roof covering.
+
+## Working safely at the edge
+
+All of this work is at the edge of the roof, the most exposed place on it. Set the ladder on firm ground, do not reach past the side rails, and use fall protection suited to the height. Cut metal with snips and wear gloves, since offcuts are sharp.
+
+## Keep the numbers
+
+Note the run lengths on a roof sketch and keep it with the receipt, so a damaged piece can be replaced with the same profile and finish.
+
+## Weather
+
+Choose a calm, dry day. Long thin metal catches wind and bends easily.
 
 ## Sources
 

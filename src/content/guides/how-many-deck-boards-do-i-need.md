@@ -6,24 +6,15 @@ updated: 2026-12-11
 tool: deck
 ---
 
-**Divide the deck's width (in inches) by the board width plus the gap to get the number of rows, then work out how many boards each row needs.** A 14 × 12 ft deck with 5.5 in boards and 3/16 in gaps has 26 rows; each 14 ft row is one 16 ft board, so you need **26 boards, 28 with 5% extra**.
+**Rows = deck depth in inches ÷ (board width + gap), rounded up. Then work out the boards in each row.** A 14 × 12 ft deck with 5.5 in boards and 3/16 in gaps has 26 rows, so 26 boards of 16 ft, or 28 with 5% spare.
 
-## Why count rows instead of dividing the area?
+## Why rows beat square feet
 
-Dividing deck area by board area gives a number, but it ignores how boards are actually cut. Every row must be covered end to end, and a 2 ft offcut from a 16 ft board is often too short to use anywhere. Counting rows and planning each row's boards gives a number you can actually build with.
+Area sums ignore cutting. Each row has to be covered end to end, and a short offcut often fits nowhere. Planning rows gives a number you can build from. Reuse long offcuts where the joint lands on a joist, and add about 5% for split or warped boards, more for diagonal work.
 
-## Step by step
+## Board width
 
-1. **Rows.** Width in inches ÷ (board width + gap), rounded up. For a 12 ft (144 in) deck: 144 ÷ (5.5 + 0.1875) = 25.3, so **26 rows**.
-2. **Boards per row.** If a board covers the full length, it's one board per row. If not, the row needs a joint, and the joint must land on a joist.
-3. **Reuse offcuts.** A long offcut from one row can finish another. A 16 ft board cut to 12 ft leaves 4 ft, which can be the short piece in a row that needs one.
-4. **Add extra.** About 5% for warped or split boards and a miscut. More for diagonal decking.
-
-The [deck calculator](/deck-calculator/) does this row-by-row planning for you, reusing offcuts of 2 ft or longer, and adds joists and screws.
-
-## Rows by board width
-
-Board width and gap change the row count. For a 12 ft wide deck:
+For a deck 12 ft deep:
 
 <div class="table-wrap">
 <table>
@@ -37,9 +28,9 @@ Board width and gap change the row count. For a 12 ft wide deck:
 </table>
 </div>
 
-## Which board length wastes least?
+## Choosing the length
 
-For a deck 12 ft wide (26 rows of 5.5 in boards), here is how many boards each length takes before the extra allowance, and how much material is wasted. The best choice for each deck length is in bold.
+Boards needed for 26 rows, with waste in brackets:
 
 <div class="table-wrap">
 <table>
@@ -57,22 +48,11 @@ For a deck 12 ft wide (26 rows of 5.5 in boards), here is how many boards each l
 </table>
 </div>
 
-Board lengths that divide evenly into the deck length waste almost nothing: 20 ft boards cut in half for a 10 ft deck, 8, 12 or 16 ft boards for a 24 ft deck. A 14 ft deck is the awkward one. 16 ft boards give one clean, joint-free board per row but cut 2 ft off every board, about 14% waste. 12 ft boards waste only about 2%, but every row then has a joint with a short 2 ft piece, which looks busy and needs extra blocking. Many builders choose the 16 footers anyway. Lowest waste isn't always the best-looking deck.
+Lengths that divide into the deck length waste little. A 14 ft deck is awkward: 16 ft boards give clean rows at about 14% waste, while 12 ft boards waste far less but put a joint and a short stub in every row. Many builders pay for the cleaner look.
 
-## Plan the joints
+## The last board
 
-Butt joints where two boards meet must fall on a joist, and many builders add a second joist or blocking there so each board end gets full bearing. Staggering joints across rows looks better than lining them up. Some decks use a "picture frame" border or a divider board instead, so boards run full length between borders.
-
-## Don't forget
-
-- **Fascia and stair treads.** Rim joist fascia and stair treads are extra boards on top of the decking count.
-- **Fasteners.** Two screws per board at every joist. A 14 × 12 ft deck with joists 16 in apart has 12 joists (11 spaces, the last one shorter, plus one) and 26 rows: about 624 screws.
-- **Hidden fastener clips** for grooved composite boards replace face screws; count clips per the maker's instructions.
-- **Gap.** Wood decking shrinks as it dries, so many builders install pressure-treated boards tight and let gaps open. Composite boards need the gap the manufacturer specifies.
-
-## Check the width of the last board before you build
-
-The row count rarely comes out whole, so the final board is ripped. With 5.5 in boards and 3/16 in gaps:
+Rows seldom come out whole:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Deck depth</th><th>Rows</th><th>Width left for the last board</th></tr></thead>
@@ -84,7 +64,21 @@ The row count rarely comes out whole, so the final board is ripped. With 5.5 in 
 </tbody>
 </table></div>
 
-A 9/16 in sliver will split and has nothing to screw into properly. Fix it before the first board goes down: widen or narrow the gaps slightly, rip two boards so each takes half the shortfall, or change the framing depth by a few inches so rows come out close to full. For example, spreading a sliver across the first and last rows gives two boards of about 3 in each on a 10 ft deck.
+A 9/16 in sliver splits and will not take a screw. Before the first board goes down, adjust the gaps, share the shortfall across two ripped boards or change the framing depth.
+
+## Joints and borders
+
+Every butt joint needs support under both ends, usually doubled framing. Stagger joints between rows, or use a border or divider board so field boards run full length.
+
+## The rest of the order
+
+Fascia and stair treads are extra. A 14 × 12 ft deck with 12 joists and 26 rows takes about 624 face screws; grooved composite uses clips instead. Treated wood shrinks as it dries and is often laid tight, while composite needs the gap its maker states. Check the joist spacing the board allows in [joist spacing](/guides/deck-joist-spacing/).
+
+The [deck calculator](/deck-calculator/) plans rows, reuses offcuts of 2 ft or more and adds joists and screws.
+
+## Buying the boards
+
+Sight down each board and set aside the badly twisted ones while the store will still swap them. Check actual width on a few, because a nominal 6 in board can differ slightly between products and that changes the row count on a wide deck. For composite, order colour boards from one batch, ask how far it expands with heat and leave end gaps accordingly. Stack lumber flat and off the ground, and do not leave wrapped composite bent over an uneven pile.
 
 ## Sources
 

@@ -6,7 +6,7 @@ tool: roofing
 updated: 2026-12-11
 ---
 
-**To find the area of a sloped roof using a pitch factor chart, multiply the horizontal footprint area (overhangs included) by the pitch multiplier: √(1 + (rise ÷ 12)²).** A 6/12 roof has a pitch factor multiplier of 1.118, meaning a 1,176 sq ft flat footprint requires 1,315 sq ft of roofing shingles.
+**Roof area = footprint, overhangs included, × √(1 + (rise ÷ 12)²).** At 6/12 the multiplier is 1.118, so 1,176 sq ft of footprint is about 1,315 sq ft of roof.
 
 <figure class="my-6">
 <svg viewBox="0 0 450 210" role="img" aria-labelledby="pitch-t" class="w-full max-w-md">
@@ -21,7 +21,7 @@ updated: 2026-12-11
 <figcaption class="text-sm text-muted-foreground mt-2">A 6/12 pitch rises 6 in for every 12 in of horizontal run. The sloped side is 13.42 in, which is where the 1.118 multiplier comes from.</figcaption>
 </figure>
 
-## Roof Pitch Factor & Multiplier Chart
+## The chart
 
 <div class="table-wrap">
 <table>
@@ -47,39 +47,15 @@ updated: 2026-12-11
 </table>
 </div>
 
-## Why one multiplier works for the whole roof
+## Why one number covers a whole roof
 
-It seems too simple, but it's exact: every plane of a roof with one pitch is tilted by the same angle, and tilting a surface stretches it in one direction by the same factor. So whether the roof is a gable, a hip or a complicated mix of both, if every slope has the same pitch, roof area = footprint × multiplier. Valleys and hips don't change the area; they only change where the cuts and the waste are.
+Every plane at the same pitch is tilted by the same angle, so each stretches by the same factor. Gable, hip or a mix, the area is footprint × multiplier. Hips and valleys move the cuts and add waste, not area. Where pitches differ, say a porch at 4/12 under a main roof at 12/12, work each part on its own.
 
-When planes have different pitches, such as a 12/12 main roof with a 4/12 porch, split the footprint into the parts under each pitch and apply each multiplier separately.
+## Example: a hip roof
 
-## Worked example
+A 40 × 26 ft house with 12 in overhangs has a 42 × 28 ft footprint. At 7/12 the area is 1,176 × 1.158 = 1,361 sq ft. Each hip is the 14 ft run × 1.53, about 21.4 ft, so four need about 86 ft of hip cap.
 
-A house measures 40 × 26 ft with 12 in overhangs on all sides, and the roof is a 7/12 hip.
-
-1. Footprint with overhangs: 42 × 28 = **1,176 sq ft**.
-2. Multiplier at 7/12: **1.158**.
-3. Roof area: 1,176 × 1.158 = **1,361 sq ft**, or 13.6 squares.
-4. Hips: the common rafter run is half the width, 14 ft. Each hip is 14 × 1.53 = **21.4 ft**, so four hips need 86 ft of hip cap.
-
-The [roofing calculator](/roofing-calculator/) turns that area into shingle bundles, ridge cap, starter strip and drip edge.
-
-## How to find your pitch without climbing
-
-- **From the attic:** hold a level horizontally against the underside of a rafter, mark 12 in along the level, and measure straight up from that mark to the rafter. That's the rise.
-- **From a ladder at the gable end:** the same measurement works on the rake board.
-- **From a photo:** a photo taken square to the gable end lets you measure the angle; then match it to the angle column above.
-- **From plans:** the pitch is usually printed on the elevations as a small triangle, like 6 over 12.
-
-## Pitch and your choice of roofing
-
-Low slopes shed water slowly. Asphalt shingle makers set a minimum slope, and below about 4/12 they typically require extra underlayment, while very low slopes need a different roofing system altogether. Steep roofs, from about 8/12 up, are dangerous to walk and usually need roof jacks or harness systems, which matters if you're comparing a DIY quote with a contractor's.
-
-<div class="bg-note text-note-foreground my-6 rounded-lg px-4 py-3 text-sm" role="note">Measuring and working on roofs is dangerous. Take what measurements you can from the ground or the attic, and leave steep or high roofs to a professional.</div>
-
-## From sloped area to a shingle order
-
-The multiplier gives roof area, but shingles are ordered in squares (100 sq ft) with waste added on top. Continuing the 7/12 hip example, whose area is 1,361 sq ft (13.6 squares):
+For the order, add waste before counting bundles, here at 3 per square:
 
 <div class="table-wrap">
 <table>
@@ -91,13 +67,15 @@ The multiplier gives roof area, but shingles are ordered in squares (100 sq ft) 
 </table>
 </div>
 
-The number of bundles per square depends on the product, so check the wrapper. The [bundles in a square guide](/guides/how-many-bundles-of-shingles-in-a-square/) covers that.
+## Finding your pitch
 
-**Two other ways to get the multiplier.** If you know the roof angle instead of the pitch, the multiplier is 1 ÷ cos(angle): at 26.6° that is 1.118, matching the 6/12 row. And pitches that are not whole numbers work with the same formula: a 5.5/12 roof has √(1 + (5.5 ÷ 12)²) = **1.100**. To turn an angle into a pitch, rise per 12 in of run is 12 × tan(angle), so 30° is 6.93, close to 7/12.
+In the attic, hold a level out from the underside of a rafter, mark 12 in along it and measure straight up to the rafter. That height is the rise. Plans usually show it as a small triangle. A square-on photo of the gable lets you read the angle and match it to the chart.
 
-## What a wrong pitch does to the order
+With an angle instead of a pitch, the multiplier is 1 ÷ cos(angle). Rise per 12 is 12 × tan(angle), so 30° is about 7/12. Odd pitches work in the formula too: 5.5/12 gives 1.100.
 
-Same 1,176 sq ft footprint, gable roof, 10% waste, 3 bundles per square:
+## What a wrong pitch costs
+
+For the same footprint on a gable roof with 10% waste:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Pitch</th><th>Roof area</th><th>Bundles</th></tr></thead>
@@ -110,7 +88,13 @@ Same 1,176 sq ft footprint, gable roof, 10% waste, 3 bundles per square:
 </tbody>
 </table></div>
 
-Misjudging the pitch by 2/12 moves this order by 3 or 4 bundles. Guessing 6/12 on a roof that is really 10/12 leaves you 7 bundles short, in the middle of a job on a steep roof. Measure the pitch rather than estimating it by eye, and note that the effect grows as roofs get steeper.
+Guessing 6/12 on a 10/12 roof leaves you 7 bundles short, half way up a steep roof.
+
+## Limits by slope
+
+Shingle makers set a minimum pitch. Below about 4/12 extra underlayment is usual, and nearly flat roofs need a different system. From about 8/12 the surface is hard to stand on and needs proper fall protection. Measure from the ground or attic where you can, and leave high or steep roofs to a professional.
+
+The [roofing calculator](/roofing-calculator/) turns area into bundles, ridge cap, starter and drip edge. See also [underlayment rolls](/guides/roofing-underlayment-rolls-per-square-synthetic-vs-felt/).
 
 ## Sources
 

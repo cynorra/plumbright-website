@@ -6,35 +6,22 @@ updated: 2026-12-11
 tool: stairs
 ---
 
-**To find how many balusters a rail section needs, divide the clear length between posts, minus your target opening, by the opening plus one baluster width, and round up: N = (L − C) ÷ (C + W). The balusters then split the rail into N + 1 equal openings.** A 72 in section with 1 1/4 in balusters and a 3 3/4 in target opening needs 14 balusters, with openings of 3.63 in.
+**Balusters = (clear rail length − target gap) ÷ (target gap + baluster width), rounded up.** A 72 in section with 1 1/4 in balusters and a 3 3/4 in target takes 14, leaving 15 gaps of 3.63 in.
 
-## The 4-inch rule is about the gap, not the center spacing
+## The 4 inch rule is about the gap
 
-The International Residential Code requires that guards do not allow a 4 in sphere to pass through any opening (IRC R312.1.3 in recent editions; some jurisdictions and older code editions differ, so confirm with your building department). The rule measures the **clear opening** between balusters, not the distance from center to center. Spacing balusters 4 in on center leaves openings of 4 in minus the baluster width, which is safe but wastes balusters. Spacing the openings at 4 in, by contrast, fails inspection once you account for the extra width the baluster itself adds to the center-to-center distance. Aim for a little under 4 in, such as 3 3/4 in, so small measuring and cutting errors do not push an opening over the limit.
+The International Residential Code says a guard must not let a 4 in sphere pass through (R312.1.3). That is the clear opening, not the centre spacing. Aim for about 3 3/4 in so a small marking error does not fail inspection. At the triangle formed by tread, riser and bottom rail the code allows a 6 in sphere. Local editions differ, so confirm both.
 
-On stairs, the balusters follow the slope of the rail, and the triangular gap between the bottom rail, a tread and a riser is allowed to be larger (the code permits a 6 in sphere there). Check your local code for the stair-specific limit before you buy.
+## The steps
 
-## Working Out the Baluster Count
+1. N = (L − C) ÷ (C + W), rounded up.
+2. Gaps = N + 1.
+3. Actual gap A = (L − N × W) ÷ (N + 1).
+4. Centre spacing = A + W.
 
-Let L be the clear length between the two posts (or post and wall), W the baluster width and C the largest opening you will accept, all in inches.
+Rounding down is how railings end up too open.
 
-1. **Number of balusters:** N = (L − C) ÷ (C + W), rounded **up** to a whole number.
-2. **Number of openings:** N + 1, because a baluster is not set against the post at either end.
-3. **Actual clear opening:** A = (L − N × W) ÷ (N + 1). This is always at or below C because N was rounded up.
-4. **On-center spacing:** S = A + W. Use it to mark the center of each baluster.
-
-Rounding up matters: rounding down gives openings larger than C, which is how DIY railings end up over 4 in.
-
-### Worked example: 72 in section, 1 1/4 in balusters
-
-1. N = (72 − 3.75) ÷ (3.75 + 1.25) = 68.25 ÷ 5 = 13.65, rounded up to **14** balusters.
-2. Openings: 14 + 1 = **15**.
-3. A = (72 − 14 × 1.25) ÷ 15 = (72 − 17.5) ÷ 15 = **3.633 in**, under 3 3/4 in.
-4. S = 3.633 + 1.25 = **4.883 in** on center.
-
-## Baluster counts for common rail lengths
-
-Target opening C = 3 3/4 in. Every row is computed with the formula above.
+## Common rail lengths
 
 <div class="table-wrap">
 <table>
@@ -56,26 +43,13 @@ Target opening C = 3 3/4 in. Every row is computed with the formula above.
 </table>
 </div>
 
-Every opening in the table is at or under 3.75 in, so each leaves a margin below the 4 in limit.
+## Example: a 90 in deck section
 
-## A 7 ft 6 in Railing, Start to Finish
+With 1 1/2 in balusters: (90 − 3.75) ÷ 5.25 = 16.43, so 17. The gap is (90 − 25.5) ÷ 18 = 3.58 in and the centres 5.08 in. Set the first one a gap away from the post, step off the rest and dry-fit a few before fastening.
 
-A deck stair railing section is 7 ft 6 in (90 in) long and uses 1 1/2 in balusters.
+## Marking a sloped rail
 
-1. N = (90 − 3.75) ÷ (3.75 + 1.5) = 86.25 ÷ 5.25 = 16.43, rounded up to **17** balusters.
-2. Openings: 17 + 1 = **18**.
-3. A = (90 − 17 × 1.5) ÷ 18 = (90 − 25.5) ÷ 18 = **3.583 in**.
-4. S = 3.583 + 1.5 = **5.083 in** on center.
-
-Buy 17 balusters plus a few spares for cutting mistakes. Set the first baluster so its edge is A from the post, then step off S for each one after. Dry-fit a few before fastening.
-
-## Related guides and tools
-
-To lay out the stairs themselves, use the [stair calculator](/stair-calculator/). The [rise and run guide](/guides/stair-rise-and-run/) covers the riser and tread limits, and [how to calculate stair stringer length](/guides/how-to-calculate-stair-stringer-length/) covers the stringer.
-
-## Marking balusters on a sloped rail
-
-On a stair, the gap that matters is measured **horizontally**, from face to face of plumb balusters, while you may be tempted to step off the spacing along the slanted rail. Run the formula with L as the horizontal clear distance between posts. To mark along the rail, divide the on-center spacing by the cosine of the stair angle. For the 5.083 in spacing in the example:
+On a stair the gap is measured level, between plumb balusters. Use the level distance between posts as L, then divide the centre spacing by the cosine of the stair angle to mark along the rail:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Stair (rise / run)</th><th>Angle</th><th>Mark along the rail every</th></tr></thead>
@@ -86,7 +60,21 @@ On a stair, the gap that matters is measured **horizontally**, from face to face
 </tbody>
 </table></div>
 
-If you instead step off 5.083 in along a 32.5° rail, the horizontal spacing shrinks to about 4.29 in. That still passes, but you will run out of rail with balusters left over and need more than you bought. And if you measure L along the slope and then set balusters by level, the gaps come out too wide. Pick one reference and keep it.
+Stepping the level figure straight along the slope packs balusters too closely and leaves you with extras. Measuring along the slope and then setting gaps level makes them too wide. Choose one reference.
+
+## Before you cut
+
+Measure each section between the actual posts, since posts are rarely exactly where drawn. Calculate sections separately and accept slightly different gaps rather than one spacing that fails somewhere. Check that the gap under the bottom rail and the rail height also meet local rules, and that the guard is fixed firmly enough to take a person's weight.
+
+For the stairs themselves see [rise and run](/guides/stair-rise-and-run/), [stringer length](/guides/how-to-calculate-stair-stringer-length/) and the [stair calculator](/stair-calculator/).
+
+## A mock-up saves a rail
+
+Cut two spacer blocks to the calculated gap and set the first three balusters dry. Put a 4 in ball, or a block cut to 4 in, between them to see that it cannot pass. Check again every few balusters, because small errors add up along a long rail and the last gap is where they appear. If the last gap comes out wrong, share the difference across several gaps rather than leaving one odd opening beside the post. Pre-drill near the ends of wooden balusters to avoid splitting.
+
+## Fixing method
+
+Surface-mounted, mortised and metal-shoe systems each change the baluster width you should enter, so use the width at the narrowest point of the gap.
 
 ## Sources
 

@@ -6,7 +6,7 @@ tool: tile
 updated: 2026-12-11
 ---
 
-**Buy 10% extra tile for a straight or offset layout, 15% for a diagonal layout and 20% for herringbone.** Add a few more percent for small rooms, rooms with many corners, and large-format tile, where one bad cut costs a big piece.
+**Allow 10% for straight or offset tile, 15% for diagonal and 20% for herringbone.** Add more for small rooms, many corners and very large tile.
 
 <div class="table-wrap">
 <table>
@@ -21,44 +21,9 @@ updated: 2026-12-11
 </table>
 </div>
 
-## What the waste factor does to a real order
+## Small rooms are mostly edge
 
-A 10 × 12 ft floor (120 sq ft) in 12 × 24 in porcelain with 1/8 in joints, sold in boxes of 15.5 sq ft. With no waste at all it takes 60 tiles. By layout:
-
-<div class="table-wrap">
-<table>
-<thead><tr><th>Layout</th><th>Waste</th><th>Tiles to buy</th><th>Boxes</th></tr></thead>
-<tbody>
-<tr><td>Straight (grid)</td><td>10%</td><td>65</td><td>9</td></tr>
-<tr><td>Offset / brick</td><td>10%</td><td>65</td><td>9</td></tr>
-<tr><td>Diagonal (45°)</td><td>15%</td><td>68</td><td>9</td></tr>
-<tr><td>Herringbone</td><td>20%</td><td>71</td><td>10</td></tr>
-</tbody>
-</table>
-</div>
-
-Going from straight to herringbone on this floor costs about one extra box. That difference is worth knowing before you fall in love with a pattern at the showroom. The [tile calculator](/tile-calculator/) sets the waste automatically when you pick a layout.
-
-## What you really get after rounding to boxes
-
-You cannot buy part of a box, so the allowance you pay for is rarely the one you chose. A 10% straight layout with 15.5 sq ft boxes:
-
-<div class="table-wrap"><table>
-<thead><tr><th>Floor</th><th>Area with 10%</th><th>Boxes</th><th>You receive</th><th>Real allowance</th></tr></thead>
-<tbody>
-<tr><td>40 sq ft</td><td>44 sq ft</td><td>3</td><td>46.5 sq ft</td><td>16%</td></tr>
-<tr><td>60 sq ft</td><td>66 sq ft</td><td>5</td><td>77.5 sq ft</td><td>29%</td></tr>
-<tr><td>120 sq ft</td><td>132 sq ft</td><td>9</td><td>139.5 sq ft</td><td>16%</td></tr>
-<tr><td>200 sq ft</td><td>220 sq ft</td><td>15</td><td>232.5 sq ft</td><td>16%</td></tr>
-<tr><td>300 sq ft</td><td>330 sq ft</td><td>22</td><td>341 sq ft</td><td>14%</td></tr>
-</tbody>
-</table></div>
-
-On the 60 sq ft floor the box step turns 10% into 29%, enough to cover a herringbone layout with no extra purchase. On the 300 sq ft floor it adds much less. Work out your real allowance before deciding that a diagonal or herringbone pattern costs more: sometimes it fits inside the boxes you were already buying.
-
-## Why small rooms waste more
-
-Waste comes from the edges, and small rooms are mostly edge. We counted, for a straight grid with 1/8 in joints, how many tile positions need a cut because they meet a wall:
+For a straight grid with 1/8 in joints, this many tiles meet a wall and need cutting:
 
 <div class="table-wrap">
 <table>
@@ -72,30 +37,62 @@ Waste comes from the edges, and small rooms are mostly edge. We counted, for a s
 </table>
 </div>
 
-In a small bathroom, most tiles touch a wall, so most of them get cut. Many cut-offs are too small to reuse. That's why a 10% allowance that works in an open kitchen can leave you short in a powder room, especially with large tiles. For rooms under about 50 sq ft, use 15% even for a straight layout.
+In a powder room nearly any offcut is too small to use again, so 10% can run out. Under about 50 sq ft, plan 15% even for a plain grid.
 
-## Why diagonal and herringbone waste more
+## What it does to an order
 
-In a straight layout, the piece you cut off at one wall can often finish the row on the opposite wall. On a diagonal, every tile along every wall is cut into a triangle, and the two halves only fit back together if your cuts are perfect and the room is square. Herringbone is worse: each edge piece is an odd shape, and planks have to be cut on both ends near walls.
+A 10 × 12 ft floor in 12 × 24 tile, 15.5 sq ft a box, needs 60 tiles before waste:
 
-## Other things that push waste up
+<div class="table-wrap">
+<table>
+<thead><tr><th>Layout</th><th>Waste</th><th>Tiles to buy</th><th>Boxes</th></tr></thead>
+<tbody>
+<tr><td>Straight (grid)</td><td>10%</td><td>65</td><td>9</td></tr>
+<tr><td>Offset / brick</td><td>10%</td><td>65</td><td>9</td></tr>
+<tr><td>Diagonal (45°)</td><td>15%</td><td>68</td><td>9</td></tr>
+<tr><td>Herringbone</td><td>20%</td><td>71</td><td>10</td></tr>
+</tbody>
+</table>
+</div>
 
-- **Large-format tile.** A tile 24 in or longer leaves big offcuts that may not fit anywhere else, and a single cracked tile is a bigger share of the order.
-- **Natural stone and handmade tile.** Some pieces will be chipped or off-color, and you'll want to sort them.
-- **Obstacles.** Toilet flanges, floor vents, island bases and door jambs all add cuts.
-- **Patterns that must line up**, like a border or a matched vein.
+Herringbone costs about one box more here.
 
-## How many spares to keep
+## Boxes often set the real allowance
 
-After the job, keep at least a few whole tiles, or a full box if you can. Tile lines get discontinued, and replacing one cracked tile years later is easy only if you have a match from the same lot. Count those spares inside your waste allowance, not on top of it.
+A 10% straight layout, once rounded up:
 
-## Worked example: a small bathroom
+<div class="table-wrap"><table>
+<thead><tr><th>Floor</th><th>Area with 10%</th><th>Boxes</th><th>You receive</th><th>Real allowance</th></tr></thead>
+<tbody>
+<tr><td>40 sq ft</td><td>44 sq ft</td><td>3</td><td>46.5 sq ft</td><td>16%</td></tr>
+<tr><td>60 sq ft</td><td>66 sq ft</td><td>5</td><td>77.5 sq ft</td><td>29%</td></tr>
+<tr><td>120 sq ft</td><td>132 sq ft</td><td>9</td><td>139.5 sq ft</td><td>16%</td></tr>
+<tr><td>200 sq ft</td><td>220 sq ft</td><td>15</td><td>232.5 sq ft</td><td>16%</td></tr>
+<tr><td>300 sq ft</td><td>330 sq ft</td><td>22</td><td>341 sq ft</td><td>14%</td></tr>
+</tbody>
+</table></div>
 
-A 5 × 8 ft bathroom floor is 40 sq ft. In 12 × 12 in tile that is exactly 40 tiles before waste. The count table above shows that about 12 of those 40 positions meet a wall and need cutting, and small offcuts from a bathroom are rarely reusable, so use 15% even for a straight grid: 40 × 1.15 = 46 tiles. If the tile is sold in boxes of 10, that is 5 boxes (50 tiles), which leaves 4 spare tiles for a future repair. Check the box count on your own tile, because it varies by product.
+At 60 sq ft the rounding already gives 29%, enough for a more demanding pattern at no extra cost. Check your own boxes before ruling a layout out.
 
-## Buy everything from one lot
+## Why angles cost more
 
-Order the whole job, waste included, in one purchase. Tile is fired in batches, and color and size can shift slightly from one lot to the next, which shows as a visible band when a later box is mixed in. The lot or shade number is printed on each box, so check that every box in your order matches before you open them.
+On a straight grid, the piece cut at one wall can often start the next row. On the diagonal, edge tiles become triangles that only pair up if the room is square. Herringbone leaves odd shapes at every border.
+
+Also allow for large formats, whose offcuts rarely fit elsewhere; for stone and handmade tile that you will sort; for vents, flanges and door jambs; and for borders or veining that must line up.
+
+## Example: a 5 × 8 ft bathroom
+
+That is 40 tiles at 12 × 12. With 15%, 46 tiles, or 5 boxes of 10, leaving 4 spares if all goes well. Box contents vary, so read the label.
+
+## Lots and spares
+
+Buy everything at once and check that the lot and shade numbers match; later batches can show as a band across the floor. Keep a few whole tiles after the job. Treat those spares as part of the allowance when you check the count, and add some if you have broken more than expected.
+
+The [tile calculator](/tile-calculator/) applies the factor for the layout you pick. For counting, see [tiles per box](/guides/how-many-tiles-in-a-box/).
+
+## When to raise or lower the figure
+
+Raise it when the tile is a clearance or end-of-line item, since you will not be able to buy more, or when several people will be cutting. You can lower it a little for a large, empty, square room laid in a straight grid by someone experienced, after a dry layout has shown where the cuts fall. A dry layout takes an hour: set out rows from the centre lines, shift the grid to avoid slivers at the walls, and count the cut pieces before opening the thinset. Check returns on unopened boxes before rounding up.
 
 ## Sources
 

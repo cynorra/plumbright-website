@@ -6,9 +6,7 @@ updated: 2026-12-11
 tool: tile
 ---
 
-**To find the total square footage of an L-shaped room, split the space into two simple rectangles, calculate the area of each separately, and add them together.** A room that is 14 ft on its long side, with a 6 × 5 ft corner cut out, measures 14 × 12 − 6 × 5 = 138 sq ft. Either method below gives the same accurate answer; pick whichever requires fewer tape measurements in your space.
-
-## Method 1: split it into rectangles
+**Split an L-shaped room into two rectangles, work out each area and add them.** A 14 × 12 ft room with a 6 × 5 ft corner missing comes to 138 sq ft.
 
 <figure class="my-6">
 <svg viewBox="0 0 370 250" role="img" aria-labelledby="lshape-title" class="w-full max-w-md">
@@ -27,21 +25,15 @@ tool: tile
 <figcaption class="text-sm text-muted-foreground mt-2">Cut the L along one wall line. Each piece is a plain rectangle.</figcaption>
 </figure>
 
-1. Draw a rough sketch of the room. It does not need to be to scale.
-2. Draw a line that splits the L into two rectangles. Extend one of the inside walls across the room.
-3. Measure the length and width of each rectangle.
-4. Multiply length × width for each one.
-5. Add the results.
+## Two ways to the same number
 
-For the room above: rectangle A is 8 × 12 = 96 sq ft, rectangle B is 6 × 7 = 42 sq ft. **Total: 138 sq ft.**
+**Add the pieces.** Extend one inside wall across the sketch so the L becomes two rectangles. Here they are 8 × 12 (96 sq ft) and 6 × 7 (42 sq ft).
 
-## Method 2: measure the big box, subtract the notch
+**Subtract the notch.** Measure the big outer box, 14 × 12 = 168 sq ft, and take away the 6 × 5 corner. This is quicker for a small bite such as a chimney or closet.
 
-Imagine the room filled out into a full rectangle, then take away the missing corner. For the same room, the outer box is 14 × 12 = 168 sq ft. The missing corner is 6 × 5 = 30 sq ft. **168 − 30 = 138 sq ft**, the same as before.
+Doing both is the easiest check there is. If they disagree by more than a square foot, a reading is wrong. The answer must also be smaller than the outer box and larger than either piece alone.
 
-This method is quicker when the notch is small, such as a closet or a chimney chase that juts into the room.
-
-## Formulas for other shapes
+## Shapes that are not rectangles
 
 <div class="table-wrap">
 <table>
@@ -57,9 +49,9 @@ This method is quicker when the notch is small, such as a closet or a chimney ch
 </table>
 </div>
 
-## Measuring in feet and inches
+## Inches into decimals
 
-Tape measures read in feet and inches, but the math needs decimal feet. Divide the inches by 12 and add them to the feet: 11 ft 6 in is 11 + 6 ÷ 12 = **11.5 ft**.
+Divide inches by 12 before multiplying, so 11 ft 6 in becomes 11.5 ft.
 
 <div class="table-wrap">
 <table>
@@ -70,34 +62,17 @@ Tape measures read in feet and inches, but the math needs decimal feet. Divide t
 </table>
 </div>
 
-## What to include and what to leave out
+## What counts as floor
 
-- **Closets:** include them if you are tiling or putting flooring in them.
-- **Cabinets and islands:** leave them out for tile, unless they are coming out.
-- **Under appliances:** include the space under a dishwasher or range, so the appliance can slide out at floor height.
-- **Doorways:** include the floor in the doorway up to the middle of the door, where the transition strip sits.
-- **Tubs and showers:** leave them out of the floor area. Measure tile on the walls around them as a separate area.
+Include closets that get the same floor, the space under a dishwasher or range, and doorways up to the middle of the door. Leave out the footprint of cabinets and islands that stay, and tubs and shower bases. Shower walls are a separate area.
 
-## Tips for an accurate measurement
+## Measuring well
 
-- Measure at floor level. Walls are rarely perfectly straight, and baseboard height is where the flooring meets them.
-- Measure each wall twice, at both ends. If the numbers differ, use the larger one.
-- Round up to the next inch, never down.
-- Write every measurement on your sketch as you take it.
+Draw the sketch first and write each figure on it as you read it. Measure at floor level, at both ends of each wall, and keep the larger number. Round up to the next inch. For a long wall, have someone hold the tape end or hook it on something solid, since a sagging tape reads long.
 
-Once you have the total, enter it in the [tile calculator](/tile-calculator/) with the "I know the sq ft" option to get tile and box counts.
+## Check that corners are square
 
-## Check your total before you order
-
-Two quick checks catch most measuring mistakes. First, work the room both ways. If the split method and the subtract method differ by more than a square foot, one tape reading is wrong. Second, sanity-check the answer against the bounding box: the total must be smaller than the longest wall times the widest wall (here 14 × 12 = 168 sq ft) and larger than either rectangle on its own (96 and 42 sq ft). The 138 sq ft answer sits comfortably between those limits.
-
-## Add waste for the extra corners
-
-An L-shaped room has more wall segments and an inside corner, so it needs more cuts than a plain rectangle. A common rule of thumb is 10% extra for straight-lay tile or plank and about 15% for diagonal or patterned layouts. For the 138 sq ft example that is 138 × 1.10 = 151.8, so order for **152 sq ft**, or 138 × 1.15 = 158.7, so **159 sq ft** for a diagonal lay. The [flooring waste factor guide](/guides/flooring-waste-factor/) explains how to choose between them.
-
-## Check that the corners are square
-
-Splitting a room into rectangles assumes square corners. Test one with a diagonal: measure along each wall from the corner, then across between the two marks. For a square corner the diagonal should be:
+The split assumes right angles. Mark along both walls from a corner and measure across:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Marks along the two walls</th><th>Diagonal</th></tr></thead>
@@ -109,7 +84,23 @@ Splitting a room into rectangles assumes square corners. Test one with a diagona
 </tbody>
 </table></div>
 
-The longer the marks, the easier it is to see an error. If your diagonal is off by more than about 1/2 in, measure both ends of every wall and use the larger figures for ordering. An out-of-square wall also means tapered cuts along that side, so keep your waste allowance at the higher end.
+Longer marks show errors better. If the diagonal is out by more than about 1/2 in, expect tapered cuts along that wall.
+
+## Turning area into an order
+
+An inside corner means more cuts than a plain rectangle. With 10% extra, 138 sq ft becomes about 152; with 15% for a diagonal layout, about 159. [Flooring waste factor](/guides/flooring-waste-factor/) explains which to use. Then enter the total in the [tile calculator](/tile-calculator/) with the "I know the sq ft" option for tile and box counts.
+
+## Several rooms at once
+
+Give each room or section its own letter on the sketch, total them in a list and keep the list with your receipt. If one section gets a different material, keep it on its own line.
+
+## Rooms that are more than one L
+
+A T, U or stepped room works the same way: cut the sketch into rectangles that do not overlap and check that every part of the floor belongs to exactly one. Shade each rectangle as you calculate it, which catches the common error of counting the corner where two pieces meet twice. For a curve, measure it as a rectangle and treat the small extra as part of the waste allowance. If the room is badly out of square, make a cardboard or paper template of the odd corner and take it when ordering sheet materials.
+
+## Keeping the record
+
+Photograph the finished sketch with the date. It settles questions when a second box or roll is needed months later.
 
 ## Sources
 

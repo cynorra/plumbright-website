@@ -6,17 +6,9 @@ updated: 2026-12-11
 tool: concrete
 ---
 
-**A footing is sized by dividing the load on the post by the soil's bearing capacity, and it must bear on undisturbed soil below the local frost depth (the IRC also sets a minimum of 12 inches below finished grade).** The area comes from the load, the depth comes from your local frost depth, and your building department has the final say on both.
+**Footing area = load on the post ÷ soil bearing capacity. Depth comes from local frost depth, and the International Residential Code (R403.1.4) sets a minimum of 12 in below finished grade.** The footing must sit on undisturbed soil.
 
-## Frost Line Depth and Footing Thickness Requirements
-
-The International Residential Code (IRC Section R403.1.4) requires footings to extend below the frost line and not less than 12 inches below the finished ground surface. Frost depth varies by town, so use the number your building department gives you; typical ranges are:
-
-- **Northern US Zones:** Frost lines range from 36 to 60 inches deep.
-- **Southern US Zones:** Frost lines range from 12 to 24 inches deep.
-- **Footing thickness:** A footing should be at least as thick as it projects beyond the post or pier, and the IRC sets a minimum of 6 inches for footings under walls. Deck pier footings are commonly 6 to 10 inches thick; follow your local requirement.
-
-## Concrete Footing Sizing Table by Soil Capacity
+## Size by load and soil
 
 <div class="table-wrap">
 <table>
@@ -40,37 +32,13 @@ The International Residential Code (IRC Section R403.1.4) requires footings to e
 </table>
 </div>
 
-## Step-by-Step Footing Math and Pouring Rules
+Soil values are planning assumptions. Your building department or a soils report gives the real one.
 
-To size and pour a footing correctly:
+## Where the load comes from
 
-1. **Calculate Post Tributary Area:** A deck post supporting half the joist span (6 ft) and half the beam span (8 ft) carries 48 sq ft of deck. At a standard 50 psf total design load (40 live + 10 dead), the post load equals 2,400 lbs.
-2. **Determine Footing Area:** In average 2,000 psf soil, required area = 2,400 lbs ÷ 2,000 psf = 1.20 sq ft. An 18-inch round footing provides 1.77 sq ft, exceeding code minimums.
-3. **Excavation & Base Prep:** Dig down 6 inches deeper than the frost line, add 6 inches of compacted crushed stone for base drainage, and pour the concrete pad. Place two #4 rebar crosses in the lower third for tensile reinforcement.
+A deck post carrying a 6 × 8 ft share of deck has 48 sq ft above it. At 50 psf, live plus dead, that is 2,400 lb. On 2,000 psf soil it needs 1.2 sq ft, and an 18 in round footing gives 1.77. Snow, a roof or a hot tub raises the load and the footing with it.
 
-## Form Tubes (Sonotubes) vs. Trench-Poured Piers
-
-When building cylindrical post piers above the spread footing, builders use round cardboard form tubes (commonly known by the brand name Sonotube):
-
-- **Trench Pouring (Below Grade):** The spread footing pad at the base can be poured directly into clean, square-dug earth at the bottom of the trench, provided the soil sidewalls are firm and have not collapsed.
-- **Form Tubes (Above Grade):** Place the cardboard tube centered on top of the poured footing pad, extending at least 6 inches above final finished grade. Extending the concrete pier above grade protects the wood post from soil moisture, splashback rot, and termite tunnels.
-- **Backfill Consolidation:** Backfill soil around the form tube in 6-inch lifts, tamping lightly each time to keep the tube plumb before pouring concrete into the tube.
-
-## Critical Hardware: Post Anchors and Wet-Set Bolts
-
-Avoid burying wooden posts directly in concrete. Wood in contact with concrete can hold moisture and rot out of sight, so most deck builders set a metal post base on the footing instead:
-
-- **Elevated Standoff Bases:** Install galvanized post bases rated for the post size that provide a 1-inch standoff plate between the concrete surface and the bottom wood grain. This gap prevents capillary water absorption.
-- **Embedded Anchor Bolts:** Wet-set 1/2-inch hot-dipped galvanized J-bolts or threaded anchor rods directly into the center of the wet concrete pier. Leave 1.5 to 2 inches of threaded rod exposed to receive the standoff base and washer nut.
-- **Curing Time Before Loading:** Let pier concrete cure before loading it. Many builders wait at least 3 days before setting posts and about a week before loading with beams and joists; follow the mix manufacturer's guidance.
-
-To calculate concrete volume and bag counts for any cylindrical sonotube or square pad, use our [concrete calculator](/concrete-calculator/). For slab thickness (patios, driveways, sheds), see the [concrete slab thickness guide](/guides/concrete-slab-thickness/).
-
-## If the soil is weaker than you assumed, or the footing is round
-
-A footing sized for one soil can be overloaded on another. A 3,000 lb post load on a 16 in square footing (1.78 sq ft) presses with about 1,690 psf. That is within 2,000 psf soil, but about 13% over 1,500 psf clay, which is why the clay column calls for 18 in.
-
-Round holes also need a bigger number than square ones, because a circle holds less area than a square of the same width:
+## Round is smaller than square
 
 <div class="table-wrap"><table>
 <thead><tr><th>Required area</th><th>Square footing</th><th>Round footing, minimum diameter</th></tr></thead>
@@ -82,7 +50,25 @@ Round holes also need a bigger number than square ones, because a circle holds l
 </tbody>
 </table></div>
 
-Do not read the square sizes from the table above as diameters. A 16 in round footing has only 1.40 sq ft, against 1.78 sq ft for a 16 in square.
+A 16 in round footing has 1.40 sq ft against 1.78 for a 16 in square, so do not read square sizes as diameters. The soil matters just as much: 3,000 lb on a 16 in square presses about 1,690 psf, fine on 2,000 psf ground and about 13% too much on 1,500 psf clay.
+
+## Depth
+
+Frost depth is set town by town and ranges from a foot or two in the south to five feet in the far north. Dig to the depth your department states, and if you add a stone layer underneath, dig that much deeper so the concrete still reaches the required level. A footing is generally at least as thick as it sticks out beyond the post, with local minimums for deck piers.
+
+## Excavating
+
+Clean loose soil from the bottom by hand; concrete on crumbs settles. If you hit soft fill, roots or water, stop and ask, because the assumed bearing value no longer applies. Have the hole inspected before pouring if your permit requires it. Call 811 first.
+
+## Pier and post base
+
+A cardboard form tube set on the footing carries the pier above grade. Keep it plumb while backfilling in layers. Rather than burying the post, wet-set a galvanized anchor in the top and fit a standoff base, which holds the end grain off the concrete. Follow the reinforcement on your drawing, and the mix maker's curing guidance before loading the pier.
+
+For volumes and bags use the [concrete calculator](/concrete-calculator/). The load side is covered in [deck beam sizing](/guides/deck-beam-span-rules-and-sizing-joists/), and flat work in [slab thickness](/guides/concrete-slab-thickness/).
+
+## Inspection and common failures
+
+Where a permit applies, the inspector usually wants to see the empty hole: depth, width, firm bottom and any reinforcement. Pouring first can mean digging it out again. The failures worth avoiding are a footing set on topsoil or loose backfill, one that stops above frost depth, a post load that grew after a roof or tub was added, and water ponding against the pier. Finish the grade so that it falls away, and mark each footing position against the drawing before the forms go in, since a pier a few inches out is hard to correct later.
 
 ## Sources
 

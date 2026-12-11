@@ -6,9 +6,9 @@ updated: 2026-12-11
 tool: brick
 ---
 
-**A square foot of wall takes about 6.75 modular bricks with standard 3/8 inch mortar joints, according to the Brick Industry Association.** Queen bricks are about 5.5 per square foot, king bricks about 4.55 and utility bricks 3. Add at least 5% for breakage and cutting.
+**With 3/8 in joints, plan about 6.75 modular bricks per square foot of single-thickness wall**, the Brick Industry Association's planning figure. Add at least 5% for breakage and cuts.
 
-## Bricks per square foot by size
+## By brick size
 
 <div class="table-wrap">
 <table>
@@ -23,13 +23,11 @@ tool: brick
 </table>
 </div>
 
-## Where 6.75 comes from
+A modular face with its joints is 8 × 2 5/8 in, 21 sq in, which works out to 6.86 per square foot; estimating tables use 6.75.
 
-A modular brick is specified as 7 5/8 × 2 1/4 in on its face. Add a 3/8 in joint to the length and height and each brick occupies 8 × 2 5/8 in of wall: 21 square inches. A square foot is 144 square inches, so 144 ÷ 21 = **6.86** bricks. BIA's tables round to 6.75 per square foot, which is the figure most estimators use. Wider joints mean fewer bricks; thinner joints mean more.
+## Common walls
 
-## Bricks for common walls
-
-Modular brick, one wythe, with 5% extra and mortar from the BIA figures plus 20%:
+Modular brick, 5% extra, mortar with 20% extra:
 
 <div class="table-wrap">
 <table>
@@ -45,44 +43,13 @@ Modular brick, one wythe, with 5% extra and mortar from the BIA figures plus 20%
 </table>
 </div>
 
-The [brick and block calculator](/brick-calculator/) subtracts doors and windows and switches between brick sizes and concrete block.
+## Example: veneer with openings
 
-## Worked example: brick veneer on a wall
+A 40 × 8 ft wall is 320 sq ft. A door at 21 and three windows at 15 leave 254. That is 1,715 bricks, 1,801 with waste, and about 56 bags of 80 lb mortar mix. Measure your own openings.
 
-A 40 ft wall, 8 ft tall, with one door and three windows:
+## Design on the brick grid
 
-1. Gross area: 40 × 8 = 320 sq ft.
-2. Openings: 21 + 3 × 15 = 66 sq ft, leaving **254 sq ft**.
-3. Bricks: 254 × 6.75 = 1,715, plus 5% = **1801**.
-4. Mortar: 16.66 cu ft with 20% extra, about **56 bags** of 80 lb mix.
-
-Real windows vary a lot in size; measure yours rather than relying on the 15 sq ft average.
-
-## What the count doesn't include
-
-- **Rowlocks, soldiers and sills.** Bricks laid on edge or end use more bricks per square foot of face.
-- **Corners and returns.** Count both faces of a corner.
-- **Double walls.** A two-wythe wall needs twice the bricks plus ties or header courses.
-- **Ties, flashing and weeps** for veneer, which the building code governs.
-
-## Wall ties, air space and flashing
-
-Brick veneer on a wood or steel frame needs more than bricks. The International Residential Code (section R703.8) governs how veneer is attached and drained, and local code can differ:
-
-- **Air space:** the veneer sits off the weather-resistant barrier with a drainage cavity, typically at least 1 in wide, so water that gets behind the brick can run down and out.
-- **Wall ties:** corrugated galvanized ties are fastened to the studs, each supporting no more than 2.67 sq ft of wall. That equals 16 in horizontally (stud spacing) by 24 in vertically. 1,000 modular bricks cover about 148 sq ft at 6.75 per sq ft, so at that limit they need about 56 ties, plus extras around openings and at the top and ends of the wall.
-- **Flashing and weeps:** flashing at the base directs water out, and weep holes above it let it drain. The IRC allows weeps up to 33 in apart on center; many masons space them closer.
-
-## Buying tips
-
-- **Buy from one production run.** Brick color varies between runs, so order enough at once and blend from several pallets as you lay.
-- **Ask about pallet quantities.** Brick is usually sold by the pallet or banded "cube" containing between 500 and 530 modular bricks (approx. 75 to 78 square feet of wall area per cube). Partial cubes often carry surcharge restocking fees.
-
-For customizable wall dimensions, openings, and mortar estimates, use our [brick calculator](/brick-calculator/).
-
-## Plan the wall in whole courses and whole bricks
-
-With 3/8 in joints, three courses of modular brick make 8 in of height, and one brick plus its joint makes 8 in of length. Walls designed on that grid need far fewer cuts:
+Three courses with joints make 8 in of height, and one brick with its joint makes 8 in of length.
 
 <div class="table-wrap"><table>
 <thead><tr><th>Wall height</th><th>Courses</th></tr></thead>
@@ -94,7 +61,27 @@ With 3/8 in joints, three courses of modular brick make 8 in of height, and one 
 </tbody>
 </table></div>
 
-For length, a 10 ft wall is 15 bricks per course, and a 12 ft wall is 18. An 11 ft wall works out to 16 1/2 bricks, so every other course ends in a cut. If you can still move the end of a wall by a few inches, make the length a multiple of 8 in (allowing for the missing joint at one end) and check openings the same way.
+A 10 ft wall is 15 bricks per course; 11 ft is 16 1/2, so every other course needs a cut. Move the end a few inches if you can.
+
+## What the count leaves out
+
+Bricks on edge or on end for sills and soldiers use more per foot. Corners show two faces. A wall two bricks thick doubles the number and needs ties or header courses.
+
+Veneer on a framed house also needs an air space, usually at least 1 in, flashing and weep holes at the base, and corrugated ties. The code (R703.8) limits each tie to 2.67 sq ft of wall, about 56 ties per 1,000 modular bricks, plus extras at openings and edges. A building department will want to see these.
+
+## Buying
+
+Order the whole job at once and blend from several pallets as you lay, so colour differences do not form patches. Ask how many bricks are in a cube, often around 500, and whether part cubes can be returned. Store pallets off the ground and covered.
+
+For openings, other sizes and mortar use the [brick and block calculator](/brick-calculator/). Mixing is covered in [mortar mix ratios](/guides/mortar-mix-ratio-brick-laying-type-n-vs-s/).
+
+## Ask before ordering
+
+Is the brick you chose actually modular? Showroom sizes vary, so take the face dimensions from the data sheet and redo the grid if they differ. How much lead time does the colour need, and is a sample panel possible? A small panel built on site shows the joint colour and the blend before 1,800 bricks are committed. Also confirm what holds the wall up: veneer needs a footing ledge or a steel lintel over each opening, which are separate items and need to be designed, not guessed from a brick count.
+
+## When the numbers do not match the pile
+
+If bricks are running out faster than planned, check three things before ordering more: joints thinner than 3/8 in, breakage on the pallet, and cut pieces being thrown away that could serve at the other end of a course.
 
 ## Sources
 

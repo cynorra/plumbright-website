@@ -6,17 +6,11 @@ updated: 2026-12-11
 tool: roofing
 ---
 
-**Divide the roof area by the roll's effective coverage (the roll's area minus the overlap at each course), add about 10% for cuts, and round up.** One roofing square is 100 sq ft. A standard 15 lb felt roll is 36 in × 144 ft, which is 432 sq ft of material but only about 408 sq ft (sold as a 4-square roll) of roof once the 2 in lap is taken out, so work from the effective figure, not the raw roll area.
+**Divide roof area by what one roll really covers after the laps, add about 10% for cuts and round up.** A 15 lb felt roll holds 432 sq ft of material but covers about 408 with a 2 in lap.
 
-## Roll area versus effective coverage
+## What a roll covers
 
-The roll area is width times length. Once courses overlap, each one covers less. For a roll that is W inches wide and laid with a head-lap of H inches, the effective coverage is:
-
-**effective sq ft = roll area × (W − H) ÷ W**
-
-The IRC (R905.1.1) calls for felt underlayment applied parallel to the eave and lapped 2 in horizontally, with 6 in end laps. Synthetic underlayments are lapped as the manufacturer states, often by 3 to 4 in, and low-slope roofs (below 4:12) have stricter rules, so use the lap printed on your roll. The table uses 2 in for felt and an assumed 4 in for synthetic.
-
-## Coverage and rolls per square
+Effective area = roll area × (width − lap) ÷ width.
 
 <div class="table-wrap">
 <table>
@@ -31,43 +25,19 @@ The IRC (R905.1.1) calls for felt underlayment applied parallel to the eave and 
 </table>
 </div>
 
-Roll sizes vary by brand. The figures above are common sizes (36 in × 144 ft felt, 36 in × 72 ft for 30 lb felt, and a 48 in × 250 ft synthetic roll); recompute with the width and area on your label. End laps (6 in per joint) and cuts at hips, valleys and rakes come out of the 10% waste allowance.
+These are common sizes with a 4 in lap assumed for synthetic. Use the width, length and lap printed on your roll. The code calls for felt to run parallel to the eave with 2 in side laps and 6 in end laps.
 
-## The method
+## Worked example: 28 × 40 ft at 7/12
 
-1. **Roof area:** footprint × pitch multiplier. The multiplier is √(1 + (rise ÷ 12)²): 6/12 is 1.118 and 7/12 is 1.1577. The [roof pitch multiplier chart](/guides/roof-pitch-multiplier-chart/) lists the others.
-2. **Squares:** roof area ÷ 100.
-3. **Base rolls:** roof area ÷ effective coverage per roll.
-4. **Waste:** multiply by 1.10.
-5. **Round up** to whole rolls.
+The footprint is 1,120 sq ft. The 7/12 multiplier, 1.1577, gives 1,297 sq ft of roof. Dividing by the effective coverage and adding 10%:
 
-## Worked example: 28 × 40 ft gable roof at 7/12
+- 15 lb felt: 3.50, so 4 rolls.
+- 30 lb felt: 6.99, so 7 rolls, with nothing to spare. Buy 8.
+- 10-square synthetic: 1.56, so 2 rolls.
 
-1. Footprint = 28 × 40 = 1,120 sq ft.
-2. Pitch multiplier for 7/12 = 1.1577, so roof area = 1,120 × 1.1577 = **1297 sq ft** (12.97 squares).
-3. Rolls needed:
+## Low slopes change everything
 
-*   **15 lb felt:** 408 sq ft effective per roll. 1297 ÷ 408 = 3.18 rolls, × 1.10 = 3.50, so **4 rolls**.
-*   **30 lb felt:** 204 sq ft effective per roll. 1297 ÷ 204 = 6.36 rolls, × 1.10 = 6.99, so **7 rolls**.
-*   **Synthetic, 10-square roll:** 917 sq ft effective per roll. 1297 ÷ 917 = 1.41 rolls, × 1.10 = 1.56, so **2 rolls**.
-
-Synthetic rolls cover far more area per roll, so you handle fewer rolls and fewer seams. Price per square, not per roll, is the fair way to compare products.
-
-For the rest of the roof, the [roofing calculator](/roofing-calculator/) estimates shingle bundles, underlayment and drip edge together, and [how many bundles of shingles in a square](/guides/how-many-bundles-of-shingles-in-a-square/) covers the shingles.
-
-## Felt or synthetic: what to compare
-
-Synthetic underlayment rolls are wider and cover more area per roll, and they are generally lighter and more tear-resistant than felt, but products differ in how long they may stay exposed before the roof covering goes on, so read the label for the exposure limit. Felt costs less per roll but a roll covers less. To compare fairly, use price per square: roll price ÷ effective squares per roll. A 15 lb felt roll covers 4.08 effective squares, while the 10-square synthetic roll above covers about 9.17, so a synthetic roll has to cost more than twice as much per roll before it stops being competitive.
-
-## Low slopes and special cases
-
-The method above assumes a conventional slope. Below 4:12 the code requires a different, more heavily lapped application, and valleys, eaves in cold climates and areas around chimneys may call for additional self-adhering membrane that is not part of this count. Add those areas separately and follow the product instructions and local code.
-
-## The same house at 3/12 takes twice the felt
-
-Roof pitch changes the roll count in two ways, and the second is the bigger one. For asphalt shingles on slopes from 2:12 up to 4:12, IRC underlayment rules call for a double layer of felt: a 19 in starter strip at the eave, then 36 in sheets that overlap the course below by 19 in. Each course then adds only 17 in of new coverage, so a 432 sq ft roll of 15 lb felt covers about 204 sq ft of roof, and a 30 lb roll about 102 sq ft.
-
-Take the same 28 × 40 ft footprint at 3/12. The roof area is 1,155 sq ft, smaller than the 1,297 sq ft at 7/12, and the order goes up anyway:
+From 2:12 up to 4:12, shingle roofs need a double layer: a 19 in starter strip, then 36 in sheets lapped 19 in over the course below. Only 17 in of each course is new cover, so a 15 lb roll covers about 204 sq ft.
 
 <div class="table-wrap"><table>
 <thead><tr><th>15 lb felt</th><th>Roof area</th><th>Effective sq ft per roll</th><th>Rolls with 10% waste</th></tr></thead>
@@ -78,7 +48,29 @@ Take the same 28 × 40 ft footprint at 3/12. The roof area is 1,155 sq ft, small
 </tbody>
 </table></div>
 
-Synthetic products have their own low-slope instructions, often a wider lap, so take the figure from the label. Our roofing calculator counts rolls from area alone, without the double layer, so adjust by hand below 4:12.
+The flatter roof is smaller and still needs far more felt. Our roofing calculator counts from area alone, so adjust by hand below 4:12. Synthetics have their own low-slope instructions.
+
+## Felt or synthetic
+
+Compare price per square covered, not per roll. Synthetic is lighter, wider and harder to tear, with fewer seams. Felt costs less per roll. Check how long each may stay exposed before shingles go on, especially if the job will pause for weather, and check that your shingle maker accepts the product under their warranty.
+
+## What this count leaves out
+
+Cold-climate eaves, valleys and the area around chimneys and skylights may need self-adhering membrane. Measure those separately and follow local code.
+
+## Safety
+
+Underlayment can be slick, more so when damp or dusty. Fasten it as the maker states, keep off it in wind and use fall protection. A steep roof is a job for a roofer.
+
+Find your factor in the [pitch multiplier chart](/guides/roof-pitch-multiplier-chart/), add shingles with [bundles per square](/guides/how-many-bundles-of-shingles-in-a-square/), or run the [roofing calculator](/roofing-calculator/).
+
+## Before you buy
+
+Count whole rolls and think about what happens if you run short with the roof open: a spare roll that can be returned unopened is cheaper than rain on bare decking. Ask which fasteners the maker requires, usually cap nails or cap staples for synthetics, and add them to the order. Inspect the deck first and replace soft or delaminated sheathing; underlayment hides it but does not fix it. Keep rolls upright and dry, since wet felt wrinkles under shingles and those ridges can show on the finished roof.
+
+## Reading the label
+
+Check the roll size, the required lap for your slope, the fastener type, the exposure limit and whether the product is listed to the standard your code names.
 
 ## Sources
 
