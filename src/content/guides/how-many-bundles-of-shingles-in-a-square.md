@@ -3,7 +3,7 @@ title: "How Many Bundles of Shingles in a Square?"
 description: "Most asphalt shingles come 3 bundles to a 100 sq ft square; some heavier lines take 4 or 5. A bundle chart by roof size, with waste, ridge cap and starter."
 published: 2026-11-02
 tool: roofing
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **Most asphalt shingles, both 3-tab and architectural, come 3 bundles to a square, and a square covers 100 sq ft of roof.** Some heavier designer shingles are packed 4 or even 5 bundles to a square; GAF, for example, notes its Woodland line comes 4 bundles per square. The wrapper on each bundle states its coverage, and that's the number to trust.
@@ -43,6 +43,23 @@ The footprint with overhangs is 44 × 30 ft.
 - Ridge: 44 ft of ridge cap. Starter: 155 ft along eaves and rakes.
 
 The [roofing calculator](/roofing-calculator/) does this for gable and hip roofs, including ridge cap, starter strip, drip edge and underlayment.
+
+## Same footprint, different pitch
+
+Pitch changes the order more than most people expect. Here is one 44 × 30 ft footprint (overhangs included) at five pitches, with 3 bundles per square, 10% waste on a gable roof and 15% on a hip roof:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Pitch</th><th>Multiplier</th><th>Roof area</th><th>Gable bundles</th><th>Hip bundles</th></tr></thead>
+<tbody>
+<tr><td>3/12</td><td>1.031</td><td>1,361 sq ft</td><td>45</td><td>47</td></tr>
+<tr><td>4/12</td><td>1.054</td><td>1,391 sq ft</td><td>46</td><td>49</td></tr>
+<tr><td>6/12</td><td>1.118</td><td>1,476 sq ft</td><td>49</td><td>51</td></tr>
+<tr><td>9/12</td><td>1.250</td><td>1,650 sq ft</td><td>55</td><td>57</td></tr>
+<tr><td>12/12</td><td>1.414</td><td>1,867 sq ft</td><td>62</td><td>65</td></tr>
+</tbody>
+</table></div>
+
+Going from a 4/12 to a 12/12 roof on the same house adds 16 bundles to the gable order, more than five squares. Switching from gable to hip at one pitch adds only 2 or 3. If you are estimating from a footprint, get the pitch right first and argue about waste second.
 
 ## Why some shingles take more bundles
 

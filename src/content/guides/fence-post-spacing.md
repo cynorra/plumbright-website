@@ -3,7 +3,7 @@ title: "Fence Post Spacing: 6 or 8 Feet Apart?"
 description: "Wood fence posts usually go 8 ft apart to match 8 ft rails; 6 ft is stiffer for heavy or windy fences. What each costs in posts, rails and concrete."
 published: 2026-11-17
 tool: fence
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **Most wood privacy and picket fences put posts 8 feet apart, on center, because rails are sold in 8 foot lengths and one rail spans exactly one section. Use 6 foot spacing for heavy boards, tall fences, windy or exposed sites and soft soil, or when the fence panels you're buying are made 6 feet wide.**
@@ -30,6 +30,22 @@ On a 100 ft fence, closer spacing adds 4 posts and 7 bags of concrete, plus the 
 - **Lumber lengths.** An 8 ft 2×4 rail spans one section; there's no cutting except at the ends.
 - **Fewer holes.** Digging is the hardest part of building a fence. Each post you skip saves a hole, a post and about two bags of concrete.
 - **Stiff enough for most fences.** A 2×4 rail over 8 ft carries ordinary pickets on a 4 to 6 ft fence well, especially with three rails on taller fences.
+
+## The run length that costs you an extra post
+
+Posts come in whole numbers, so what matters is how your length divides. Compare four runs that are only a few feet apart:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Run</th><th>Sections at 8 ft</th><th>Actual spacing</th><th>Posts</th><th>Sections at 6 ft</th><th>Actual spacing</th><th>Posts</th></tr></thead>
+<tbody>
+<tr><td>96 ft</td><td>12</td><td>8.00 ft</td><td>13</td><td>16</td><td>6.00 ft</td><td>17</td></tr>
+<tr><td>97 ft</td><td>13</td><td>7.46 ft</td><td>14</td><td>17</td><td>5.71 ft</td><td>18</td></tr>
+<tr><td>100 ft</td><td>13</td><td>7.69 ft</td><td>14</td><td>17</td><td>5.88 ft</td><td>18</td></tr>
+<tr><td>104 ft</td><td>13</td><td>8.00 ft</td><td>14</td><td>18</td><td>5.78 ft</td><td>19</td></tr>
+</tbody>
+</table></div>
+
+At 8 ft spacing, a 97 ft fence needs the same 13 sections, 14 posts and 39 rails as a 104 ft fence. One foot past 96 costs a whole post, three rails and a hole. If you have freedom over where the fence ends, finishing at a multiple of 8 ft avoids both the extra post and the cut rails. If you don't, the extra post at least buys you tighter spacing.
 
 ## When 6 feet is better
 
@@ -69,7 +85,3 @@ Some builders skip concrete and tamp gravel around the post for drainage. Which 
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [Fence Post Depth: Frost Line Rules](/guides/fence-post-depth-frost-line-rules-how-deep-to-dig/).
-
-For related coverage, see our guide on [Fence Post Depth & Frost Line Rules: How Deep to Dig](/guides/fence-post-depth-frost-line-rules-how-deep-to-dig/).

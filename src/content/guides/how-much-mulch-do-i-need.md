@@ -2,7 +2,7 @@
 title: "How Much Mulch Do I Need? Cubic Yards and Bags by Area"
 description: "Square feet × depth in inches ÷ 324 gives cubic yards of mulch. Charts by area for 2, 3 and 4 inch depths, bag counts and a whole-yard example."
 published: 2026-11-10
-updated: 2026-12-09
+updated: 2026-12-11
 tool: mulch
 ---
 
@@ -42,6 +42,23 @@ tool: mulch
 </div>
 
 The [mulch calculator](/mulch-calculator/) handles rectangles, circles and top-ups on beds that already have mulch.
+
+## Bags or bulk: where the leftover and the money go
+
+Bulk yards usually sell in half-yard steps, bags in 2 cu ft steps, so each leaves a different surplus. At 3 inches deep:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Area</th><th>Mulch needed</th><th>Bulk order</th><th>Bulk leftover</th><th>2 cu ft bags</th><th>Bag leftover</th></tr></thead>
+<tbody>
+<tr><td>100 sq ft</td><td>25 cu ft</td><td>1 yd</td><td>2 cu ft</td><td>13</td><td>1 cu ft</td></tr>
+<tr><td>200 sq ft</td><td>50 cu ft</td><td>2 yd</td><td>4 cu ft</td><td>25</td><td>none</td></tr>
+<tr><td>300 sq ft</td><td>75 cu ft</td><td>3 yd</td><td>6 cu ft</td><td>38</td><td>1 cu ft</td></tr>
+<tr><td>379 sq ft</td><td>94.75 cu ft</td><td>4 yd</td><td>13 cu ft</td><td>48</td><td>1 cu ft</td></tr>
+<tr><td>500 sq ft</td><td>125 cu ft</td><td>5 yd</td><td>10 cu ft</td><td>63</td><td>1 cu ft</td></tr>
+</tbody>
+</table></div>
+
+To compare cost, note that one cubic yard equals 13.5 bags of 2 cu ft. Bulk is cheaper once **yards × (13.5 × bag price − yard price)** is larger than the delivery fee. With made-up round numbers (a $4 bag, a $40 yard and $75 delivery), each yard saves $14, so delivery pays for itself above about 5.4 yards. Put your local prices in the same formula; with a pickup truck and no delivery fee, the answer can flip.
 
 ## Measuring odd-shaped beds
 

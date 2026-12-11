@@ -3,7 +3,7 @@ title: "How Many Fence Pickets Do I Need? Count per Section and per Foot"
 description: "Divide the fence length in inches by picket width plus gap. Picket counts per 6 and 8 ft section for 1×4 and 1×6 boards, with a full-fence example."
 published: 2026-11-11
 tool: fence
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 **Pickets = fence length in inches ÷ (picket width + gap).** For a privacy fence of 1×6 pickets (actual width 5.5 in) with no gap, an 8 ft section takes 96 ÷ 5.5 = 17.5, so **18 pickets**; a 100 ft run takes about 219. Add about 5% for split and warped boards.
@@ -46,6 +46,25 @@ Leave the gate openings out of the fence length; each gate is built as its own f
 
 The [fence calculator](/fence-calculator/) produces the whole list, including fasteners: 2 per picket at every rail, about 1,050 here.
 
+## Work backwards: pick the picket count, then the gap
+
+A tape-measure gap like 2 in rarely ends cleanly at a post. It is easier to choose a whole number of pickets and let the gap follow: **gap = (section length − pickets × picket width) ÷ pickets.** For an 8 ft (96 in) section of 5.5 in boards:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Pickets per 8 ft</th><th>Gap between boards</th><th>How it reads</th></tr></thead>
+<tbody>
+<tr><td>11</td><td>3.23 in</td><td>open picket fence</td></tr>
+<tr><td>12</td><td>2.50 in</td><td>open</td></tr>
+<tr><td>13</td><td>1.88 in</td><td>partial screen</td></tr>
+<tr><td>14</td><td>1.36 in</td><td>partial screen</td></tr>
+<tr><td>15</td><td>0.90 in</td><td>mostly closed</td></tr>
+<tr><td>16</td><td>0.50 in</td><td>near privacy</td></tr>
+<tr><td>17</td><td>0.15 in</td><td>privacy, before drying</td></tr>
+</tbody>
+</table></div>
+
+Cut a spacer to the gap in your row and every section finishes the same way. Each step down from 17 pickets saves one board per section, about 12 or 13 boards on a 100 ft fence. Remember that wet treated boards shrink, so a tight layout opens up later.
+
 ## Shadowbox and board-on-board
 
 A shadowbox fence alternates pickets on each side of the rails, so it looks the same from both sides and lets air through. With 1×6 pickets and a 3 1/2 in gap between pickets on each side, each side takes 96 ÷ (5.5 + 3.5) = 10.7, so 11 pickets, and an 8 ft section takes **22**, about 20% more than the 18 of a plain privacy fence. Board-on-board with a 1 in overlap works out about the same. Narrow the gaps for more privacy and the count climbs quickly.
@@ -68,7 +87,3 @@ To calculate your complete fence bill of materials including posts, rails, and b
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [Fence Post Spacing: 6 vs 8 Feet](/guides/fence-post-spacing/).
-
-For related coverage, see our guide on [Fence Post Spacing: 6 or 8 Feet Apart?](/guides/fence-post-spacing/).

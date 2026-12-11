@@ -34,7 +34,11 @@
   ],
   "ready": [
     "sod-roll-vs-sod-square-coverage-calculator",
-    "drywall-joint-compound-calculator-weight-per-sheet"
+    "drywall-joint-compound-calculator-weight-per-sheet",
+    "how-many-bundles-of-shingles-in-a-square",
+    "fence-post-spacing",
+    "how-many-fence-pickets-do-i-need",
+    "how-much-mulch-do-i-need"
   ],
   "nextDate": "2026-12-11",
   "step": 0
