@@ -21,7 +21,9 @@ const newToday = readdirSync("src/content/guides")
   .filter((f) => guideRow(f, readFileSync(`src/content/guides/${f}`, "utf8")).published_at?.slice(0, 10) === today).length;
 
 const step = (state.step ?? 0) % RHYTHM.length;
-const [count, gap] = RHYTHM[step];
+// "boost" = number of release days at 2 guides, one day apart, before the normal rhythm resumes.
+const boost = state.boost ?? 0;
+const [count, gap] = boost > 0 ? [2, 1] : RHYTHM[step];
 const slugs = state.queue.filter((s) => state.ready?.includes(s)).slice(0, Math.max(0, Math.min(count, 2 - newToday)));
 if (!slugs.length) { console.log(`Nothing to release (${state.queue.length} queued, ${state.ready?.length ?? 0} ready).`); process.exit(0); }
 
@@ -31,6 +33,7 @@ state.queue = state.queue.filter((s) => !slugs.includes(s));
 state.ready = state.ready.filter((s) => !slugs.includes(s));
 state.lastPushed = today;
 state.nextDate = new Date(Date.parse(today) + gap * 86400000).toISOString().slice(0, 10);
-state.step = step + 1;
+if (boost > 0) state.boost = boost - 1;
+else state.step = step + 1;
 writeFileSync(FILE, JSON.stringify(state, null, 2) + "\n");
 console.log(`Released: ${slugs.join(", ")}. ${state.queue.length} queued, next release day ${state.nextDate}.`);
