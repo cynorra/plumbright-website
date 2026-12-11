@@ -1,6 +1,6 @@
 ---
 title: "Sod Calculator: Square Feet to Rolls and Pallets"
-description: "How much sod to order: measure the lawn, add waste, then divide by the size of a roll, slab or pallet from your sod farm. Includes a worked 2,500 sq ft example."
+description: "How much sod to order: measure the lawn, add waste, then divide by the size of a roll, slab or pallet. Includes a worked 2,500 sq ft example."
 published: 2026-12-08
 updated: 2026-12-09
 tool: area

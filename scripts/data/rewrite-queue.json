@@ -1,8 +1,8 @@
 {
   "lastPushed": "2026-12-10",
   "queue": [
-    "drywall-joint-compound-calculator-weight-per-sheet",
     "sod-roll-vs-sod-square-coverage-calculator",
+    "drywall-joint-compound-calculator-weight-per-sheet",
     "how-many-bundles-of-shingles-in-a-square",
     "fence-post-spacing",
     "how-many-fence-pickets-do-i-need",
@@ -31,5 +31,11 @@
     "how-many-sheets-of-drywall-for-a-12x12-room",
     "how-much-paint-for-kitchen-cabinets",
     "concrete-footing-depth-and-width"
-  ]
+  ],
+  "ready": [
+    "sod-roll-vs-sod-square-coverage-calculator",
+    "drywall-joint-compound-calculator-weight-per-sheet"
+  ],
+  "nextDate": "2026-12-11",
+  "step": 0
 }

@@ -14,7 +14,7 @@ on:
   workflow_dispatch: # Allows manual trigger from GitHub Actions UI anytime
 
 # New-guide generation is paused while the existing guides are deepened (AdSense "low value content").
-# Queued rewrites still go out one a day. Set to "false" to resume the daily new guide.
+# Queued rewrites go out on the rhythm in scripts/push-rewrites.mjs, only once marked ready. Set to "false" to resume the daily new guide.
 env:
   PAUSE_NEW_GUIDES: "true"
 
@@ -88,14 +88,14 @@ jobs:
           fi
 
       # Rewritten guides reach the live site one a day (never in bulk). Runs even if generation failed.
-      - name: Release one queued rewrite
+      - name: Release queued rewrites
         if: always()
         run: |
           node scripts/push-rewrites.mjs
           if git diff --quiet -- scripts/data/rewrite-queue.json; then exit 0; fi
           git config user.name "Plumbright Bot"
           git config user.email "bot@plumbright.com"
-          git commit -qm "content: release one queued rewrite" -- scripts/data/rewrite-queue.json
+          git commit -qm "content: release queued rewrites" -- scripts/data/rewrite-queue.json
           git pull --rebase --autostash origin main
           git push origin main
           gh workflow run deploy.yml --ref main
