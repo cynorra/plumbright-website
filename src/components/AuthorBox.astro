@@ -26,6 +26,7 @@ const initials = AUTHOR.name.split(" ").map((p) => p[0]).join("");
       <p class="text-xs text-muted-foreground mt-2 num">
         {published && <>Published <time datetime={published.toISOString()}>{fmt(published)}</time></>}
         {updated && <> · Updated <time datetime={updated.toISOString()}>{fmt(updated)}</time></>}
+        {" · "}<a href="/methodology/">Methodology</a>
       </p>
     )}
   </div>

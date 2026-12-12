@@ -17,6 +17,11 @@ const schema = z.object({
  * Live articles (Supabase, or local Markdown before the database exists),
  * rendered to HTML at build time. Drafts and future-dated guides are left out.
  */
+// Old link-engine filler ("For related coverage, ...") and the self-citation of our own methodology page
+// that was stamped into every Sources list; the page footer already links the methodology.
+const cleanBody = (md: string) =>
+  md.replace(/\n*For related coverage, see our guide on [^\n]*/g, "").replace(/\n- \[Material Guides methodology\]\(\/methodology\/\)[^\n]*/g, "");
+
 const articles: Loader = {
   name: "articles",
   // Old link-engine filler ("For related coverage, see our guide on ..."): the page already lists related guides.
@@ -39,8 +44,8 @@ const articles: Loader = {
       store.set({
         id: row.slug,
         data,
-        body: row.body_md.replace(/\n*For related coverage, see our guide on [^\n]*/g, ""),
-        rendered: await renderMarkdown(row.body_md.replace(/\n*For related coverage, see our guide on [^\n]*/g, "")),
+        body: cleanBody(row.body_md),
+        rendered: await renderMarkdown(cleanBody(row.body_md)),
         digest: generateDigest(row),
       });
     }

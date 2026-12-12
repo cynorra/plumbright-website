@@ -311,7 +311,7 @@ EDITORIAL QUALITY MANDATES:
    - No durability promises ("lasts 25 years", "rots within 5 years"), no "up to 80%" style claims, no strength-loss figures, no product or store names in the advice.
    - Write plain text formulas. Never use LaTeX ($$, \text, \frac).
    - Avoid commanding language ("never", "must", "mandate", "strictly"); say what is usual and why.
-   - End with "## Sources": 1 to 3 links to real pages you are certain exist (extension services, manufacturer data sheets, code bodies), plus "[Material Guides methodology](/methodology/)". If you are not certain of a URL, leave it out; dead links are rejected.
+   - End with "## Sources": 1 to 3 links to real pages you are certain exist (extension services, manufacturer data sheets, code bodies). If you are not certain of a URL, leave it out; dead links are rejected.
    - The slug must describe the same topic as the title.
 9. INTERNAL LINKING:
    - You MUST explicitly include this exact link in the body text: [${targetTopic.tool} calculator](${calcPath}).
