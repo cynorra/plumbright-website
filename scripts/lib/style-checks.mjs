@@ -48,3 +48,17 @@ export function styleProblems({ title = "", description = "", body = "" }) {
   if (connectors >= 4) out.push(`${connectors} sentences open with Additionally/Moreover/Furthermore-type connectors`);
   return out;
 }
+
+// Off-topic sections: autocomplete for a seed like "us history" also returns "american history x
+// how to watch" or "check us travel history". A writer told to cover search queries can bolt those
+// on as sections, which turns a trivia page into keyword spam. Flags an H2/H3 built around an
+// errand (watch, stream, download, log in, tickets...) that the article's title is not about.
+// Opt-in: gaming and software guides legitimately have "download" or "where to watch" sections.
+const ERRAND = /\b(?:how|where) to (?:watch|stream|rent|download|log ?in|sign in|buy tickets|check (?:my|your|us))\b|\b(?:netflix|hulu|near me|travel history|lyrics|cast of|streaming)\b/i;
+export function offTopicSections({ title = "", body = "" }) {
+  const t = title.toLowerCase();
+  const heads = [...body.matchAll(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/gi)].map((m) => plain(m[1]).trim())
+    .concat([...body.matchAll(/^#{2,3}\s+(.+)$/gm)].map((m) => m[1].trim()));
+  return heads.filter((h) => { const m = h.match(ERRAND); return m && !t.includes(m[0].toLowerCase()); })
+    .map((h) => `off-topic section "${h}": it answers a different search than the title; drop it`);
+}
