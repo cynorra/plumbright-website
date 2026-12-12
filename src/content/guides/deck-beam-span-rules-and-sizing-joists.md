@@ -70,5 +70,3 @@ The 50 psf figure assumes an ordinary deck. Heavy planters, an outdoor kitchen o
 
 - [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Prescriptive beam, joist and post tables for residential decks.
 - [International Code Council, 2021 International Residential Code, section R507 (exterior decks)](https://codes.iccsafe.org/content/IRC2021P1/chapter-5-floors), International Code Council. Table R507.5 gives the maximum deck beam spans; local adoption varies.
-
-For related coverage, see our guide on [Deck Joist Spacing: 12 vs 16 vs 24 Inches](/guides/deck-joist-spacing/).

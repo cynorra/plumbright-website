@@ -97,5 +97,3 @@ This is a computer simulation of the cutting rules listed here, not a measuremen
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [USG: how much joint compound to finish 1,000 sq ft of wallboard](https://assemblies-tools.usg.com/content/usgcom/en/resource-center/faqs/1977.html), USG. The joint compound planning figure.
 - [Walls & Ceilings, All things gypsum: attachment of gypsum board](https://wconline.com/articles/84977-all-things-gypsum-attachment-of-gypsum-board), Walls & Ceilings. Screw spacing from ASTM C840 and GA-216.
-
-For related coverage, see our guide on [How Many Sheets of Drywall for a 12x12 Room?](/guides/how-many-sheets-of-drywall-for-a-12x12-room/).

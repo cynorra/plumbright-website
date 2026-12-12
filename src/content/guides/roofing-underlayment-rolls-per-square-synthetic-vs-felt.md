@@ -76,7 +76,3 @@ Check the roll size, the required lap for your slope, the fastener type, the exp
 
 - [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.1.1 sets the underlayment lap and application rules; local adoption and amendments vary.
 - [National Roofing Contractors Association](https://www.nrca.net/), NRCA. Industry guidance on roofing assemblies; follow the installation instructions printed on the underlayment you buy.
-
-For related coverage, see our guide on [Flooring Waste Factor: 5%, 10% or 15%?](/guides/flooring-waste-factor/).
-
-For related coverage, see our guide on [Drip Edge Calculator: How Many 10 ft Pieces for Eaves and Rakes](/guides/drip-edge-calculator-how-many-pieces-for-roof/).

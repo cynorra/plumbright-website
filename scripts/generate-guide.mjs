@@ -17,6 +17,7 @@ import { loadEnv } from "vite";
 import { ZERO_CLICK_TOPIC_BANK } from "./lib/topic-bank.mjs";
 import { validateGuide } from "./lib/guide-quality.mjs";
 import { evidenceProblems, brokenSources } from "./lib/guide-audit-extra.mjs";
+import { styleProblems } from "./lib/style-checks.mjs";
 import { checkDuplicateTopic } from "./lib/topic-dedup.mjs";
 import { ensureCover } from "./lib/guide-cover.mjs";
 
@@ -298,6 +299,7 @@ EDITORIAL QUALITY MANDATES:
    - AVOID cookie-cutter generic headings like exact "## How the Formula Works" or "## Material Estimation Table".
    - Instead, craft topic-specific headings tailored to the topic (e.g. for rebar: "## How to Calculate Rebar Footing and Grid Needs", "## Rebar Size and Spacing Decision Matrix", "## Worked Example: 12x12 Patio Slab", "## Expansion Joints and Lap Splice Rules").
    - Must include a complete Markdown/HTML table wrapped in <div class="table-wrap"><table>...</table></div>.
+5b. STYLE: Write like a careful human editor. Do not use stock AI vocabulary (delve, tapestry, seamless, iconic, groundbreaking, pivotal, "it's important to note", "in today's", "whether you're"). Do not open sentences with Additionally/Moreover/Furthermore. Headings are full phrases in title case, never bare lowercase search phrases. Never add "For related coverage, see our guide on" lines; put links inside real sentences. The meta description is one complete sentence about what the page covers and does not start with Master/Unlock/Discover.
 6. MANDATORY LENGTH: The body MUST be detailed and comprehensive, containing at least 900 words of thorough technical explanation.
 7. STRICT ANTI-DUPLICATION:
    - NEVER repeat or paraphrase any topic already written.
@@ -410,7 +412,7 @@ Structure Requirements:
       const validation = validateGuide(fm, body, { existingArticles: existingGuidesSummary });
       // Evidence rules (invented tables, LaTeX, commanding voice, unsourced claims, slug/title mismatch, dead source links)
       // are hard errors for new guides, so a guide like that is regenerated instead of published.
-      for (const e of [...evidenceProblems(fm, body, targetTopic.slug), ...(await brokenSources(body))]) {
+      for (const e of [...evidenceProblems(fm, body, targetTopic.slug), ...(await brokenSources(body)), ...styleProblems({ title: fm.title, description: fm.description, body }).map((e) => `style: ${e}`)]) {
         validation.errors.push(`Evidence: ${e}`);
         validation.valid = false;
       }

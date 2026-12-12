@@ -79,7 +79,3 @@ See [rise and run](/guides/stair-rise-and-run/), [footing depth](/guides/concret
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Knox County: residential stair requirements, IRC R311.7](https://www.KnoxCounty.org/codes/pdfs/construction_info/Stairs.pdf), Knox County Codes Administration. The 7 3/4 in riser and 10 in tread limits used in the example.
 - [Quikrete, Concrete Mix 1101 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf), Quikrete. The manufacturer's yield per bag of standard concrete mix, which the bag counts use.
-
-For related coverage, see our guide on [How to Calculate Stair Stringer Length](/guides/how-to-calculate-stair-stringer-length/).
-
-For related coverage, see our guide on [Stair Baluster Spacing: Code Rules and How Many Balusters You Need](/guides/stair-baluster-spacing-how-many-balusters/).

@@ -92,7 +92,3 @@ How much extra to allow depends on the layout: see [tile waste factor](/guides/t
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [Deck Mud Calculator & Coverage Chart: Shower Pan Dry Pack Ratios](/guides/deck-mud-calculator-coverage-chart-shower-pan/).
-
-For related coverage, see our guide on [Thinset Mortar Coverage per Bag: Trowel Notch Sizing Rules](/guides/thinset-mortar-coverage-per-bag-trowel-notch-guide/).

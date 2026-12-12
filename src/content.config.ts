@@ -19,6 +19,7 @@ const schema = z.object({
  */
 const articles: Loader = {
   name: "articles",
+  // Old link-engine filler ("For related coverage, see our guide on ..."): the page already lists related guides.
   async load({ store, parseData, renderMarkdown, generateDigest, logger }) {
     const rows = await liveArticles();
     logger.info(`Loaded ${rows.length} live article(s) from ${useSupabase ? "Supabase" : "src/content/guides"}`);
@@ -38,8 +39,8 @@ const articles: Loader = {
       store.set({
         id: row.slug,
         data,
-        body: row.body_md,
-        rendered: await renderMarkdown(row.body_md),
+        body: row.body_md.replace(/\n*For related coverage, see our guide on [^\n]*/g, ""),
+        rendered: await renderMarkdown(row.body_md.replace(/\n*For related coverage, see our guide on [^\n]*/g, "")),
         digest: generateDigest(row),
       });
     }

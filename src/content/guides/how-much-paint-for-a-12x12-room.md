@@ -82,5 +82,3 @@ After the first wall, look at how much of the can has gone. One wall is about a 
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [PPG Sico 383-50X technical data sheet](https://buyat.ppg.com/rep_pafpainttools_files/Sico/SC_3835XX_CAEN.pdf), PPG. An example of the spread rate printed on a manufacturer's data sheet; always use the figure for your own paint.
-
-For related coverage, see our guide on [Exterior Paint Gallons per 1,000 Sq Ft: Siding & Stucco](/guides/exterior-paint-gallons-per-1000-sq-ft-siding-stucco/).

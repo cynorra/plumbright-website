@@ -75,7 +75,3 @@ Check whether turning the cut direction changes the total, keeping in mind that 
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [Carpet Padding Thickness and Density Rebond Guide](/guides/carpet-padding-thickness-and-density-rebond-guide/).
-
-For related coverage, see our guide on [Calculate Carpet Square Feet & Yardage: Full Formula Guide](/guides/how-to-calculate-square-feet-and-yardage-for-carpet/).

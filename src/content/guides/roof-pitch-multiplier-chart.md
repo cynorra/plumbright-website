@@ -99,5 +99,3 @@ The [roofing calculator](/roofing-calculator/) turns area into bundles, ridge ca
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [Roofing Underlayment Rolls per Square: Felt vs Synthetic](/guides/roofing-underlayment-rolls-per-square-synthetic-vs-felt/).

@@ -64,6 +64,3 @@ For the tile itself, see [how many tiles are in a box](/guides/how-many-tiles-in
 - [Custom Building Products: MultiSet Economical Thin-Set Mortar](https://www.custombuildingproducts.com/products/multiset-economical-thin-set-mortar-2), coverage by trowel notch.
 - [Custom Building Products: MultiSet LFT Large Format Tile Mortar](https://www.custombuildingproducts.com/products/multiset-lft-economical-large-format-tile-mortar), coverage, trowel advice and back troweling.
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [How Much Grout Do You Need? Pounds per 100 Sq Ft by Tile Size](/guides/how-much-grout-do-i-need/).
-For related coverage, see our guide on [Deck Mud Calculator & Coverage Chart: Shower Pan Dry Pack Ratios](/guides/deck-mud-calculator-coverage-chart-shower-pan/).

@@ -79,5 +79,3 @@ Surface-mounted, mortised and metal-shoe systems each change the baluster width 
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R312 (guards and window fall protection)](https://codes.iccsafe.org/content/IRC2021P1/chapter-3-building-planning): the 4 in sphere rule for guard openings. Local adoption and amendments vary.
-
-For related coverage, see our guide on [Concrete for Solid Stairs: Cubic Yards and Bags by Number of Steps](/guides/concrete-stairs-cubic-yards-bags/).

@@ -76,5 +76,3 @@ Write the final plan on a sketch with each piece's size and pile direction, and 
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [How Much Carpet Do I Need?](/guides/how-much-carpet-do-i-need/).

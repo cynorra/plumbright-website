@@ -92,7 +92,3 @@ Run your own room in the [paint calculator](/paint-calculator/), or see totals f
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [PPG Sico 383-50X technical data sheet](https://buyat.ppg.com/rep_pafpainttools_files/Sico/SC_3835XX_CAEN.pdf), PPG. An example of the spread rate printed on a manufacturer's data sheet; always use the figure for your own paint.
-
-For related coverage, see our guide on [How Much Paint Do You Need for Kitchen Cabinets?](/guides/how-much-paint-for-kitchen-cabinets/).
-
-For related coverage, see our guide on [How Many Gallons of Paint for a 15x15 Room (Walls & Ceiling)?](/guides/how-many-gallons-of-paint-for-15x15-room/).

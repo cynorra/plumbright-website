@@ -114,5 +114,3 @@ This is a computer simulation of the cutting rules listed here, not a measuremen
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [Thinset Mortar Coverage per Bag: Trowel Notch Sizing Rules](/guides/thinset-mortar-coverage-per-bag-trowel-notch-guide/).

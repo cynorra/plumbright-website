@@ -86,5 +86,3 @@ Write the final count on the box lid with the room name, so a leftover box can b
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
-
-For related coverage, see our guide on [Flooring Waste Factor: 5%, 10% or 15%?](/guides/flooring-waste-factor/).

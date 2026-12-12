@@ -83,9 +83,3 @@ Choose a calm, dry day. Long thin metal catches wind and bends easily.
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.2.8.5 covers drip edge placement, laps and fastening; local adoption varies.
-
-For related coverage, see our guide on [Square Feet vs Linear Feet vs Board Feet: What Each Measures](/guides/square-feet-vs-linear-feet-vs-board-feet/).
-
-For related coverage, see our guide on [How Many Boxes of Vinyl Plank Flooring Do I Need?](/guides/how-many-boxes-of-vinyl-plank-flooring/).
-
-For related coverage, see our guide on [Roofing Underlayment Rolls per Square: Felt vs Synthetic](/guides/roofing-underlayment-rolls-per-square-synthetic-vs-felt/).

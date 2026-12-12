@@ -77,7 +77,3 @@ Prepare before opening the paper: fill and sand, let repairs dry and prime or si
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Selected Wallpapers: European rolls vs double rolls](https://www.selectedwallpapers.com/pages/european-rolls-vs-double-rolls), Selected Wallpapers. How roll lengths and coverage are labeled; check the label on your own paper.
-
-For related coverage, see our guide on [Wallpaper Accent Wall Pattern Drop & Waste Guide](/guides/wallpaper-accent-wall-pattern-drop-waste-guide/).
-
-For related coverage, see our guide on [Square Feet vs Linear Feet vs Board Feet: What Each Measures](/guides/square-feet-vs-linear-feet-vs-board-feet/).
