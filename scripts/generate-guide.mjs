@@ -383,7 +383,9 @@ Structure Requirements:
       }
       // Auto-trim description if model returned slightly above 165 chars
       if (fm.description && fm.description.length > 165) {
-        fm.description = fm.description.slice(0, 160).replace(/\s+\S*$/, "") + ".";
+        let d = fm.description.slice(0, 160).replace(/\s+\S*$/, "");
+        while (/(?:[,;:\-–]|\s(?:a|an|the|and|or|for|to|of|in|on|with|by|from|its|their|your|how|what|when|which))$/i.test(d)) d = d.replace(/[,;:\-–]$|\s+\S+$/, "");
+        fm.description = d + ".";
       }
       // Auto-trim title if model returned slightly above 80 chars
       if (fm.title && fm.title.length > 80) {
