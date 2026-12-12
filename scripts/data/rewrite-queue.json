@@ -1,8 +1,6 @@
 {
-  "lastPushed": "2026-12-11",
+  "lastPushed": "2026-12-12",
   "queue": [
-    "4x8-vs-4x12-drywall",
-    "how-many-deck-boards-do-i-need",
     "thinset-mortar-coverage-per-bag-trowel-notch-guide",
     "deck-mud-calculator-coverage-chart-shower-pan",
     "wallpaper-accent-wall-pattern-drop-waste-guide",
@@ -56,8 +54,6 @@
     "how-many-sheets-of-drywall-for-a-12x12-room"
   ],
   "ready": [
-    "4x8-vs-4x12-drywall",
-    "how-many-deck-boards-do-i-need",
     "deck-mud-calculator-coverage-chart-shower-pan",
     "wallpaper-accent-wall-pattern-drop-waste-guide",
     "rebar-spacing-and-size-for-concrete-slabs",
@@ -110,7 +106,7 @@
     "gravel-driveway-depth-and-layers",
     "how-many-sheets-of-drywall-for-a-12x12-room"
   ],
-  "nextDate": "2026-12-12",
+  "nextDate": "2026-12-13",
   "step": 0,
-  "boost": 1
+  "boost": 0
 }
