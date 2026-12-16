@@ -73,6 +73,12 @@ The [wallpaper calculator](/wallpaper-calculator/) handles one wall or a room, a
 
 Prepare before opening the paper: fill and sand, let repairs dry and prime or size the wall as the maker advises. Mark a plumb line for the first strip rather than trusting a corner, and plan where the pattern will be centred. Hang two or three strips and stop to look at the match before cutting more; most makers will not accept a claim for a faulty batch once many rolls have been cut. Turn off power before trimming around switches and sockets.
 
+## Corners, paste type and drying time
+
+Avoid wrapping a full-width strip deeply around an inside corner, because few walls are truly plumb and the paper will pull or wrinkle as it dries. Instead, measure to the corner, add roughly half an inch to lap onto the return wall, trim the strip, and start the next wall with a fresh plumb line using the remaining offcut so the pattern stays visually aligned.
+
+Match the adhesive to the backing—paste-the-wall non-woven papers need far less booking time than traditional paper-backed rolls, which expand when wet and must rest before hanging. Close windows and turn down forced-air heat while the paste cures so seams do not dry too quickly and pull open.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

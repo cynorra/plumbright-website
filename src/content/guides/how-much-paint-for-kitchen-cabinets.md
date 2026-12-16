@@ -65,6 +65,12 @@ Doors dry flat, and a medium kitchen has a lot of them. Set up racks or supports
 
 Paint suits sound doors with a surface that can be sanded or primed. Swollen particleboard, peeling thermofoil or broken hinges will still be there under a new colour, so repair or replace those doors first and price that against refacing.
 
+## Prep, primer and curing time
+
+Cabinet finishes fail most often from grease, not thin paint. Wash every door and face frame with a degreaser before scuff-sanding, because sanding over cooking residue pushes oil deeper into the grain and causes fisheyes or peeling later. On oak, cherry or dark factory stains, use a shellac-based or oil-based stain-blocking primer so wood tannins do not bleed yellow through light topcoats.
+
+Apply thin, even coats with a fine-finish foam or flock roller—or a sprayer—and respect the recoat window on the can. Even when cabinet enamel feels dry to the touch in a few hours, full chemical cure takes one to three weeks; reinstall doors gently, add silicone bumpers, and avoid slamming drawers during the first fortnight.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

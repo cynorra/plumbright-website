@@ -66,6 +66,12 @@ A simple drawing saves a second visit: deck length and depth, ledger position, j
 
 The 50 psf figure assumes an ordinary deck. Heavy planters, an outdoor kitchen or deep drifting snow concentrate weight on part of the frame, and the post nearest that spot carries far more than the table shows.
 
+## Bearing, splices and hardware
+
+Sizing the lumber is only half the check; how the beam sits on its posts matters just as much. Built-up multi-ply beams must bear directly on top of the post—either in a notched 6×6 seat or inside a rated post-to-beam cap—rather than hanging off the side of a post on bolts alone. Every beam splice must land directly over a post, never out in the open span between supports.
+
+Fasten multi-ply beams together according to the prescriptive schedule using corrosion-resistant nails or structural screws rated for ground-contact treated lumber, and match joist hangers and hurricane ties to the same coating class so dissimilar metals do not corrode inside the joints.
+
 ## Sources
 
 - [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Prescriptive beam, joist and post tables for residential decks.

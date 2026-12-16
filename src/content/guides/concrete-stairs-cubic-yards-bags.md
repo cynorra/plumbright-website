@@ -72,6 +72,12 @@ The ground under a stair must be firm and compacted, because settling cracks the
 
 Ask the building department about permits, handrails and the landing size at the door. Pour in one go: stopping between steps leaves a weak joint.
 
+## Mixing, placing and curing
+
+Stairs need a stiffer mix than a flat slab. If the concrete is too wet, weight from the upper steps pushes concrete out beneath the lower risers and bulges the forms. Keep the slump low enough that the mix holds its shape on a shovel, and tap the outside of each riser board with a rubber mallet to release trapped air pockets without over-vibrating.
+
+Once the bleed water leaves the surface, strip the riser boards carefully while the concrete is still green enough to rub smooth with a float, then edge every nosing and broom the treads for grip. Cover the finished steps with plastic sheeting or damp burlap for several days so the exposed corners do not dry out faster than the core and develop shrinkage cracks.
+
 See [rise and run](/guides/stair-rise-and-run/), [footing depth](/guides/concrete-footing-depth-and-width/) and [slab thickness](/guides/concrete-slab-thickness/), or lay out the steps in the [stair calculator](/stair-calculator/).
 
 ## Sources

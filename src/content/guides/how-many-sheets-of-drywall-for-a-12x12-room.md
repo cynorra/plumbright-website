@@ -76,6 +76,12 @@ Ceilings, especially with joists 24 in apart, often get sag-resistant 1/2 in or 
 
 Have board delivered close to hanging day and stacked flat on supports in a dry room, not leaned against a wall, where it takes a bow. Run wiring, plumbing and insulation inspections first, because once a wall is closed any correction means cutting new board.
 
+## Hanging sequence and joint layout
+
+Always hang the ceiling sheets before the walls so the top wall boards help support the perimeter edge of the ceiling and tighten the inside corner joint. On walls, hang sheets horizontally when framing is straight and 8 ft tall: horizontal hanging reduces the total length of tapered seams, bridges minor stud irregularities, and puts the main horizontal joint at a comfortable height for taping.
+
+Stagger vertical butt joints between upper and lower rows by at least one stud bay, and avoid landing a seam directly on the vertical edge of a door or window opening where seasonal framing movement is most likely to crack the tape.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

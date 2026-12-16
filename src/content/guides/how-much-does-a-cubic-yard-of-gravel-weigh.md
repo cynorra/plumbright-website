@@ -76,6 +76,10 @@ If stone sits for a while, put it on a tarp or a hard surface. Scraping it off s
 
 Ask the smallest step the yard sells and the minimum load. Rounding up to it usually costs less than a second delivery for a few missing barrow loads.
 
+## Hauling in a pickup or trailer
+
+If you plan to pick up stone yourself, check the vehicle's payload sticker on the driver's door jamb before the loader drops a bucket. A half-ton pickup is typically rated around 1,500 to 1,800 pounds for passengers, gear and cargo combined—barely half a cubic yard of dry crushed stone and even less when the pile is rain-soaked. Overloading springs and brakes turns a short trip from the quarry into a safety hazard and can damage tyres or axles. For anything over one yard, a single tandem-axle dump delivery is usually cheaper and safer than making three or four small trips.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

@@ -72,6 +72,12 @@ Ask to keep the usable offcuts and label them with the room and the pile directi
 
 Check whether turning the cut direction changes the total, keeping in mind that all joined pieces need the same pile direction. A hallway may be cheaper cut from the leftover beside a bedroom piece, but a seam at the doorway has to be acceptable to you. Decide that with the installer before the roll is cut, because it cannot be undone.
 
+## Seam placement, underlay and stairs
+
+Keep seams out of main walking paths and perpendicular to bright windows wherever the roll width allows; raking daylight across a seam makes even a tight join stand out. If the carpet has a printed or woven pattern repeat, add extra length for matching—just like wallpaper—because a 12-inch or 18-inch repeat can add several square yards across a bedroom and hallway.
+
+Order the underlay (pad) to match the room's actual net area rather than the gross roll yardage, and check the manufacturer's maximum pad thickness and density requirements so the warranty stays valid. For stairs, measure each tread plus riser and add an inch or two for the nosing turn, noting whether the steps are waterfall-wrapped or bullnosed.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

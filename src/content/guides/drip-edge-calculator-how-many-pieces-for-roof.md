@@ -80,6 +80,12 @@ Note the run lengths on a roof sketch and keep it with the receipt, so a damaged
 
 Choose a calm, dry day. Long thin metal catches wind and bends easily.
 
+## Underlayment order and corner laps
+
+Eaves and rakes do not layer the same way. Along the eaves, install the drip edge directly on the roof deck first and run the underlayment or ice-and-water shield over the top flange so wind-driven water sheds into the gutter instead of behind the fascia. Up the rakes, reverse the order: lay the underlayment first and set the drip edge on top of it so water cannot sneak under the metal edge.
+
+Overlap each ten-foot stick by at least 2 inches, keeping the uphill piece lapped over the downhill piece along rakes. At the lower corner where an eave meets a rake, snip the back flange and fold the face cleanly around the corner rather than leaving an open gap that lets insects and blowing rain behind the fascia board.
+
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.2.8.5 covers drip edge placement, laps and fastening; local adoption varies.

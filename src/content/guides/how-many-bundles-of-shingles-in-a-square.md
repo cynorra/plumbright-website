@@ -72,6 +72,12 @@ The bundle count is the same for either, but the rest of the job is not. A tear-
 
 For a repair, take a sample or the wrapper to the supplier. Even the same product name can look different after years of sun, so a patch on a visible slope may stand out.
 
+## Checking the batch and storing bundles
+
+Check the colour code and manufacturing lot printed on each wrapper before loading bundles onto the roof. Shingles from different production runs can show subtle shade banding once laid side by side across a wide slope, especially on lighter greys and browns. If you have two lots in one delivery, keep one lot on the front elevation and the other on the rear rather than mixing them mid-slope.
+
+Store bundles flat on a dry, level surface out of direct sun until installation day. Stacking bundles over a ridge or leaving them draped across a roof plane in hot weather warps the asphalt mat and makes the tabs harder to seal flat once nailed.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

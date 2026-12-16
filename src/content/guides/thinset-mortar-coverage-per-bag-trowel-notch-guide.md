@@ -59,6 +59,12 @@ Match the mortar to the tile and the base. Large porcelain, glass, stone, heated
 
 For the tile itself, see [how many tiles are in a box](/guides/how-many-tiles-in-a-box/) and the [tile waste factor guide](/guides/tile-waste-factor-by-layout/), or run the [tile calculator](/tile-calculator/). Grout is a separate order: see [how much grout you need](/guides/how-much-grout-do-i-need/).
 
+## Mixing, slaking and checking coverage
+
+Thinset coverage drops quickly if the mortar is mixed too stiff or allowed to skin over in the bucket. Measure clean water to the exact range printed on the bag, mix at low speed so you do not whip air into the paste, and let the batch slake (rest) for 5 to 10 minutes before a brief final remix. Never add extra water after the mortar begins to stiffen in the bucket—re-tempering weakens the bond and causes hollow spots later.
+
+Comb ridges in one straight direction rather than swirling them, then press the tile in and slide it slightly perpendicular to the ridges to collapse the air channels. Lift an occasional tile as you work to confirm at least 80% mortar transfer in dry rooms and 95% in showers or exterior areas; if the ridges are still visible on the back, step up one notch size or back-butter each tile.
+
 ## Sources
 
 - [Custom Building Products: MultiSet Economical Thin-Set Mortar](https://www.custombuildingproducts.com/products/multiset-economical-thin-set-mortar-2), coverage by trowel notch.

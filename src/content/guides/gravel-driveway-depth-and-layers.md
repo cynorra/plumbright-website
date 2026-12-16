@@ -80,6 +80,10 @@ Call 811 before excavating, and ask your town whether a new drive or curb cut ne
 
 Ask how the driver will place the stone. Spreading from a moving truck saves hours of shovelling but needs room to drive forward and no overhead wires or branches under the raised bed. A pile dumped at the street has to be moved by tractor or barrow, so arrange that before the truck is booked. Keep loaded trucks off septic tanks, drain fields and the edges of existing concrete.
 
+## Geotextile fabric and wet subgrades
+
+On soft clay or low ground that stays damp after rain, lay a woven or non-woven separation geotextile directly over the graded subgrade before dumping the base course. Without fabric, wheel loads gradually pump mud upward into the voids of the base stone while pushing expensive rock down into the soil, cutting effective thickness in half within a few winters. Overlap adjacent fabric rolls by at least 18 inches and pin the seams flat before spreading stone; never drive a loaded dump truck directly onto bare fabric without a buffer layer of base stone ahead of the tyres.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

@@ -87,6 +87,12 @@ Prices are examples. The comparison can flip: large tile asks for a flatter floo
 
 Match the lot and shade numbers on every box, open one to check for breakage and confirm the return rules. Mosaic is counted by the sheet, with sheet size and carton coverage on the label. Keep a spare box after the job, because patterns are discontinued.
 
+## Calibre codes and dry-laying before mortar
+
+Porcelain and ceramic tiles shrink slightly differently in the kiln, so manufacturers stamp both a shade code (tone) and a calibre code (actual fired dimension) on each carton. Mixing two calibre numbers in the same room can create 1–2 mm size differences that throw grout lines out of square within a few rows.
+
+Before mixing thinset, open three or four boxes and pull tiles from each carton at random as you dry-lay the first few rows. Blending boxes prevents noticeable colour patches, and a quick dry layout reveals whether shifting the starting line by a couple of inches avoids narrow, hard-to-cut slivers along a doorway or tub edge.
+
 How much extra to allow depends on the layout: see [tile waste factor](/guides/tile-waste-factor-by-layout/). The [tile calculator](/tile-calculator/) includes the joint in its count, and [grout quantity](/guides/how-much-grout-do-i-need/) and [thinset coverage](/guides/thinset-mortar-coverage-per-bag-trowel-notch-guide/) cover the rest of the order.
 
 ## Sources

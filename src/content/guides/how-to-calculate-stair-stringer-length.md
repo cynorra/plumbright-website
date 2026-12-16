@@ -78,6 +78,12 @@ At 7 in rise and 10 1/2 in tread:
 
 Near the top of a row there is little spare for a split end. Buy longer instead of squeezing the treads.
 
+## Minimum throat depth and stringer spacing
+
+Cutting notches out of a 2×12 leaves an uncut solid triangle—called the throat—along the underside of the board. Most building codes and deck guides require at least 5 inches of solid wood remaining at the throat on an exterior stair stringer; if the notch leaves less than that, the board can split along the grain under load. When a steep run or heavy tread cuts into that margin, switch to a deeper board or reinforce the underside with a continuous 2×4 cleat glued and screwed along the bottom edge.
+
+Space stringers no wider than 16 inches on centre for standard 5/4 or 2× lumber treads, and tighten spacing to 12 inches on centre for composite decking, which flexes noticeably more between supports.
+
 Check the rise and run against [stair limits](/guides/stair-rise-and-run/) first, have the drawing approved, and use the [stair calculator](/stair-calculator/) for your own figures.
 
 ## Sources

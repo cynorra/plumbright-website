@@ -72,6 +72,12 @@ Count whole rolls and think about what happens if you run short with the roof op
 
 Check the roll size, the required lap for your slope, the fastener type, the exposure limit and whether the product is listed to the standard your code names.
 
+## Valleys, eaves and low-slope zones
+
+Standard felt or synthetic rolls are rarely the only barrier on a roof. In cold climates with a history of ice dams, building codes require a self-adhering ice-and-water membrane along the eaves extending at least 24 inches inside the warm exterior wall line, plus full-width strips down every valley and around skylights or chimneys. Because ice-and-water rolls cover roughly 200 square feet (2 squares) per roll, subtract those areas only if you are tight on budget—most roofers still keep a spare synthetic roll on hand for ridges and starter courses.
+
+On low-slope roofs between 2:12 and 4:12 pitch, code requires double-layer underlayment with wider overlaps, which effectively doubles the number of rolls needed compared with a standard steep roof.
+
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.1.1 sets the underlayment lap and application rules; local adoption and amendments vary.

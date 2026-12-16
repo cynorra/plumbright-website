@@ -85,6 +85,12 @@ Depth does not replace weeding. Pull or cut perennial weeds before spreading, si
 
 Write down the date and depth for each bed. It tells you next spring whether the layer is breaking down quickly or barely changed.
 
+## Topping up without building a crust
+
+Most beds do not need a fresh three-inch blanket every spring. Coarse bark and wood chips often lose only half an inch to an inch over a year, so adding another full layer on top quickly pushes total depth past four inches and starves shallow feeder roots of oxygen. Before ordering new material, poke a trowel or ruler down to the native soil in three or four spots across the bed and measure what is already there.
+
+If the old surface has matted into a grey, water-repellent crust, break it up lightly with a bow rake first so rainwater can penetrate, then top up with just enough fresh mulch to bring the total back to two or three inches.
+
 ## Sources
 
 - [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
