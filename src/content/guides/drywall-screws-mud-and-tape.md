@@ -70,8 +70,11 @@ For one room see [sheets for a 12×12 room](/guides/how-many-sheets-of-drywall-f
 
 Drive each screw so the head sits just below the surface without tearing the paper. A torn face holds almost nothing, so add another screw beside it. Run a taping knife across the wall before the first coat; if it clicks on a head, turn that screw in a little further.
 
+## Paper tape vs. fibreglass mesh
+
+Paper tape resists joint cracking better on inside corners and standard tapered seams because it does not stretch under seasonal framing movement, and it pairs cleanly with premixed all-purpose compound. Self-adhesive fibreglass mesh speeds up flat patches, but it should be bedded in setting-type powder compound rather than premixed drying mud; setting compound hardens chemically and holds the mesh stiff enough to prevent hairline cracks later.
+
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [USG: how much joint compound to finish 1,000 sq ft of wallboard](https://assemblies-tools.usg.com/content/usgcom/en/resource-center/faqs/1977.html), USG. The joint compound planning figure.
 - [Walls & Ceilings, All things gypsum: attachment of gypsum board](https://wconline.com/articles/84977-all-things-gypsum-attachment-of-gypsum-board), Walls & Ceilings. Screw spacing from ASTM C840 and GA-216.

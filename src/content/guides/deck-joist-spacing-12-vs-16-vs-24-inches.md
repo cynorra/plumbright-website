@@ -49,4 +49,3 @@ Joist and beam sizing is in our [deck beam span guide](/guides/deck-beam-span-ru
 
 - [UpCodes: IRC R507.4 deck posts](https://up.codes/s/deck-posts), UpCodes. The maximum post height by size.
 - [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Post, beam, footing and bracing details for residential decks.
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

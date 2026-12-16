@@ -75,4 +75,4 @@ Write the final plan on a sketch with each piece's size and pile direction, and 
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [Carpet and Rug Institute (CRI)](https://carpet-rug.org/), CRI. Standard square-yard conversion and broadloom roll planning practices.

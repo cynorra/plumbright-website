@@ -75,7 +75,10 @@ After the first room, divide the gallons you used by the square feet you finishe
 
 Write the opening date on the lid, and use the oldest pail first.
 
+## Thinning and mixing before the first coat
+
+Premixed compound often arrives too stiff straight out of the bucket for smooth feathering, especially in cool rooms. Add a small splash of clean water—a couple of ounces at a time—and mix slowly with a paddle on a low-speed drill so you do not whip tiny air bubbles into the mud. Over-whipped compound leaves pinholes across skim coats that force extra sanding and another pass with the knife.
+
 ## Sources
 
 - [USG: how much joint compound to finish 1,000 sq ft of wallboard](https://assemblies-tools.usg.com/content/usgcom/en/resource-center/faqs/1977.html), USG. The planning figure of about two 4.5-gallon pails per 1,000 sq ft.
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

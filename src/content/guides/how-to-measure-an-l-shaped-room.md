@@ -104,4 +104,4 @@ Photograph the finished sketch with the date. It settles questions when a second
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [ANSI Z765 Square Footage Method](https://www.homeinnovation.com/), Home Innovation Research Labs. Standard residential area measurement conventions for irregular floor plans.

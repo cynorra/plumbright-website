@@ -76,6 +76,10 @@ Cut two spacer blocks to the calculated gap and set the first three balusters dr
 
 Surface-mounted, mortised and metal-shoe systems each change the baluster width you should enter, so use the width at the narrowest point of the gap.
 
+## The 6-inch triangle rule on stairs
+
+On sloped stair guards, the code checks a second opening besides the 4-inch vertical gap: the triangular space formed where the riser, the tread and the bottom rail meet. Under IRC R312.1.3, that triangle must not allow a 6-inch sphere to pass through. Checking the bottom rail height over each tread nose before drilling baluster holes avoids failing final inspection over a bottom rail mounted an inch too high.
+
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R312 (guards and window fall protection)](https://codes.iccsafe.org/content/IRC2021P1/chapter-3-building-planning): the 4 in sphere rule for guard openings. Local adoption and amendments vary.

@@ -113,4 +113,4 @@ This is a computer simulation of the cutting rules listed here, not a measuremen
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [Tile Council of North America (TCNA)](https://tcnatile.com/), TCNA. Layout planning guidance for grid, running-bond, diagonal and herringbone tile installations.

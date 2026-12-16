@@ -80,4 +80,4 @@ Order the underlay (pad) to match the room's actual net area rather than the gro
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [Carpet and Rug Institute (CRI)](https://carpet-rug.org/), CRI. Residential carpet installation standard covering roll widths, pile direction and cushion specifications.

@@ -119,4 +119,3 @@ Dig for the gravel plus the buried course, compact the soil, then compact and le
 
 - [City of Walnut Creek: retaining walls](https://www.walnutcreekca.gov/government/community-development-department/permits/building-permits/building-and-land-use-regulations/retaining-walls), an example of the 4 ft and surcharge permit rule.
 - [Unilock: how to build a retaining wall](https://contractor.unilock.com/hardscape-education-documents/how-to-build-a-retaining-wall/), drainage gravel behind the wall.
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

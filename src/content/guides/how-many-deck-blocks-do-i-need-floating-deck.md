@@ -78,6 +78,5 @@ Check the label on the block itself too. Landscaping blocks and precast deck blo
 ## Sources
 
 - [Town of Easton, MD: deck packet, 2021 IRC](https://eastonmd.gov/DocumentCenter/View/1806/Deck-Packet---2021-IRC), footing exceptions for freestanding decks.
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Prescriptive joist, beam and post tables for residential decks.
 - [Anne Arundel County deck guide, based on the 2021 IRC](https://www.aacounty.org/sites/default/files/2023-03/Deck_Guide.pdf), Anne Arundel County. Plain-language summary of IRC Tables R507.6 and R507.7.

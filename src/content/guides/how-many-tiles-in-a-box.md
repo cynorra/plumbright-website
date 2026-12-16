@@ -97,4 +97,4 @@ How much extra to allow depends on the layout: see [tile waste factor](/guides/t
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [Tile Council of North America (TCNA)](https://tcnatile.com/), TCNA. Industry reference for nominal vs. actual tile sizing, calibre ratings and grout joint allowances.

@@ -66,4 +66,3 @@ Plan the delivery for the day you will lay the sod, since it keeps best when it 
 
 - [University of Nebraska–Lincoln: establishing a lawn from sod](https://turf.unl.edu/sites/unl.edu.ianr.agronomy-horticulture.turf/files/media/file/Establishing-lawn-fromsod2012m.pdf), UNL Turfgrass. Site preparation, tight seams and watering after laying.
 - [Mississippi State University Extension: sod installation and maintenance](https://extension.msstate.edu/publications/sod-installation-and-maintenance), MSU Extension. Staggering ends and installation steps.
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.

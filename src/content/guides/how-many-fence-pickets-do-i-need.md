@@ -82,4 +82,4 @@ Keep the stack flat, off the ground and shaded until you fix them, or boards wil
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [American Fence Association](https://www.americanfenceassociation.com/), AFA. Industry standards for residential wood picket layout, board-on-board overlap and post bays.

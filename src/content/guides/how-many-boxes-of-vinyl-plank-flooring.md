@@ -85,4 +85,4 @@ Write the final count on the box lid with the room name, so a leftover box can b
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [Resilient Floor Covering Institute (RFCI)](https://rfci.com/), RFCI. Recommended installation practices, acclimation and carton-lot matching for luxury vinyl plank.

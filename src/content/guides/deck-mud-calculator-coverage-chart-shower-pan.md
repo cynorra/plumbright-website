@@ -60,5 +60,4 @@ For irregular pans, split the area into rectangles as in [how to measure an L-sh
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [BIA Technical Note 10: Dimensioning and Estimating Brick Masonry](https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf), Brick Industry Association. Mortar yield per cubic foot of damp loose sand.

@@ -82,5 +82,4 @@ Put a vertical clean-out pipe at the high end so the line can be flushed. Keep t
 ## Sources
 
 - [The Home Depot: how to install a French drain](https://www.homedepot.com/c/ah/how-to-install-a-french-drain/9ba683603be9fa5395fab9012cc2665), minimum slope of about 1%.
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.

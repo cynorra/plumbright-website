@@ -63,4 +63,4 @@ Run your own room through the [carpet calculator](/carpet-calculator/), which co
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [Carpet and Rug Institute (CRI)](https://carpet-rug.org/), CRI. Seam placement rules, nap alignment and broadloom roll-width layout standards.

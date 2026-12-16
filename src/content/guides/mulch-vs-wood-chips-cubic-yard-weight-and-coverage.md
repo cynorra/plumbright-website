@@ -119,5 +119,4 @@ Tree services sometimes give away chipped branches. They are fine on paths and a
 
 - [UMass Extension: sour mulch](https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/sour-mulch), how to recognize it.
 - [Oregon State University Extension: mulching woody ornamentals](https://extension.oregonstate.edu/catalog/ec-1629-mulching-woody-ornamentals-organic-materials), wood mulch and nitrogen.
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Iowa State University Extension: how deep should the mulch layer be around trees and shrubs](https://yardandgarden.extension.iastate.edu/faq/how-deep-should-mulch-layer-be-around-trees-and-shrubs), Iowa State University Extension and Outreach. Recommended mulch depths.

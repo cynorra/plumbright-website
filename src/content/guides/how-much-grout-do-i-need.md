@@ -84,4 +84,5 @@ Check that the thinset has cured for the time on its label, and rake out any mor
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [Tile Council of North America (TCNA)](https://tcnatile.com/), TCNA. Sanded vs. unsanded grout selection by joint width and tile edge profile.
+- [Custom Building Products](https://www.custombuildingproducts.com/), Custom Building Products. Reference manufacturer grout coverage charts by tile dimension and joint thickness.

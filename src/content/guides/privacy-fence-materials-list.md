@@ -88,4 +88,5 @@ For custom dimensions, post depths, and fastener counts, use our [fence calculat
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [American Fence Association](https://www.americanfenceassociation.com/), AFA. Standard material takeoffs for residential wood privacy fencing.
+- [AWPA Use Category System](https://awpa.com/info/technical/use-category-system), American Wood Protection Association. Ground-contact preservative ratings for fence posts.

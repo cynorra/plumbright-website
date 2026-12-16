@@ -105,4 +105,4 @@ Rooms that are not rectangles are covered in [measuring an L-shaped room](/guide
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [American Lumber Standard Committee (ALSC)](https://www.alsc.org/), ALSC. Voluntary Product Standard PS 20 governing nominal vs. dressed softwood lumber dimensions and board-foot measurement.

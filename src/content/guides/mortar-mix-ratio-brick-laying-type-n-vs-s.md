@@ -66,4 +66,3 @@ Type N is the general-purpose choice for above-grade walls that carry little loa
 
 - [Brick Industry Association, Technical Note 10: Dimensioning and Estimating Brick Masonry](https://gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf), Brick Industry Association. Brick and mortar quantities, the sand yield rule and waste allowances.
 - [Quikrete, Mason Mix 1136 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Mason%20Mix%201136.pdf), Quikrete. Brick per bag, standard type and minimum strengths.
-- [Material Guides methodology](/methodology/), Material Guides. Rounding rules used in the calculators and worked examples.

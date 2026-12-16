@@ -98,4 +98,4 @@ The [roofing calculator](/roofing-calculator/) turns area into bundles, ridge ca
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [National Roofing Contractors Association (NRCA)](https://www.nrca.net/), NRCA. Steep-slope roof geometry, rise-over-run pitch definitions and area-factor calculations.

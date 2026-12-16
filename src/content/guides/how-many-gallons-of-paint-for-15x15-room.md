@@ -59,7 +59,10 @@ A reach-in closet painted inside adds a surprising amount of wall, often with aw
 
 When you take the can to the counter for a second batch later, bring the lid or the label. The color formula on it lets the store repeat the mix, although a wall that has faded in sunlight may still show the join, so repaint to a corner rather than patching the middle of a wall.
 
+## Boxing gallons and roller nap
+
+When a 15×15 room takes more than one gallon of the same colour, pour the cans together into a clean five-gallon bucket and stir thoroughly before cutting in. Even computer-tinted cans mixed on the same day can drift slightly in sheen or tone, and boxing prevents a visible seam halfway down a long wall. Match the roller cover to the surface too: a 3/8-inch nap works on smooth drywall, while textured walls need a 1/2-inch or 3/4-inch nap and will drink noticeably more paint per coat.
+
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [PPG Sico 383-50X technical data sheet](https://buyat.ppg.com/rep_pafpainttools_files/Sico/SC_3835XX_CAEN.pdf), PPG. An example of the spread rate printed on a manufacturer's data sheet; always use the figure for your own paint.

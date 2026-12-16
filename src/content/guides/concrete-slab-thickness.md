@@ -79,7 +79,10 @@ Where a shed wall sits on the rim, or a driveway meets the street, the outer 8 t
 
 A 10 × 12 ft pad at 4 in takes 1.63 yd³ with waste, or 74 bags of 80 lb. Past about a cubic yard, a short-load delivery or a rented mixer is usually kinder than mixing by hand. A slab that carries a building needs a permit in most places, so check first, and call 811 before digging. The [concrete calculator](/concrete-calculator/) does the volume and bag count for your size.
 
+## Control joints and curing
+
+Thickness alone will not keep a slab from cracking randomly as it shrinks. Tool or saw control joints to at least one-quarter of the slab thickness—1 inch deep on a 4-inch pad—spaced in roughly square panels no wider than 8 to 10 feet apart. Keep the finished surface damp under curing compound or plastic sheeting for the first several days so the top does not dry faster than the base and curl or craze.
+
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Quikrete, Concrete Mix 1101 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf), Quikrete. The manufacturer's yield per bag of standard concrete mix, which the bag counts use.

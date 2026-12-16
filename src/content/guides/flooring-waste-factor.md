@@ -119,4 +119,4 @@ This is a computer simulation of the cutting rules listed here, not a measuremen
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [National Wood Flooring Association (NWFA)](https://nwfa.org/), NWFA. Industry installation guidelines covering straight, diagonal and herringbone cutting allowances.

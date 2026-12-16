@@ -83,8 +83,11 @@ Is the brick you chose actually modular? Showroom sizes vary, so take the face d
 
 If bricks are running out faster than planned, check three things before ordering more: joints thinner than 3/8 in, breakage on the pallet, and cut pieces being thrown away that could serve at the other end of a course.
 
+## Cold weather and wet-wall precautions
+
+Never lay bricks that are saturated with rain or dusted with frost. Frozen units prevent mortar from bonding properly, while overly dry clay bricks can suck water out of fresh mortar too fast and weaken the joint. In freezing weather, cover stacked cubes tightly with breathable tarps and follow cold-weather masonry curing limits so fresh joints do not freeze during the first 24 hours.
+
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Brick Industry Association, Technical Note 10: Dimensioning and Estimating Brick Masonry](https://gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf), Brick Industry Association. Units per square foot and mortar per 1,000 units.
 - [Quikrete, Mason Mix 1136 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Mason%20Mix%201136.pdf), Quikrete. Yield and coverage of a bagged masonry mortar mix.

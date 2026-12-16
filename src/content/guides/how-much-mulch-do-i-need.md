@@ -90,7 +90,10 @@ Ask whether bulk is sold by the true cubic yard and measured how. A loader bucke
 
 If you are hauling bulk yourself, mulch is light for its size, so the truck bed usually fills before the weight limit is reached. Cover the load so it does not blow out on the road, and unload it soon, especially if it is damp.
 
+## Rain, slopes and dyed loads
+
+Check the forecast before spreading dyed black or red mulch. Freshly coloured wood chips need 24 to 48 hours of dry weather to set; a heavy downpour right after spreading can wash pigment onto adjacent concrete walks and stone edging. On steep banks where rainwater channels fast, coarse shredded bark knits together far better than light pine straw or rounded nuggets, which tend to float down to the curb.
+
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Iowa State University Extension: how deep should the mulch layer be around trees and shrubs](https://yardandgarden.extension.iastate.edu/faq/how-deep-should-mulch-layer-be-around-trees-and-shrubs), Iowa State University Extension and Outreach. Recommended mulch depths.

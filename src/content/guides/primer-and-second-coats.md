@@ -86,9 +86,12 @@ Walls and ceiling together come to about 492 sq ft. Primer at 300 sq ft per gall
 
 Recoat when the can says, not when the wall feels dry. Water-based products are often ready in hours; oil-based ones take much longer, and a second coat too early can pull up the first. Cool, damp weather stretches every time on the label.
 
+## Tinting primer for deep colours
+
+When painting a bold navy, crimson or charcoal over light drywall, ask the paint counter to tint the primer partway toward the finish shade. Pure white primer under a deep accent colour often forces a third finish coat to hide roller streaks, whereas tinted grey or mid-tone primer lets two finish coats cover evenly and cuts total paint cost on large rooms.
+
 Run your own room in the [paint calculator](/paint-calculator/), or see totals for a [12×12 room](/guides/how-much-paint-for-a-12x12-room/). Cabinets need a different primer and enamel: see [paint for kitchen cabinets](/guides/how-much-paint-for-kitchen-cabinets/).
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [PPG Sico 383-50X technical data sheet](https://buyat.ppg.com/rep_pafpainttools_files/Sico/SC_3835XX_CAEN.pdf), PPG. An example of the spread rate printed on a manufacturer's data sheet; always use the figure for your own paint.

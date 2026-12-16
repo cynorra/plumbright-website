@@ -75,4 +75,5 @@ Confirm where the boundary is before setting a post, from a survey if there is d
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
+- [AWPA Use Category System (UC4A Ground Contact)](https://awpa.com/info/technical/use-category-system), American Wood Protection Association. Preservative retention standard for wood posts set in soil or concrete.
+- [Southern Pine Council](https://www.southernpine.com/), Southern Forest Products Association. Dimensional lumber grades and outdoor structural use tables.

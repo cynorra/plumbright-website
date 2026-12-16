@@ -152,5 +152,4 @@ Call 811 before digging. Then use the [fence calculator](/fence-calculator/) for
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [HGTV: how deep should I dig fence posts](https://www.hgtv.com/gardening/landscaping-and-hardscaping/how-deep-should-dig-fence-posts), HGTV. The one-third to one-half of exposed height guideline. Fence post depth is not set by the IRC, so local rules and frost depth decide.

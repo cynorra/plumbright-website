@@ -93,9 +93,12 @@ Take 40 or 50 lb bags up steps, over long carries or when working alone. Keep 80
 
 Wet concrete burns skin. Wear gloves, eye protection and long sleeves, and a dust mask while pouring dry mix.
 
+## Storing leftover bags
+
+Unopened bags draw moisture straight through paper wrappers from damp concrete floors and humid air. Stack spares off the floor on a dry pallet, wrap the pile tightly in plastic sheeting, and check the manufacture date stamped on the bag—old cement that feels lumpy or rock-hard along the corners will not reach full strength and should be discarded rather than mixed into structural posts or pads.
+
 Run your sizes in the [concrete calculator](/concrete-calculator/). Posts have their own guide, [bags per fence post](/guides/concrete-for-fence-posts/), and flat work is covered in [slab thickness](/guides/concrete-slab-thickness/).
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [Quikrete, Concrete Mix 1101 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf), Quikrete. The manufacturer's yield per bag of standard concrete mix, which the bag counts use.

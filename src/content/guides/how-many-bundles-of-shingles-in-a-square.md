@@ -80,5 +80,4 @@ Store bundles flat on a dry, level surface out of direct sun until installation 
 
 ## Sources
 
-- [Material Guides methodology](/methodology/), Material Guides. Every formula, constant and rounding rule used in the calculators and the worked examples on this page.
 - [GAF: how many bundles of shingles are in a square](https://www.gaf.com/en-us/blog/your-home/how-many-bundles-of-shingles-are-in-a-square---63a47862-f7e1-4e73-abcf-8d09917a8b8d), GAF. Bundles per square for standard shingles; confirm on the bundle you buy.
