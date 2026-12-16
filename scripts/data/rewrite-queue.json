@@ -1,7 +1,6 @@
 {
-  "lastPushed": "2026-12-13",
+  "lastPushed": "2026-12-16",
   "queue": [
-    "deck-mud-calculator-coverage-chart-shower-pan",
     "wallpaper-accent-wall-pattern-drop-waste-guide",
     "rebar-spacing-and-size-for-concrete-slabs",
     "how-many-retaining-wall-blocks-formula",
@@ -53,7 +52,6 @@
     "how-many-sheets-of-drywall-for-a-12x12-room"
   ],
   "ready": [
-    "deck-mud-calculator-coverage-chart-shower-pan",
     "wallpaper-accent-wall-pattern-drop-waste-guide",
     "rebar-spacing-and-size-for-concrete-slabs",
     "how-many-retaining-wall-blocks-formula",
@@ -104,7 +102,7 @@
     "gravel-driveway-depth-and-layers",
     "how-many-sheets-of-drywall-for-a-12x12-room"
   ],
-  "nextDate": "2026-12-15",
-  "step": 1,
+  "nextDate": "2026-12-19",
+  "step": 2,
   "boost": 0
 }
