@@ -1,8 +1,6 @@
 {
-  "lastPushed": "2026-12-16",
+  "lastPushed": "2026-12-19",
   "queue": [
-    "wallpaper-accent-wall-pattern-drop-waste-guide",
-    "rebar-spacing-and-size-for-concrete-slabs",
     "how-many-retaining-wall-blocks-formula",
     "concrete-sidewalk-thickness-walkway-depth-rules",
     "french-drain-gravel-depth-and-trench-volume",
@@ -52,8 +50,6 @@
     "how-many-sheets-of-drywall-for-a-12x12-room"
   ],
   "ready": [
-    "wallpaper-accent-wall-pattern-drop-waste-guide",
-    "rebar-spacing-and-size-for-concrete-slabs",
     "how-many-retaining-wall-blocks-formula",
     "concrete-sidewalk-thickness-walkway-depth-rules",
     "french-drain-gravel-depth-and-trench-volume",
@@ -102,7 +98,7 @@
     "gravel-driveway-depth-and-layers",
     "how-many-sheets-of-drywall-for-a-12x12-room"
   ],
-  "nextDate": "2026-12-19",
-  "step": 2,
+  "nextDate": "2026-12-22",
+  "step": 3,
   "boost": 0
 }
