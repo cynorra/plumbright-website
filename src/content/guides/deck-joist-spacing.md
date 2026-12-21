@@ -3,7 +3,7 @@ title: "Deck Joist Spacing: 12, 16 or 24 Inches?"
 description: "Joist spacing depends on the decking: 16 in suits most 5/4 boards and composites, 12 in diagonals, 24 in 2x decking. IRC span limits and joist counts."
 published: 2026-11-03
 tool: deck
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Space joists 16 in on center for 5/4 wood and most composite boards laid square to them. Use 12 in for diagonal decking and where the board maker asks, and 24 in only under 2x decking or boards rated for it.**
@@ -24,6 +24,39 @@ The 2021 International Residential Code, Table R507.7, for wood decking:
 </div>
 
 Those figures assume each board runs across at least three joists. A short board resting on only two, as can happen in a picture frame, a landing or a narrow step, is limited more tightly: county guides based on this table show 12 in square and 8 in diagonal for 5/4 wood, and 24 and 18 in for 2x. A diagonal board crosses a longer gap between joists, hence the tighter figure. Composite and PVC boards follow their maker's rating, which can be shorter for stairs and angled layouts and is tied to the warranty.
+
+<figure class="my-6">
+<svg viewBox="0 0 420 175" role="img" aria-labelledby="joist-t" class="w-full max-w-lg">
+  <title id="joist-t">Plan view comparing joists at 12 inches and 16 inches on center under the same deck boards over 8 feet</title>
+  <text x="40" y="14" font-size="12" text-anchor="start" fill="var(--foreground)">12 in on center</text>
+  <rect x="40" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="70" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="100" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="130" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="160" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="190" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="220" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="250" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="280" y="20" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="36" y="26" width="254" height="13" fill="none" stroke="var(--foreground)" />
+  <rect x="36" y="43" width="254" height="13" fill="none" stroke="var(--foreground)" />
+  <rect x="36" y="60" width="254" height="13" fill="none" stroke="var(--foreground)" />
+  <text x="302" y="52" font-size="12" text-anchor="start" fill="var(--foreground)">9 joists in 8 ft</text>
+  <text x="40" y="104" font-size="12" text-anchor="start" fill="var(--foreground)">16 in on center</text>
+  <rect x="40" y="110" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="80" y="110" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="120" y="110" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="160" y="110" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="200" y="110" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="240" y="110" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="280" y="110" width="6" height="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="36" y="116" width="254" height="13" fill="none" stroke="var(--foreground)" />
+  <rect x="36" y="133" width="254" height="13" fill="none" stroke="var(--foreground)" />
+  <rect x="36" y="150" width="254" height="13" fill="none" stroke="var(--foreground)" />
+  <text x="302" y="142" font-size="12" text-anchor="start" fill="var(--foreground)">7 joists in 8 ft</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The same 8 ft of deck: tighter spacing adds two joists.</figcaption>
+</figure>
 
 ## The joist must still make the span
 
@@ -80,6 +113,20 @@ For joists 12 ft long:
 
 Going from 16 to 12 in on a 16 × 12 ft deck adds four joists and raises the screw count from about 676 to 884.
 
+## What tighter spacing adds
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Deck (joist run × length)</th><th>Board rows</th><th>At 16 in</th><th>At 12 in</th></tr></thead>
+<tbody>
+<tr><td>10 × 12 ft</td><td>22</td><td>10 joists, 440 screws</td><td>13 joists, 572 screws</td></tr>
+<tr><td>12 × 16 ft</td><td>26</td><td>13 joists, 676 screws</td><td>17 joists, 884 screws</td></tr>
+<tr><td>12 × 20 ft</td><td>26</td><td>16 joists, 832 screws</td><td>21 joists, 1,092 screws</td></tr>
+</tbody>
+<caption>Two face screws per board per joist, 5 1/2 in boards with a narrow gap. Butt joints, waste and hidden fasteners change the count.</caption>
+</table>
+</div>
+
 ## Short last bays
 
 <div class="table-wrap"><table>
@@ -97,6 +144,10 @@ Going from 16 to 12 in on a 16 × 12 ft deck adds four joists and raises the scr
 </table></div>
 
 A 4 in bay uses a whole joist for almost no deck. While the design is on paper, a length that divides by 16 in uses every joist well. If it is fixed, share the leftover between the two end bays, never stretching a bay past the decking limit.
+
+## Laying out the marks
+
+Spacing is measured center to center, but you mark an edge. Hook the tape on the outside face of the first rim joist and mark at 15 1/4 in, then every 16 in after that (31 1/4, 47 1/4 and so on), with the joist sitting beyond the mark. For 12 in spacing start at 11 1/4 in. Mark the ledger and the beam from the same end, or the joists will run out of square.
 
 ## Seams and picture frames
 

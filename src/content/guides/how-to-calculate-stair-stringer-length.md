@@ -3,10 +3,28 @@ title: "How to Calculate Stair Stringer Length"
 description: "Stringer length is the number of risers times one step's diagonal. The formula, a chart by total rise, board length to buy and the wood left after cutting."
 published: 2026-10-31
 tool: stairs
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Stringer length ≈ number of risers × √(riser² + tread²).** Four risers of 7 in with 11 in treads give 4 × 13.04 = 52.2 in. Buy the next standard board up.
+
+<figure class="my-6">
+<svg viewBox="0 0 440 250" role="img" aria-labelledby="str-t" class="w-full max-w-lg">
+  <title id="str-t">A cut stair stringer showing rise, tread, at least 5 inches of solid throat and the horizontal span of no more than 6 feet</title>
+  <path d="M50 200 V170 H100 V140 H150 V110 H200 V80 H250 V50 H300 V100 L120 208 H50 Z" fill="var(--brand-soft)" stroke="var(--foreground)" stroke-width="1.5"/>
+  <line x1="150" y1="140" x2="178" y2="173" stroke="var(--foreground)" stroke-width="1.5"/>
+  <text x="186" y="192" font-size="12" text-anchor="start" fill="var(--foreground)">throat, 5 in minimum</text>
+  <text x="44" y="188" font-size="12" text-anchor="end" fill="var(--foreground)">rise</text>
+  <text x="175" y="125" font-size="12" text-anchor="middle" fill="var(--foreground)">tread</text>
+  <line x1="50" y1="230" x2="300" y2="230" stroke="var(--foreground)" />
+  <line x1="50" y1="224" x2="50" y2="236" stroke="var(--foreground)" />
+  <line x1="300" y1="224" x2="300" y2="236" stroke="var(--foreground)" />
+  <text x="175" y="246" font-size="12" text-anchor="middle" fill="var(--foreground)">horizontal span, 6 ft maximum for a cut stringer</text>
+  <line x1="58" y1="152" x2="238" y2="44" stroke="var(--foreground)" stroke-dasharray="5 4"/>
+  <text x="120" y="60" font-size="12" text-anchor="middle" fill="var(--foreground)">stringer length</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Board length is measured along the slope. The span limit is measured flat.</figcaption>
+</figure>
 
 ## Why risers, not treads
 
@@ -33,6 +51,30 @@ Risers up to 7 1/2 in, treads 10 1/2 in:
 <caption>Board lengths from standard stock: 8, 10, 12, 14, 16, 18 and 20 ft. Check your own layout in the stair calculator before buying.</caption>
 </table>
 </div>
+
+## Will it need a middle support?
+
+The American Wood Council's deck guide, DCA 6, limits a cut 2×12 stringer to a horizontal span of 6 ft 0 in. A solid (uncut) stringer may span 13 ft 3 in. Having a long enough board is not the same as being allowed to span it.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Total rise</th><th>Treads</th><th>Total run at 10 1/2 in</th><th>Cut stringer</th></tr></thead>
+<tbody>
+<tr><td>21 in</td><td>2</td><td>1 ft 9 in</td><td>Within 6 ft</td></tr>
+<tr><td>28 in</td><td>3</td><td>2 ft 7.5 in</td><td>Within 6 ft</td></tr>
+<tr><td>36 in</td><td>4</td><td>3 ft 6 in</td><td>Within 6 ft</td></tr>
+<tr><td>48 in</td><td>6</td><td>5 ft 3 in</td><td>Within 6 ft</td></tr>
+<tr><td>60 in</td><td>7</td><td>6 ft 1.5 in</td><td>Needs a support post, a landing or solid stringers</td></tr>
+<tr><td>84 in</td><td>11</td><td>9 ft 7.5 in</td><td>Needs a support post, a landing or solid stringers</td></tr>
+<tr><td>96 in</td><td>12</td><td>10 ft 6 in</td><td>Needs a support post, a landing or solid stringers</td></tr>
+<tr><td>108 in</td><td>14</td><td>12 ft 3 in</td><td>Needs a support post, a landing or solid stringers</td></tr>
+<tr><td>120 in</td><td>15</td><td>13 ft 1.5 in</td><td>Needs a support post, a landing or solid stringers</td></tr>
+</tbody>
+<caption>Run = treads × tread depth. DCA 6 applies to exterior wood decks; interior stairs follow your local code.</caption>
+</table>
+</div>
+
+With cut stringers that means about six treads at 10 1/2 or 11 in, or seven at 10 in. Above that, DCA 6 allows a notched and bolted 4×4 post on its own footing to shorten the span, or an intermediate landing. A landing becomes mandatory once the stair rises more than 12 ft.
 
 ## What is left of the board
 
@@ -78,14 +120,27 @@ At 7 in rise and 10 1/2 in tread:
 
 Near the top of a row there is little spare for a split end. Buy longer instead of squeezing the treads.
 
-## Minimum throat depth and stringer spacing
+## How many stringers
 
-Cutting notches out of a 2×12 leaves an uncut solid triangle—called the throat—along the underside of the board. Most building codes and deck guides require at least 5 inches of solid wood remaining at the throat on an exterior stair stringer; if the notch leaves less than that, the board can split along the grain under load. When a steep run or heavy tread cuts into that margin, switch to a deeper board or reinforce the underside with a continuous 2×4 cleat glued and screwed along the bottom edge.
+DCA 6 asks for at least 2×12 stock, at least 5 in of solid wood at the throat, at least three stringers where all are cut, and no more than 18 in on center between them.
 
-Space stringers no wider than 16 inches on centre for standard 5/4 or 2× lumber treads, and tighten spacing to 12 inches on centre for composite decking, which flexes noticeably more between supports.
+<div class="table-wrap">
+<table>
+<thead><tr><th>Stair width</th><th>Cut stringers at 18 in maximum</th></tr></thead>
+<tbody>
+<tr><td>36 in</td><td>3</td></tr>
+<tr><td>42 in</td><td>4</td></tr>
+<tr><td>48 in</td><td>4</td></tr>
+<tr><td>60 in</td><td>5</td></tr>
+</tbody>
+</table>
+</div>
+
+Composite decking used as treads often needs closer support than wood. The maker's stair span governs, so read it before cutting anything.
 
 Check the rise and run against [stair limits](/guides/stair-rise-and-run/) first, have the drawing approved, and use the [stair calculator](/stair-calculator/) for your own figures.
 
 ## Sources
 
 - [Knox County: residential stair requirements, IRC R311.7](https://www.KnoxCounty.org/codes/pdfs/construction_info/Stairs.pdf), Knox County Codes Administration. Riser, tread, headroom and handrail limits.
+- [AWC DCA 6: Prescriptive Residential Wood Deck Construction Guide (2015)](https://web-media.awc.org/wp-content/uploads/2022/02/17210514/AWC-DCA62015-DeckGuide-1804.pdf), American Wood Council. Stringer size, span, throat and spacing, figures 28 and 29.

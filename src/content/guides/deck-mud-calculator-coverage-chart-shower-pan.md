@@ -2,38 +2,80 @@
 title: "Deck Mud Calculator & Coverage Chart: Shower Pan Dry Pack Ratios"
 description: "Calculate deck mud for shower pans. Estimate 4:1 or 5:1 sand-to-cement mix, pre-slope, and total bags per square foot for your project."
 published: 2026-11-06
-updated: 2026-12-11
+updated: 2026-12-21
 tool: tile
 ---
 
-**For a 36 × 60 inch (15 sq ft) shower pan with a pre-slope and a final sloped bed, plan on about 8 bags of 50 lb sand and 2 bags of 50 lb Portland cement for a 4:1 mix, including 10% waste.** Deck mud (dry pack) is a stiff, barely damp mix of sand and cement, tamped and screeded to slope toward the drain.
+**For a 36 × 60 inch (15 sq ft) shower pan with a center drain, a sloped pre-slope and an even final bed, plan on about 8 bags of 50 lb sand and 2 bags of 50 lb Portland cement for a 4:1 mix, including 10% waste.** Deck mud (dry pack) is a stiff, barely damp mix of sand and cement, tamped and screeded to slope toward the drain.
 
 ## How thick the bed is
 
-A shower bed is usually built in two layers, each sloping 1/4 in per foot to the drain: a pre-slope under the liner, then the final bed over it. This guide assumes at least 1 in at the drain for the pre-slope and 1 1/4 in for the final bed.
+<figure class="my-6">
+<svg viewBox="0 0 440 190" role="img" aria-labelledby="pan-t" class="w-full max-w-lg">
+  <title id="pan-t">Cross-section of a shower pan: a sloped pre-slope bed, a liner on top of it, an even final bed and tile, all falling to the center drain</title>
+  <path d="M40 90 L220 115 L400 90 V140 H40 Z" fill="var(--muted)" stroke="var(--foreground)"/>
+  <path d="M40 90 L220 115 L400 90" fill="none" stroke="var(--brand)" stroke-width="4"/>
+  <path d="M40 56 L220 81 L400 56 V88 L220 113 L40 88 Z" fill="var(--brand-soft)" stroke="var(--foreground)"/>
+  <path d="M40 56 L220 81 L400 56" fill="none" stroke="var(--foreground)" stroke-width="5"/>
+  <rect x="212" y="81" width="16" height="74" fill="var(--background)" stroke="var(--foreground)" />
+  <text x="220" y="172" font-size="12" text-anchor="middle" fill="var(--foreground)">drain</text>
+  <text x="40" y="45" font-size="12" text-anchor="start" fill="var(--foreground)">tile</text>
+  <text x="130" y="90" font-size="12" text-anchor="middle" fill="var(--foreground)">final bed, even depth</text>
+  <text x="320" y="132" font-size="12" text-anchor="middle" fill="var(--foreground)">pre-slope carries the fall</text>
+  <text x="406" y="94" font-size="12" text-anchor="start" fill="var(--foreground)">liner</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Only the pre-slope changes thickness. Everything above it follows the same fall.</figcaption>
+</figure>
 
-- **Rise** = distance from drain to the far wall (ft) × 1/4 in. For a 60 in pan with a center drain, 2.5 ft × 1/4 = 5/8 in.
-- **Average thickness** = drain thickness + half the rise.
-- **Volume** = area (sq ft) × (average pre-slope + average final bed, in inches) ÷ 12.
+A traditional shower pan has two mortar layers with a liner between them:
 
-## Bags by pan size
+- **Pre-slope:** under the liner, at least 1 in at the drain here, rising toward the walls. This is where the slope is made.
+- **Final bed:** over the liner, an even 1 1/4 in here. Because the liner is already sloped, the tile surface slopes too.
 
-Bags are 50 lb, taken as about 0.5 cu ft each. The number in brackets is what to buy. Sand is taken as equal to the mortar volume, and cement as a quarter (4:1) or a fifth (5:1) of the sand. Common US cement bags are 94 lb (about 1 cu ft), so halve the cement count if you buy those.
+Do not add a second slope in the final bed. Two 1/4 in per foot slopes stacked give a floor falling about 1/2 in per foot or more.
+
+## Set the wall height from the farthest corner
+
+Keep the perimeter level so wall tile cuts stay even, and size its height on the longest path to the drain: corner distance (ft) × 1/4 in. The walls nearer the drain then slope more steeply. Tiled shower floors are generally held between 1/4 and 1/2 in per foot, so check the short side:
 
 <div class="table-wrap">
 <table>
-<thead>
-<tr><th>Shower pan (W × L)</th><th>Area (sq ft)</th><th>Avg. pre-slope (in)</th><th>Avg. final slope (in)</th><th>Volume with 10% waste (cu ft)</th><th>4:1 sand, 50 lb bags</th><th>4:1 cement, 50 lb bags</th><th>5:1 sand, 50 lb bags</th><th>5:1 cement, 50 lb bags</th></tr>
-</thead>
+<thead><tr><th>Pan, center drain</th><th>Rise to corner</th><th>Slope to nearest wall</th><th>Within 1/2 in per foot?</th></tr></thead>
 <tbody>
-<tr><td>32" × 32"</td><td>7.11</td><td>1.17</td><td>1.42</td><td>1.68</td><td>3.4 (4)</td><td>0.8 (1)</td><td>3.4 (4)</td><td>0.7 (1)</td></tr>
-<tr><td>36" × 36"</td><td>9.00</td><td>1.19</td><td>1.44</td><td>2.17</td><td>4.3 (5)</td><td>1.1 (2)</td><td>4.3 (5)</td><td>0.9 (1)</td></tr>
-<tr><td>32" × 48"</td><td>10.67</td><td>1.25</td><td>1.50</td><td>2.69</td><td>5.4 (6)</td><td>1.3 (2)</td><td>5.4 (6)</td><td>1.1 (2)</td></tr>
-<tr><td>36" × 48"</td><td>12.00</td><td>1.25</td><td>1.50</td><td>3.03</td><td>6.1 (7)</td><td>1.5 (2)</td><td>6.1 (7)</td><td>1.2 (2)</td></tr>
-<tr><td>36" × 60"</td><td>15.00</td><td>1.31</td><td>1.56</td><td>3.95</td><td>7.9 (8)</td><td>2.0 (2)</td><td>7.9 (8)</td><td>1.6 (2)</td></tr>
-<tr><td>48" × 48"</td><td>16.00</td><td>1.25</td><td>1.50</td><td>4.03</td><td>8.1 (9)</td><td>2.0 (3)</td><td>8.1 (9)</td><td>1.6 (2)</td></tr>
-<tr><td>48" × 60"</td><td>20.00</td><td>1.31</td><td>1.56</td><td>5.27</td><td>10.5 (11)</td><td>2.6 (3)</td><td>10.5 (11)</td><td>2.1 (3)</td></tr>
-<tr><td>60" × 60"</td><td>25.00</td><td>1.31</td><td>1.56</td><td>6.59</td><td>13.2 (14)</td><td>3.3 (4)</td><td>13.2 (14)</td><td>2.6 (3)</td></tr>
+<tr><td>32" × 32"</td><td>0.47 in</td><td>0.35 in/ft</td><td>Yes</td></tr>
+<tr><td>36" × 36"</td><td>0.53 in</td><td>0.35 in/ft</td><td>Yes</td></tr>
+<tr><td>32" × 48"</td><td>0.60 in</td><td>0.45 in/ft</td><td>Yes</td></tr>
+<tr><td>36" × 48"</td><td>0.62 in</td><td>0.42 in/ft</td><td>Yes</td></tr>
+<tr><td>32" × 60"</td><td>0.71 in</td><td>0.53 in/ft</td><td>No</td></tr>
+<tr><td>36" × 60"</td><td>0.73 in</td><td>0.49 in/ft</td><td>Yes</td></tr>
+<tr><td>48" × 48"</td><td>0.71 in</td><td>0.35 in/ft</td><td>Yes</td></tr>
+<tr><td>48" × 60"</td><td>0.80 in</td><td>0.40 in/ft</td><td>Yes</td></tr>
+<tr><td>36" × 72"</td><td>0.84 in</td><td>0.56 in/ft</td><td>No</td></tr>
+<tr><td>60" × 60"</td><td>0.88 in</td><td>0.35 in/ft</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+
+A long narrow pan with a center drain can fail on the short side. A linear drain along one wall avoids the problem; settle it with your inspector before the drain is plumbed.
+
+## Bags by pan size
+
+With a level perimeter and a center drain, the pre-slope surface is a shallow funnel. Its average depth is the drain depth plus **two thirds** of the rise, not half. Volume = area (sq ft) × (average pre-slope + 1.25 in) ÷ 12, plus 10% waste. Bags are 50 lb, taken as about 0.5 cu ft; the number in brackets is what to buy. Sand is taken as equal to the mortar volume and cement as a quarter (4:1) or a fifth (5:1) of it. US cement is often sold in 94 lb bags of about 1 cu ft, so halve the cement count for those.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Shower pan (W × L)</th><th>Area (sq ft)</th><th>Rise (in)</th><th>Avg. pre-slope (in)</th><th>Volume with waste (cu ft)</th><th>Sand bags</th><th>4:1 cement bags</th><th>5:1 cement bags</th></tr></thead>
+<tbody>
+<tr><td>32" × 32"</td><td>7.11</td><td>0.47</td><td>1.31</td><td>1.67</td><td>3.3 (4)</td><td>0.8 (1)</td><td>0.7 (1)</td></tr>
+<tr><td>36" × 36"</td><td>9.00</td><td>0.53</td><td>1.35</td><td>2.15</td><td>4.3 (5)</td><td>1.1 (2)</td><td>0.9 (1)</td></tr>
+<tr><td>32" × 48"</td><td>10.67</td><td>0.60</td><td>1.40</td><td>2.59</td><td>5.2 (6)</td><td>1.3 (2)</td><td>1.0 (2)</td></tr>
+<tr><td>36" × 48"</td><td>12.00</td><td>0.62</td><td>1.42</td><td>2.93</td><td>5.9 (6)</td><td>1.5 (2)</td><td>1.2 (2)</td></tr>
+<tr><td>32" × 60"</td><td>13.33</td><td>0.71</td><td>1.47</td><td>3.33</td><td>6.7 (7)</td><td>1.7 (2)</td><td>1.3 (2)</td></tr>
+<tr><td>36" × 60"</td><td>15.00</td><td>0.73</td><td>1.49</td><td>3.76</td><td>7.5 (8)</td><td>1.9 (2)</td><td>1.5 (2)</td></tr>
+<tr><td>48" × 48"</td><td>16.00</td><td>0.71</td><td>1.47</td><td>3.99</td><td>8.0 (8)</td><td>2.0 (2)</td><td>1.6 (2)</td></tr>
+<tr><td>48" × 60"</td><td>20.00</td><td>0.80</td><td>1.53</td><td>5.10</td><td>10.2 (11)</td><td>2.6 (3)</td><td>2.0 (3)</td></tr>
+<tr><td>36" × 72"</td><td>18.00</td><td>0.84</td><td>1.56</td><td>4.63</td><td>9.3 (10)</td><td>2.3 (3)</td><td>1.9 (2)</td></tr>
+<tr><td>60" × 60"</td><td>25.00</td><td>0.88</td><td>1.59</td><td>6.51</td><td>13.0 (14)</td><td>3.3 (4)</td><td>2.6 (3)</td></tr>
 </tbody>
 </table>
 </div>
@@ -45,10 +87,10 @@ It is tempting to split the finished volume into five parts and buy four of them
 ## Worked example: 36 × 60 in pan
 
 1. Area: 3 ft × 5 ft = 15 sq ft.
-2. Rise: 5/8 in, so the pre-slope averages 1 5/16 in and the final bed 1 9/16 in.
-3. Volume: 15 × (1.3125 + 1.5625) ÷ 12 = 3.59 cu ft; with 10% waste, 3.95 cu ft.
-4. Sand: 3.95 ÷ 0.5 = 7.9, so **8 bags**.
-5. Cement at 4:1: 0.99 cu ft ÷ 0.5 = 1.98, so **2 bags** of 50 lb.
+2. Corner distance from a center drain: √(18² + 30²) = 35 in, or 2.92 ft. Rise: 2.92 × 1/4 = 0.73 in.
+3. Average pre-slope: 1 + 2/3 × 0.73 = 1.49 in. Add the 1.25 in final bed.
+4. Volume: 15 × (1.49 + 1.25) ÷ 12, plus 10% = 3.76 cu ft.
+5. Sand: 3.76 ÷ 0.5, so **8 bags**. Cement at 4:1: a quarter of the volume, so **2 bags** of 50 lb.
 
 ## Before you mix
 
@@ -61,3 +103,4 @@ For irregular pans, split the area into rectangles as in [how to measure an L-sh
 ## Sources
 
 - [BIA Technical Note 10: Dimensioning and Estimating Brick Masonry](https://www.gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf), Brick Industry Association. Mortar yield per cubic foot of damp loose sand.
+- [Site-built shower pans](https://finehomebuilding.com/2019/05/09/284-site-built-shower-pans), Fine Homebuilding. Pre-slope under the liner and the 1/4 to 1/2 in per foot floor slope range.
