@@ -93,6 +93,24 @@ For a deck 16 ft long:
 
 Lumber volume is nearly equal. The tighter frame costs more hangers, screws and time and feels stiffer.
 
+## What each joist carries
+
+At 40 psf live load plus 10 psf for the deck itself, on a 12 ft joist:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Spacing</th><th>Load per foot of joist</th><th>Whole joist</th><th>Each end</th></tr></thead>
+<tbody>
+<tr><td>12 in</td><td>50 lb</td><td>600 lb</td><td>300 lb</td></tr>
+<tr><td>16 in</td><td>67 lb</td><td>800 lb</td><td>400 lb</td></tr>
+<tr><td>24 in</td><td>100 lb</td><td>1,200 lb</td><td>600 lb</td></tr>
+</tbody>
+<caption>Spacing in feet × 50 psf, then × 12 ft.</caption>
+</table>
+</div>
+
+The deck's total load does not change; it is shared among more or fewer joists. The end figure is what each hanger or bearing point sees, so compare it with the hanger's rating.
+
 ## Counting joists
 
 For joists 12 ft long:

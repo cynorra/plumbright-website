@@ -67,6 +67,26 @@ For the order, add waste before counting bundles, here at 3 per square:
 </table>
 </div>
 
+## How high the ridge stands
+
+For a gable roof, the height from the wall line to the ridge is half the building width × pitch ÷ 12:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Pitch</th><th>24 ft wide</th><th>28 ft wide</th><th>32 ft wide</th></tr></thead>
+<tbody>
+<tr><td>4/12</td><td>4 ft</td><td>4 ft 8 in</td><td>5 ft 4 in</td></tr>
+<tr><td>6/12</td><td>6 ft</td><td>7 ft</td><td>8 ft</td></tr>
+<tr><td>8/12</td><td>8 ft</td><td>9 ft 4 in</td><td>10 ft 8 in</td></tr>
+<tr><td>10/12</td><td>10 ft</td><td>11 ft 8 in</td><td>13 ft 4 in</td></tr>
+<tr><td>12/12</td><td>12 ft</td><td>14 ft</td><td>16 ft</td></tr>
+</tbody>
+<caption>Rafter depth and overhang are not included.</caption>
+</table>
+</div>
+
+This helps you choose a ladder and check a guess from the ground: on a 28 ft house, a ridge about 7 ft above the eaves means roughly 6/12.
+
 ## Finding your pitch
 
 In the attic, hold a level out from the underside of a rafter, mark 12 in along it and measure straight up to the rafter. That height is the rise. Plans usually show it as a small triangle. A square-on photo of the gable lets you read the angle and match it to the chart.

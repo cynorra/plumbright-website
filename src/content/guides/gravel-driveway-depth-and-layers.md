@@ -43,6 +43,25 @@ Three 4 in layers, with 10% extra on the clean stone and 15% on the crusher run:
 
 For a 12 × 80 ft lane, each layer is 320 cu ft before the allowance: about 17.6 tons for each lower layer and 20.4 tons for the top. Order the layers separately, so each truck can spread its load where it belongs. Names such as #3, #57, CA-6 or road base differ by region, so tell the supplier what each layer has to do.
 
+## How many truckloads
+
+Each layer is a different stone, so each needs its own load or compartment. Assuming a truck that carries 10 tons:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Driveway</th><th>Loads, layer by layer</th><th>If it could all be mixed</th></tr></thead>
+<tbody>
+<tr><td>10 × 50 ft</td><td>1 + 1 + 2 = 4</td><td>3</td></tr>
+<tr><td>12 × 80 ft</td><td>2 + 2 + 3 = 7</td><td>6</td></tr>
+<tr><td>20 × 40 ft</td><td>2 + 2 + 2 = 6</td><td>5</td></tr>
+<tr><td>12 × 150 ft</td><td>4 + 4 + 4 = 12</td><td>11</td></tr>
+</tbody>
+<caption>From the tonnage table above. Truck sizes vary; ask what yours carries.</caption>
+</table>
+</div>
+
+Ordering by layer costs about one extra delivery. The top layer of the smallest drive is 10.7 tons, just over one load: ask whether the yard can send it in one larger truck, or price the two loads before settling the depth.
+
 ## Which depth for your ground
 
 Dig a test hole where the lane will go. Firm soil that drains, carrying only cars, can take the shallow end. Soft clay, standing water or regular delivery and garbage trucks call for the deeper end with geotextile fabric underneath, which keeps stone from sinking into mud.

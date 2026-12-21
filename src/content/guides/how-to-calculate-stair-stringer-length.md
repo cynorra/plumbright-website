@@ -52,6 +52,25 @@ Risers up to 7 1/2 in, treads 10 1/2 in:
 </table>
 </div>
 
+## Deeper treads, longer stringer
+
+For a 48 in rise in 7 risers of about 6 7/8 in:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Tread</th><th>Stringer length</th><th>Total run</th><th>Board to buy</th></tr></thead>
+<tbody>
+<tr><td>10 in</td><td>84.9 in</td><td>60 in</td><td>8 ft</td></tr>
+<tr><td>10 1/2 in</td><td>87.8 in</td><td>63 in</td><td>8 ft</td></tr>
+<tr><td>11 in</td><td>90.7 in</td><td>66 in</td><td>8 ft</td></tr>
+<tr><td>12 in</td><td>96.7 in</td><td>72 in</td><td>10 ft</td></tr>
+</tbody>
+<caption>7 × √(6.857² + tread²); six treads of run.</caption>
+</table>
+</div>
+
+A 12 in tread pushes the stringer just past an 8 ft board and puts the run exactly at the 6 ft limit for a cut stringer described below. An 11 in tread keeps both in hand.
+
 ## Will it need a middle support?
 
 The American Wood Council's deck guide, DCA 6, limits a cut 2×12 stringer to a horizontal span of 6 ft 0 in. A solid (uncut) stringer may span 13 ft 3 in. Having a long enough board is not the same as being allowed to span it.

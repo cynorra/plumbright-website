@@ -33,6 +33,22 @@ tool: tile
 
 Doing both is the easiest check there is. If they disagree by more than a square foot, a reading is wrong. The answer must also be smaller than the outer box and larger than either piece alone.
 
+## Split it the other way
+
+The same 14 × 12 ft room can be cut along the other inside wall:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Cut</th><th>First piece</th><th>Second piece</th><th>Total</th></tr></thead>
+<tbody>
+<tr><td>Up and down</td><td>8 × 12 = 96</td><td>6 × 7 = 42</td><td>138 sq ft</td></tr>
+<tr><td>Side to side</td><td>14 × 7 = 98</td><td>8 × 5 = 40</td><td>138 sq ft</td></tr>
+</tbody>
+</table>
+</div>
+
+The totals match, but the pieces do not. That matters for materials that come in wide rolls: with a 12 ft roll, look at both sets of pieces before deciding where a seam would fall.
+
 ## Shapes that are not rectangles
 
 <div class="table-wrap">

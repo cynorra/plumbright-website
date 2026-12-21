@@ -83,6 +83,25 @@ Cubic yards and 80 lb bags, with 10% waste included:
 </table>
 </div>
 
+## How far an order goes
+
+Useful when the supplier's minimum is fixed and you want to know how large a slab it fills:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Thickness</th><th>Area from 1 cu yd</th><th>Area from one 80 lb bag</th></tr></thead>
+<tbody>
+<tr><td>3.5 in</td><td>92.6 sq ft</td><td>2.06 sq ft</td></tr>
+<tr><td>4 in</td><td>81 sq ft</td><td>1.80 sq ft</td></tr>
+<tr><td>5 in</td><td>64.8 sq ft</td><td>1.44 sq ft</td></tr>
+<tr><td>6 in</td><td>54 sq ft</td><td>1.20 sq ft</td></tr>
+</tbody>
+<caption>No waste allowance. Take off about a tenth for an ordinary pour.</caption>
+</table>
+</div>
+
+A yard that covers a 9 × 9 ft pad at 4 in covers only about 7 × 7 1/2 ft at 6 in.
+
 ## When the load decides
 
 A **garage** that will take a vehicle lift is a special case: the lift's manual states the slab thickness and concrete strength it needs for its anchors, and that may be more than a normal floor. Read it before pouring. A **hot tub** is similar. A filled tub weighs several tons, and the maker states what the pad must be.

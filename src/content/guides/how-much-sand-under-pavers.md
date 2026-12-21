@@ -53,6 +53,25 @@ The cost of a thick layer is easy to see. Per 100 sq ft, 3/4 in of sand is 0.23 
 
 Use coarse, sharp concrete sand. Fine play sand and stone dust hold water. Screed it flat, leave it loose and do not walk on it.
 
+## Rounding up a bulk order
+
+If the yard sells sand in half yards, small patios leave a lot over:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Patio</th><th>Needed</th><th>Order</th><th>Left over</th></tr></thead>
+<tbody>
+<tr><td>10 × 10 ft</td><td>0.31 yd³</td><td>0.5 yd³</td><td>0.19 yd³</td></tr>
+<tr><td>12 × 12 ft</td><td>0.44</td><td>0.5</td><td>0.06</td></tr>
+<tr><td>12 × 16 ft</td><td>0.59</td><td>1.0</td><td>0.41</td></tr>
+<tr><td>16 × 20 ft</td><td>0.99</td><td>1.0</td><td>0.01</td></tr>
+<tr><td>20 × 20 ft</td><td>1.23</td><td>1.5</td><td>0.27</td></tr>
+</tbody>
+</table>
+</div>
+
+The 16 × 20 patio has almost no margin, so one low area in the base will leave you short. The 12 × 16 patio orders far more than it needs; 32 bags may suit it better.
+
 ## Worked example: 14 × 12 ft
 
 - **Sand:** 14 cu ft, which is 0.52 yd³, about 0.7 tons or 28 bags of 0.5 cu ft.

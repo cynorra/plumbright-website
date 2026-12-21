@@ -76,6 +76,24 @@ If the top floor will get 3/4 in hardwood and the bottom tile on mortar, the fin
 
 The same thing affects the stringer. Its bottom riser must be cut shorter by the thickness of one tread: in the example, 6.033 in with 1 in treads, or 5.533 in with 1 1/2 in treads. Once the treads are on, every step matches.
 
+## If a floor finish is forgotten
+
+Take the 7.03 in riser above, laid out without the finish on the upper floor. The top step grows by that thickness:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Finish forgotten</th><th>Top riser</th><th>Difference</th><th>Within 3/8 in?</th></tr></thead>
+<tbody>
+<tr><td>1/4 in</td><td>7.28 in</td><td>1/4 in</td><td>yes</td></tr>
+<tr><td>3/8 in</td><td>7.41 in</td><td>3/8 in</td><td>only just</td></tr>
+<tr><td>1/2 in</td><td>7.53 in</td><td>1/2 in</td><td>no</td></tr>
+<tr><td>3/4 in</td><td>7.78 in</td><td>3/4 in</td><td>no, and over 7 3/4 in</td></tr>
+</tbody>
+</table>
+</div>
+
+A 3/4 in hardwood floor left out of the sum breaks two limits at once. Write both finish thicknesses on the drawing before dividing the rise.
+
 ## The stairwell opening
 
 Headroom is 6 ft 8 in, measured straight up from the line of the nosings. With the example stair and a floor system 10 1/2 in thick, the ceiling below the upper floor is 95 in:

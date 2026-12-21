@@ -2,7 +2,7 @@
 title: "Wallpaper for Accent Walls: Calculate Pattern Drops & Rolls Without Waste"
 description: "Precisely calculate wallpaper rolls for accent walls. Learn strip count, pattern repeat alignment, and waste allowances for a perfect feature wall."
 published: 2026-11-15
-updated: 2026-12-11
+updated: 2026-12-21
 tool: wallpaper
 ---
 
@@ -93,6 +93,40 @@ Each strip count has a hard width limit:
 </table></div>
 
 The 12 ft wall above misses 7 strips of 20.5 in paper by half an inch. Measure at the top, middle and bottom and use the widest figure. If you centre the pattern, you may cut a narrow strip at both edges and use one more strip than the table says.
+
+## Centre on a strip or on a seam?
+
+<figure class="my-6">
+<svg viewBox="0 0 328 130" role="img" aria-labelledby="sliver-t" class="w-full max-w-lg">
+  <title id="sliver-t">A 12 foot wall covered by seven strips with a very narrow gap left at one end</title>
+  <rect x="20" y="15" width="41" height="90" fill="none" stroke="var(--foreground)" />
+  <rect x="61" y="15" width="41" height="90" fill="none" stroke="var(--foreground)" />
+  <rect x="102" y="15" width="41" height="90" fill="none" stroke="var(--foreground)" />
+  <rect x="143" y="15" width="41" height="90" fill="none" stroke="var(--foreground)" />
+  <rect x="184" y="15" width="41" height="90" fill="none" stroke="var(--foreground)" />
+  <rect x="225" y="15" width="41" height="90" fill="none" stroke="var(--foreground)" />
+  <rect x="266" y="15" width="41" height="90" fill="none" stroke="var(--foreground)" />
+  <rect x="307" y="15" width="1" height="90" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="164" y="122" font-size="12" text-anchor="middle" fill="var(--foreground)">seven strips of 20.5 in, and half an inch still bare</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Starting at one corner leaves a sliver.</figcaption>
+</figure>
+
+On the 144 in wall with 20.5 in paper, where you start decides what the edges look like:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Layout</th><th>Strips</th><th>Pieces at the edges</th></tr></thead>
+<tbody>
+<tr><td>Start at one corner</td><td>8</td><td>7 full strips and a 1/2 in sliver</td></tr>
+<tr><td>A strip on the centre line</td><td>9</td><td>1/4 in at each side</td></tr>
+<tr><td>A seam on the centre line</td><td>8</td><td>10 1/2 in at each side</td></tr>
+</tbody>
+<caption>Before trim at the corners.</caption>
+</table>
+</div>
+
+Centring a seam is the clear choice here. It keeps the edge pieces wide enough to hang and needs no extra strip. Centring a strip would use all nine strips from three rolls, with no spare.
 
 ## A second example: 10 × 9 ft with a large repeat
 

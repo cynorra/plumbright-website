@@ -2,7 +2,7 @@
 title: "Rebar Spacing & Size for Concrete Slabs & Patios: #3 vs #4 Grid"
 description: "How to count rebar, chairs and ties for a slab: grid runs, 20 ft bars, #3 vs #4 spacing, lap splices and a worked 12 x 18 ft patio."
 published: 2026-10-31
-updated: 2026-12-11
+updated: 2026-12-21
 tool: concrete
 ---
 
@@ -35,6 +35,46 @@ Support the bars on chairs near mid-depth; a grid left on the ground does little
 3. Total: 360 linear ft.
 4. Chairs: 216 sq ft ÷ 4 = 54; with 10% extra, **60**.
 5. Ties: 10 × 15 = 150; with 10% extra, **165**.
+
+## What the spacing choice costs
+
+<figure class="my-6">
+<svg viewBox="0 0 310 170" role="img" aria-labelledby="grid-t" class="w-full max-w-lg">
+  <title id="grid-t">Plan of a rebar grid inside a slab with a margin of concrete cover at every edge</title>
+  <rect x="20" y="15" width="270" height="130" fill="var(--muted)" stroke="var(--foreground)" />
+  <line x1="32" y1="27.0" x2="278" y2="27.0" stroke="var(--foreground)" />
+  <line x1="32" y1="53.5" x2="278" y2="53.5" stroke="var(--foreground)" />
+  <line x1="32" y1="80.0" x2="278" y2="80.0" stroke="var(--foreground)" />
+  <line x1="32" y1="106.5" x2="278" y2="106.5" stroke="var(--foreground)" />
+  <line x1="32" y1="133.0" x2="278" y2="133.0" stroke="var(--foreground)" />
+  <line x1="32.0" y1="27" x2="32.0" y2="133" stroke="var(--foreground)" />
+  <line x1="67.14" y1="27" x2="67.14" y2="133" stroke="var(--foreground)" />
+  <line x1="102.28" y1="27" x2="102.28" y2="133" stroke="var(--foreground)" />
+  <line x1="137.42000000000002" y1="27" x2="137.42000000000002" y2="133" stroke="var(--foreground)" />
+  <line x1="172.56" y1="27" x2="172.56" y2="133" stroke="var(--foreground)" />
+  <line x1="207.7" y1="27" x2="207.7" y2="133" stroke="var(--foreground)" />
+  <line x1="242.84" y1="27" x2="242.84" y2="133" stroke="var(--foreground)" />
+  <line x1="277.98" y1="27" x2="277.98" y2="133" stroke="var(--foreground)" />
+  <text x="155" y="162" font-size="12" text-anchor="middle" fill="var(--foreground)">bars stop short of every edge</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Grid seen from above. The number of bars is not to scale.</figcaption>
+</figure>
+
+The same 12 × 18 ft patio, with #3 bar weighing 0.376 lb per foot:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Spacing</th><th>Runs</th><th>Linear feet</th><th>Weight</th></tr></thead>
+<tbody>
+<tr><td>12 in</td><td>13 + 19</td><td>462</td><td>174 lb</td></tr>
+<tr><td>16 in</td><td>10 + 15</td><td>360</td><td>135 lb</td></tr>
+<tr><td>18 in</td><td>9 + 13</td><td>318</td><td>120 lb</td></tr>
+</tbody>
+<caption>Counted with the formula above, before laps and offcuts.</caption>
+</table>
+</div>
+
+Going from 18 to 12 in adds 144 ft of bar, 45% more steel and many more ties. #4 bar weighs 0.668 lb per foot, so an 18 in grid of #4 (212 lb) is heavier than a 12 in grid of #3.
 
 ## Cutting plan: why linear feet alone can mislead
 
