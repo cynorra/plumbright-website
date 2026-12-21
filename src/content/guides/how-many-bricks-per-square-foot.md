@@ -63,6 +63,43 @@ Three courses with joints make 8 in of height, and one brick with its joint make
 
 A 10 ft wall is 15 bricks per course; 11 ft is 16 1/2, so every other course needs a cut. Move the end a few inches if you can.
 
+## Wall heights that land on a full course
+
+<figure class="my-6">
+<svg viewBox="0 0 320 116" role="img" aria-labelledby="courses-t" class="w-full max-w-lg">
+  <title id="courses-t">Three courses of brick in running bond</title>
+  <rect x="94" y="20" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="168" y="20" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="242" y="20" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="57" y="44" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="131" y="44" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="205" y="44" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="94" y="68" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="168" y="68" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="242" y="68" width="72" height="22" fill="none" stroke="var(--foreground)" />
+  <line x1="14" y1="20" x2="14" y2="92" stroke="var(--foreground)" />
+  <text x="160" y="108" font-size="12" text-anchor="middle" fill="var(--foreground)">three courses with joints = 8 in</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Modular brick is designed on an 8 in grid.</figcaption>
+</figure>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Target height</th><th>Courses</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td>32 in</td><td>12</td><td>whole</td></tr>
+<tr><td>36 in</td><td>13.5</td><td>cut course or adjust height</td></tr>
+<tr><td>40 in</td><td>15</td><td>whole</td></tr>
+<tr><td>48 in</td><td>18</td><td>whole</td></tr>
+<tr><td>72 in</td><td>27</td><td>whole</td></tr>
+<tr><td>96 in</td><td>36</td><td>whole</td></tr>
+</tbody>
+<caption>One course is 8 ÷ 3 = 2.67 in including the joint.</caption>
+</table>
+</div>
+
+A garden wall drawn at 36 in comes out half a course off. Choosing 37-1/3 in (14 courses) or 40 in avoids splitting brick along the whole length.
+
 ## What the count leaves out
 
 Bricks on edge or on end for sills and soldiers use more per foot. Corners show two faces. A wall two bricks thick doubles the number and needs ties or header courses.

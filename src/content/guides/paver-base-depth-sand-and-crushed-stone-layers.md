@@ -2,7 +2,7 @@
 title: "Paver Base Depth: Excavation for Sand & Crushed Stone"
 description: "How deep to excavate for pavers: 4 to 6 inches of compacted crushed stone plus 1 inch of bedding sand, and the total dig depth for patios and walkways."
 published: 2026-11-02
-updated: 2026-12-11
+updated: 2026-12-21
 tool: gravel
 ---
 
@@ -71,6 +71,43 @@ Crusher run settles when compacted; if your supplier quotes loose volume, using 
 4. Sand: 20 cu ft; with 10%, **0.81 cu yd**. Order 1.
 
 Extending the base about 6 in past the patio edge supports the border pavers and adds a little stone; the [sand under pavers guide](/guides/how-much-sand-under-pavers/) shows how much.
+
+## Where does the soil go?
+
+<figure class="my-6">
+<svg viewBox="0 0 300 156" role="img" aria-labelledby="layers-paver-t" class="w-full max-w-lg">
+  <title id="layers-paver-t">Section of a paver patio: paver, bedding sand, compacted stone and soil</title>
+  <rect x="40" y="20" width="220" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="40" y="50" width="220" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="40" y="62" width="220" height="56" fill="none" stroke="var(--foreground)" />
+  <rect x="40" y="118" width="220" height="14" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="150" y="40" font-size="12" text-anchor="middle" fill="var(--foreground)">paver, 2-1/2 in</text>
+  <text x="150" y="60" font-size="12" text-anchor="middle" fill="var(--foreground)">sand, 1 in</text>
+  <text x="150" y="95" font-size="12" text-anchor="middle" fill="var(--foreground)">compacted stone, 4 in</text>
+  <text x="150" y="148" font-size="12" text-anchor="middle" fill="var(--foreground)">compacted soil</text>
+  <text x="22" y="75" font-size="12" text-anchor="middle" fill="var(--foreground)">7.5</text>
+  <text x="22" y="89" font-size="12" text-anchor="middle" fill="var(--foreground)">in</text>
+  <line x1="34" y1="20" x2="34" y2="118" stroke="var(--foreground)" />
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The layers of the worked example, to relative depth.</figcaption>
+</figure>
+
+What you dig out has to be moved too. At 7.5 in deep, measured in the ground:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Patio</th><th>Soil to remove</th></tr></thead>
+<tbody>
+<tr><td>8 × 10 ft</td><td>1.85 cu yd</td></tr>
+<tr><td>10 × 12 ft</td><td>2.78 cu yd</td></tr>
+<tr><td>12 × 20 ft</td><td>5.56 cu yd</td></tr>
+<tr><td>16 × 20 ft</td><td>7.41 cu yd</td></tr>
+</tbody>
+<caption>In-place volume; loosened soil takes up more room.</caption>
+</table>
+</div>
+
+The 12 × 20 patio sends out more soil than it brings in stone and sand combined. Each extra inch dug over 100 sq ft also needs another 0.31 cu yd of stone to fill back.
 
 ## Setting the slope with string lines
 

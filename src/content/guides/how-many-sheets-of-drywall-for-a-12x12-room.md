@@ -3,7 +3,7 @@ title: "How Many Sheets of Drywall for a 12x12 Room?"
 description: "A 12x12 room with 8 ft walls takes 12 sheets of 4x8 drywall for the walls and 5 for the ceiling. See counts for 9 and 10 ft walls and 4x12 sheets."
 published: 2026-10-19
 tool: drywall
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **A 12 × 12 ft room with 8 ft walls takes about 12 sheets of 4 × 8 drywall for the walls and 5 for the ceiling, 17 in total,** with one door and one window taken out and 10% added for cuts. With 4 × 12 sheets the total is 12.
@@ -71,6 +71,42 @@ For the 17 sheet room: about 511 screws, roughly 4.9 gallons of premixed compoun
 ## Check the board type
 
 Ceilings, especially with joists 24 in apart, often get sag-resistant 1/2 in or 5/8 in board. Walls and ceilings shared with a garage may need fire-rated Type X. Ask your building department before you buy. For longer sheets compared in detail, see [4×8 vs 4×12](/guides/4x8-vs-4x12-drywall/), and the [drywall calculator](/drywall-calculator/) for other rooms.
+
+## The ceiling on paper, and the weight to carry
+
+<figure class="my-6">
+<svg viewBox="0 0 280 268" role="img" aria-labelledby="ceil-t" class="w-full max-w-lg">
+  <title id="ceil-t">A 12 by 12 foot ceiling laid out with three full sheets and three half sheets, joints staggered</title>
+  <rect x="20" y="20" width="160" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="180" y="20" width="80" height="80" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="100" width="80" height="80" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="100" y="100" width="160" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="180" width="160" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="180" y="180" width="80" height="80" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="100" y="65" font-size="12" text-anchor="middle" fill="var(--foreground)">4 × 8</text>
+  <text x="220" y="65" font-size="12" text-anchor="middle" fill="var(--foreground)">half</text>
+  <text x="60" y="145" font-size="12" text-anchor="middle" fill="var(--foreground)">half</text>
+  <text x="180" y="145" font-size="12" text-anchor="middle" fill="var(--foreground)">4 × 8</text>
+  <text x="100" y="225" font-size="12" text-anchor="middle" fill="var(--foreground)">4 × 8</text>
+  <text x="220" y="225" font-size="12" text-anchor="middle" fill="var(--foreground)">half</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Three full sheets and three halves: 4.5 sheets, so buy 5.</figcaption>
+</figure>
+
+Using the weight ranges above for the 17 sheet and 12 sheet orders:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Order</th><th>Sheets</th><th>Total weight</th></tr></thead>
+<tbody>
+<tr><td>4 × 8</td><td>17</td><td>850 to 986 lb</td></tr>
+<tr><td>4 × 12</td><td>12</td><td>924 to 1,032 lb</td></tr>
+</tbody>
+<caption>Sheet count × the weight per sheet in the table above.</caption>
+</table>
+</div>
+
+The 4 × 12 order is fewer lifts but each is far heavier, and in total slightly more board. Plan the helper and the route before choosing.
 
 ## Before delivery
 

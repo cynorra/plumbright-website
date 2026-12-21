@@ -3,7 +3,7 @@ title: "How Much Paint Do You Need for Kitchen Cabinets?"
 description: "Most kitchens need about a gallon of primer and one to two gallons of cabinet paint for two coats. Estimate by linear feet of cabinets, with a chart."
 published: 2026-11-09
 tool: paint
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **A medium kitchen with about 20 ft of base cabinets and 16 ft of uppers has roughly 197 sq ft to paint. That is about 1 gallon of bonding primer and 1 gallon plus 1 quart of cabinet enamel for two coats.**
@@ -30,6 +30,39 @@ The area counts both faces of the doors, the face frames and the exposed end pan
 ## Counting your own doors
 
 A linear-foot estimate is rough if your doors are unusual. One 15 × 30 in door, 3/4 in thick, is 6.25 sq ft for two faces plus 0.47 sq ft of edges, 6.72 in all. Do the same for each door and drawer front, add frames and ends, and divide by the coverage on your can.
+
+## Estimate by counting doors
+
+<figure class="my-6">
+<svg viewBox="0 0 230 152" role="img" aria-labelledby="cdoor-t" class="w-full max-w-lg">
+  <title id="cdoor-t">A cabinet door seen as two faces and an edge</title>
+  <rect x="20" y="15" width="60" height="110" fill="none" stroke="var(--foreground)" />
+  <rect x="32" y="27" width="36" height="86" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="50" y="145" font-size="12" text-anchor="middle" fill="var(--foreground)">face 1</text>
+  <rect x="110" y="15" width="60" height="110" fill="none" stroke="var(--foreground)" />
+  <rect x="122" y="27" width="36" height="86" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="140" y="145" font-size="12" text-anchor="middle" fill="var(--foreground)">face 2</text>
+  <rect x="200" y="15" width="6" height="110" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="203" y="145" font-size="12" text-anchor="middle" fill="var(--foreground)">edge</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Both faces and the edges take paint.</figcaption>
+</figure>
+
+Using the 15 × 30 in door above, 6.72 sq ft each, brushed:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Doors</th><th>Area</th><th>Primer, one coat</th><th>Enamel, two coats</th></tr></thead>
+<tbody>
+<tr><td>20</td><td>134 sq ft</td><td>0.45 gal</td><td>0.77 gal</td></tr>
+<tr><td>30</td><td>202 sq ft</td><td>0.67 gal</td><td>1.15 gal</td></tr>
+<tr><td>40</td><td>269 sq ft</td><td>0.90 gal</td><td>1.54 gal</td></tr>
+</tbody>
+<caption>Primer at 300 and enamel at 350 sq ft per gallon. Frames, drawer fronts and end panels are extra.</caption>
+</table>
+</div>
+
+Thirty doors alone already pass a gallon of enamel. Count before buying, because kitchens with the same footage can have very different door counts.
 
 ## Brush or sprayer
 

@@ -2,7 +2,7 @@
 title: "Concrete Sidewalk Thickness: Standard Depth for Walkways & Paths"
 description: "Standard concrete sidewalk thickness for residential walkways: 4 inches for foot traffic, 6 inches at driveway crossings, plus gravel base and bag counts."
 published: 2026-11-08
-updated: 2026-12-11
+updated: 2026-12-21
 tool: concrete
 ---
 
@@ -79,6 +79,44 @@ For a 3 ft wide walk, with 10% waste:
 3. Order: about **2.5 cu yd** of ready-mix. In bags it would be 101 bags of 80 lb, which is a lot of hand mixing for one pour.
 4. Gravel at the same depths is also 55 cu ft before waste and compaction; order about 2.5 cu yd.
 5. Excavation: 8 in on the walk, 12 in at the crossing.
+
+## What uneven gravel does to the order
+
+<figure class="my-6">
+<svg viewBox="0 0 320 162" role="img" aria-labelledby="walk-t" class="w-full max-w-lg">
+  <title id="walk-t">Walkway plan with control joints, and a section of concrete over gravel</title>
+  <rect x="20" y="30" width="70" height="56" fill="none" stroke="var(--foreground)" />
+  <rect x="90" y="30" width="70" height="56" fill="none" stroke="var(--foreground)" />
+  <rect x="160" y="30" width="70" height="56" fill="none" stroke="var(--foreground)" />
+  <rect x="230" y="30" width="70" height="56" fill="none" stroke="var(--foreground)" />
+  <line x1="90" y1="24" x2="90" y2="92" stroke="var(--foreground)" stroke-dasharray="5 3" />
+  <line x1="160" y1="24" x2="160" y2="92" stroke="var(--foreground)" stroke-dasharray="5 3" />
+  <line x1="230" y1="24" x2="230" y2="92" stroke="var(--foreground)" stroke-dasharray="5 3" />
+  <rect x="20" y="110" width="280" height="14" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="124" width="280" height="14" fill="none" stroke="var(--foreground)" />
+  <text x="160" y="20" font-size="12" text-anchor="middle" fill="var(--foreground)">Plan: joints make near-square panels</text>
+  <text x="160" y="106" font-size="12" text-anchor="middle" fill="var(--foreground)">Section</text>
+  <text x="160" y="154" font-size="12" text-anchor="middle" fill="var(--foreground)">concrete over compacted gravel</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Joints above; layers below.</figcaption>
+</figure>
+
+The bag count assumes the gravel is flat. If the average slab ends up thicker, the order changes. For a 50 ft walk, 3 ft wide:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Average thickness</th><th>Concrete, no waste</th><th>Compared with 4 in</th></tr></thead>
+<tbody>
+<tr><td>3-3/4 in</td><td>1.74 cu yd</td><td>0.11 less, but thin spots</td></tr>
+<tr><td>4 in</td><td>1.85 cu yd</td><td>as planned</td></tr>
+<tr><td>4-1/4 in</td><td>1.97 cu yd</td><td>+0.12</td></tr>
+<tr><td>4-1/2 in</td><td>2.08 cu yd</td><td>+0.23</td></tr>
+<tr><td>5 in</td><td>2.31 cu yd</td><td>+0.46</td></tr>
+</tbody>
+</table>
+</div>
+
+Half an inch extra uses more than a 10% allowance can cover. Check depth under a string line across the forms in several places before ordering.
 
 ## Control joints
 

@@ -2,7 +2,7 @@
 title: "Mulch vs Wood Chips vs Bark: Cubic Yard Weight & Breakdown Rates"
 description: "Compare double-shredded hardwood, cedar and wood chips by weight per cubic yard, coverage at 2 to 4 inches deep, and settling for mulch estimates."
 published: 2026-11-13
-updated: 2026-12-11
+updated: 2026-12-21
 tool: mulch
 ---
 
@@ -86,6 +86,39 @@ A 25 × 8 ft bed and a 40 × 6 ft bed, 3 in of shredded hardwood.
 2. Volume: 440 × 0.25 ft = 110 cu ft, or 4.07 cu yd.
 3. With 10% for settling and uneven spreading: 4.48, so order **4.5 cu yd**.
 4. Weight at 700 lb per yard: about 3,150 lb.
+
+## Bags for the same beds
+
+<figure class="my-6">
+<svg viewBox="0 0 340 90" role="img" aria-labelledby="depth-t" class="w-full max-w-lg">
+  <title id="depth-t">Mulch layers of 2, 3 and 4 inches over soil</title>
+  <rect x="20" y="30" width="90" height="20" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="50" width="90" height="10" fill="none" stroke="var(--foreground)" />
+  <text x="65" y="80" font-size="12" text-anchor="middle" fill="var(--foreground)">2 in</text>
+  <rect x="125" y="20" width="90" height="30" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="125" y="50" width="90" height="10" fill="none" stroke="var(--foreground)" />
+  <text x="170" y="80" font-size="12" text-anchor="middle" fill="var(--foreground)">3 in</text>
+  <rect x="230" y="10" width="90" height="40" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="230" y="50" width="90" height="10" fill="none" stroke="var(--foreground)" />
+  <text x="275" y="80" font-size="12" text-anchor="middle" fill="var(--foreground)">4 in</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Doubling the depth doubles the mulch.</figcaption>
+</figure>
+
+The two beds above total 440 sq ft. In 2 cu ft bags, without extra:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Depth</th><th>Cubic yards</th><th>2 cu ft bags</th></tr></thead>
+<tbody>
+<tr><td>2 in</td><td>2.72</td><td>37</td></tr>
+<tr><td>3 in</td><td>4.07</td><td>55</td></tr>
+<tr><td>4 in</td><td>5.43</td><td>74</td></tr>
+</tbody>
+</table>
+</div>
+
+A cubic yard is 13.5 such bags. Multiply the bag price by 13.5 to compare it with the bulk price, then add the bulk delivery fee.
 
 ## How many trips if you haul it yourself
 

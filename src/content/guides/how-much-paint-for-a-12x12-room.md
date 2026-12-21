@@ -3,7 +3,7 @@ title: "How Much Paint for a 12x12 Room? Coverage Chart by Room Size"
 description: "A 12x12 room with 8 ft walls takes about 2 gallons of paint for two coats. See the coverage chart for 10x10 to 20x20 rooms, with and without the ceiling."
 published: 2026-10-15
 tool: paint
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons of wall paint for two coats at 350 sq ft per gallon.** The ceiling takes another gallon of ceiling paint.
@@ -63,6 +63,36 @@ Use the coverage on your own can. Texture, bare patches and deep colours all pus
 </table></div>
 
 For one colour in several rooms, add first and round once. Around three rooms a 5 gallon pail starts to make sense, depending on the shelf price, and it keeps a single batch on all walls. With separate cans, mix them in a bucket before starting.
+
+## One accent wall
+
+<figure class="my-6">
+<svg viewBox="0 0 320 96" role="img" aria-labelledby="accent-t" class="w-full max-w-lg">
+  <title id="accent-t">Four walls of a room with one shaded as the accent wall</title>
+  <rect x="10" y="20" width="75" height="50" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="85" y="20" width="75" height="50" fill="none" stroke="var(--foreground)" />
+  <rect x="160" y="20" width="75" height="50" fill="none" stroke="var(--foreground)" />
+  <rect x="235" y="20" width="75" height="50" fill="none" stroke="var(--foreground)" />
+  <text x="47" y="90" font-size="12" text-anchor="middle" fill="var(--foreground)">accent</text>
+  <text x="197" y="90" font-size="12" text-anchor="middle" fill="var(--foreground)">other three walls</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Walls unrolled side by side.</figcaption>
+</figure>
+
+Painting one 12 × 8 ft wall a second colour, with no door or window on it, at 350 sq ft per gallon and two coats:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Part</th><th>Area</th><th>Paint needed</th><th>Buy</th></tr></thead>
+<tbody>
+<tr><td>Accent wall</td><td>96 sq ft</td><td>0.55 gal</td><td>3 qt</td></tr>
+<tr><td>Other three walls</td><td>252 sq ft</td><td>1.44 gal</td><td>1 gal + 2 qt</td></tr>
+<tr><td>Both together</td><td>348 sq ft</td><td>1.99 gal</td><td>9 qt in all</td></tr>
+</tbody>
+</table>
+</div>
+
+The accent wall needs just over 2 quarts, so buying exactly half a gallon leaves you short on the second coat. Two colours cost about a quart more than one.
 
 ## Easy to forget
 

@@ -49,6 +49,39 @@ Openings are not subtracted here, which roughly pays for the extra compound arou
 
 If more than one of your two pails is gone after taping and the first coat, buy the third before starting the next.
 
+## What is left in the pail
+
+<figure class="my-6">
+<svg viewBox="0 0 280 140" role="img" aria-labelledby="joints-t" class="w-full max-w-lg">
+  <title id="joints-t">Cross-sections of a tapered joint and a butt joint filled with compound</title>
+  <polygon points="20,30 120,30 140,38 140,50 20,50" fill="none" stroke="var(--foreground)" />
+  <polygon points="260,30 160,30 140,38 140,50 260,50" fill="none" stroke="var(--foreground)" />
+  <polygon points="120,30 160,30 140,38" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="140" y="68" font-size="12" text-anchor="middle" fill="var(--foreground)">tapered edges: the recess holds the tape</text>
+  <rect x="20" y="95" width="120" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="140" y="95" width="120" height="20" fill="none" stroke="var(--foreground)" />
+  <polygon points="60,95 140,82 220,95" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="140" y="133" font-size="12" text-anchor="middle" fill="var(--foreground)">butt joint: compound stands proud, so feather wide</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Thickness is exaggerated to show the shape.</figcaption>
+</figure>
+
+Pails come whole, so the leftover varies far more than the rate. Rooms with 8 ft walls, walls and ceiling, 10% allowance:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Room</th><th>Compound needed</th><th>4.5 gal pails</th><th>Left over</th></tr></thead>
+<tbody>
+<tr><td>10 × 10 ft</td><td>4.16 gal</td><td>1</td><td>0.3 gal</td></tr>
+<tr><td>12 × 12 ft</td><td>5.23 gal</td><td>2</td><td>3.8 gal</td></tr>
+<tr><td>14 × 16 ft</td><td>6.97 gal</td><td>2</td><td>2.0 gal</td></tr>
+<tr><td>16 × 20 ft</td><td>8.87 gal</td><td>2</td><td>0.1 gal</td></tr>
+</tbody>
+</table>
+</div>
+
+A 10 × 10 room and a 16 × 20 room both finish almost dry, with no room for a heavy hand. In the 12 × 12 room, a smaller second container is enough if the store sells one.
+
 ## What pushes the number up
 
 **Finish level:** a garage finish uses less, a full skim coat far more; the levels are listed in [screws, mud and tape](/guides/drywall-screws-mud-and-tape/). **Butt joints** have no recess and need a wider feather. **Many short walls and corners** use more per square foot than big plain ones. **A new hand** applies more and sands more off.

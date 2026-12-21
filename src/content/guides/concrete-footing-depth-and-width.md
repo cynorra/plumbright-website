@@ -52,6 +52,37 @@ A deck post carrying a 6 × 8 ft share of deck has 48 sq ft above it. At 50 psf,
 
 A 16 in round footing has 1.40 sq ft against 1.78 for a 16 in square, so do not read square sizes as diameters. The soil matters just as much: 3,000 lb on a 16 in square presses about 1,690 psf, fine on 2,000 psf ground and about 13% too much on 1,500 psf clay.
 
+## Square size into tube diameter
+
+<figure class="my-6">
+<svg viewBox="0 0 300 136" role="img" aria-labelledby="equal-t" class="w-full max-w-lg">
+  <title id="equal-t">A square footing and a round footing with the same area</title>
+  <rect x="30" y="20" width="90" height="90" fill="none" stroke="var(--foreground)" />
+  <text x="75" y="128" font-size="12" text-anchor="middle" fill="var(--foreground)">16 in square</text>
+  <circle cx="215" cy="65" r="51" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="215" y="128" font-size="12" text-anchor="middle" fill="var(--foreground)">18.1 in round: same area</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Same bearing area, two shapes.</figcaption>
+</figure>
+
+Tables often give square sizes, while forms are sold round. A round footing needs a diameter about 1.13 times the side of the square:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Square footing</th><th>Round footing with the same area</th></tr></thead>
+<tbody>
+<tr><td>12 in</td><td>13.5 in</td></tr>
+<tr><td>14 in</td><td>15.8 in</td></tr>
+<tr><td>16 in</td><td>18.1 in</td></tr>
+<tr><td>18 in</td><td>20.3 in</td></tr>
+<tr><td>20 in</td><td>22.6 in</td></tr>
+</tbody>
+<caption>Diameter = side × 2 ÷ √π.</caption>
+</table>
+</div>
+
+Round up to the next form size you can buy. Using a tube the same width as the square leaves you about 21% short of bearing area.
+
 ## Depth
 
 Frost depth is set town by town and ranges from a foot or two in the south to five feet in the far north. Dig to the depth your department states, and if you add a stone layer underneath, dig that much deeper so the concrete still reaches the required level. A footing is generally at least as thick as it sticks out beyond the post, with local minimums for deck piers.

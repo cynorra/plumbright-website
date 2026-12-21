@@ -43,6 +43,44 @@ Rounding down is how railings end up too open.
 </table>
 </div>
 
+## Baluster width changes the count
+
+<figure class="my-6">
+<svg viewBox="0 0 320 144" role="img" aria-labelledby="sphere-t" class="w-full max-w-lg">
+  <title id="sphere-t">A rail with balusters and a sphere that cannot pass through the gap</title>
+  <rect x="20" y="20" width="280" height="8" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="100" width="280" height="8" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="28" width="9" height="72" fill="none" stroke="var(--foreground)" />
+  <rect x="59" y="28" width="9" height="72" fill="none" stroke="var(--foreground)" />
+  <rect x="98" y="28" width="9" height="72" fill="none" stroke="var(--foreground)" />
+  <rect x="137" y="28" width="9" height="72" fill="none" stroke="var(--foreground)" />
+  <rect x="176" y="28" width="9" height="72" fill="none" stroke="var(--foreground)" />
+  <rect x="215" y="28" width="9" height="72" fill="none" stroke="var(--foreground)" />
+  <rect x="254" y="28" width="9" height="72" fill="none" stroke="var(--foreground)" />
+  <rect x="293" y="28" width="9" height="72" fill="none" stroke="var(--foreground)" />
+  <line x1="29" y1="122" x2="59" y2="122" stroke="var(--foreground)" />
+  <text x="44" y="137" font-size="12" text-anchor="middle" fill="var(--foreground)">gap</text>
+  <circle cx="122.5" cy="66" r="16" fill="none" stroke="var(--foreground)" />
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The test is whether the sphere passes, not the centre spacing.</figcaption>
+</figure>
+
+With a 3.75 in target gap:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Clear rail length</th><th>3/4 in balusters</th><th>1-1/4 in</th><th>1-1/2 in</th></tr></thead>
+<tbody>
+<tr><td>72 in</td><td>16</td><td>14</td><td>13</td></tr>
+<tr><td>96 in</td><td>21</td><td>19</td><td>18</td></tr>
+<tr><td>144 in</td><td>32</td><td>29</td><td>27</td></tr>
+</tbody>
+<caption>Count = (length − gap) ÷ (gap + width), rounded up.</caption>
+</table>
+</div>
+
+Thin metal balusters need two to five more pieces per section than 1-1/2 in wood. Price the whole set, not one baluster.
+
 ## Example: a 90 in deck section
 
 With 1 1/2 in balusters: (90 − 3.75) ÷ 5.25 = 16.43, so 17. The gap is (90 − 25.5) ÷ 18 = 3.58 in and the centres 5.08 in. Set the first one a gap away from the post, step off the rest and dry-fit a few before fastening.

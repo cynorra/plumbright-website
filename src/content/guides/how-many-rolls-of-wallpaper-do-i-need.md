@@ -3,7 +3,7 @@ title: "How Many Rolls of Wallpaper Do I Need? Count Strips, Not Square Feet"
 description: "Count wallpaper the way installers do: strips around the room, and strips per roll from the wall height and pattern repeat. Charts by room and an example."
 published: 2026-11-13
 tool: wallpaper
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Count strips: width to cover ÷ paper width. Then count strips per roll: roll length ÷ strip length. Divide the first by the second and round up.** Square footage alone orders too little.
@@ -54,6 +54,36 @@ For 26 strips from 33 ft rolls without a repeat:
 </table></div>
 
 Four strips fit only up to a wall of 7 ft 11 in with 4 in of trim. Measure in several places before relying on it, and do not shave the trim to gain a strip unless ceiling and floor are level.
+
+## What the offcut tells you
+
+<figure class="my-6">
+<svg viewBox="0 0 334 76" role="img" aria-labelledby="strips-t" class="w-full max-w-lg">
+  <title id="strips-t">A roll of wallpaper divided into three strips and a leftover end</title>
+  <rect x="20" y="20" width="90" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="110" y="20" width="90" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="200" y="20" width="90" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="290" y="20" width="24" height="30" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="165" y="68" font-size="12" text-anchor="middle" fill="var(--foreground)">one 33 ft roll: three strips and an offcut</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The shaded end is too short for another strip.</figcaption>
+</figure>
+
+A 33 ft roll is 396 in. Strip length, after rounding up to the repeat, and what comes off one roll:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Wall height</th><th>No repeat</th><th>18 in repeat</th><th>24 in repeat</th></tr></thead>
+<tbody>
+<tr><td>8 ft</td><td>3 strips, 96 in left</td><td>3 strips, 72 in left</td><td>3 strips, 36 in left</td></tr>
+<tr><td>9 ft</td><td>3 strips, 60 in left</td><td>3 strips, 18 in left</td><td>3 strips, 36 in left</td></tr>
+<tr><td>10 ft</td><td>3 strips, 24 in left</td><td>3 strips, 18 in left</td><td>2 strips, 108 in left</td></tr>
+</tbody>
+<caption>With 4 in trim per strip.</caption>
+</table>
+</div>
+
+The bad case is a 10 ft wall with a 24 in repeat: each roll gives two strips instead of three, so you need about half as many rolls again.
 
 ## Match type
 

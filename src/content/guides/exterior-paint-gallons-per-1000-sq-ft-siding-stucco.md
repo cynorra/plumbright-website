@@ -2,7 +2,7 @@
 title: "Exterior Paint Gallons per 1,000 Sq Ft: Siding & Stucco"
 description: "Calculate exterior paint needs for siding (350-400 sq ft/gal) and stucco (150-250 sq ft/gal). Learn how many gallons per 1,000 sq ft for 1-2 coats."
 published: 2026-11-12
-updated: 2026-12-11
+updated: 2026-12-21
 tool: paint
 ---
 
@@ -77,6 +77,35 @@ Add up length × height for each wall and subtract large openings such as window
 </table></div>
 
 One gable's area is width × rise ÷ 2, where the rise is half the width × pitch ÷ 12. A hip roof has no end triangles.
+
+## How much of the job the gables are
+
+<figure class="my-6">
+<svg viewBox="0 0 300 176" role="img" aria-labelledby="gable-t" class="w-full max-w-lg">
+  <title id="gable-t">End wall of a house with the triangular gable shaded</title>
+  <rect x="60" y="70" width="180" height="80" fill="none" stroke="var(--foreground)" />
+  <polygon points="60,70 150,25 240,70" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="150" y="60" font-size="12" text-anchor="middle" fill="var(--foreground)">gable</text>
+  <text x="150" y="115" font-size="12" text-anchor="middle" fill="var(--foreground)">wall</text>
+  <text x="150" y="168" font-size="12" text-anchor="middle" fill="var(--foreground)">width of the house end</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The shaded triangle sits above the rectangle most people measure.</figcaption>
+</figure>
+
+For a 40 × 30 ft house with gables on the 30 ft ends, before subtracting openings:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>House</th><th>Walls</th><th>Two gables</th><th>Gables as share of total</th></tr></thead>
+<tbody>
+<tr><td>One storey (9 ft), 6/12 roof</td><td>1,260 sq ft</td><td>225 sq ft</td><td>15%</td></tr>
+<tr><td>Two storeys (18 ft), 6/12 roof</td><td>2,520 sq ft</td><td>225 sq ft</td><td>8%</td></tr>
+<tr><td>One storey (9 ft), 12/12 roof</td><td>1,260 sq ft</td><td>450 sq ft</td><td>26%</td></tr>
+</tbody>
+</table>
+</div>
+
+On a low house with a steep roof, leaving the gables out leaves you about a quarter short.
 
 ## Worked example: 2,500 sq ft, two surfaces
 

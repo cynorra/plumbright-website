@@ -2,7 +2,7 @@
 title: "Fence Post Depth & Frost Line Rules: How Deep to Dig"
 description: "How deep to set fence posts: the one-third rule, the local frost line, and how much concrete, gravel and post length that means for a stable fence."
 published: 2026-10-31
-updated: 2026-12-11
+updated: 2026-12-21
 tool: fence
 ---
 
@@ -124,6 +124,41 @@ Post lengths are minimums. Buy the next standard length up.
 One-third of 6 ft is 2 ft. The frost line is 30 in, which is deeper, so the post goes 2.5 ft down. With the gravel the hole is 3 ft deep, and the post needs to be at least 8.5 ft, so buy 10 ft stock or shorten the fence design.
 
 In a 10 in hole, the concrete is 0.545 sq ft × 2.5 ft = 1.36 cu ft, or 1.50 with waste. That is 4 bags of 50 lb or 3 bags of 80 lb. Ten such posts take 40 bags of 50 lb, or 25 bags of 80 lb when you round once for the whole job.
+
+## Which post length to buy
+
+<figure class="my-6">
+<svg viewBox="0 0 300 186" role="img" aria-labelledby="post-t" class="w-full max-w-lg">
+  <title id="post-t">Post in a hole below grade, with gravel under it and the frost line marked</title>
+  <rect x="110" y="100" width="80" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="110" y="162" width="80" height="18" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="140" y="20" width="20" height="142" fill="var(--muted)" stroke="var(--foreground)" />
+  <line x1="30" y1="100" x2="270" y2="100" stroke="var(--foreground)" stroke-width="3" />
+  <line x1="60" y1="145" x2="240" y2="145" stroke="var(--foreground)" stroke-dasharray="6 4" />
+  <text x="245" y="92" font-size="12" text-anchor="middle" fill="var(--foreground)">grade</text>
+  <text x="70" y="140" font-size="12" text-anchor="middle" fill="var(--foreground)">frost line</text>
+  <text x="225" y="176" font-size="12" text-anchor="middle" fill="var(--foreground)">gravel</text>
+  <text x="200" y="60" font-size="12" text-anchor="start" fill="var(--foreground)">exposed</text>
+  <text x="200" y="130" font-size="12" text-anchor="start" fill="var(--foreground)">buried</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The post stands on the gravel.</figcaption>
+</figure>
+
+Exposed height plus buried depth gives the shortest usable post. Rounded up to common stock:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Exposed height</th><th>24 in buried</th><th>36 in buried</th><th>48 in buried</th></tr></thead>
+<tbody>
+<tr><td>4 ft</td><td>6 ft</td><td>8 ft</td><td>8 ft</td></tr>
+<tr><td>6 ft</td><td>8 ft</td><td>10 ft</td><td>10 ft</td></tr>
+<tr><td>8 ft</td><td>10 ft</td><td>12 ft</td><td>12 ft</td></tr>
+</tbody>
+<caption>Stock lengths of 6, 8, 10 and 12 ft. Pick a column only if that depth satisfies both rules above.</caption>
+</table>
+</div>
+
+The jumps matter. A 6 ft fence over a 30 in frost line needs 8.5 ft, so it moves up to a 10 ft post, and at 36 in buried it needs the same post with less to cut off.
 
 ## Hole width costs more than depth
 

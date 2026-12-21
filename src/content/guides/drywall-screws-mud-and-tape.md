@@ -3,7 +3,7 @@ title: "Drywall Screws, Mud and Tape: Quantities per Sheet"
 description: "How many screws, how much joint compound and tape each drywall sheet needs, with per-sheet tables for 4x8, 4x10 and 4x12 board and a basement example."
 published: 2026-10-29
 tool: drywall
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **For one 4 × 8 sheet on walls framed at 16 in: about 28 screws, 0.3 gallons of joint compound and 12 ft of paper tape.** The same sheet on a ceiling takes about 35 screws.
@@ -33,6 +33,65 @@ A sideways 4 × 8 sheet crosses 7 studs. With screws 16 in apart on walls there 
 </table></div>
 
 Use 1 1/4 in coarse screws for 1/2 in board on wood, 1 5/8 in for 5/8 in board and fine thread for steel studs. Local code or a fire-rated assembly can require closer spacing, so check it.
+
+## One room, two sheet sizes
+
+<figure class="my-6">
+<svg viewBox="0 0 300 138" role="img" aria-labelledby="screws-t" class="w-full max-w-lg">
+  <title id="screws-t">A drywall sheet across seven studs with four screws on each</title>
+  <rect x="10" y="10" width="280" height="100" fill="none" stroke="var(--foreground)" />
+  <line x1="56.7" y1="10" x2="56.7" y2="110" stroke="var(--foreground)" stroke-dasharray="4 3" />
+  <line x1="103.4" y1="10" x2="103.4" y2="110" stroke="var(--foreground)" stroke-dasharray="4 3" />
+  <line x1="150.10000000000002" y1="10" x2="150.10000000000002" y2="110" stroke="var(--foreground)" stroke-dasharray="4 3" />
+  <line x1="196.8" y1="10" x2="196.8" y2="110" stroke="var(--foreground)" stroke-dasharray="4 3" />
+  <line x1="243.5" y1="10" x2="243.5" y2="110" stroke="var(--foreground)" stroke-dasharray="4 3" />
+  <circle cx="14" cy="16.0" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="14" cy="45.3" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="14" cy="74.6" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="14" cy="103.9" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="56.7" cy="16.0" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="56.7" cy="45.3" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="56.7" cy="74.6" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="56.7" cy="103.9" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="103.4" cy="16.0" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="103.4" cy="45.3" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="103.4" cy="74.6" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="103.4" cy="103.9" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="150.10000000000002" cy="16.0" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="150.10000000000002" cy="45.3" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="150.10000000000002" cy="74.6" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="150.10000000000002" cy="103.9" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="196.8" cy="16.0" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="196.8" cy="45.3" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="196.8" cy="74.6" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="196.8" cy="103.9" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="243.5" cy="16.0" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="243.5" cy="45.3" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="243.5" cy="74.6" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="243.5" cy="103.9" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="286" cy="16.0" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="286" cy="45.3" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="286" cy="74.6" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <circle cx="286" cy="103.9" r="3" fill="var(--foreground)" stroke="var(--foreground)" />
+  <text x="150" y="130" font-size="12" text-anchor="middle" fill="var(--foreground)">4 × 8 sheet across studs at 16 in: 28 screws</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Dashed lines are studs.</figcaption>
+</figure>
+
+For a 14 × 12 ft room with 13 wall and 6 ceiling sheets in 4 × 8, or 9 and 4 in 4 × 12:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Sheet</th><th>Wall screws</th><th>Ceiling screws</th><th>Total</th></tr></thead>
+<tbody>
+<tr><td>4 × 8</td><td>364</td><td>210</td><td>574</td></tr>
+<tr><td>4 × 12</td><td>360</td><td>200</td><td>560</td></tr>
+</tbody>
+<caption>Per-sheet counts from the table above.</caption>
+</table>
+</div>
+
+The sheet size barely changes the screw count, because screws follow the framing. What long sheets reduce is taping, not fastening.
 
 ## Compound
 

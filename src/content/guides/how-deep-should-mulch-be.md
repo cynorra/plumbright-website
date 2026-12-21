@@ -3,7 +3,7 @@ title: "How Deep Should Mulch Be? 2 to 4 Inches, and Why Not More"
 description: "Wood chip and bark mulch works best 2 to 4 inches deep, kept clear of trunks. Depth by situation, what each extra inch costs and how to top up."
 published: 2026-11-16
 tool: mulch
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Spread wood chip or shredded bark mulch 3 to 4 inches deep on well-drained soil, 2 to 3 inches on heavy clay, and keep it at least 6 inches from tree trunks.** That is Iowa State University Extension's guidance.
@@ -72,6 +72,40 @@ Mulch stored in tall, packed piles can turn sour and smell of vinegar, ammonia o
 Pull mulch back a few inches from siding. Light-coloured decaying wood can carry artillery fungus, which flings black dots onto walls and cars, so keep an eye on beds beside the house. On slopes, shredded bark knits together better than nuggets, which wash down. A cut edge or edging strip keeps mulch off the lawn and makes depth easier to keep. In spring, wait until the soil has begun to warm before laying a fresh layer over perennials.
 
 For quantities by area see [how much mulch you need](/guides/how-much-mulch-do-i-need/), or use the [mulch calculator](/mulch-calculator/), which has a field for mulch already in place.
+
+## How little a tree ring takes
+
+<figure class="my-6">
+<svg viewBox="0 0 320 115" role="img" aria-labelledby="volcano-t" class="w-full max-w-lg">
+  <title id="volcano-t">Mulch piled against a trunk compared with a flat ring that leaves a gap</title>
+  <line x1="10" y1="90" x2="310" y2="90" stroke="var(--foreground)" />
+  <polygon points="50,90 75,45 85,45 110,90" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="75" y="15" width="10" height="75" fill="none" stroke="var(--foreground)" />
+  <text x="80" y="108" font-size="12" text-anchor="middle" fill="var(--foreground)">volcano: no</text>
+  <rect x="185" y="76" width="40" height="14" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="255" y="76" width="40" height="14" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="235" y="15" width="10" height="75" fill="none" stroke="var(--foreground)" />
+  <text x="240" y="108" font-size="12" text-anchor="middle" fill="var(--foreground)">flat ring, clear of the trunk</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The wide, shallow ring is the one to build.</figcaption>
+</figure>
+
+For a trunk 1 ft across, leaving 6 in bare all round, 3 in deep:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Ring diameter</th><th>Mulch</th><th>2 cu ft bags</th></tr></thead>
+<tbody>
+<tr><td>3 ft</td><td>1.0 cu ft</td><td>1</td></tr>
+<tr><td>4 ft</td><td>2.4 cu ft</td><td>2</td></tr>
+<tr><td>6 ft</td><td>6.3 cu ft</td><td>4</td></tr>
+<tr><td>8 ft</td><td>11.8 cu ft</td><td>6</td></tr>
+</tbody>
+<caption>Ring area minus the bare centre, times 0.25 ft; bags rounded up.</caption>
+</table>
+</div>
+
+Doubling the ring from 3 to 6 ft protects far more root area for a few extra bags. A volcano uses its mulch where it does harm.
 
 ## Around trees
 

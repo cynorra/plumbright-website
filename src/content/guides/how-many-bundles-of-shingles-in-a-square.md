@@ -3,7 +3,7 @@ title: "How Many Bundles of Shingles in a Square?"
 description: "Most asphalt shingles come 3 bundles to a 100 sq ft square; some heavier lines take 4 or 5. A bundle chart by roof size, with waste, ridge cap and starter."
 published: 2026-11-02
 tool: roofing
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Most asphalt shingles come 3 bundles to a square, which covers 100 sq ft of roof.** Some heavy designer lines take 4 or 5; GAF notes that its Woodland line is 4. The wrapper is the figure to trust.
@@ -45,6 +45,34 @@ The same 44 × 30 ft footprint:
 </table></div>
 
 From 4/12 to 12/12 adds 16 bundles. Changing gable to hip at one pitch adds 2 or 3. Get the pitch right first, using the [multiplier chart](/guides/roof-pitch-multiplier-chart/).
+
+## Do not round each plane
+
+<figure class="my-6">
+<svg viewBox="0 0 260 104" role="img" aria-labelledby="planes-t" class="w-full max-w-lg">
+  <title id="planes-t">A roof with one slope shaded</title>
+  <polygon points="20,80 70,20 190,20 240,80" fill="var(--muted)" stroke="var(--foreground)" />
+  <polygon points="20,80 70,20 45,80" fill="none" stroke="var(--foreground)" />
+  <line x1="20" y1="80" x2="240" y2="80" stroke="var(--foreground)" />
+  <text x="130" y="55" font-size="12" text-anchor="middle" fill="var(--foreground)">one plane</text>
+  <text x="130" y="98" font-size="12" text-anchor="middle" fill="var(--foreground)">each plane ends in part bundles</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Add the planes before rounding.</figcaption>
+</figure>
+
+Take a 1,476 sq ft roof with four equal planes, 10% waste and three bundles per square:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Method</th><th>Working</th><th>Bundles</th></tr></thead>
+<tbody>
+<tr><td>Total first, then round</td><td>1,476 × 1.10 = 16.24 squares</td><td>49</td></tr>
+<tr><td>Round each plane, then add</td><td>4 × (369 × 1.10 = 4.06 squares, 13 bundles)</td><td>52</td></tr>
+</tbody>
+</table>
+</div>
+
+Rounding every plane adds three bundles here. Keep areas exact until the end, unless the planes take different colours or are roofed at different times.
 
 ## What bundles do not include
 

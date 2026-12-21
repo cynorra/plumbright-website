@@ -2,7 +2,7 @@
 title: "How Many Deck Blocks for a Floating Deck? Spacing & Layout Guide"
 description: "How many deck blocks a floating deck needs: one block every 5 to 6 feet along each beam, the layout grid, perimeter support and a material table."
 published: 2026-11-06
-updated: 2026-12-11
+updated: 2026-12-21
 tool: deck
 ---
 
@@ -44,6 +44,51 @@ Blocks at 5 ft along beams, beams up to 6 ft apart, 4 in of gravel over the whol
 </table></div>
 
 The block spacing must still suit your beam size, lumber species and load, so confirm it against a span table.
+
+## Closer spacing is sometimes free
+
+<figure class="my-6">
+<svg viewBox="0 0 300 172" role="img" aria-labelledby="grid-t" class="w-full max-w-lg">
+  <title id="grid-t">Plan of three beams on a grid of deck blocks</title>
+  <rect x="30" y="20" width="240" height="120" fill="none" stroke="var(--foreground)" />
+  <line x1="30" y1="20" x2="270" y2="20" stroke="var(--foreground)" stroke-width="5" />
+  <line x1="30" y1="80" x2="270" y2="80" stroke="var(--foreground)" stroke-width="5" />
+  <line x1="30" y1="140" x2="270" y2="140" stroke="var(--foreground)" stroke-width="5" />
+  <rect x="30" y="14" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="84" y="14" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="144" y="14" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="204" y="14" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="258" y="14" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="30" y="74" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="84" y="74" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="144" y="74" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="204" y="74" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="258" y="74" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="30" y="134" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="84" y="134" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="144" y="134" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="204" y="134" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="258" y="134" width="12" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="150" y="165" font-size="12" text-anchor="middle" fill="var(--foreground)">16 ft beams, blocks 4 ft apart</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Plan view: three beams, five blocks each.</figcaption>
+</figure>
+
+Blocks per beam come in whole numbers, so some changes of spacing cost nothing:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Beam length</th><th>Blocks at 6 ft max</th><th>at 5 ft max</th><th>at 4 ft max</th></tr></thead>
+<tbody>
+<tr><td>12 ft</td><td>3</td><td>4</td><td>4</td></tr>
+<tr><td>16 ft</td><td>4</td><td>5</td><td>5</td></tr>
+<tr><td>20 ft</td><td>5</td><td>5</td><td>6</td></tr>
+</tbody>
+<caption>Per beam: length ÷ spacing, rounded up, plus one.</caption>
+</table>
+</div>
+
+On a 16 ft beam, going from 5 ft to 4 ft needs no extra blocks and leaves each span shorter. On a 20 ft beam, 6 ft and 5 ft give the same count, so use the closer one.
 
 ## Gravel everywhere, or only under the blocks
 

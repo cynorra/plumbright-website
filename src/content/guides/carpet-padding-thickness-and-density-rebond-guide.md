@@ -2,7 +2,7 @@
 title: "Carpet Padding Thickness & Density: 7/16 vs 1/2 Inch Rebond"
 description: "Compare 7/16 vs 1/2 inch carpet padding thickness and 6 lb vs 8 lb rebond density. Learn how to calculate square yardage and meet warranty requirements."
 published: 2026-11-06
-updated: 2026-12-11
+updated: 2026-12-21
 tool: carpet
 ---
 
@@ -45,6 +45,39 @@ A square yard weighs 9 sq ft × thickness in feet × density:
 </table></div>
 
 These are nominal figures and real rolls vary a little. A quoted "7/16 in, 8 lb" pad that weighs about 2 lb per square yard is probably a lighter density. Keep the product label, which a warranty claim may ask for.
+
+## The weight test has a blind spot
+
+<figure class="my-6">
+<svg viewBox="0 0 320 104" role="img" aria-labelledby="layers-t" class="w-full max-w-lg">
+  <title id="layers-t">Cross-section: carpet over pad and tack strip on the subfloor</title>
+  <rect x="20" y="20" width="280" height="26" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="160" y="38" font-size="12" text-anchor="middle" fill="var(--foreground)">carpet</text>
+  <rect x="50" y="46" width="250" height="22" fill="none" stroke="var(--foreground)" />
+  <text x="175" y="61" font-size="12" text-anchor="middle" fill="var(--foreground)">pad, inside the tack strip</text>
+  <rect x="20" y="56" width="30" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="48" y="96" font-size="12" text-anchor="middle" fill="var(--foreground)">tack strip</text>
+  <rect x="20" y="68" width="280" height="20" fill="none" stroke="var(--foreground)" />
+  <text x="175" y="83" font-size="12" text-anchor="middle" fill="var(--foreground)">subfloor</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The pad stops at the tack strip; only the carpet is stretched over it.</figcaption>
+</figure>
+
+Weight per square yard is thickness and density multiplied together, so different pads can weigh the same:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Pad thickness</th><th>5 lb density</th><th>6 lb</th><th>8 lb</th></tr></thead>
+<tbody>
+<tr><td>3/8 in</td><td>1.41 lb</td><td>1.69 lb</td><td><strong>2.25 lb</strong></td></tr>
+<tr><td>7/16 in</td><td>1.64 lb</td><td>1.97 lb</td><td>2.63 lb</td></tr>
+<tr><td>1/2 in</td><td>1.88 lb</td><td><strong>2.25 lb</strong></td><td>3.00 lb</td></tr>
+</tbody>
+<caption>Weight per square yard: 9 × thickness in feet × density.</caption>
+</table>
+</div>
+
+A 1/2 in, 6 lb pad and a 3/8 in, 8 lb pad both weigh 2.25 lb per square yard, yet one is soft and tall and the other low and firm. Weigh a roll if you like, but measure the thickness as well.
 
 ## Laying it
 

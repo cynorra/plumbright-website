@@ -54,6 +54,37 @@ For a plain gable at 6/12, with the footprint measured to the edge of the overha
 </table>
 </div>
 
+## Does pitch change the order?
+
+<figure class="my-6">
+<svg viewBox="0 0 300 116" role="img" aria-labelledby="rake-t" class="w-full max-w-lg">
+  <title id="rake-t">Gable end showing the level eave and the two sloped rake edges</title>
+  <polygon points="40,90 150,20 260,90" fill="none" stroke="var(--foreground)" />
+  <line x1="40" y1="90" x2="260" y2="90" stroke="var(--foreground)" stroke-width="4" />
+  <line x1="40" y1="90" x2="150" y2="20" stroke="var(--foreground)" stroke-dasharray="6 4" stroke-width="4" />
+  <line x1="150" y1="20" x2="260" y2="90" stroke="var(--foreground)" stroke-dasharray="6 4" stroke-width="4" />
+  <text x="150" y="108" font-size="12" text-anchor="middle" fill="var(--foreground)">solid: eave level · dashed: rakes on the slope</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Only the rakes grow with pitch.</figcaption>
+</figure>
+
+For the same 40 × 25 ft footprint:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Pitch</th><th>Total edge</th><th>Pieces</th></tr></thead>
+<tbody>
+<tr><td>4/12</td><td>132.7 ft</td><td>15</td></tr>
+<tr><td>6/12</td><td>135.9 ft</td><td>16</td></tr>
+<tr><td>9/12</td><td>142.5 ft</td><td>17</td></tr>
+<tr><td>12/12</td><td>150.7 ft</td><td>18</td></tr>
+</tbody>
+<caption>3 in laps and 10% extra, rounded up. The 12/12 figure is only just over 17.</caption>
+</table>
+</div>
+
+Steepening the roof from 4/12 to 12/12 adds 18 ft of edge and three pieces, all from the rakes.
+
 ## Run by run is safer
 
 <div class="table-wrap"><table>

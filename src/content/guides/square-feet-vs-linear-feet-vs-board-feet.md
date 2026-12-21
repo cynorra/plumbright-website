@@ -67,6 +67,38 @@ Board feet use nominal sizes:
 
 At $1.10 per board foot, a 12 ft 2×6 (12 BF) costs $13.20.
 
+## A board foot is not a full foot of wood
+
+<figure class="my-6">
+<svg viewBox="0 0 200 124" role="img" aria-labelledby="nominal-t" class="w-full max-w-lg">
+  <title id="nominal-t">End of a 2 by 4: the actual 1.5 by 3.5 inch section inside the nominal 2 by 4 inch outline</title>
+  <rect x="20" y="20" width="160" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="20" width="140" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="90" y="55" font-size="12" text-anchor="middle" fill="var(--foreground)">actual 1.5 × 3.5 in</text>
+  <text x="100" y="116" font-size="12" text-anchor="middle" fill="var(--foreground)">Outline: nominal 2 × 4 in</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The shaded part is the wood you get from a dressed 2×4.</figcaption>
+</figure>
+
+Board feet count the nominal size, but dressed softwood is smaller:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Lumber</th><th>Actual size</th><th>Actual wood per nominal board foot</th></tr></thead>
+<tbody>
+<tr><td>1×6</td><td>3/4 × 5-1/2 in</td><td>69%</td></tr>
+<tr><td>2×4</td><td>1-1/2 × 3-1/2 in</td><td>66%</td></tr>
+<tr><td>2×6</td><td>1-1/2 × 5-1/2 in</td><td>69%</td></tr>
+<tr><td>2×8</td><td>1-1/2 × 7-1/4 in</td><td>68%</td></tr>
+<tr><td>2×10</td><td>1-1/2 × 9-1/4 in</td><td>69%</td></tr>
+<tr><td>4×4</td><td>3-1/2 × 3-1/2 in</td><td>77%</td></tr>
+</tbody>
+<caption>Actual cross-section divided by nominal, for dressed dry softwood.</caption>
+</table>
+</div>
+
+This matters when comparing a softwood price per board foot with hardwood sold by its measured thickness: the softwood board foot holds only about two thirds as much wood.
+
 ## One deck, three units
 
 A 12 × 16 ft deck is 192 sq ft. With 5/4 × 6 boards, 5.5 in wide and gapped 1/8 in, each linear foot covers 0.469 sq ft, so you need 409.6 ft, or 450.6 with 10% extra. That is 29 boards of 16 ft. By volume each board is 10 BF, 290 in total.

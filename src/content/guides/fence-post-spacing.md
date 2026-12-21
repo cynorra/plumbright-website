@@ -41,6 +41,43 @@ Posts come in whole numbers:
 
 At 8 ft, a 97 ft fence needs the same posts and rails as a 104 ft one. If the end of the fence can move, stop at a multiple of 8.
 
+## Hole width costs more than spacing
+
+<figure class="my-6">
+<svg viewBox="0 0 320 184" role="img" aria-labelledby="bays-t" class="w-full max-w-lg">
+  <title id="bays-t">Fence posts 8 feet apart compared with 6 feet apart</title>
+  <text x="160" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">8 ft bays</text>
+  <rect x="20" y="22" width="8" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="160" y="22" width="8" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="300" y="22" width="8" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="34" width="288" height="6" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="64" width="288" height="6" fill="none" stroke="var(--foreground)" />
+  <text x="160" y="108" font-size="12" text-anchor="middle" fill="var(--foreground)">6 ft bays</text>
+  <rect x="20" y="116" width="8" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="125" y="116" width="8" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="230" y="116" width="8" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="128" width="218" height="6" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="158" width="218" height="6" fill="none" stroke="var(--foreground)" />
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Shorter bays mean more posts for the same length.</figcaption>
+</figure>
+
+Spacing gets the attention, but the hole diameter moves the concrete bill more. For 100 ft, 30 in deep with a 6 in gravel base:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Hole diameter</th><th>8 ft spacing (14 posts)</th><th>6 ft spacing (18 posts)</th></tr></thead>
+<tbody>
+<tr><td>8 in</td><td>14 bags</td><td>18 bags</td></tr>
+<tr><td>10 in</td><td>24 bags</td><td>31 bags</td></tr>
+<tr><td>12 in</td><td>36 bags</td><td>47 bags</td></tr>
+</tbody>
+<caption>80 lb bags with 10% extra, 3-1/2 in posts.</caption>
+</table>
+</div>
+
+Widening 8 ft bays from a 10 in to a 12 in hole adds 12 bags; tightening to 6 ft at 10 in adds 7. Hold the auger to the planned size, especially in soft soil where holes wander wide.
+
 ## When to tighten up
 
 A solid fence catches wind like a sail. Thick boards, board-on-board and horizontal slats add weight and leverage. Posts lean sooner in wet or loose soil. Prebuilt panels fix the spacing for you, and the posts must match their width.

@@ -3,7 +3,7 @@ title: "How Much Does a Cubic Yard of Gravel Weigh?"
 description: "A cubic yard of gravel weighs about 1.3 to 1.5 tons. See weights for crushed stone, crusher run, pea gravel, sand and topsoil, and convert yards to tons."
 published: 2026-10-20
 tool: gravel
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **A cubic yard of gravel or crushed stone weighs about 2,600 to 3,000 lb, or 1.3 to 1.5 tons.**
@@ -26,6 +26,36 @@ updated: 2026-12-11
 </div>
 
 These are planning weights. Rock type, grading and water change them. Dense-graded crusher run is heavier because dust fills the voids, and wet sand can weigh far more than dry.
+
+## Weight of one inch
+
+<figure class="my-6">
+<svg viewBox="0 0 300 90" role="img" aria-labelledby="inch-t" class="w-full max-w-lg">
+  <title id="inch-t">A one inch layer of stone over a base</title>
+  <rect x="30" y="40" width="240" height="12" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="30" y="52" width="240" height="30" fill="none" stroke="var(--foreground)" />
+  <text x="150" y="30" font-size="12" text-anchor="middle" fill="var(--foreground)">1 in layer over 100 sq ft</text>
+  <text x="150" y="72" font-size="12" text-anchor="middle" fill="var(--foreground)">base</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Multiply by the depth you want.</figcaption>
+</figure>
+
+A handy figure for planning loads is what one inch over 100 sq ft weighs. It is 0.31 cu yd:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Material</th><th>1 in over 100 sq ft</th><th>4 in over 100 sq ft</th></tr></thead>
+<tbody>
+<tr><td>Crushed stone (#57)</td><td>833 lb</td><td>3,333 lb</td></tr>
+<tr><td>Crusher run</td><td>926 lb</td><td>3,704 lb</td></tr>
+<tr><td>Pea gravel</td><td>802 lb</td><td>3,210 lb</td></tr>
+<tr><td>Topsoil</td><td>679 lb</td><td>2,716 lb</td></tr>
+</tbody>
+<caption>From the weights per cubic yard above; loose figures, before compaction allowance.</caption>
+</table>
+</div>
+
+So a single inch of crusher run on a small patio is already close to half a ton.
 
 ## Converting
 

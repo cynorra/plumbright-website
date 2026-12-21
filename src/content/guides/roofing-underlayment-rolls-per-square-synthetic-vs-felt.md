@@ -50,6 +50,36 @@ From 2:12 up to 4:12, shingle roofs need a double layer: a 19 in starter strip, 
 
 The flatter roof is smaller and still needs far more felt. Our roofing calculator counts from area alone, so adjust by hand below 4:12. Synthetics have their own low-slope instructions.
 
+## Rolls of 15 lb felt by roof size
+
+<figure class="my-6">
+<svg viewBox="0 0 320 132" role="img" aria-labelledby="laps-t" class="w-full max-w-lg">
+  <title id="laps-t">Overlapping courses of underlayment from the eave upward</title>
+  <rect x="20" y="70" width="280" height="40" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="46" width="280" height="40" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="22" width="280" height="40" fill="none" stroke="var(--foreground)" />
+  <text x="160" y="126" font-size="12" text-anchor="middle" fill="var(--foreground)">eave</text>
+  <text x="160" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">each course laps the one below</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Water runs down over each lap.</figcaption>
+</figure>
+
+With 10% added, using 408 sq ft per roll on a standard slope and 204 sq ft with the double layer:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Roof area</th><th>Standard slope</th><th>Double layer (2:12 to under 4:12)</th></tr></thead>
+<tbody>
+<tr><td>1,500 sq ft</td><td>5 rolls</td><td>9 rolls</td></tr>
+<tr><td>2,000 sq ft</td><td>6</td><td>11</td></tr>
+<tr><td>2,500 sq ft</td><td>7</td><td>14</td></tr>
+<tr><td>3,000 sq ft</td><td>9</td><td>17</td></tr>
+</tbody>
+</table>
+</div>
+
+Check the pitch before ordering: the same area can need almost twice the rolls.
+
 ## Felt or synthetic
 
 Compare price per square covered, not per roll. Synthetic is lighter, wider and harder to tear, with fewer seams. Felt costs less per roll. Check how long each may stay exposed before shingles go on, especially if the job will pause for weather, and check that your shingle maker accepts the product under their warranty.

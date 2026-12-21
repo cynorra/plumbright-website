@@ -2,7 +2,7 @@
 title: "Deck Beam Span Rules and Sizing: How to Find the Right Beam"
 description: "How deck beam loads work, how to find tributary width, post load and footing size, and where to read the allowed beam span for your lumber."
 published: 2026-11-03
-updated: 2026-12-11
+updated: 2026-12-21
 tool: deck
 ---
 
@@ -51,6 +51,40 @@ On a 12 ft deep deck with posts 8 ft apart:
 </table></div>
 
 Pulling the beam toward the house shortens the joists but loads the beam more. Adding a fourth post to a 16 ft beam, giving three spans of 5 ft 4 in, lowers the interior load at 7 ft tributary width to about 1,870 lb, for one more hole.
+
+## Soil changes the footing size
+
+<figure class="my-6">
+<svg viewBox="0 0 300 145" role="img" aria-labelledby="trib-t" class="w-full max-w-lg">
+  <title id="trib-t">Deck plan showing the strip of deck whose load goes to the beam</title>
+  <rect x="20" y="20" width="260" height="100" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="62" width="260" height="58" fill="var(--muted)" stroke="var(--foreground)" />
+  <line x1="20" y1="24" x2="280" y2="24" stroke="var(--foreground)" stroke-width="7" />
+  <line x1="20" y1="100" x2="280" y2="100" stroke="var(--foreground)" stroke-width="7" />
+  <text x="150" y="16" font-size="12" text-anchor="middle" fill="var(--foreground)">ledger</text>
+  <text x="150" y="95" font-size="12" text-anchor="middle" fill="var(--foreground)">beam</text>
+  <text x="150" y="137" font-size="12" text-anchor="middle" fill="var(--foreground)">shaded: deck carried by the beam</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Half the joist span plus the overhang goes to the beam.</figcaption>
+</figure>
+
+Side of a square footing for one post load on three soil bearing values:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Post load</th><th>1,500 psf soil</th><th>2,000 psf</th><th>3,000 psf</th></tr></thead>
+<tbody>
+<tr><td>1,600 lb</td><td>12.4 in</td><td>10.7 in</td><td>8.8 in</td></tr>
+<tr><td>2,400 lb</td><td>15.2 in</td><td>13.1 in</td><td>10.7 in</td></tr>
+<tr><td>2,800 lb</td><td>16.4 in</td><td>14.2 in</td><td>11.6 in</td></tr>
+<tr><td>3,200 lb</td><td>17.5 in</td><td>15.2 in</td><td>12.4 in</td></tr>
+<tr><td>4,000 lb</td><td>19.6 in</td><td>17.0 in</td><td>13.9 in</td></tr>
+</tbody>
+<caption>Square root of load ÷ bearing. Round up; your code's minimum size and depth still apply.</caption>
+</table>
+</div>
+
+Weak soil at 1,500 psf needs a footing about 15% wider than 2,000 psf does. If you do not know the soil, ask the building department which value they accept.
 
 ## Building it
 

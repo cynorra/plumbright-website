@@ -46,6 +46,40 @@ The same figures as coverage per 25 lb bag:
 
 Grout fills the joint to the depth of the tile, so the amount is joint length × width × thickness. A square foot of 12 × 12 tile has 24 in of joint: 24 × 0.125 × 0.375 = 1.125 cubic inches. We assume a pound of dry grout fills about 12 cubic inches, a cautious figure. A 2 × 2 mosaic has 144 in of joint in the same square foot, and tripling joint width triples the grout.
 
+## A joint slightly wider than the spacer
+
+<figure class="my-6">
+<svg viewBox="0 0 300 106" role="img" aria-labelledby="gjoint-t" class="w-full max-w-lg">
+  <title id="gjoint-t">Cross-section of a grout joint between two tiles</title>
+  <rect x="20" y="30" width="120" height="40" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="160" y="30" width="120" height="40" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="140" y="30" width="20" height="40" fill="none" stroke="var(--foreground)" />
+  <line x1="140" y1="20" x2="160" y2="20" stroke="var(--foreground)" />
+  <text x="150" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">width</text>
+  <text x="80" y="55" font-size="12" text-anchor="middle" fill="var(--foreground)">tile</text>
+  <text x="220" y="55" font-size="12" text-anchor="middle" fill="var(--foreground)">tile</text>
+  <rect x="20" y="70" width="260" height="14" fill="none" stroke="var(--foreground)" />
+  <text x="150" y="98" font-size="12" text-anchor="middle" fill="var(--foreground)">Grout fills width × tile depth × joint length</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Depth comes from the tile; width is what you actually leave.</figcaption>
+</figure>
+
+Tiles that vary in size leave joints that drift from the spacer. Because grout is proportional to width, a small drift counts:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Spacer</th><th>Joint averages</th><th>Extra grout</th></tr></thead>
+<tbody>
+<tr><td>1/16 in</td><td>3/32 in</td><td>50%</td></tr>
+<tr><td>1/8 in</td><td>5/32 in</td><td>25%</td></tr>
+<tr><td>3/16 in</td><td>7/32 in</td><td>17%</td></tr>
+</tbody>
+<caption>An extra 1/32 in of average width.</caption>
+</table>
+</div>
+
+With narrow joints the same drift is a much bigger share. Measure several joints after setting, not the spacer, before buying the last bag.
+
 ## Thickness counts too
 
 With 1/8 in joints:

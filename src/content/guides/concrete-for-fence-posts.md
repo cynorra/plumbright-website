@@ -2,7 +2,7 @@
 title: "How Many Bags of Concrete Do You Need per Fence Post?"
 description: "Bags of concrete per fence post by hole size and depth, for 4x4 and 6x6 posts, with the formula, a worked example for a whole fence and setting tips."
 published: 2026-10-13
-updated: 2026-12-11
+updated: 2026-12-21
 tool: concrete
 ---
 
@@ -31,6 +31,39 @@ Gravel depth is subtracted and so is the post:
 ## The arithmetic for any other hole
 
 Take the circle of the hole, subtract the square of the post, and multiply by the depth of concrete. For the example: a 10 in hole is 78.5 sq in, a 4×4 post (really 3.5 in) is 12.25 sq in, and the 66.3 sq in left over, 30 in deep, is 1,989 cubic inches or 1.15 cu ft. An 80 lb bag gives about 0.60 cu ft.
+
+## How much of the hole is post
+
+<figure class="my-6">
+<svg viewBox="0 0 320 152" role="img" aria-labelledby="top-t" class="w-full max-w-lg">
+  <title id="top-t">Top view of a round hole with a small post and with a large post</title>
+  <circle cx="90" cy="70" r="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="71" y="51" width="38" height="38" fill="none" stroke="var(--foreground)" />
+  <text x="90" y="145" font-size="12" text-anchor="middle" fill="var(--foreground)">4×4 in a 10 in hole</text>
+  <circle cx="230" cy="70" r="55" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="205" y="45" width="50" height="50" fill="none" stroke="var(--foreground)" />
+  <text x="230" y="145" font-size="12" text-anchor="middle" fill="var(--foreground)">6×6 in a 12 in hole</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Seen from above. Only the shaded ring takes concrete.</figcaption>
+</figure>
+
+The wood displaces more of a narrow hole, so forgetting to subtract it matters most there:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Post in hole</th><th>Share of the hole taken by wood</th></tr></thead>
+<tbody>
+<tr><td>4×4 in 8 in</td><td>24%</td></tr>
+<tr><td>4×4 in 10 in</td><td>16%</td></tr>
+<tr><td>4×4 in 12 in</td><td>11%</td></tr>
+<tr><td>6×6 in 12 in</td><td>27%</td></tr>
+<tr><td>6×6 in 14 in</td><td>20%</td></tr>
+</tbody>
+<caption>Post cross-section (3.5 or 5.5 in square) divided by the hole's circle.</caption>
+</table>
+</div>
+
+If you order from the plain cylinder, a 4×4 in a 10 in hole has a built-in margin of about one sixth. That is not a substitute for allowing for a ragged, oversized hole.
 
 ## A whole fence line
 

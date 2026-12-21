@@ -2,7 +2,7 @@
 title: "How Much Paint to Paint a Door: Quart & Gallon Guide"
 description: "Does one quart paint a door? Area for flat and paneled doors, coats, primer and waste, with a chart for one to four doors and a worked front-door example."
 published: 2026-11-06
-updated: 2026-12-11
+updated: 2026-12-21
 tool: paint
 ---
 
@@ -48,6 +48,42 @@ At 350 sq ft per gallon a quart gives 87.5 sq ft, just under one flat door, so t
 ## Measuring a door
 
 Area per side = height × width in feet. Add about 20% for a typical paneled door, and count the four edges once. Painting only one face or skipping the top and bottom changes the figure, though sealing all edges helps a wood door resist moisture.
+
+## The edges can use up the quart
+
+<figure class="my-6">
+<svg viewBox="0 0 300 258" role="img" aria-labelledby="door-t" class="w-full max-w-lg">
+  <title id="door-t">Six panel door numbered in painting order: panels, then rails, then stiles</title>
+  <rect x="90" y="10" width="120" height="240" fill="none" stroke="var(--foreground)" />
+  <rect x="112" y="30" width="30" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="158" y="30" width="30" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="112" y="108" width="30" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="158" y="108" width="30" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="112" y="186" width="30" height="44" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="158" y="186" width="30" height="44" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="127" y="64" font-size="12" text-anchor="middle" fill="var(--foreground)">1</text>
+  <text x="150" y="104" font-size="12" text-anchor="middle" fill="var(--foreground)">2</text>
+  <text x="100" y="138" font-size="12" text-anchor="middle" fill="var(--foreground)">3</text>
+  <text x="230" y="130" font-size="12" text-anchor="start" fill="var(--foreground)">edges</text>
+  <line x1="211" y1="126" x2="226" y2="126" stroke="var(--foreground)" />
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Paint order: 1 panels, 2 rails, 3 stiles.</figcaption>
+</figure>
+
+A flat 36 × 80 in door has little spare room in one quart once its four edges are counted (two coats, 10% waste, 375 sq ft per gallon, so 93.75 sq ft per quart):
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>What is painted</th><th>Paint needed, as area</th><th>Fits one quart?</th></tr></thead>
+<tbody>
+<tr><td>Both faces only</td><td>88.0 sq ft</td><td>yes</td></tr>
+<tr><td>Faces and edges, 1-3/8 in door</td><td>92.9 sq ft</td><td>barely</td></tr>
+<tr><td>Faces and edges, 1-3/4 in door</td><td>94.2 sq ft</td><td>no, just over</td></tr>
+</tbody>
+</table>
+</div>
+
+With a rougher surface or a lower coverage figure on the can, plan on a second quart.
 
 ## Worked example: a front door
 

@@ -46,6 +46,42 @@ If a carpet costs $30 per square yard (an example, not a quote):
 
 For a 15 × 15 ft room, a 15 ft style could cost about 60% more per yard and still match the 12 ft one. Not every style is made 15 ft wide, so ask before choosing a sample.
 
+## One foot of room width can change everything
+
+<figure class="my-6">
+<svg viewBox="0 0 350 198" role="img" aria-labelledby="cuts-t" class="w-full max-w-lg">
+  <title id="cuts-t">Two cuts from a 12 foot roll for an L-shaped room, main piece and alcove piece</title>
+  <text x="150" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">12 ft roll, L-shaped room</text>
+  <rect x="20" y="24" width="222" height="144" fill="none" stroke="var(--foreground)" />
+  <text x="131" y="100" font-size="12" text-anchor="middle" fill="var(--foreground)">main piece 12 × 18.5 ft</text>
+  <rect x="252" y="24" width="78" height="96" fill="none" stroke="var(--foreground)" />
+  <rect x="252" y="120" width="78" height="48" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="291" y="68" font-size="12" text-anchor="middle" fill="var(--foreground)">alcove cut</text>
+  <text x="291" y="84" font-size="12" text-anchor="middle" fill="var(--foreground)">12 × 6.5 ft</text>
+  <text x="291" y="148" font-size="12" text-anchor="middle" fill="var(--foreground)">offcut</text>
+  <text x="175" y="190" font-size="12" text-anchor="middle" fill="var(--foreground)">Each cut takes the roll's full 12 ft width</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The two cuts for the example above. The part of the alcove cut outside the 8 × 6 ft alcove is offcut.</figcaption>
+</figure>
+
+For a room 14 ft long, here is the carpet bought as the other side grows:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Room</th><th>Floor</th><th>12 ft roll</th><th>15 ft roll</th></tr></thead>
+<tbody>
+<tr><td>14 × 10 ft</td><td>140 sq ft</td><td>174 (+24%)</td><td>157.5 (+13%)</td></tr>
+<tr><td>14 × 12 ft</td><td>168 sq ft</td><td>174 (+4%)</td><td>187.5 (+12%)</td></tr>
+<tr><td>14 × 13 ft</td><td>182 sq ft</td><td><strong>324 (+78%)</strong></td><td>202.5 (+11%)</td></tr>
+<tr><td>14 × 15 ft</td><td>210 sq ft</td><td>348 (+66%)</td><td>217.5 (+4%)</td></tr>
+<tr><td>14 × 18 ft</td><td>252 sq ft</td><td>348 (+38%)</td><td>277.5 (+10%)</td></tr>
+</tbody>
+<caption>Square feet to buy, with 3 in trim at each cut end. The percentage is extra over the floor area.</caption>
+</table>
+</div>
+
+Going from 12 to 13 ft of width adds 14 sq ft of floor but 150 sq ft of carpet on a 12 ft roll. Just past a roll width is the worst place for a room to be, and the point where a wider roll is most worth asking about.
+
 ## Worked example: an L-shaped room
 
 A main section 18 × 12 ft with an 8 × 6 ft alcove, from a 12 ft roll.

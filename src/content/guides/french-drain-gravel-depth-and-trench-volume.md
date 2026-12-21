@@ -2,7 +2,7 @@
 title: "French Drain Gravel Depth & Trench Volume Calculation Guide"
 description: "How much gravel a French drain trench takes per linear foot, with a volume table, a 50-foot worked example and the geotextile fabric you need."
 published: 2026-11-10
-updated: 2026-12-11
+updated: 2026-12-21
 tool: gravel
 ---
 
@@ -33,6 +33,41 @@ For a 4 in perforated pipe (4.5 in outside, 0.11 cu ft per foot) and 10% waste. 
 </tbody>
 </table>
 </div>
+
+## Fabric for other trench sizes
+
+<figure class="my-6">
+<svg viewBox="0 0 300 188" role="img" aria-labelledby="drain-t" class="w-full max-w-lg">
+  <title id="drain-t">Cross-section of a French drain: soil cap, washed stone and perforated pipe</title>
+  <rect x="100" y="30" width="100" height="130" fill="none" stroke="var(--foreground)" />
+  <rect x="100" y="30" width="100" height="28" fill="var(--muted)" stroke="var(--foreground)" />
+  <circle cx="150" cy="138" r="16" fill="none" stroke="var(--foreground)" />
+  <line x1="108" y1="58" x2="192" y2="58" stroke="var(--foreground)" />
+  <text x="150" y="48" font-size="12" text-anchor="middle" fill="var(--foreground)">soil cap</text>
+  <text x="150" y="95" font-size="12" text-anchor="middle" fill="var(--foreground)">washed stone</text>
+  <text x="215" y="142" font-size="12" text-anchor="start" fill="var(--foreground)">pipe</text>
+  <line x1="168" y1="138" x2="210" y2="138" stroke="var(--foreground)" />
+  <text x="150" y="180" font-size="12" text-anchor="middle" fill="var(--foreground)">fabric lines the trench and folds over the stone</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Pipe near the bottom, stone around it, soil on top.</figcaption>
+</figure>
+
+Fabric wraps the bottom, both sides and the top, so its width grows twice as fast as the depth:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Trench, width × stone depth</th><th>Fabric width</th><th>Fabric for 50 ft</th></tr></thead>
+<tbody>
+<tr><td>8 × 18 in</td><td>56 in</td><td>233 sq ft</td></tr>
+<tr><td>12 × 18 in</td><td>60 in</td><td>250 sq ft</td></tr>
+<tr><td>12 × 24 in</td><td>72 in</td><td>300 sq ft</td></tr>
+<tr><td>18 × 24 in</td><td>78 in</td><td>325 sq ft</td></tr>
+</tbody>
+<caption>Trench width + twice the depth + 12 in overlap; length without end overlaps.</caption>
+</table>
+</div>
+
+Rolls come in set widths, so compare your figure with what the store carries before fixing the trench depth.
 
 ## The slope adds gravel
 

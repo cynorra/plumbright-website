@@ -2,7 +2,7 @@
 title: "Retaining Wall Block Calculator: Trench, Capstone & Geogrid Math"
 description: "How many retaining wall blocks you need: wall face area, the buried starter course, capstones, the gravel base, geogrid and a 10% waste allowance."
 published: 2026-11-04
-updated: 2026-12-11
+updated: 2026-12-21
 tool: brick
 ---
 
@@ -75,6 +75,52 @@ Use the face size of the block you are actually buying; nominal sizes differ bet
 3. **Blocks:** 105, plus 10% = **116**.
 4. **Caps:** 20 caps of 12 in, plus 10% = **22**.
 5. **Base gravel:** 18 in wide × 6 in deep × 20 ft = 15 cu ft; with 10%, 0.61 cu yd.
+
+## Lengths that avoid cut blocks
+
+<figure class="my-6">
+<svg viewBox="0 0 300 208" role="img" aria-labelledby="wall-t" class="w-full max-w-lg">
+  <title id="wall-t">Cross-section of a block wall with cap, buried first course, drainage stone and pipe</title>
+  <rect x="60" y="30" width="70" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="60" y="52" width="70" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="60" y="74" width="70" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="60" y="96" width="70" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="60" y="118" width="70" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="60" y="140" width="70" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="56" y="162" width="78" height="22" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="60" y="22" width="76" height="8" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="130" y="30" width="40" height="154" fill="none" stroke="var(--foreground)" />
+  <circle cx="150" cy="172" r="9" fill="none" stroke="var(--foreground)" />
+  <line x1="10" y1="162" x2="60" y2="162" stroke="var(--foreground)" />
+  <text x="30" y="156" font-size="12" text-anchor="middle" fill="var(--foreground)">grade</text>
+  <text x="150" y="95" font-size="12" text-anchor="middle" fill="var(--foreground)">stone</text>
+  <text x="210" y="176" font-size="12" text-anchor="start" fill="var(--foreground)">drain pipe</text>
+  <line x1="160" y1="172" x2="205" y2="172" stroke="var(--foreground)" />
+  <text x="210" y="30" font-size="12" text-anchor="start" fill="var(--foreground)">cap</text>
+  <line x1="136" y1="26" x2="205" y2="26" stroke="var(--foreground)" />
+  <text x="210" y="162" font-size="12" text-anchor="start" fill="var(--foreground)"></text>
+  <text x="95" y="200" font-size="12" text-anchor="middle" fill="var(--foreground)">shaded bottom course is buried</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Section through the wall. Widths are not to scale.</figcaption>
+</figure>
+
+A 16 in block fits a whole number of times only when the wall length is a multiple of 4 ft:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Wall length</th><th>16 in blocks per course</th><th>Cut blocks in a 7-course wall</th></tr></thead>
+<tbody>
+<tr><td>16 ft</td><td>12</td><td>none</td></tr>
+<tr><td>18 ft</td><td>13.5</td><td>at least one half per course</td></tr>
+<tr><td>20 ft</td><td>15</td><td>none</td></tr>
+<tr><td>22 ft</td><td>16.5</td><td>at least one half per course</td></tr>
+<tr><td>24 ft</td><td>18</td><td>none</td></tr>
+</tbody>
+<caption>Straight wall, before half blocks used for running bond.</caption>
+</table>
+</div>
+
+If the wall's end is flexible, stretching 18 ft to 20 ft adds 1.5 blocks per course and removes that cut.
 
 ## Drainage stone behind the wall
 

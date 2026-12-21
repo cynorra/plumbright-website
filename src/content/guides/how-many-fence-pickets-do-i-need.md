@@ -52,6 +52,42 @@ Cut a spacer to that size and every section matches.
 
 Take 4 ft for the gate, leaving 912 in. That is 166 pickets, 175 with 5%, plus 9 for the gate. With posts 8 ft apart the same plan needs 12 posts, 30 rails and 21 bags of 80 lb concrete.
 
+## Measure the width of the stack you buy
+
+<figure class="my-6">
+<svg viewBox="0 0 300 144" role="img" aria-labelledby="picket-t" class="w-full max-w-lg">
+  <title id="picket-t">Fence pickets fixed to two rails with equal gaps</title>
+  <rect x="10" y="40" width="280" height="8" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="90" width="280" height="8" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="20" width="34" height="100" fill="none" stroke="var(--foreground)" />
+  <rect x="65" y="20" width="34" height="100" fill="none" stroke="var(--foreground)" />
+  <rect x="110" y="20" width="34" height="100" fill="none" stroke="var(--foreground)" />
+  <rect x="155" y="20" width="34" height="100" fill="none" stroke="var(--foreground)" />
+  <rect x="200" y="20" width="34" height="100" fill="none" stroke="var(--foreground)" />
+  <rect x="245" y="20" width="34" height="100" fill="none" stroke="var(--foreground)" />
+  <text x="62" y="136" font-size="12" text-anchor="middle" fill="var(--foreground)">gap</text>
+  <line x1="54" y1="124" x2="65" y2="124" stroke="var(--foreground)" />
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Every picket takes its own width plus one gap.</figcaption>
+</figure>
+
+Boards sold as 1×6 are not all exactly 5.5 in. Over 100 ft the difference adds up:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Measured width</th><th>Pickets, no gap</th><th>Pickets, 2.5 in gap</th></tr></thead>
+<tbody>
+<tr><td>5-1/4 in</td><td>229</td><td>155</td></tr>
+<tr><td>5-3/8 in</td><td>224</td><td>153</td></tr>
+<tr><td>5-1/2 in</td><td>219</td><td>150</td></tr>
+<tr><td>5-5/8 in</td><td>214</td><td>148</td></tr>
+</tbody>
+<caption>100 ft = 1,200 in, rounded up, before spare boards.</caption>
+</table>
+</div>
+
+A quarter inch short costs ten extra boards on a solid fence. Measure a few boards from the actual pile before settling the count.
+
 ## Shadowbox
 
 Pickets alternate on both faces of the rails. With a 3 1/2 in gap on each side, each side takes 11, so a section uses 22, about a fifth more than solid.

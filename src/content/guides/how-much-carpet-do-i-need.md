@@ -50,6 +50,50 @@ Take the widest points into doorways, round up and sketch each room with window 
 
 Allow about 19 in of carpet for each step with a 10 in tread and 7.5 in riser. Thirteen steps 3 ft wide come to 61.8 sq ft, about 6.9 sq yd before waste. Pile normally points down the flight; the maker's sheet confirms it.
 
+## Stairs cut from the roll
+
+<figure class="my-6">
+<svg viewBox="0 0 320 160" role="img" aria-labelledby="steps-t" class="w-full max-w-lg">
+  <title id="steps-t">Thirteen stair pieces cut four across a 12 foot roll, leaving three spare spaces</title>
+  <text x="160" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">12 ft roll, 3 ft wide stairs</text>
+  <rect x="20" y="22" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="90" y="22" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="160" y="22" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="230" y="22" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="50" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="90" y="50" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="160" y="50" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="230" y="50" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="78" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="90" y="78" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="160" y="78" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="230" y="78" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="106" width="70" height="28" fill="none" stroke="var(--foreground)" />
+  <rect x="90" y="106" width="70" height="28" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="160" y="106" width="70" height="28" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="230" y="106" width="70" height="28" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="160" y="152" font-size="12" text-anchor="middle" fill="var(--foreground)">13 steps: 4 rows, 3 pieces left over</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Shaded spaces are left over. All pieces keep the same pile direction.</figcaption>
+</figure>
+
+The area of the steps is not what you pay for. Pieces 19 in long come off the roll in rows: four 3 ft pieces fit across 12 ft, but only three 3.5 ft pieces.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Steps</th><th>3 ft wide: buy</th><th>Step area</th><th>3.5 ft wide: buy</th><th>Step area</th></tr></thead>
+<tbody>
+<tr><td>10</td><td>57 sq ft</td><td>47.5</td><td>76 sq ft</td><td>55.4</td></tr>
+<tr><td>12</td><td>57 sq ft</td><td>57.0</td><td>76 sq ft</td><td>66.5</td></tr>
+<tr><td>13</td><td>76 sq ft</td><td>61.8</td><td>95 sq ft</td><td>72.0</td></tr>
+<tr><td>16</td><td>76 sq ft</td><td>76.0</td><td>114 sq ft</td><td>88.7</td></tr>
+</tbody>
+<caption>Our arithmetic, before trim. Each row across the roll is 19 sq ft.</caption>
+</table>
+</div>
+
+The thirteenth step costs a whole extra row. Ask whether the leftover pieces can cover a landing.
+
 ## The rest of the job
 
 Pad is bought near room size, about 10% over: see [padding thickness and density](/guides/carpet-padding-thickness-and-density-rebond-guide/). Tack strip runs round the edge except at openings, about 51 ft for a 12 × 15 room with one door, and each doorway to a hard floor needs a transition.

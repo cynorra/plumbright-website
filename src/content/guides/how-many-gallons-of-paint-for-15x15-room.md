@@ -2,7 +2,7 @@
 title: "How Many Gallons of Paint for a 15x15 Room (Walls & Ceiling)?"
 description: "How many gallons of paint a 15 x 15 foot room takes for walls and ceiling: subtract doors and windows, count the coats, and add primer if you need it."
 published: 2026-10-30
-updated: 2026-12-11
+updated: 2026-12-21
 tool: paint
 ---
 
@@ -40,6 +40,38 @@ Two colors mean about half a gallon more than one. The wall paint leaves roughly
 <tr><td>20 × 20 ft</td><td>1,011.3 sq ft</td><td>5.93 gal</td></tr>
 </tbody>
 </table></div>
+
+## Ceiling height, gallon by gallon
+
+<figure class="my-6">
+<svg viewBox="0 0 380 106" role="img" aria-labelledby="walls-t" class="w-full max-w-lg">
+  <title id="walls-t">The four walls of a 15 foot room laid flat, with a door and a window</title>
+  <rect x="10" y="30" width="90" height="48" fill="none" stroke="var(--foreground)" />
+  <rect x="100" y="30" width="90" height="48" fill="none" stroke="var(--foreground)" />
+  <rect x="190" y="30" width="90" height="48" fill="none" stroke="var(--foreground)" />
+  <rect x="280" y="30" width="90" height="48" fill="none" stroke="var(--foreground)" />
+  <rect x="30" y="45" width="16" height="33" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="128" y="42" width="30" height="18" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="190" y="20" font-size="12" text-anchor="middle" fill="var(--foreground)">Four 15 ft walls unrolled: 60 × 8 ft</text>
+  <text x="190" y="98" font-size="12" text-anchor="middle" fill="var(--foreground)">shaded: one door, one window</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Wall area is the perimeter times the height, less the openings.</figcaption>
+</figure>
+
+Same room, one paint on walls and ceiling, two coats with 10% waste:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Wall height</th><th>Paintable area</th><th>Paint needed</th><th>Buy</th></tr></thead>
+<tbody>
+<tr><td>8 ft</td><td>676.3 sq ft</td><td>3.97 gal</td><td>4 gal</td></tr>
+<tr><td>9 ft</td><td>736.3 sq ft</td><td>4.32 gal</td><td>4 gal + 2 qt</td></tr>
+<tr><td>10 ft</td><td>796.3 sq ft</td><td>4.67 gal</td><td>5 gal</td></tr>
+</tbody>
+</table>
+</div>
+
+At 8 ft, four gallons leave only 0.03 gallon to spare. Treat that as no margin and add a quart if the walls are textured.
 
 ## Why your total may be higher
 

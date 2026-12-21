@@ -49,6 +49,36 @@ Each tile also covers half of the joint around it:
 
 For mosaic and wide joints this is real; for large tile it is around 1%.
 
+## Why a 12 × 24 box says less than 16 sq ft
+
+<figure class="my-6">
+<svg viewBox="0 0 240 148" role="img" aria-labelledby="half-t" class="w-full max-w-lg">
+  <title id="half-t">A tile face with half a grout joint around it</title>
+  <rect x="20" y="20" width="200" height="100" fill="none" stroke="var(--foreground)" />
+  <rect x="26" y="26" width="188" height="88" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="120" y="74" font-size="12" text-anchor="middle" fill="var(--foreground)">tile face</text>
+  <text x="120" y="140" font-size="12" text-anchor="middle" fill="var(--foreground)">plus half a joint on every side</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Each tile covers its face plus half of the surrounding joint.</figcaption>
+</figure>
+
+Many tiles sold under inch names are made to metric sizes, a little under the name:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Made as</th><th>In inches</th><th>Sq ft each</th><th>Often sold as</th></tr></thead>
+<tbody>
+<tr><td>300 × 600 mm</td><td>11.81 × 23.62</td><td>1.94</td><td>12 × 24</td></tr>
+<tr><td>600 × 600 mm</td><td>23.62 × 23.62</td><td>3.88</td><td>24 × 24</td></tr>
+<tr><td>200 × 1200 mm</td><td>7.87 × 47.24</td><td>2.58</td><td>8 × 48</td></tr>
+<tr><td>150 × 900 mm</td><td>5.91 × 35.43</td><td>1.45</td><td>6 × 36</td></tr>
+</tbody>
+<caption>Exact conversion at 25.4 mm per inch. Your tile may differ; the label is final.</caption>
+</table>
+</div>
+
+Eight 300 × 600 mm tiles cover 15.5 sq ft, not 16. If you count pieces using the inch name, you come up about 3% short, which is one tile in every 32.
+
 ## Where boxes tip over
 
 With a 15.5 sq ft box:

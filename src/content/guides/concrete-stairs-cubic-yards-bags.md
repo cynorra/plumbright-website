@@ -35,6 +35,43 @@ These figures include the 10% allowance.
 </table>
 </div>
 
+## What one more step costs
+
+<figure class="my-6">
+<svg viewBox="0 0 300 132" role="img" aria-labelledby="stack-t" class="w-full max-w-lg">
+  <title id="stack-t">Five stair steps drawn as columns reaching the ground, the last one shaded</title>
+  <rect x="30" y="90" width="45" height="20" fill="none" stroke="var(--foreground)" />
+  <text x="52" y="125" font-size="12" text-anchor="middle" fill="var(--foreground)">1</text>
+  <rect x="75" y="70" width="45" height="40" fill="none" stroke="var(--foreground)" />
+  <text x="97" y="125" font-size="12" text-anchor="middle" fill="var(--foreground)">2</text>
+  <rect x="120" y="50" width="45" height="60" fill="none" stroke="var(--foreground)" />
+  <text x="142" y="125" font-size="12" text-anchor="middle" fill="var(--foreground)">3</text>
+  <rect x="165" y="30" width="45" height="80" fill="none" stroke="var(--foreground)" />
+  <text x="187" y="125" font-size="12" text-anchor="middle" fill="var(--foreground)">4</text>
+  <rect x="210" y="10" width="45" height="100" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="232" y="125" font-size="12" text-anchor="middle" fill="var(--foreground)">5</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The last step is the tallest block.</figcaption>
+</figure>
+
+Each added step is a new column as tall as the whole stair. At 42 in wide, 7 in risers and 11 in treads, with 10% allowance:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Steps</th><th>Concrete in all</th><th>Added by the last step</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>6.18 cu ft</td><td>4.12</td></tr>
+<tr><td>3</td><td>12.35</td><td>6.18</td></tr>
+<tr><td>4</td><td>20.59</td><td>8.23</td></tr>
+<tr><td>5</td><td>30.88</td><td>10.29</td></tr>
+<tr><td>6</td><td>43.23</td><td>12.35</td></tr>
+<tr><td>7</td><td>57.64</td><td>14.41</td></tr>
+</tbody>
+</table>
+</div>
+
+Going from four steps to five adds half as much concrete again. Fix the total height first, then work out the number of risers, before pricing anything.
+
 ## If there is a landing
 
 A stoop landing poured solid on the ground is a tall block, not a thin slab. Three steps up to a 36 × 36 in landing, four risers in all:

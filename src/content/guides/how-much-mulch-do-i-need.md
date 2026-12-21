@@ -2,7 +2,7 @@
 title: "How Much Mulch Do I Need? Cubic Yards and Bags by Area"
 description: "Square feet × depth in inches ÷ 324 gives cubic yards of mulch. Charts by area for 2, 3 and 4 inch depths, bag counts and a whole-yard example."
 published: 2026-11-10
-updated: 2026-12-11
+updated: 2026-12-21
 tool: mulch
 ---
 
@@ -75,6 +75,36 @@ That is 379 sq ft, 3.51 cu yd at 3 in: 48 bags of 2 cu ft, or 4 yards delivered.
 </table></div>
 
 A yard equals 13.5 bags of 2 cu ft. Bulk wins when yards × (13.5 × bag price − yard price) exceeds the delivery fee. With invented prices of $4 a bag, $40 a yard and $75 delivery, each yard saves $14 and the break-even is about 5.4 yards.
+
+## The same yard in three bag sizes
+
+<figure class="my-6">
+<svg viewBox="0 0 290 114" role="img" aria-labelledby="mbags-t" class="w-full max-w-lg">
+  <title id="mbags-t">Three mulch bags of increasing volume</title>
+  <rect x="30" y="45" width="50" height="45" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="120" y="30" width="50" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="210" y="5" width="50" height="85" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="55" y="108" font-size="12" text-anchor="middle" fill="var(--foreground)">1.5 cu ft</text>
+  <text x="145" y="108" font-size="12" text-anchor="middle" fill="var(--foreground)">2 cu ft</text>
+  <text x="235" y="108" font-size="12" text-anchor="middle" fill="var(--foreground)">3 cu ft</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Check the volume printed on the bag.</figcaption>
+</figure>
+
+The 379 sq ft front yard at 3 in is 94.75 cu ft:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Bag size</th><th>Bags to buy</th><th>Bags per cubic yard</th></tr></thead>
+<tbody>
+<tr><td>1.5 cu ft</td><td>64</td><td>18</td></tr>
+<tr><td>2 cu ft</td><td>48</td><td>13.5</td></tr>
+<tr><td>3 cu ft</td><td>32</td><td>9</td></tr>
+</tbody>
+</table>
+</div>
+
+To compare shelf prices, divide each bag price by its volume. A cheap 1.5 cu ft bag is often the dearest per cubic foot.
 
 ## Moving it
 

@@ -45,6 +45,43 @@ The living room is 18 × 14 ft, 252 sq ft, which with 10% is 277.2 and takes 12 
 
 When the floor runs unbroken between spaces, offcuts carry over and one combined count is fine. When rooms are separated by thresholds, count them one at a time.
 
+## Will your last row be a sliver?
+
+<figure class="my-6">
+<svg viewBox="0 0 320 152" role="img" aria-labelledby="edge-t" class="w-full max-w-lg">
+  <title id="edge-t">Plank rows with narrower trimmed rows at both walls</title>
+  <text x="160" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">Room cut across its width</text>
+  <rect x="20" y="24" width="280" height="6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="30" width="280" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="52" width="280" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="74" width="280" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="96" width="280" height="22" fill="none" stroke="var(--foreground)" />
+  <rect x="20" y="118" width="280" height="6" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="160" y="144" font-size="12" text-anchor="middle" fill="var(--foreground)">Better: two trimmed edge rows than one sliver</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Shaded strips are the trimmed rows against the two walls.</figcaption>
+</figure>
+
+With 7 in planks, the room width decides how wide the last row is:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Room width</th><th>Last row if you start with a full plank</th><th>Both edge rows if you share it</th></tr></thead>
+<tbody>
+<tr><td>8 ft</td><td>5 in</td><td>no change needed</td></tr>
+<tr><td>9 ft</td><td>3 in</td><td>no change needed</td></tr>
+<tr><td>10 ft</td><td><strong>1 in</strong></td><td>4 in each</td></tr>
+<tr><td>11 ft</td><td>6 in</td><td>no change needed</td></tr>
+<tr><td>13 ft</td><td><strong>2 in</strong></td><td>4.5 in each</td></tr>
+<tr><td>14 ft</td><td>full plank</td><td>no change needed</td></tr>
+<tr><td>16 ft</td><td>3 in</td><td>no change needed</td></tr>
+</tbody>
+<caption>Ignores the expansion gap, which takes a little more off each edge. Check your product's minimum row width.</caption>
+</table>
+</div>
+
+At 10 and 13 ft, rip the first row before you lay it. Finding the sliver at the far wall means lifting the floor.
+
 ## Compare boxes, not shelf prices
 
 Box sizes differ, which changes your leftover:

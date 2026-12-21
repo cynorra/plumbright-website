@@ -38,6 +38,39 @@ With 10% for spills and uneven ground:
 </table>
 </div>
 
+## Same weight, different number of lifts
+
+<figure class="my-6">
+<svg viewBox="0 0 320 126" role="img" aria-labelledby="bags-size-t" class="w-full max-w-lg">
+  <title id="bags-size-t">Four bag sizes drawn in proportion to their weight</title>
+  <rect x="20" y="60" width="55" height="40" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="47" y="118" font-size="12" text-anchor="middle" fill="var(--foreground)">40 lb</text>
+  <rect x="95" y="50" width="55" height="50" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="122" y="118" font-size="12" text-anchor="middle" fill="var(--foreground)">50 lb</text>
+  <rect x="170" y="40" width="55" height="60" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="197" y="118" font-size="12" text-anchor="middle" fill="var(--foreground)">60 lb</text>
+  <rect x="245" y="20" width="55" height="80" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="272" y="118" font-size="12" text-anchor="middle" fill="var(--foreground)">80 lb</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Bar height follows bag weight.</figcaption>
+</figure>
+
+For the 10 × 10 ft patio above:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Bag</th><th>Bags to lift</th><th>Total weight</th></tr></thead>
+<tbody>
+<tr><td>40 lb</td><td>123</td><td>4,920 lb</td></tr>
+<tr><td>50 lb</td><td>98</td><td>4,900 lb</td></tr>
+<tr><td>60 lb</td><td>82</td><td>4,920 lb</td></tr>
+<tr><td>80 lb</td><td>62</td><td>4,960 lb</td></tr>
+</tbody>
+</table>
+</div>
+
+You move about two and a half tons whichever you choose. The choice is between 62 heavy lifts and 123 light ones, before counting the lifts from the car.
+
 ## Compare by the cubic foot
 
 Divide the bag price by its yield. With made-up prices:
