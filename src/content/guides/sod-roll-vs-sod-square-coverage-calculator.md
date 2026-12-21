@@ -51,6 +51,51 @@ Take a soil sample well before the installation date, because the results may ca
 - Do not overlap the edges or leave gaps.
 - Roll the sod lightly and water it thoroughly right after it is laid. New sod needs frequent watering for the first couple of weeks, and your local extension office can give the schedule for your grass type and climate.
 
+## The leftover from whole pallets
+
+<figure class="my-6">
+<svg viewBox="0 0 340 185" role="img" aria-labelledby="sod-t" class="w-full max-w-lg">
+  <title id="sod-t">Sod pieces laid from a straight driveway edge with joints staggered like brickwork</title>
+  <rect x="10" y="10" width="320" height="14" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="170" y="40" font-size="12" text-anchor="middle" fill="var(--foreground)">Start along a straight edge</text>
+  <rect x="10" y="55" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="110" y="55" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="210" y="55" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="310" y="55" width="20" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="85" width="50" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="60" y="85" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="160" y="85" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="260" y="85" width="70" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="115" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="110" y="115" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="210" y="115" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="310" y="115" width="20" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="145" width="50" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="60" y="145" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="160" y="145" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="260" y="145" width="70" height="30" fill="none" stroke="var(--foreground)" />
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Each row's end joints sit away from those of the row beside it.</figcaption>
+</figure>
+
+Waste percentage matters less than pallet rounding. With 5% waste and 500 sq ft pallets:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Lawn</th><th>Order area</th><th>Whole pallets</th><th>Spare beyond the order area</th><th>Full pallets + 10 sq ft rolls</th></tr></thead>
+<tbody>
+<tr><td>800 sq ft</td><td>840</td><td>2</td><td>160 sq ft</td><td>1 + 34</td></tr>
+<tr><td>1,000 sq ft</td><td>1,050</td><td>3</td><td>450 sq ft</td><td>2 + 5</td></tr>
+<tr><td>1,800 sq ft</td><td>1,890</td><td>4</td><td>110 sq ft</td><td>3 + 39</td></tr>
+<tr><td>2,000 sq ft</td><td>2,100</td><td>5</td><td>400 sq ft</td><td>4 + 10</td></tr>
+<tr><td>3,000 sq ft</td><td>3,150</td><td>7</td><td>350 sq ft</td><td>6 + 15</td></tr>
+</tbody>
+<caption>Our arithmetic. Use your farm's pallet size and ask whether it sells loose pieces.</caption>
+</table>
+</div>
+
+At 1,000 sq ft, whole pallets alone leave 450 sq ft of spare sod, which will not keep. Five loose rolls solve it. A lawn just over a pallet boundary is the one to ask about first.
+
 ## Worked example: a 2,500 sq ft backyard
 
 A backyard with curved beds and a path, measured at 2,500 sq ft. The farm sells 10 sq ft rolls, 500 sq ft to a pallet, and the layout calls for 10% waste.

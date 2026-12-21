@@ -74,6 +74,74 @@ A 10% straight layout, once rounded up:
 
 At 60 sq ft the rounding already gives 29%, enough for a more demanding pattern at no extra cost. Check your own boxes before ruling a layout out.
 
+## Corner start or centred
+
+<figure class="my-6">
+<svg viewBox="0 0 404 395" role="img" aria-labelledby="centre-t" class="w-full max-w-lg">
+  <title id="centre-t">A 5 by 8 foot floor in 12 by 24 inch tile laid from a corner and centred, cut tiles shaded</title>
+  <text x="202" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">Started in a corner: 8 cut tiles</text>
+  <rect x="10" y="20" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="106.5" y="20" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="203" y="20" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="299.5" y="20" width="94.5" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="53.95" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="106.5" y="53.95" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="203" y="53.95" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="299.5" y="53.95" width="94.5" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="87.9" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="106.5" y="87.9" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="203" y="87.9" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="299.5" y="87.9" width="94.5" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="121.85" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="106.5" y="121.85" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="203" y="121.85" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="299.5" y="121.85" width="94.5" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="155.8" width="96" height="32.2" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="106.5" y="155.8" width="96" height="32.2" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="203" y="155.8" width="96" height="32.2" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="299.5" y="155.8" width="94.5" height="32.2" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="202" y="214" font-size="12" text-anchor="middle" fill="var(--foreground)">Centred: 14 cut tiles</text>
+  <rect x="10" y="220" width="95.25" height="32.9" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="105.75" y="220" width="96" height="32.9" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="202.25" y="220" width="96" height="32.9" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="298.75" y="220" width="95.25" height="32.9" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="253.25" width="95.25" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="105.75" y="253.25" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="202.25" y="253.25" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="298.75" y="253.25" width="95.25" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="287.2" width="95.25" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="105.75" y="287.2" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="202.25" y="287.2" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="298.75" y="287.2" width="95.25" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="321.15" width="95.25" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="105.75" y="321.15" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="202.25" y="321.15" width="96" height="33.6" fill="none" stroke="var(--foreground)" />
+  <rect x="298.75" y="321.15" width="95.25" height="33.6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="355.1" width="95.25" height="32.9" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="105.75" y="355.1" width="96" height="32.9" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="202.25" y="355.1" width="96" height="32.9" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="298.75" y="355.1" width="95.25" height="32.9" fill="var(--muted)" stroke="var(--foreground)" />
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">A 5 × 8 ft floor in 12 × 24 in tile with 1/8 in joints. Shaded tiles are cut.</figcaption>
+</figure>
+
+Centring looks balanced, but it adds cuts. The same comparison for other floors:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Floor and tile</th><th>Cut tiles from a corner</th><th>Cut tiles centred</th><th>Narrowest piece, corner → centred</th></tr></thead>
+<tbody>
+<tr><td>5 × 8 ft, 12 × 12</td><td>12</td><td>22</td><td>11.1 → 11.6 in</td></tr>
+<tr><td>8 × 10 ft, 12 × 24</td><td>12</td><td>22</td><td>11.1 → 11.6 in</td></tr>
+<tr><td>10 × 12 ft, 12 × 12</td><td>21</td><td>40</td><td>10.6 → 11.3 in</td></tr>
+<tr><td>5 × 8 ft, 24 × 24</td><td>6</td><td>10</td><td>11.8 → 17.9 in</td></tr>
+</tbody>
+<caption>Calculated with the same layout code as our tile calculator.</caption>
+</table>
+</div>
+
+These rooms happen to leave a wide piece at the far wall, so centring gains little except on the 24 in tile. It earns its extra cuts when a corner start would end in a thin sliver. Draw both before deciding.
+
 ## Why angles cost more
 
 On a straight grid, the piece cut at one wall can often start the next row. On the diagonal, edge tiles become triangles that only pair up if the room is square. Herringbone leaves odd shapes at every border.

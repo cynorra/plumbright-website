@@ -50,6 +50,46 @@ The same model for a 12 ft wide room, changing only length and the shortest piec
 
 At 11 ft, a 16 in minimum triples the waste compared with 8 in. Check which minimum your planks ask for.
 
+## Which way the planks run
+
+<figure class="my-6">
+<svg viewBox="0 0 380 112" role="img" aria-labelledby="offcut-t" class="w-full max-w-lg">
+  <title id="offcut-t">Two plank rows: the piece cut from the end of the first row starts the second</title>
+  <text x="150" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">Row 1 is cut at the far wall</text>
+  <rect x="10" y="22" width="120" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="130" y="22" width="120" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="250" y="22" width="50" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="300" y="22" width="70" height="30" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="335" y="41" font-size="12" text-anchor="middle" fill="var(--foreground)">offcut</text>
+  <line x1="300" y1="16" x2="300" y2="88" stroke="var(--foreground)" stroke-width="4" />
+  <rect x="10" y="52" width="70" height="30" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="45" y="71" font-size="12" text-anchor="middle" fill="var(--foreground)">offcut</text>
+  <rect x="80" y="52" width="120" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="200" y="52" width="100" height="30" fill="none" stroke="var(--foreground)" />
+  <text x="150" y="102" font-size="12" text-anchor="middle" fill="var(--foreground)">The same piece starts row 2</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Waste stays low when the cut-off end is long enough to start the next row.</figcaption>
+</figure>
+
+Turning the planks changes where every row ends. We ran the same row-by-row model both ways, with 48 × 7 in planks and an 8 in minimum:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Room</th><th>Planks along the long wall</th><th>Planks across it</th></tr></thead>
+<tbody>
+<tr><td>3.5 × 12 ft hallway</td><td>5.6%</td><td>11.1%</td></tr>
+<tr><td>4 × 6 ft closet</td><td>6.9%</td><td>16.7%</td></tr>
+<tr><td>5 × 8 ft bathroom</td><td>10.8%</td><td>5.0%</td></tr>
+<tr><td>10 × 13 ft bedroom</td><td>5.9%</td><td>4.1%</td></tr>
+<tr><td>12 × 18 ft room</td><td>2.6%</td><td>1.5%</td></tr>
+<tr><td>15 × 20 ft living room</td><td>1.9%</td><td>2.7%</td></tr>
+</tbody>
+<caption>Cutting waste only, from our own calculation.</caption>
+</table>
+</div>
+
+Neither direction wins every time. In the closet the long-wall layout saves more than half the waste, while the 5 × 8 room does better the other way. Look and light usually decide direction; if both suit you, count planks for each before ordering.
+
 ## Why you still buy more than the model says
 
 The model is a best case. Real jobs lose planks to chipped tongues and off shades, notches at door jambs, tapered rips along crooked walls and the occasional wrong cut. You will also want spares for repairs. That is where 10% comes from.

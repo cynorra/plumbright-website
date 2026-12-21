@@ -49,6 +49,60 @@ QUIKRETE states that one 80 lb bag of Mason Mix lays up to 37 standard brick. "U
 
 Compare local prices for both before deciding; they change too much by region to quote here. For another wall size, use the [brick calculator](/brick-calculator/).
 
+## What a thicker joint costs
+
+<figure class="my-6">
+<svg viewBox="0 0 390 195" role="img" aria-labelledby="joint-t" class="w-full max-w-lg">
+  <title id="joint-t">Two brick walls, one with thinner and one with thicker mortar joints</title>
+  <rect x="10" y="10" width="0" height="0" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="10" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="96" y="10" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="40" width="170" height="6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="46" width="40" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="56" y="46" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="142" y="46" width="38" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="76" width="170" height="6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="82" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="96" y="82" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="112" width="170" height="6" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="10" y="118" width="40" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="56" y="118" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="142" y="118" width="38" height="30" fill="none" stroke="var(--foreground)" />
+  <text x="95" y="185" font-size="12" text-anchor="middle" fill="var(--foreground)">3/8 in joints</text>
+  <rect x="210" y="10" width="0" height="0" fill="none" stroke="var(--foreground)" />
+  <rect x="210" y="10" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="300" y="10" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="210" y="40" width="170" height="10" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="210" y="50" width="40" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="260" y="50" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="350" y="50" width="30" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="210" y="80" width="170" height="10" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="210" y="90" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="300" y="90" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="210" y="120" width="170" height="10" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="210" y="130" width="40" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="260" y="130" width="80" height="30" fill="none" stroke="var(--foreground)" />
+  <rect x="350" y="130" width="30" height="30" fill="none" stroke="var(--foreground)" />
+  <text x="295" y="185" font-size="12" text-anchor="middle" fill="var(--foreground)">1/2 in joints</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Drawn with the difference enlarged. An extra 1/8 in in every joint adds up over hundreds of brick.</figcaption>
+</figure>
+
+Using BIA's modular figures of 8.1 and 10.3 cu ft per 1,000 brick, with the same 20% waste:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Wall</th><th>Mortar, 3/8 in joints</th><th>Mortar, 1/2 in joints</th><th>Extra</th></tr></thead>
+<tbody>
+<tr><td>10 × 3 ft</td><td>2.0 cu ft</td><td>2.5 cu ft</td><td>0.5</td></tr>
+<tr><td>30 × 4 ft</td><td>7.9 cu ft</td><td>10.0 cu ft</td><td>2.1</td></tr>
+<tr><td>50 × 6 ft</td><td>19.7 cu ft</td><td>25.0 cu ft</td><td>5.3</td></tr>
+</tbody>
+</table>
+</div>
+
+That is about 27% more mortar. Thicker joints also make the wall slightly longer and taller, so the brick count per square foot drops a little; this table keeps the brick count fixed to isolate the joint. Decide the joint before ordering, and hold it with a story pole or line.
+
 ## Which type to use
 
 Type N is the general-purpose choice for above-grade walls that carry little load, such as veneers, chimneys and garden walls. It has a minimum compressive strength of 750 psi. Type S, at 1,800 psi minimum, is used where the wall is below grade, carries load, or faces high wind or seismic forces. Stronger is not automatically better: follow the drawings or your building department where they name a type.

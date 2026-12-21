@@ -57,6 +57,42 @@ Working the other way helps at the store: the largest floor a given number of 50
 
 Large tile calls for a large-format mortar and a U-notch. Area with waste is 165 sq ft. At 34 sq ft per bag that is 4.85, so **5 bags**. If the tile backs are deeply textured or you back-trowel each piece, buy a **sixth**. The manufacturer says to estimate that extra from the pattern and depth of the tile's underside.
 
+## Why the bag covers what it does
+
+<figure class="my-6">
+<svg viewBox="0 0 340 182" role="img" aria-labelledby="ridge-t" class="w-full max-w-lg">
+  <title id="ridge-t">Mortar ridges with equal gaps, and the same mortar spread flat at half the height</title>
+  <text x="170" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">Cross-section of combed mortar</text>
+  <rect x="20" y="24" width="25" height="50" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="70" y="24" width="25" height="50" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="120" y="24" width="25" height="50" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="170" y="24" width="25" height="50" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="220" y="24" width="25" height="50" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="270" y="24" width="25" height="50" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="74" width="300" height="10" fill="none" stroke="var(--foreground)" />
+  <text x="170" y="100" font-size="12" text-anchor="middle" fill="var(--foreground)">Ridges and gaps of equal width</text>
+  <rect x="20" y="120" width="300" height="25" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="20" y="145" width="300" height="10" fill="none" stroke="var(--foreground)" />
+  <text x="170" y="172" font-size="12" text-anchor="middle" fill="var(--foreground)">Spread flat: about half the notch depth</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">A square notch with equal teeth and gaps leaves mortar over about half the area.</figcaption>
+</figure>
+
+With a 1/4 in gap between 1/4 in teeth, the average bed is about half the notch depth. Working that through gives a check on any coverage chart:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Trowel</th><th>Average bed</th><th>Mortar per sq ft</th><th>Volume at the middle of the published coverage</th></tr></thead>
+<tbody>
+<tr><td>1/4 × 1/4 in</td><td>1/8 in</td><td>18 cu in</td><td>90 sq ft ≈ 0.94 cu ft</td></tr>
+<tr><td>1/4 × 3/8 in</td><td>3/16 in</td><td>27 cu in</td><td>63.5 sq ft ≈ 0.99 cu ft</td></tr>
+</tbody>
+<caption>Our geometric estimate, not a manufacturer figure.</caption>
+</table>
+</div>
+
+Both rows point to roughly the same thing: a 50 lb bag makes close to 1 cu ft of usable mortar. So a deeper notch does not waste mortar by itself; it simply puts more under each square foot. Back-buttering and dips in the floor use extra on top of this.
+
 ## Check coverage while you can still adjust
 
 Set a few tiles, then lift one straight away. The mortar should have transferred over at least 80% of the back in dry areas and 95% in wet areas and outdoors. If you see bare stripes:

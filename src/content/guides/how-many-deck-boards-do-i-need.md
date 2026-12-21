@@ -2,7 +2,7 @@
 title: "How Many Deck Boards Do I Need? Count by Rows, Not Area"
 description: "Count deck boards row by row: rows from board width plus gap, boards per row from board length, and a chart of the best board length for each deck size."
 published: 2026-10-21
-updated: 2026-12-11
+updated: 2026-12-21
 tool: deck
 ---
 
@@ -65,6 +65,54 @@ Rows seldom come out whole:
 </table></div>
 
 A 9/16 in sliver splits and will not take a screw. Before the first board goes down, adjust the gaps, share the shortfall across two ripped boards or change the framing depth.
+
+## Check the last board before you frame
+
+<figure class="my-6">
+<svg viewBox="0 0 320 178" role="img" aria-labelledby="sliver-t" class="w-full max-w-lg">
+  <title id="sliver-t">Deck rows with staggered butt joints and a thin strip left over after the last full board</title>
+  <text x="160" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">Deck seen from above</text>
+  <rect x="10" y="24" width="120" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="130" y="24" width="180" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="48" width="200" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="210" y="48" width="100" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="72" width="120" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="130" y="72" width="180" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="96" width="200" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="210" y="96" width="100" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="120" width="120" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="130" y="120" width="180" height="20" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="144" width="300" height="5" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="160" y="168" font-size="12" text-anchor="middle" fill="var(--foreground)">The strip left at the edge is what the last row has to fill</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Full-width rows, staggered joints and a leftover strip along the far edge.</figcaption>
+</figure>
+
+For 5.5 in boards, this is the width left after the last full board at each common depth and gap. Bold figures are under 1 in:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Deck depth</th><th>1/8 in gap</th><th>3/16 in gap</th><th>1/4 in gap</th></tr></thead>
+<tbody>
+<tr><td>8 ft</td><td><strong>0.4 in</strong></td><td>5.0 in</td><td>4.0 in</td></tr>
+<tr><td>9 ft</td><td>1.1 in</td><td>whole</td><td>4.5 in</td></tr>
+<tr><td>10 ft</td><td>1.9 in</td><td><strong>0.6 in</strong></td><td>5.0 in</td></tr>
+<tr><td>11 ft</td><td>2.6 in</td><td>1.2 in</td><td>whole</td></tr>
+<tr><td>12 ft</td><td>3.4 in</td><td>1.8 in</td><td><strong>0.2 in</strong></td></tr>
+<tr><td>13 ft</td><td>4.1 in</td><td>2.4 in</td><td><strong>0.8 in</strong></td></tr>
+<tr><td>14 ft</td><td>4.9 in</td><td>3.1 in</td><td>1.2 in</td></tr>
+<tr><td>15 ft</td><td>whole</td><td>3.7 in</td><td>1.8 in</td></tr>
+<tr><td>16 ft</td><td><strong>0.8 in</strong></td><td>4.3 in</td><td>2.2 in</td></tr>
+<tr><td>17 ft</td><td>1.5 in</td><td>4.9 in</td><td>2.8 in</td></tr>
+<tr><td>18 ft</td><td>2.2 in</td><td>whole</td><td>3.2 in</td></tr>
+<tr><td>19 ft</td><td>3.0 in</td><td><strong>0.5 in</strong></td><td>3.8 in</td></tr>
+<tr><td>20 ft</td><td>3.8 in</td><td>1.1 in</td><td>4.2 in</td></tr>
+</tbody>
+<caption>Our arithmetic. "Whole" means full boards fill the depth to within one gap. Measure your boards; their real width shifts these figures.</caption>
+</table>
+</div>
+
+A small change helps: at 12 ft, a 1/4 in gap leaves a strip of about 1/4 in, but 3/16 in leaves 1.8 in. Where the board maker fixes the gap, change the framing depth or rip two boards instead.
 
 ## Joints and borders
 
