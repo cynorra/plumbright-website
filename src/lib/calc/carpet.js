@@ -37,7 +37,7 @@ export function carpetEstimate({ lengthFt, widthFt, rollWidthFt = 12, trimIn = T
     buySqYd: round(best.buySqFt / 9, 2),
     wastePct: round(((best.buySqFt - roomSqFt) / best.buySqFt) * 100, 1),
     // Pad has no pattern or nap direction, so it's bought close to room size.
-    padSqYd: ceilSafe((roomSqFt / 9) * 1.05),
+    padSqYd: ceilSafe((roomSqFt / 9) * 1.1),
     tackStripFt: round(2 * (lengthFt + widthFt) - doorwaysFt, 1),
   };
 }

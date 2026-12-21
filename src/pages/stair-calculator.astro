@@ -86,8 +86,8 @@ const ftIn = (inches: number) => {
     <li>Risers: 31 ÷ 7.5 = 4.13, rounded up = <strong>{deck.risers}</strong>.</li>
     <li>Riser height: 31 ÷ {deck.risers} = {fmt(deck.riserIn, 3)} in, about <strong>{toFraction(deck.riserIn)} in</strong>.</li>
     <li>Treads: {deck.risers} − 1 = <strong>{deck.treads}</strong>; total run {deck.treads} × 11 = <strong>{deck.totalRunIn} in</strong>.</li>
-    <li>Stringer: {deck.risers} × √({fmt(deck.riserIn, 2)}² + 11²) = <strong>{ftIn(deck.stringerIn)}</strong>, so a {deck.boardFt} ft 2 × 12.</li>
-    <li>Comfort: 2 × {fmt(deck.riserIn, 2)} + 11 = {fmt(deck.comfort, 2)} in, inside the comfortable range.</li>
+    <li>Stringer: {deck.risers} × √({fmt(deck.riserIn, 2)}² + 11²) = <strong>{ftIn(deck.stringerIn)}</strong>, so buy a 2 × 12 {deck.boardFt} ft long.</li>
+    <li>Comfort: 2 × {fmt(deck.riserIn, 2)} + 11 = {fmt(deck.comfort, 2)} in, just under the usual 24 to 25 in range. A 12 in tread would bring it to 24.4 in.</li>
   </ol>
 
   <h2>Questions people ask</h2>

@@ -2,7 +2,7 @@
 import { pageDates } from "../page-dates.js";
 import ToolLayout from "../layouts/ToolLayout.astro";
 import RoofingCalculator from "../components/calculators/RoofingCalculator.tsx";
-import { ROOF_STYLES, BUNDLES_PER_SQUARE, pitchMultiplier, pitchAngle, roofEstimate } from "../lib/calc/roofing.js";
+import { ROOF_STYLES, BUNDLES_PER_SQUARE, pitchMultiplier, pitchAngle, roofEstimate, hipMultiplier } from "../lib/calc/roofing.js";
 import { fmt } from "../lib/calc/util.js";
 
 const d = pageDates("/roofing-calculator/");
@@ -68,8 +68,8 @@ const hipRun = 14;
     <li>Multiplier: √(1 + (5 ÷ 12)²) = <strong>{fmt(hip.multiplier, 3)}</strong>.</li>
     <li>Roof area: 50 × 28 × {fmt(hip.multiplier, 3)} = <strong>{fmt(hip.roofSqFt, 0)} sq ft</strong> = {fmt(hip.squares)} squares.</li>
     <li>With 15% waste for a hip roof: {fmt(hip.squaresWithWaste)} squares × 3 = <strong>{hip.bundles} bundles</strong>.</li>
-    <li>Ridge: 50 − 28 = {fmt(hip.ridgeFt, 0)} ft. Each hip: {hipRun} ft run × √(2 + (5 ÷ 12)²) = {fmt(hip.hipsFt / 4, 1)} ft, four of them = {fmt(hip.hipsFt, 0)} ft. Ridge cap: <strong>{fmt(hip.ridgeCapFt, 0)} ft</strong>.</li>
-    <li>Eaves all the way around: 2 × (50 + 28) = <strong>{fmt(hip.eavesFt, 0)} ft</strong> of starter and drip edge ({hip.dripEdgePieces} pieces).</li>
+    <li>Ridge: 50 − 28 = {fmt(hip.ridgeFt, 0)} ft. Each hip: {hipRun} ft run × √(2 + (5 ÷ 12)²) = {fmt(hipRun * hipMultiplier(5), 1)} ft, four of them = {fmt(hip.hipsFt, 0)} ft. Ridge cap: <strong>{fmt(hip.ridgeCapFt, 0)} ft</strong>.</li>
+    <li>Eaves all the way around: 2 × (50 + 28) = <strong>{fmt(hip.eavesFt, 0)} ft</strong> of starter and drip edge ({hip.dripEdgePieces} ten-foot pieces before overlaps and offcuts).</li>
   </ol>
 
   <h2>Questions people ask</h2>
