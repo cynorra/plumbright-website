@@ -2,7 +2,7 @@
 title: "Mortar Mix Ratio for Brick Laying: Type N vs Type S Proportions"
 description: "Type N (1:1:6) and Type S (1:0.5:4.5) mortar for brick walls, with ready quantities for four wall sizes: bagged mix versus cement, lime and sand."
 published: 2026-11-01
-updated: 2026-12-11
+updated: 2026-12-21
 tool: brick
 ---
 **Type N mortar is 1 part Portland cement, 1 part hydrated lime and 6 parts sand by volume. Type S is 1 : 0.5 : 4.5.** For modular brick with 3/8 in joints, the Brick Industry Association (BIA) puts the net mortar at 8.1 cu ft per 1,000 brick, before 15 to 25% waste.
@@ -45,7 +45,7 @@ QUIKRETE states that one 80 lb bag of Mason Mix lays up to 37 standard brick. "U
 
 - **Check the type first.** The standard Mason Mix formulation is Type S, and QUIKRETE lists other types as special request. If your drawings call for Type N, that bag is not automatically what you need.
 - **On a small wall, site mixing leaves most of the bag behind.** The 10 × 3 ft wall in Type N uses about a third of a bag of cement, so you carry home roughly two thirds more than you need, plus a part bag of lime and a separate sand purchase.
-- **On a long wall, the bag count becomes the problem.** The 50 × 6 ft wall takes 66 bags of 80 lb mix, over 5,000 lb to move and mix, against about 9 bags of cement and lime combined for Type N or Type S, plus bulk sand.
+- **On a long wall, the bag count becomes the problem.** The 50 × 6 ft wall takes 66 bags of 80 lb mix, over 5,000 lb to move and mix, against about 7 bags of cement and lime combined for Type N or Type S, plus bulk sand.
 
 Compare local prices for both before deciding; they change too much by region to quote here. For another wall size, use the [brick calculator](/brick-calculator/).
 

@@ -3,7 +3,7 @@ title: "Roof Pitch Factor Chart & Multiplier: Slopes from 1/12 to 18/12"
 description: "Complete roof pitch factor chart and multiplier table from 1/12 to 18/12. Convert footprint area to actual sloped roof area with hip and valley factors."
 published: 2026-10-23
 tool: roofing
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Roof area = footprint, overhangs included, × √(1 + (rise ÷ 12)²).** At 6/12 the multiplier is 1.118, so 1,176 sq ft of footprint is about 1,315 sq ft of roof.
@@ -98,4 +98,4 @@ The [roofing calculator](/roofing-calculator/) turns area into bundles, ridge ca
 
 ## Sources
 
-- [National Roofing Contractors Association (NRCA)](https://www.nrca.net/), NRCA. Steep-slope roof geometry, rise-over-run pitch definitions and area-factor calculations.
+- [National Roofing Contractors Association](https://www.nrca.net/). Trade association for roofing contractors. The figures on this page are our own arithmetic.

@@ -2,7 +2,7 @@
 title: "40 lb vs 60 lb vs 80 lb Concrete Bags: Yield and Cost"
 description: "How much concrete each bag size makes, how many bags fill a cubic yard, how to compare cost per cubic foot, and when 80 lb bags are worth the weight."
 published: 2026-10-26
-updated: 2026-12-11
+updated: 2026-12-21
 tool: concrete
 ---
 
@@ -73,7 +73,7 @@ For one post, three 60 lb bags are cheaper than three 80 lb ones because much of
 
 ## When a truck is cheaper
 
-Ready-mix is priced by the yard, usually with a short-load or delivery fee. The break-even is that fee divided by the difference between bag cost and truck price per yard:
+Ready-mix is priced by the yard, usually with a short-load or delivery fee. The table below assumes ready-mix at $175 per cubic yard plus a $100 fee, against 80 lb bags at $326 per yard. The break-even is that fee divided by the difference between bag cost and truck price per yard:
 
 <div class="table-wrap">
 <table>

@@ -2,7 +2,7 @@
 title: "Concrete for Solid Stairs: Cubic Yards and Bags by Number of Steps"
 description: "How much concrete a solid concrete staircase takes: the stacked-step formula, a table for 2 to 7 steps and a worked example in cubic yards and bags."
 published: 2026-11-17
-updated: 2026-12-11
+updated: 2026-12-21
 tool: stairs
 ---
 
@@ -17,6 +17,8 @@ Work in inches, divide by 1,728 for cubic feet and add 10% for an uneven base. F
 Treating each step as a thin wedge, a common shortcut, leaves most of this out.
 
 ## By number of steps
+
+These figures include the 10% allowance.
 
 <div class="table-wrap">
 <table>

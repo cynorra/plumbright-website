@@ -2,7 +2,7 @@
 title: "Stair Baluster Spacing: Code Rules and How Many Balusters You Need"
 description: "How to space balusters so no opening lets a 4-inch sphere through: the formula, a table for common rail lengths and a worked example."
 published: 2026-11-16
-updated: 2026-12-11
+updated: 2026-12-21
 tool: stairs
 ---
 
@@ -10,7 +10,7 @@ tool: stairs
 
 ## The 4 inch rule is about the gap
 
-The International Residential Code says a guard must not let a 4 in sphere pass through (R312.1.3). That is the clear opening, not the centre spacing. Aim for about 3 3/4 in so a small marking error does not fail inspection. At the triangle formed by tread, riser and bottom rail the code allows a 6 in sphere. Local editions differ, so confirm both.
+The International Residential Code says a guard must not let a 4 in sphere pass through (R312.1.3). That is the clear opening, not the centre spacing. Aim for about 3 3/4 in so a small marking error does not fail inspection. At the triangle formed by tread, riser and bottom rail the code allows a 6 in sphere, and along the open side of a stair the guard limit is relaxed to 4 3/8 in. Local editions differ, so confirm both.
 
 ## The steps
 
@@ -49,7 +49,7 @@ With 1 1/2 in balusters: (90 − 3.75) ÷ 5.25 = 16.43, so 17. The gap is (90 �
 
 ## Marking a sloped rail
 
-On a stair the gap is measured level, between plumb balusters. Use the level distance between posts as L, then divide the centre spacing by the cosine of the stair angle to mark along the rail:
+On a stair the gap is measured level, between plumb balusters. Use the level distance between posts as L, then divide the centre spacing by the cosine of the stair angle to mark along the rail. The table does this for centres of about 5.08 in:
 
 <div class="table-wrap"><table>
 <thead><tr><th>Stair (rise / run)</th><th>Angle</th><th>Mark along the rail every</th></tr></thead>

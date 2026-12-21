@@ -3,7 +3,7 @@ title: "Tile Waste Factor by Layout: Straight, Diagonal, Herringbone"
 description: "How much extra tile to buy for straight, offset, diagonal and herringbone layouts, why small rooms waste more, and how waste changes the box count."
 published: 2026-10-16
 tool: tile
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Allow 10% for straight or offset tile, 15% for diagonal and 20% for herringbone.** Add more for small rooms, many corners and very large tile.
@@ -113,4 +113,4 @@ This is a computer simulation of the cutting rules listed here, not a measuremen
 
 ## Sources
 
-- [Tile Council of North America (TCNA)](https://tcnatile.com/), TCNA. Layout planning guidance for grid, running-bond, diagonal and herringbone tile installations.
+- [Tile Council of North America](https://tcnatile.com/). Trade association for the tile industry. The figures on this page are our own arithmetic.

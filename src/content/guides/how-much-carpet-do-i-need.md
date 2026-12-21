@@ -3,7 +3,7 @@ title: "How Much Carpet Do I Need? Square Yards from a 12 ft Roll"
 description: "Room square feet divided by 9 gives square yards, but carpet is cut from 12 ft rolls, so you buy more. How to work out what you will pay for, with a chart."
 published: 2026-11-14
 tool: carpet
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Square feet ÷ 9 gives square yards of floor, but carpet comes off a roll, usually 12 ft wide, so you pay for full-width pieces plus trim.** A 12 × 15 ft room is 20 sq yd of floor and 20.67 to buy.
@@ -52,7 +52,7 @@ Allow about 19 in of carpet for each step with a 10 in tread and 7.5 in riser. T
 
 ## The rest of the job
 
-Pad is bought near room size, about 5% over: see [padding thickness and density](/guides/carpet-padding-thickness-and-density-rebond-guide/). Tack strip runs round the edge except at openings, about 51 ft for a 12 × 15 room with one door, and each doorway to a hard floor needs a transition.
+Pad is bought near room size, about 10% over: see [padding thickness and density](/guides/carpet-padding-thickness-and-density-rebond-guide/). Tack strip runs round the edge except at openings, about 51 ft for a 12 × 15 room with one door, and each doorway to a hard floor needs a transition.
 
 ## Reading a quote
 
@@ -80,4 +80,4 @@ Order the underlay (pad) to match the room's actual net area rather than the gro
 
 ## Sources
 
-- [Carpet and Rug Institute (CRI)](https://carpet-rug.org/), CRI. Residential carpet installation standard covering roll widths, pile direction and cushion specifications.
+- [Carpet and Rug Institute](https://carpet-rug.org/). Trade association for carpet. The figures on this page are our own arithmetic.

@@ -2,7 +2,7 @@
 title: "Stair Rise and Run: Code Limits and Comfortable Dimensions"
 description: "The IRC allows risers up to 7 3/4 in and treads down to 10 in, but comfortable stairs sit nearer 7 in by 11 in. Rules of thumb, a chart and an example."
 published: 2026-10-22
-updated: 2026-12-11
+updated: 2026-12-21
 tool: stairs
 ---
 
@@ -47,7 +47,7 @@ Your local code may differ, so confirm these before cutting a stringer.
 
 ## A quick comfort check
 
-Add twice the riser to the tread. A result of about 24 to 25 in matches a normal stride. Here is what that produces:
+Add twice the riser to the tread. A result of about 24 to 25 in matches a normal stride. Every pair below gives 2R + T = 25 in. The table adds two other rules of thumb some builders use, R + T of about 17 to 18 and R × T of about 70 to 78:
 
 <div class="table-wrap">
 <table>

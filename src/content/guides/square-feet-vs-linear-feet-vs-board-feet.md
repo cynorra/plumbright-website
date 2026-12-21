@@ -2,7 +2,7 @@
 title: "Square Feet vs Linear Feet vs Board Feet: What Each Measures"
 description: "Square feet measure area, linear feet measure length and board feet measure lumber volume. How to convert between them, with charts for boards and lumber."
 published: 2026-10-24
-updated: 2026-12-11
+updated: 2026-12-21
 tool: area
 ---
 
@@ -105,4 +105,4 @@ Rooms that are not rectangles are covered in [measuring an L-shaped room](/guide
 
 ## Sources
 
-- [American Lumber Standard Committee (ALSC)](https://www.alsc.org/), ALSC. Voluntary Product Standard PS 20 governing nominal vs. dressed softwood lumber dimensions and board-foot measurement.
+- [American Lumber Standard Committee](https://www.alsc.org/). The body behind the PS 20 softwood lumber size standard. The figures on this page are our own arithmetic.

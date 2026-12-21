@@ -2,7 +2,7 @@
 title: "Flooring Waste Factor: 5%, 10% or 15%?"
 description: "How much extra laminate, vinyl plank or wood flooring to buy. We modeled cutting waste row by row to show when 5% is enough and when you need 15%."
 published: 2026-10-28
-updated: 2026-12-11
+updated: 2026-12-21
 tool: flooring
 ---
 
@@ -119,4 +119,4 @@ This is a computer simulation of the cutting rules listed here, not a measuremen
 
 ## Sources
 
-- [National Wood Flooring Association (NWFA)](https://nwfa.org/), NWFA. Industry installation guidelines covering straight, diagonal and herringbone cutting allowances.
+- [National Wood Flooring Association](https://nwfa.org/). Trade association for wood flooring. The figures on this page are our own arithmetic.

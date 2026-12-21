@@ -2,7 +2,7 @@
 title: "How Much Grout Do You Need? Pounds per 100 Sq Ft by Tile Size"
 description: "Grout depends on tile size, joint width and thickness. The formula, a chart in pounds per 100 sq ft, and why small tiles and wide joints take more grout."
 published: 2026-11-05
-updated: 2026-12-11
+updated: 2026-12-21
 tool: tile
 ---
 
@@ -84,5 +84,5 @@ Check that the thinset has cured for the time on its label, and rake out any mor
 
 ## Sources
 
-- [Tile Council of North America (TCNA)](https://tcnatile.com/), TCNA. Sanded vs. unsanded grout selection by joint width and tile edge profile.
-- [Custom Building Products](https://www.custombuildingproducts.com/), Custom Building Products. Reference manufacturer grout coverage charts by tile dimension and joint thickness.
+- [Tile Council of North America](https://tcnatile.com/). Trade association for the tile industry. The figures on this page are our own arithmetic.
+- [Custom Building Products](https://www.custombuildingproducts.com/). A grout maker; see the coverage chart for your product. The figures on this page are our own arithmetic.

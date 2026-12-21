@@ -2,11 +2,11 @@
 title: "Concrete Footing Depth and Width: Frost Line and Load Sizing"
 description: "How to size a concrete footing from the post load and soil bearing capacity, how deep to dig below the frost line, and how much concrete it takes."
 published: 2026-10-29
-updated: 2026-12-11
+updated: 2026-12-21
 tool: concrete
 ---
 
-**Footing area = load on the post ÷ soil bearing capacity. Depth comes from local frost depth, and the International Residential Code (R403.1.4) sets a minimum of 12 in below finished grade.** The footing must sit on undisturbed soil.
+**Footing area = load on the post ÷ soil bearing capacity. Depth comes from local frost depth, and the International Residential Code (R403.1.4) sets a minimum of 12 in below the undisturbed ground surface.** The footing must sit on undisturbed soil.
 
 ## Size by load and soil
 
@@ -23,7 +23,7 @@ tool: concrete
 </tr>
 </thead>
 <tbody>
-<tr><td>1,500 lbs</td><td>12 in square</td><td>12 in square</td><td>10 in square</td><td>6 inches</td><td>1 bags</td></tr>
+<tr><td>1,500 lbs</td><td>12 in square</td><td>12 in square</td><td>10 in square</td><td>6 inches</td><td>1 bag</td></tr>
 <tr><td>3,000 lbs</td><td>18 in square</td><td>16 in square</td><td>12 in square</td><td>8 inches</td><td>3 bags</td></tr>
 <tr><td>4,500 lbs</td><td>22 in square</td><td>18 in square</td><td>16 in square</td><td>8 inches</td><td>4 bags</td></tr>
 <tr><td>6,000 lbs</td><td>24 in square</td><td>22 in square</td><td>18 in square</td><td>10 inches</td><td>6 bags</td></tr>

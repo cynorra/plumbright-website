@@ -3,7 +3,7 @@ title: "4x8 vs 4x12 Drywall Sheets: Fewer Seams or Easier Handling?"
 description: "4x12 drywall cuts down on butt joints, the hardest seams to finish. 4x8 sheets are lighter and fit up stairs. Seam counts by wall length and how to choose."
 published: 2026-11-07
 tool: drywall
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Choose 4 × 12 board when you have help and can get it indoors: fewer butt joints, less finishing. Choose 4 × 8 when working alone, going up stairs or fitting small rooms.**
@@ -24,7 +24,7 @@ Long edges are tapered and take tape flush. Cut ends and short ends are flat, so
 <tr><td>20 ft</td><td>3 · 2 butt joints</td><td>2 · 1 butt joint</td></tr>
 <tr><td>24 ft</td><td>3 · 2 butt joints</td><td>2 · 1 butt joint</td></tr>
 </tbody>
-<caption>Per course, with no reuse of offcuts. An 8 ft wall has two courses, so double these for the whole wall.</caption>
+<caption>Per course, with no reuse of offcuts. A wall 8 ft high has two courses, so double these for the whole wall.</caption>
 </table>
 </div>
 

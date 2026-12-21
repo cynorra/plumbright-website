@@ -2,7 +2,7 @@
 title: "Drywall Joint Compound Per Sheet: Gallons and Pails to Buy"
 description: "How much joint compound a drywall sheet needs: about 0.29 gallon per 4x8 sheet, how to turn that into pails, and why finish level and seams change it."
 published: 2026-12-06
-updated: 2026-12-11
+updated: 2026-12-21
 tool: "drywall"
 ---
 
@@ -71,7 +71,6 @@ Premixed compound has to dry right through before the next coat; a coat that sti
 
 After the first room, divide the gallons you used by the square feet you finished. That number reflects your product, finish level and hand, and is a better guide for the next room than any published average.
 
-## Storage over a long job
 
 Write the opening date on the lid, and use the oldest pail first.
 

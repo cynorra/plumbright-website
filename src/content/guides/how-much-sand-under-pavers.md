@@ -2,7 +2,7 @@
 title: "How Much Sand Do You Need Under Pavers?"
 description: "Pavers sit on a 1 inch layer of bedding sand over a compacted gravel base. How much sand and base to order for a patio, by size, in yards, tons and bags."
 published: 2026-10-30
-updated: 2026-12-11
+updated: 2026-12-21
 tool: gravel
 ---
 
@@ -78,7 +78,7 @@ Bags suit repairs and short walkways. For the example above they mean carrying a
 
 ## Base depth and joint sand
 
-An installation guide from Landscape Management suggests about 3 to 4 in of compacted base for foot traffic, 4 to 5 in for cars and 6 to 8 in for heavy vehicles, and many installers go deeper on clay or freezing ground. After laying, sweep joint sand into the gaps. Polymeric sand sets when wetted; follow the bag for coverage and watering, since both depend on the joint width.
+A common planning range is 3 to 4 in of compacted base for foot traffic, 4 to 5 in for cars and 6 to 8 in for heavy vehicles. Many installers go deeper on clay or freezing ground. After laying, sweep joint sand into the gaps. Polymeric sand sets when wetted; follow the bag for coverage and watering, since both depend on the joint width.
 
 Fit edge restraint, keep a slight fall away from the house and call 811 before you dig. The [gravel calculator](/gravel-calculator/) handles other depths. Its sand preset adds 10%, so it shows a little more than the table here.
 

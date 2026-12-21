@@ -3,7 +3,7 @@ title: "Fence Post Spacing: 6 or 8 Feet Apart?"
 description: "Wood fence posts usually go 8 ft apart to match 8 ft rails; 6 ft is stiffer for heavy or windy fences. What each costs in posts, rails and concrete."
 published: 2026-11-17
 tool: fence
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Wood fences usually have posts 8 ft apart on centre, matching 8 ft rails. Go to 6 ft for heavy boards, tall or windy fences, soft ground or 6 ft panels.**
@@ -75,5 +75,5 @@ Confirm where the boundary is before setting a post, from a survey if there is d
 
 ## Sources
 
-- [AWPA Use Category System (UC4A Ground Contact)](https://awpa.com/info/technical/use-category-system), American Wood Protection Association. Preservative retention standard for wood posts set in soil or concrete.
-- [Southern Pine Council](https://www.southernpine.com/), Southern Forest Products Association. Dimensional lumber grades and outdoor structural use tables.
+- [AWPA residential use category guide](https://awpa.com/images/standards/ResidentialInfographic2021.pdf), American Wood Protection Association. Which treatment class to buy for posts in the ground.
+- [Southern Pine](https://www.southernpine.com/). Trade body for southern pine lumber. The figures on this page are our own arithmetic.

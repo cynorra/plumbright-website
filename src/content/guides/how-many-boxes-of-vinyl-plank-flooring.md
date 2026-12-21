@@ -3,7 +3,7 @@ title: "How Many Boxes of Vinyl Plank Flooring Do I Need?"
 description: "Work out boxes of vinyl plank flooring from your square footage and the coverage on the box, with a chart for common box sizes and a worked example."
 published: 2026-10-17
 tool: flooring
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Divide the floor area plus waste by the square feet printed on one box, and round up.** A 200 sq ft room with 23.64 sq ft boxes: 220 ÷ 23.64 = 9.3, so 10 boxes.
@@ -85,4 +85,4 @@ Write the final count on the box lid with the room name, so a leftover box can b
 
 ## Sources
 
-- [Resilient Floor Covering Institute (RFCI)](https://rfci.com/), RFCI. Recommended installation practices, acclimation and carton-lot matching for luxury vinyl plank.
+- [Resilient Floor Covering Institute](https://rfci.com/). Trade association for vinyl and other resilient flooring. The figures on this page are our own arithmetic.

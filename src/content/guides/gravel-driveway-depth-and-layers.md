@@ -3,7 +3,7 @@ title: "Gravel Driveway Depth and Layers: How Much Stone to Order"
 description: "A durable gravel driveway is built in layers 8 to 12 inches deep in total. Layers, tons of stone per layer for common driveway sizes, and how to stop ruts."
 published: 2026-11-06
 tool: gravel
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **A new gravel driveway is usually 8 to 12 inches deep, built in three compacted layers: large crushed stone, then #57 stone, then crusher run or another dense-graded top that packs hard.**
@@ -66,7 +66,7 @@ Taking 2 in off the depth or 2 ft off the width of a 12 ft lane saves the same 9
 
 ## Building it
 
-Strip all topsoil, grade the subgrade and compact it. Shape a crown of about 1/4 in per foot from the centre to each edge so water leaves sideways. Where water crosses the line of the drive, plan a ditch or culvert before the stone arrives. Compact each layer before the next goes on.
+Strip all topsoil, grade the subgrade and compact it. Shape a crown of about 1/2 in per foot from the centre to each edge so water leaves sideways. Unpaved surfaces need two to three times the cross slope of pavement. Where water crosses the line of the drive, plan a ditch or culvert before the stone arrives. Compact each layer before the next goes on.
 
 Avoid pea gravel and river rock for the driving surface. Rounded stones roll under tyres; angular stone with fines locks together.
 
@@ -87,3 +87,4 @@ On soft clay or low ground that stays damp after rain, lay a woven or non-woven 
 ## Sources
 
 - [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.
+- [Penn State Center for Dirt and Gravel Road Studies: crown and cross slope](https://cdgrsdev.vmhost.psu.edu/wp-content/uploads/2022/06/TB_Crown_and_Cross_Slope.pdf), Penn State. A 4 to 6% cross slope for unpaved road surfaces.

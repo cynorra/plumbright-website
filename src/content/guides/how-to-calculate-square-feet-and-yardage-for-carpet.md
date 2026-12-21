@@ -2,7 +2,7 @@
 title: "Calculate Carpet Square Feet & Yardage: Full Formula Guide"
 description: "Convert room square feet to square yards, then add what the roll width and trim cost you. A chart for 12 ft and 15 ft rolls and a worked L-shaped room."
 published: 2026-11-06
-updated: 2026-12-11
+updated: 2026-12-21
 tool: carpet
 ---
 
@@ -75,4 +75,4 @@ Write the final plan on a sketch with each piece's size and pile direction, and 
 
 ## Sources
 
-- [Carpet and Rug Institute (CRI)](https://carpet-rug.org/), CRI. Standard square-yard conversion and broadloom roll planning practices.
+- [Carpet and Rug Institute](https://carpet-rug.org/). Trade association for carpet. The figures on this page are our own arithmetic.

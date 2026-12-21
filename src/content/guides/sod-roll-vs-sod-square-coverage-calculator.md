@@ -2,7 +2,7 @@
 title: "Sod Calculator: Square Feet to Rolls and Pallets"
 description: "How much sod to order: measure the lawn, add waste, then divide by the size of a roll, slab or pallet. Includes a worked 2,500 sq ft example."
 published: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-21
 tool: area
 ---
 
@@ -64,5 +64,5 @@ Plan the delivery for the day you will lay the sod, since it keeps best when it 
 
 ## Sources
 
-- [University of Nebraska–Lincoln: establishing a lawn from sod](https://turf.unl.edu/sites/unl.edu.ianr.agronomy-horticulture.turf/files/media/file/Establishing-lawn-fromsod2012m.pdf), UNL Turfgrass. Site preparation, tight seams and watering after laying.
+- [Purdue University: establishing a lawn from sod](https://www.purdue.edu/hla/sites/master-gardener/mglinks/establishing-a-lawn-from-sod/), Purdue Extension Master Gardener. Further reading on site preparation and laying.
 - [Mississippi State University Extension: sod installation and maintenance](https://extension.msstate.edu/publications/sod-installation-and-maintenance), MSU Extension. Staggering ends and installation steps.

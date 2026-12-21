@@ -3,7 +3,7 @@ title: "How Many Tiles in a Box? Coverage by Tile Size"
 description: "Tiles per box vary by brand, but the label gives pieces and square feet. Convert between them and see per-tile coverage by size, with and without grout."
 published: 2026-10-27
 tool: tile
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **There is no standard box. The label gives both the number of pieces and the square feet they cover, and those are the figures to plan with.**
@@ -81,7 +81,7 @@ For 85 sq ft of 12 × 24 with 1/8 in joints and 10% extra: counting pieces gives
 </table>
 </div>
 
-Prices are examples. The comparison can flip: large tile asks for a flatter floor, which may mean extra preparation, and rooms full of small cuts waste more of it.
+The comparison can flip: large tile asks for a flatter floor, which may mean extra preparation, and rooms full of small cuts waste more of it.
 
 ## Before you leave the store
 
@@ -97,4 +97,4 @@ How much extra to allow depends on the layout: see [tile waste factor](/guides/t
 
 ## Sources
 
-- [Tile Council of North America (TCNA)](https://tcnatile.com/), TCNA. Industry reference for nominal vs. actual tile sizing, calibre ratings and grout joint allowances.
+- [Tile Council of North America](https://tcnatile.com/). Trade association for the tile industry. The figures on this page are our own arithmetic.

@@ -2,7 +2,7 @@
 title: "Drip Edge Calculator: How Many 10 ft Pieces for Eaves and Rakes"
 description: "How many 10-foot drip edge pieces your roof needs: measure eaves and rakes, allow for the lap at each joint, add 10% waste and round up."
 published: 2026-11-07
-updated: 2026-12-11
+updated: 2026-12-21
 tool: roofing
 ---
 
@@ -36,6 +36,23 @@ Eaves are the level lower edges. Rakes are the sloped gable edges, longer than t
 ## Example
 
 Two 40 ft eaves make 80 ft. Four rake edges, each 12.5 × 1.118 = 13.98 ft, add 55.9. The 135.9 ft total ÷ 9.75 is 13.94, and with 10% that is 15.33, so 16.
+
+## Common gable roofs
+
+For a plain gable at 6/12, with the footprint measured to the edge of the overhangs:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Footprint (ridge length × width)</th><th>Eaves</th><th>Rakes</th><th>10 ft pieces</th></tr></thead>
+<tbody>
+<tr><td>30 × 24 ft</td><td>60 ft</td><td>53.7 ft</td><td>13</td></tr>
+<tr><td>40 × 25 ft</td><td>80 ft</td><td>55.9 ft</td><td>16</td></tr>
+<tr><td>50 × 30 ft</td><td>100 ft</td><td>67.1 ft</td><td>19</td></tr>
+<tr><td>60 × 32 ft</td><td>120 ft</td><td>71.6 ft</td><td>22</td></tr>
+</tbody>
+<caption>3 in laps and 10% extra. Porches, dormers and offcuts that cannot be reused add to the count.</caption>
+</table>
+</div>
 
 ## Run by run is safer
 
@@ -80,11 +97,9 @@ Note the run lengths on a roof sketch and keep it with the receipt, so a damaged
 
 Choose a calm, dry day. Long thin metal catches wind and bends easily.
 
-## Underlayment order and corner laps
+## Corners
 
-Eaves and rakes do not layer the same way. Along the eaves, install the drip edge directly on the roof deck first and run the underlayment or ice-and-water shield over the top flange so wind-driven water sheds into the gutter instead of behind the fascia. Up the rakes, reverse the order: lay the underlayment first and set the drip edge on top of it so water cannot sneak under the metal edge.
-
-Overlap each ten-foot stick by at least 2 inches, keeping the uphill piece lapped over the downhill piece along rakes. At the lower corner where an eave meets a rake, snip the back flange and fold the face cleanly around the corner rather than leaving an open gap that lets insects and blowing rain behind the fascia board.
+Where an eave meets a rake, snip the back flange and fold the face around the corner so no gap is left behind the fascia.
 
 ## Sources
 

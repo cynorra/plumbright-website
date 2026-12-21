@@ -2,7 +2,7 @@
 title: "How Many Bricks per Square Foot? Modular, Queen and King"
 description: "About 6.75 modular bricks cover a square foot of wall with 3/8 inch joints. Bricks per sq ft for common sizes, the math behind it and wall examples."
 published: 2026-11-12
-updated: 2026-12-11
+updated: 2026-12-21
 tool: brick
 ---
 
@@ -23,7 +23,7 @@ tool: brick
 </table>
 </div>
 
-A modular face with its joints is 8 × 2 5/8 in, 21 sq in, which works out to 6.86 per square foot; estimating tables use 6.75.
+A modular face with its joints is 8 × 2 2/3 in (three courses make 8 in), which is 21 1/3 sq in, and 144 ÷ 21 1/3 = 6.75.
 
 ## Common walls
 

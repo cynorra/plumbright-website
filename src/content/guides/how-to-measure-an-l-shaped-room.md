@@ -2,7 +2,7 @@
 title: "How to Measure an L-Shaped Room (and Other Odd Shapes)"
 description: "Measure the square footage of L-shaped and irregular rooms by splitting them into rectangles, with diagrams, formulas for odd shapes and a worked example."
 published: 2026-10-13
-updated: 2026-12-11
+updated: 2026-12-21
 tool: tile
 ---
 
@@ -104,4 +104,4 @@ Photograph the finished sketch with the date. It settles questions when a second
 
 ## Sources
 
-- [ANSI Z765 Square Footage Method](https://www.homeinnovation.com/), Home Innovation Research Labs. Standard residential area measurement conventions for irregular floor plans.
+- [Home Innovation Research Labs](https://www.homeinnovation.com/). Publisher of work on ANSI Z765, which covers finished house area rather than flooring takeoffs. The figures on this page are our own arithmetic.

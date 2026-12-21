@@ -3,7 +3,7 @@ title: "Thinset Mortar Coverage per Bag: Trowel Notch Sizing Rules"
 description: "A 50 lb bag of thinset covers about 34 to 95 sq ft depending on the trowel notch. Coverage figures, bag counts and a kitchen floor example."
 published: 2026-11-09
 tool: tile
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **A 50 lb bag of thinset covers roughly 85 to 95 sq ft with a 1/4 in square-notch trowel, 60 to 67 sq ft with a 1/4 × 3/8 in notch, and 34 to 38 sq ft with a large 3/4 × 9/16 × 3/8 in U-notch.** These are one manufacturer's estimating figures; use the chart on the bag you buy.
@@ -35,6 +35,24 @@ Add 10% to the floor area, divide by the **low** end of the coverage range and r
 </tbody>
 </table></div>
 
+## How far whole bags go
+
+Working the other way helps at the store: the largest floor a given number of 50 lb bags covers, at the low end of each range with 10% kept back.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Bags</th><th>1/4 × 1/4 in</th><th>1/4 × 3/8 in</th><th>Large U-notch</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>77 sq ft</td><td>54 sq ft</td><td>30 sq ft</td></tr>
+<tr><td>2</td><td>154 sq ft</td><td>109 sq ft</td><td>61 sq ft</td></tr>
+<tr><td>3</td><td>231 sq ft</td><td>163 sq ft</td><td>92 sq ft</td></tr>
+<tr><td>4</td><td>309 sq ft</td><td>218 sq ft</td><td>123 sq ft</td></tr>
+<tr><td>6</td><td>463 sq ft</td><td>327 sq ft</td><td>185 sq ft</td></tr>
+</tbody>
+<caption>If your floor is close to a limit, buy the next bag and return it unopened if the store allows.</caption>
+</table>
+</div>
+
 ## Worked example: a 150 sq ft kitchen in 12 × 24 tile
 
 Large tile calls for a large-format mortar and a U-notch. Area with waste is 165 sq ft. At 34 sq ft per bag that is 4.85, so **5 bags**. If the tile backs are deeply textured or you back-trowel each piece, buy a **sixth**. The manufacturer says to estimate that extra from the pattern and depth of the tile's underside.
@@ -59,11 +77,9 @@ Match the mortar to the tile and the base. Large porcelain, glass, stone, heated
 
 For the tile itself, see [how many tiles are in a box](/guides/how-many-tiles-in-a-box/) and the [tile waste factor guide](/guides/tile-waste-factor-by-layout/), or run the [tile calculator](/tile-calculator/). Grout is a separate order: see [how much grout you need](/guides/how-much-grout-do-i-need/).
 
-## Mixing, slaking and checking coverage
+## Mixing
 
-Thinset coverage drops quickly if the mortar is mixed too stiff or allowed to skin over in the bucket. Measure clean water to the exact range printed on the bag, mix at low speed so you do not whip air into the paste, and let the batch slake (rest) for 5 to 10 minutes before a brief final remix. Never add extra water after the mortar begins to stiffen in the bucket—re-tempering weakens the bond and causes hollow spots later.
-
-Comb ridges in one straight direction rather than swirling them, then press the tile in and slide it slightly perpendicular to the ridges to collapse the air channels. Lift an occasional tile as you work to confirm at least 80% mortar transfer in dry rooms and 95% in showers or exterior areas; if the ridges are still visible on the back, step up one notch size or back-butter each tile.
+Measure clean water to the range printed on the bag, mix at low speed so you do not whip air into the paste, and let the batch rest for the slake time on the label before a short remix. Do not add water once the mortar starts to stiffen.
 
 ## Sources
 

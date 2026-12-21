@@ -2,7 +2,7 @@
 title: "Roofing Underlayment Rolls per Square: Felt vs Synthetic"
 description: "How many rolls of 15 lb felt, 30 lb felt or synthetic underlayment you need: coverage after laps, rolls per square, waste and a worked 28 x 40 ft roof."
 published: 2026-11-11
-updated: 2026-12-11
+updated: 2026-12-21
 tool: roofing
 ---
 
@@ -72,13 +72,11 @@ Count whole rolls and think about what happens if you run short with the roof op
 
 Check the roll size, the required lap for your slope, the fastener type, the exposure limit and whether the product is listed to the standard your code names.
 
-## Valleys, eaves and low-slope zones
+## Valleys, eaves and ice barrier
 
-Standard felt or synthetic rolls are rarely the only barrier on a roof. In cold climates with a history of ice dams, building codes require a self-adhering ice-and-water membrane along the eaves extending at least 24 inches inside the warm exterior wall line, plus full-width strips down every valley and around skylights or chimneys. Because ice-and-water rolls cover roughly 200 square feet (2 squares) per roll, subtract those areas only if you are tight on budget—most roofers still keep a spare synthetic roll on hand for ridges and starter courses.
-
-On low-slope roofs between 2:12 and 4:12 pitch, code requires double-layer underlayment with wider overlaps, which effectively doubles the number of rolls needed compared with a standard steep roof.
+Where ice damming is a known problem, the code calls for an ice barrier from the eave edge to at least 24 in inside the exterior wall line (R905.1.2). Many shingle makers also ask for self-adhering membrane in valleys and around skylights and chimneys. It is sold in its own rolls, so measure those areas and order them separately.
 
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.1.1 sets the underlayment lap and application rules; local adoption and amendments vary.
-- [National Roofing Contractors Association](https://www.nrca.net/), NRCA. Industry guidance on roofing assemblies; follow the installation instructions printed on the underlayment you buy.
+- [National Roofing Contractors Association](https://www.nrca.net/). Trade association for roofing contractors. The figures on this page are our own arithmetic.

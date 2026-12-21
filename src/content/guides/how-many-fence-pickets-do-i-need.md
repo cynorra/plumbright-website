@@ -3,7 +3,7 @@ title: "How Many Fence Pickets Do I Need? Count per Section and per Foot"
 description: "Divide the fence length in inches by picket width plus gap. Picket counts per 6 and 8 ft section for 1×4 and 1×6 boards, with a full-fence example."
 published: 2026-11-11
 tool: fence
-updated: 2026-12-11
+updated: 2026-12-21
 ---
 
 **Pickets = fence length in inches ÷ (picket width + gap).** A solid 8 ft section of 1×6 boards, really 5.5 in wide, takes 18. A 100 ft run takes about 219, before roughly 5% for bad boards.
@@ -82,4 +82,4 @@ Keep the stack flat, off the ground and shaded until you fix them, or boards wil
 
 ## Sources
 
-- [American Fence Association](https://www.americanfenceassociation.com/), AFA. Industry standards for residential wood picket layout, board-on-board overlap and post bays.
+- [American Fence Association](https://www.americanfenceassociation.com/). Trade association for fence contractors. The figures on this page are our own arithmetic.
