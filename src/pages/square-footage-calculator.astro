@@ -3,6 +3,7 @@ import { pageDates } from "../page-dates.js";
 import ToolLayout from "../layouts/ToolLayout.astro";
 import AreaCalculator from "../components/calculators/AreaCalculator.tsx";
 import { shapeArea, totalArea, convertArea, SQM_PER_SQFT, SQFT_PER_ACRE } from "../lib/calc/area.js";
+import { flooringWaste } from "../lib/calc/flooring.js";
 import { fmt } from "../lib/calc/util.js";
 
 const d = pageDates("/square-footage-calculator/");
@@ -17,6 +18,21 @@ const withIsland = totalArea([
 ]);
 const circle12 = shapeArea("circle", 12);
 const bay = shapeArea("trapezoid", 8, 5, 2);
+// Heron's formula: area of a triangle from its three sides.
+const heron = (a, b, c) => {
+  const s = (a + b + c) / 2;
+  return Math.sqrt(s * (s - a) * (s - b) * (s - c));
+};
+const half1 = heron(14, 12, 18.5);
+const half2 = heron(13.5, 12.5, 18.5);
+const inches = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+const order = [
+  { job: "Straight flooring, simple room", pct: flooringWaste("straight") },
+  { job: "Straight flooring, many corners", pct: flooringWaste("straight", true) },
+  { job: "Diagonal flooring", pct: flooringWaste("diagonal") },
+  { job: "Herringbone flooring", pct: flooringWaste("herringbone") },
+];
+const floor168 = 14 * 12;
 ---
 <ToolLayout
   tool="area"
@@ -34,6 +50,7 @@ const bay = shapeArea("trapezoid", 8, 5, 2);
   sources={[
     { label: "NIST Guide to the SI, Appendix B: conversion factors (foot, square foot, acre)", href: "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8" },
     { label: "How to measure an L-shaped room", href: "/guides/how-to-measure-an-l-shaped-room/" },
+    { label: "Fannie Mae Selling Guide B4-1.3-05: living area measured to ANSI Z765", href: "https://www.fanniemae.com/content/guide/selling/b4/1.3/05.html" },
     { label: "Methodology: formulas and rounding", href: "/methodology/" },
   ]}
 >
@@ -42,6 +59,14 @@ const bay = shapeArea("trapezoid", 8, 5, 2);
   <h2>How to use the square footage calculator</h2>
   <p>Pick a shape and enter its sizes in feet. For a room that isn't a plain rectangle, split it into simple shapes and use <strong>Add another area</strong> for each one. To take something out, such as a kitchen island you won't floor under or a fireplace hearth, add it as a separate area and switch on <strong>Subtract this area</strong>.</p>
   <p>Measurements in feet and inches need converting first: divide the inches by 12. 10 ft 6 in is 10.5 ft, and 10 ft 9 in is 10.75 ft.</p>
+
+  <p>Every inch as a decimal foot, rounded to two places:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Inches</th>{inches.map((i) => <th class="num">{i}</th>)}</tr></thead>
+      <tbody><tr><td>Feet</td>{inches.map((i) => <td class="num">{(i / 12).toFixed(2)}</td>)}</tr></tbody>
+    </table>
+  </div>
 
   <h2>Square footage formulas by shape</h2>
   <div class="table-wrap">
@@ -59,6 +84,22 @@ const bay = shapeArea("trapezoid", 8, 5, 2);
 
   <h2>Worked example: an L-shaped living room</h2>
   <p>The main part of the room is 14 × 12 ft. A dining nook 8 ft wide sticks out 6 ft on one side.</p>
+  <figure class="my-6">
+  <svg viewBox="0 0 360 230" role="img" aria-labelledby="lshape-t" class="w-full max-w-md">
+    <title id="lshape-t">L-shaped room split into a 14 by 12 foot rectangle and a nook 8 feet wide and 6 feet deep</title>
+    <rect x="30" y="20" width="210" height="180" fill="none" stroke="var(--foreground)" />
+    <rect x="240" y="80" width="90" height="120" fill="var(--muted)" stroke="var(--foreground)" />
+    <text x="135" y="105" font-size="12" text-anchor="middle" fill="var(--foreground)">A: 14 × 12</text>
+    <text x="135" y="122" font-size="12" text-anchor="middle" fill="var(--foreground)">168 sq ft</text>
+    <text x="285" y="135" font-size="12" text-anchor="middle" fill="var(--foreground)">B: 6 × 8</text>
+    <text x="285" y="152" font-size="12" text-anchor="middle" fill="var(--foreground)">48 sq ft</text>
+    <text x="135" y="218" font-size="12" text-anchor="middle" fill="var(--foreground)">14 ft</text>
+    <text x="285" y="218" font-size="12" text-anchor="middle" fill="var(--foreground)">6 ft</text>
+    <text x="18" y="110" font-size="12" text-anchor="middle" transform="rotate(-90 18 110)" fill="var(--foreground)">12 ft</text>
+    <text x="345" y="140" transform="rotate(-90 345 140)" font-size="12" text-anchor="middle" fill="var(--foreground)">8 ft</text>
+  </svg>
+  <figcaption class="text-sm text-muted-foreground mt-2">Two rectangles that touch and do not overlap. The shaded one is the nook.</figcaption>
+  </figure>
   <ol>
     <li>Main rectangle: 14 × 12 = <strong>168 sq ft</strong>.</li>
     <li>Nook: 8 × 6 = <strong>48 sq ft</strong>.</li>
@@ -66,6 +107,38 @@ const bay = shapeArea("trapezoid", 8, 5, 2);
   </ol>
   <p>Split along any line you like: the total is the same as long as the pieces don't overlap. Our <a href="/guides/how-to-measure-an-l-shaped-room/">L-shaped room guide</a> shows both ways with a drawing.</p>
   <p>With a cut-out: a 16 × 13 ft kitchen with a 6 × 3 ft island you won't tile under is 208 − 18 = <strong>{fmt(withIsland.sqft)} sq ft</strong>.</p>
+
+  <h2>Rooms that are not square</h2>
+  <p>To test a corner, mark 3 ft along one wall and 4 ft along the other. If the distance between the marks is 5 ft, the corner is square. If it is not, length × width is only an estimate.</p>
+  <p>For a four-sided room that is clearly out of square, measure one diagonal as well. It splits the floor into two triangles.</p>
+  <figure class="my-6">
+  <svg viewBox="0 0 320 240" role="img" aria-labelledby="quad-t" class="w-full max-w-md">
+    <title id="quad-t">Out-of-square four-sided room split by one diagonal into two triangles</title>
+    <polygon points="30,30 270,42 282,205 38,215" fill="none" stroke="var(--foreground)" />
+    <line x1="30" y1="30" x2="282" y2="205" stroke="var(--foreground)" stroke-dasharray="6 4" />
+    <text x="150" y="26" font-size="12" text-anchor="middle" fill="var(--foreground)">14 ft</text>
+    <text x="290" y="125" font-size="12" text-anchor="start" fill="var(--foreground)">12 ft</text>
+    <text x="160" y="232" font-size="12" text-anchor="middle" fill="var(--foreground)">13.5 ft</text>
+    <text x="20" y="125" transform="rotate(-90 20 125)" font-size="12" text-anchor="middle" fill="var(--foreground)">12.5 ft</text>
+    <text x="170" y="108" font-size="12" text-anchor="start" fill="var(--foreground)">18.5 ft</text>
+  </svg>
+  <figcaption class="text-sm text-muted-foreground mt-2">Measure the four walls and one diagonal. Each half is then a triangle with three known sides.</figcaption>
+  </figure>
+  <p>For a triangle with sides a, b and c, take s = (a + b + c) ÷ 2. The area is the square root of s × (s − a) × (s − b) × (s − c). This is Heron's formula.</p>
+  <p>Here the first half (14, 12 and 18.5 ft) is {fmt(half1)} sq ft and the second (13.5, 12.5 and 18.5 ft) is {fmt(half2)} sq ft, for a total of <strong>{fmt(half1 + half2)} sq ft</strong>.</p>
+
+  <h2>From square feet to what you order</h2>
+  <p>Square footage is the floor's size, not the amount to buy. Cuts and damaged pieces come on top. For a {floor168} sq ft floor, using the allowances in our <a href="/flooring-calculator/">flooring calculator</a>:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Job</th><th>Waste allowance</th><th>Order at least</th></tr></thead>
+      <tbody>
+        {order.map((o) => <tr><td>{o.job}</td><td class="num">{o.pct}%</td><td class="num">{Math.ceil(floor168 * (1 + o.pct / 100))} sq ft</td></tr>)}
+      </tbody>
+      <caption>Then round up to whole boxes.</caption>
+    </table>
+  </div>
+  <p>Paint and drywall cover walls, so floor area is the wrong number for them: use the <a href="/paint-calculator/">paint</a> or <a href="/drywall-calculator/">drywall calculator</a>. For loose material, multiply square feet by depth in inches, divide by 12 to get cubic feet, then by 27 for cubic yards. 100 sq ft at 3 in deep is {(100 * 3 / 12 / 27).toFixed(2)} cubic yards; see the <a href="/mulch-calculator/">mulch</a>, <a href="/gravel-calculator/">gravel</a> and <a href="/concrete-calculator/">concrete</a> calculators.</p>
 
   <h2>Common room sizes in square feet</h2>
   <div class="table-wrap">
@@ -94,5 +167,5 @@ const bay = shapeArea("trapezoid", 8, 5, 2);
   <h3>Is square footage the same as linear feet?</h3>
   <p>No. Linear feet measure length only, like baseboard or a board. Square feet measure a surface. You need both: square feet for the floor, linear feet for the trim around it.</p>
   <h3>Does a home's listed square footage include the walls?</h3>
-  <p>Listings and appraisals usually measure from the outside of exterior walls, so the listed figure is larger than the sum of the rooms measured inside. For buying material, always measure the room itself.</p>
+  <p>It can differ from what you measure inside. For loans it backs, Fannie Mae has appraisers measure living area by the ANSI Z765 standard and report below-grade space, such as a basement, separately. Listings may follow other local practice. For buying material, always measure the room itself.</p>
 </ToolLayout>

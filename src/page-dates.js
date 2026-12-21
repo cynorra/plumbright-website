@@ -15,7 +15,7 @@ export const PAGE_DATES = {
   "/deck-calculator/": { published: "2026-10-13" },
   "/stair-calculator/": { published: "2026-10-13", updated: "2026-12-21" },
   "/roofing-calculator/": { published: "2026-10-13", updated: "2026-12-21" },
-  "/square-footage-calculator/": { published: "2026-10-13" },
+  "/square-footage-calculator/": { published: "2026-10-13", updated: "2026-12-21" },
   "/calculators/": { published: "2026-10-13", updated: "2026-12-21" },
   "/mulch-calculator/": { published: "2026-10-14" },
   "/fence-calculator/": { published: "2026-10-14" },
