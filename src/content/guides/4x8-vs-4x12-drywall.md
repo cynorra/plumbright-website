@@ -28,6 +28,25 @@ Long edges are tapered and take tape flush. Cut ends and short ends are flat, so
 </table>
 </div>
 
+<figure class="my-6">
+<svg viewBox="0 0 260 430" role="img" aria-labelledby="seam-t" class="w-full max-w-lg">
+  <title id="seam-t">A 12 by 8 foot wall hung with 4 by 8 sheets, showing two staggered butt joints, and with 4 by 12 sheets, showing none</title>
+  <text x="130" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">4 × 8 sheets</text>
+  <rect x="10" y="22" width="160" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="170" y="22" width="80" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="102" width="80" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="90" y="102" width="160" height="80" fill="none" stroke="var(--foreground)" />
+  <line x1="170" y1="22" x2="170" y2="102" stroke="var(--foreground)" stroke-width="5" />
+  <line x1="90" y1="102" x2="90" y2="182" stroke="var(--foreground)" stroke-width="5" />
+  <text x="130" y="200" font-size="12" text-anchor="middle" fill="var(--foreground)">12 ft wall: two butt joints, staggered</text>
+  <text x="130" y="234" font-size="12" text-anchor="middle" fill="var(--foreground)">4 × 12 sheets</text>
+  <rect x="10" y="242" width="240" height="80" fill="none" stroke="var(--foreground)" />
+  <rect x="10" y="322" width="240" height="80" fill="none" stroke="var(--foreground)" />
+  <text x="130" y="420" font-size="12" text-anchor="middle" fill="var(--foreground)">Same wall: no butt joints</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">Heavy lines are butt joints. The thin lines running the length of the wall are tapered edges, which finish flat.</figcaption>
+</figure>
+
 ## A whole room
 
 14 × 12 ft, 8 ft walls, one door, two windows, ceiling, 10% waste:
@@ -56,11 +75,37 @@ The gain is large where walls are 12 ft or under and small where every wall is 1
 
 ## Handling
 
-A 4 × 12 weighs half as much again as a 4 × 8 of the same board. On a ceiling it takes two people at least, and a lift helps. It may not pass a stair landing or fit in your vehicle, and not every store stocks it. In closets and bathrooms it just gets cut down.
+A 4 × 12 weighs half as much again as a 4 × 8 of the same board. Using the approximate weights USG publishes for two of its panels:
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Board</th><th>lb per sq ft</th><th>4 × 8 sheet</th><th>4 × 12 sheet</th></tr></thead>
+<tbody>
+<tr><td>1/2 in UltraLight</td><td>1.25</td><td>40 lb</td><td>60 lb</td></tr>
+<tr><td>5/8 in Type X (Firecode X)</td><td>2.2</td><td>about 70 lb</td><td>about 106 lb</td></tr>
+</tbody>
+<caption>Sheet weights are area × the catalog figure. Other brands and regular (non-lightweight) board differ.</caption>
+</table>
+</div>
+
+On a ceiling it takes two people at least, and a lift helps. It may not pass a stair landing or fit in your vehicle, and not every store stocks it. In closets and bathrooms it just gets cut down.
 
 ## In-between sizes
 
 4 × 10 suits 10 ft walls stood upright. 54 in wide board hung sideways in two rows fills a 9 ft wall with no strip. 4 × 9 is sometimes stocked for upright use at that height.
+
+## What the installation rules ask for
+
+USG's instructions for wood framing support the case for long sheets and add limits that apply to either size:
+
+- Hang ceilings first, then walls.
+- Running the long edge across the framing is recommended, except in certain fire-rated walls. It is stronger, needs less joint treatment and hides uneven framing better.
+- Use the longest practical sheets to keep end joints few.
+- Stagger end joints from one row to the next, and do not put the joints on both sides of a partition on the same stud.
+- With screws, space them no more than 12 in apart on ceilings and 16 in on walls.
+- Back-blocking, a strip of board glued behind an end joint that floats between supports, is recommended to reduce ridging.
+
+Local code, the board maker's sheet and any fire-rated assembly take priority over this general list.
 
 ## Deciding
 
@@ -95,4 +140,6 @@ This is a computer simulation of the cutting rules listed here, not a measuremen
 ## Sources
 
 - [USG: how much joint compound to finish 1,000 sq ft of wallboard](https://assemblies-tools.usg.com/content/usgcom/en/resource-center/faqs/1977.html), USG. The joint compound planning figure.
+- [Drywall/Wood Framed Systems, SA924](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/drywall-wood-framed-systems-SA924.pdf), USG. Hanging order, direction, end joints, screw spacing and back-blocking.
+- [Interior and exterior panels catalog, WB2816](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/usg-wallboard-catalog-en-WB2816.pdf), USG. Panel weights.
 - [Walls & Ceilings, All things gypsum: attachment of gypsum board](https://wconline.com/articles/84977-all-things-gypsum-attachment-of-gypsum-board), Walls & Ceilings. Screw spacing from ASTM C840 and GA-216.
