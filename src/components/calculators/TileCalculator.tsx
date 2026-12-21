@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import { NumField, ResultPanel, BigResult, Breakdown, ErrorNote, useUrlState, ToolActions, safe } from "./parts";
 import { cn } from "@/lib/utils";
+import TileLayout from "./TileLayout";
 
 const DEFAULTS = {
   area: "dims", l: "10", w: "10", sqft: "100",
@@ -121,6 +122,21 @@ export default function TileCalculator({ compact = false }: { compact?: boolean 
         />
         {!compact && <p className="text-muted-foreground text-xs">Buy every box from the same lot number; shade can shift between runs.</p>}
       </ResultPanel>
+
+      {!compact && s.area === "dims" && (
+        <section className="border-t p-5 md:col-span-2 md:p-6" aria-labelledby="tc-plan">
+          <h2 id="tc-plan" className="mb-1 text-sm font-medium">Your floor, tile by tile</h2>
+          <p className="text-muted-foreground mb-4 text-sm">
+            Tile length runs across the drawing; swap width and length to turn the tile. A rectangle only. Every cut piece is drawn separately, but one tile can often give two cuts, so full plus cut pieces can be more than the tiles to buy above. If your offcuts cannot be reused (patterned or directional tile), buy at least the number of pieces drawn, plus spares.
+          </p>
+          {s.layout === "straight" || s.layout === "offset" ? (
+            <TileLayout lengthFt={num(s.l)} widthFt={num(s.w)} tileLengthIn={num(s.tl)} tileWidthIn={num(s.tw)}
+              groutIn={num(s.grout) || 0} offset={s.layout === "offset"} />
+          ) : (
+            <p className="text-muted-foreground text-sm">The drawing covers straight and offset layouts.</p>
+          )}
+        </section>
+      )}
     </div>
   );
 }
