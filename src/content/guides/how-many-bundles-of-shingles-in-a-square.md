@@ -66,7 +66,7 @@ Take a 1,476 sq ft roof with four equal planes, 10% waste and three bundles per 
 <table>
 <thead><tr><th>Method</th><th>Working</th><th>Bundles</th></tr></thead>
 <tbody>
-<tr><td>Total first, then round</td><td>1,476 × 1.10 = 16.24 squares</td><td>49</td></tr>
+<tr><td>Total first, then round</td><td>1,476 × 1.10 = 16.23 squares</td><td>49</td></tr>
 <tr><td>Round each plane, then add</td><td>4 × (369 × 1.10 = 4.06 squares, 13 bundles)</td><td>52</td></tr>
 </tbody>
 </table>

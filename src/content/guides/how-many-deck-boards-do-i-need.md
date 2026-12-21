@@ -112,7 +112,7 @@ For 5.5 in boards, this is the width left after the last full board at each comm
 </table>
 </div>
 
-A small change helps: at 12 ft, a 1/4 in gap leaves a strip of about 1/4 in, but 3/16 in leaves 1.8 in. Where the board maker fixes the gap, change the framing depth or rip two boards instead.
+A small change matters: at 12 ft, a 1/4 in gap leaves a strip of about 1/4 in, but 3/16 in leaves 1.8 in. Where the board maker fixes the gap, change the framing depth or rip two boards instead.
 
 ## Joints and borders
 

@@ -90,9 +90,8 @@ A 10 ft wall is 15 bricks per course; 11 ft is 16 1/2, so every other course nee
 <tr><td>32 in</td><td>12</td><td>whole</td></tr>
 <tr><td>36 in</td><td>13.5</td><td>cut course or adjust height</td></tr>
 <tr><td>40 in</td><td>15</td><td>whole</td></tr>
-<tr><td>48 in</td><td>18</td><td>whole</td></tr>
-<tr><td>72 in</td><td>27</td><td>whole</td></tr>
-<tr><td>96 in</td><td>36</td><td>whole</td></tr>
+<tr><td>44 in</td><td>16.5</td><td>cut course or adjust height</td></tr>
+<tr><td>56 in</td><td>21</td><td>whole</td></tr>
 </tbody>
 <caption>One course is 8 ÷ 3 = 2.67 in including the joint.</caption>
 </table>

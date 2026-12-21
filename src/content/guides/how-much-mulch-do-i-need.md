@@ -104,7 +104,7 @@ The 379 sq ft front yard at 3 in is 94.75 cu ft:
 </table>
 </div>
 
-To compare shelf prices, divide each bag price by its volume. A cheap 1.5 cu ft bag is often the dearest per cubic foot.
+To compare shelf prices, divide each bag price by its volume. A low price on a 1.5 cu ft bag can still be the dearest per cubic foot.
 
 ## Moving it
 

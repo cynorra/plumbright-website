@@ -79,7 +79,7 @@ With a 3.75 in target gap:
 </table>
 </div>
 
-Thin metal balusters need two to five more pieces per section than 1-1/2 in wood. Price the whole set, not one baluster.
+Thin metal balusters need three to five more pieces per section than 1-1/2 in wood. Price the whole set, not one baluster.
 
 ## Example: a 90 in deck section
 

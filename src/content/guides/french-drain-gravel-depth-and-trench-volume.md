@@ -52,18 +52,18 @@ For a 4 in perforated pipe (4.5 in outside, 0.11 cu ft per foot) and 10% waste. 
 <figcaption class="text-sm text-muted-foreground mt-2">Pipe near the bottom, stone around it, soil on top.</figcaption>
 </figure>
 
-Fabric wraps the bottom, both sides and the top, so its width grows twice as fast as the depth:
+Fabric wraps the bottom, both sides and the top, so each extra inch of trench width or stone depth adds two inches of fabric:
 
 <div class="table-wrap">
 <table>
 <thead><tr><th>Trench, width × stone depth</th><th>Fabric width</th><th>Fabric for 50 ft</th></tr></thead>
 <tbody>
-<tr><td>8 × 18 in</td><td>56 in</td><td>233 sq ft</td></tr>
-<tr><td>12 × 18 in</td><td>60 in</td><td>250 sq ft</td></tr>
-<tr><td>12 × 24 in</td><td>72 in</td><td>300 sq ft</td></tr>
-<tr><td>18 × 24 in</td><td>78 in</td><td>325 sq ft</td></tr>
+<tr><td>8 × 18 in</td><td>64 in</td><td>267 sq ft</td></tr>
+<tr><td>12 × 18 in</td><td>72 in</td><td>300 sq ft</td></tr>
+<tr><td>12 × 24 in</td><td>84 in</td><td>350 sq ft</td></tr>
+<tr><td>18 × 24 in</td><td>96 in</td><td>400 sq ft</td></tr>
 </tbody>
-<caption>Trench width + twice the depth + 12 in overlap; length without end overlaps.</caption>
+<caption>Twice the trench width + twice the stone depth + 12 in overlap; length without end overlaps.</caption>
 </table>
 </div>
 
@@ -91,7 +91,7 @@ The extra grows with the square of the length. Ground that already falls toward 
 1. Stone space: 1 ft × 1.67 ft × 50 ft = 83.3 cu ft.
 2. Minus pipe: 5.5 cu ft, leaving 77.8 cu ft.
 3. With 10% waste: 85.6 cu ft, or **3.17 cu yd**. Order 3.5.
-4. Fabric: width = trench width + twice the depth + 12 in of overlap = 72 in. Length 55 ft with overlaps.
+4. Fabric: width = twice the trench width (bottom and top) + twice the 20 in stone depth + 12 in of overlap = 76 in. Length 55 ft with overlaps.
 
 On level ground, add the slope gravel from the table above.
 

@@ -48,22 +48,6 @@ For a 15 × 15 ft room, a 15 ft style could cost about 60% more per yard and sti
 
 ## One foot of room width can change everything
 
-<figure class="my-6">
-<svg viewBox="0 0 350 198" role="img" aria-labelledby="cuts-t" class="w-full max-w-lg">
-  <title id="cuts-t">Two cuts from a 12 foot roll for an L-shaped room, main piece and alcove piece</title>
-  <text x="150" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">12 ft roll, L-shaped room</text>
-  <rect x="20" y="24" width="222" height="144" fill="none" stroke="var(--foreground)" />
-  <text x="131" y="100" font-size="12" text-anchor="middle" fill="var(--foreground)">main piece 12 × 18.5 ft</text>
-  <rect x="252" y="24" width="78" height="96" fill="none" stroke="var(--foreground)" />
-  <rect x="252" y="120" width="78" height="48" fill="var(--muted)" stroke="var(--foreground)" />
-  <text x="291" y="68" font-size="12" text-anchor="middle" fill="var(--foreground)">alcove cut</text>
-  <text x="291" y="84" font-size="12" text-anchor="middle" fill="var(--foreground)">12 × 6.5 ft</text>
-  <text x="291" y="148" font-size="12" text-anchor="middle" fill="var(--foreground)">offcut</text>
-  <text x="175" y="190" font-size="12" text-anchor="middle" fill="var(--foreground)">Each cut takes the roll's full 12 ft width</text>
-</svg>
-<figcaption class="text-sm text-muted-foreground mt-2">The two cuts for the example above. The part of the alcove cut outside the 8 × 6 ft alcove is offcut.</figcaption>
-</figure>
-
 For a room 14 ft long, here is the carpet bought as the other side grows:
 
 <div class="table-wrap">
@@ -92,6 +76,22 @@ A main section 18 × 12 ft with an 8 × 6 ft alcove, from a 12 ft roll.
 4. Total: 300 sq ft, or **33.33 sq yd**.
 
 The main piece uses the full roll width, so the alcove needs its own cut. The offcut beside it can serve a closet if the pile runs the right way.
+
+<figure class="my-6">
+<svg viewBox="0 0 350 198" role="img" aria-labelledby="cuts-t" class="w-full max-w-lg">
+  <title id="cuts-t">Two cuts from a 12 foot roll for an L-shaped room, main piece and alcove piece</title>
+  <text x="150" y="14" font-size="12" text-anchor="middle" fill="var(--foreground)">12 ft roll, L-shaped room</text>
+  <rect x="20" y="24" width="222" height="144" fill="none" stroke="var(--foreground)" />
+  <text x="131" y="100" font-size="12" text-anchor="middle" fill="var(--foreground)">main piece 12 × 18.5 ft</text>
+  <rect x="252" y="24" width="78" height="96" fill="none" stroke="var(--foreground)" />
+  <rect x="252" y="120" width="78" height="48" fill="var(--muted)" stroke="var(--foreground)" />
+  <text x="291" y="68" font-size="12" text-anchor="middle" fill="var(--foreground)">alcove cut</text>
+  <text x="291" y="84" font-size="12" text-anchor="middle" fill="var(--foreground)">12 × 6.5 ft</text>
+  <text x="291" y="148" font-size="12" text-anchor="middle" fill="var(--foreground)">offcut</text>
+  <text x="175" y="190" font-size="12" text-anchor="middle" fill="var(--foreground)">Each cut takes the roll's full 12 ft width</text>
+</svg>
+<figcaption class="text-sm text-muted-foreground mt-2">The two cuts for the example above. The part of the alcove cut outside the 8 × 6 ft alcove is offcut.</figcaption>
+</figure>
 
 ## Measuring without surprises
 
