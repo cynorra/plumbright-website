@@ -1,7 +1,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 
-const log = process.argv[2] ? readFileSync(process.argv[2],"utf8") :
+const logPath = process.argv.slice(2).find(arg=>!arg.startsWith("--"));
+const log = logPath ? readFileSync(logPath,"utf8") :
   execFileSync(process.execPath,["scripts/audit-guides.mjs","--strict"],{encoding:"utf8"});
 const flags = new Map();
 let slug;

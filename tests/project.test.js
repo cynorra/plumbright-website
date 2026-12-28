@@ -3,6 +3,18 @@ import assert from "node:assert/strict";
 import { tools, estimate } from "../src/lib/calc/project.js";
 import { roomPerimeter, wallpaperEstimate } from "../src/lib/calc/wallpaper.js";
 import { num, reading, countInput } from "../src/lib/calc/util.js";
+import { lineCents } from "../src/lib/calc/planner.js";
+
+test("planner rounds each decimal line to cents before totaling",()=>{
+  assert.equal(lineCents({qty:1.005,cents:100}),101);
+  assert.equal(lineCents({qty:1.00499,cents:100}),100);
+  assert.equal(lineCents({qty:0.5,cents:1}),1);
+  assert.equal(lineCents({qty:3,cents:1210}),3630);
+  assert.equal(lineCents({qty:1e-7,cents:5000000}),1);
+  assert.equal(lineCents({qty:1.5,cents:0}),0);
+  for(const qty of [0,-1,Infinity,NaN,Number.MAX_SAFE_INTEGER])
+    assert.ok(Number.isNaN(lineCents({qty,cents:100})));
+});
 
 test("optional quantities only default on blank input",()=>{
   assert.equal(reading("", "gap", 0),0);

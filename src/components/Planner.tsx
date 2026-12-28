@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import { num } from "../lib/calc/util.js";
+import { lineCents as cost } from "../lib/calc/planner.js";
 
 type Item = { name:string; qty:number; cents:number };
 const key = "mg-materials-v1";
 const money = (c:number) => (c/100).toLocaleString("en-US",{style:"currency",currency:"USD"});
-const cost = (row:Item) => Math.round(row.qty * row.cents);
 export default function Planner(){
   const [items,setItems] = useState<Item[]>([]);
   const [error,warn] = useState("");
@@ -17,7 +17,8 @@ export default function Planner(){
     setQty(params.get("amount") || "");
     try {
       const data = JSON.parse(localStorage.getItem(key) || "[]");
-      if (!Array.isArray(data) || !data.every(r=>typeof r?.name==="string" && Number.isFinite(r.qty) && Number.isSafeInteger(r.cents))) throw Error();
+      if (!Array.isArray(data) || !data.every(r=>typeof r?.name==="string" && Number.isSafeInteger(cost(r))) ||
+          !Number.isSafeInteger(data.reduce((sum,r)=>sum+cost(r),0))) throw Error();
       setItems(data);
     } catch { warn("Cannot read this browser's saved list."); }
   },[]);

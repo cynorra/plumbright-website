@@ -17,11 +17,21 @@ const server = createServer((req,res)=>{
   res.setHeader("Content-Type",({js:"text/javascript",css:"text/css",html:"text/html; charset=utf-8",svg:"image/svg+xml",webp:"image/webp",woff2:"font/woff2"})[f.split(".").pop()]||"application/octet-stream");
   res.end(readFileSync(f));
 });
-await new Promise(done=>server.listen(0,"127.0.0.1",done));
-const origin = "http://127.0.0.1:"+server.address().port;
-const browser = await chromium.launch({channel:process.env.BROWSER_CHANNEL || "chrome",args:["--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1"]});
+const live=process.argv.includes("--live");
+if(!live) await new Promise(done=>server.listen(0,"127.0.0.1",done));
+const origin = live ? "https://materialguides.com" : "http://127.0.0.1:"+server.address().port;
+const browser = await chromium.launch({channel:process.env.BROWSER_CHANNEL || "chrome",args:live?[]:["--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1"]});
 try {
   const page = await browser.newPage({viewport:{width:375,height:810}});
+  if(live) await page.route("**/*",route=>{
+    const url=new URL(route.request().url());
+    if(url.origin===origin && route.request().method()==="GET") return route.continue();
+    if(/googlesyndication|doubleclick|googleadservices/.test(url.hostname)) issues.add("Unexpected ad request");
+    return route.abort();
+  });
+  page.on("response",r=>{
+    if(r.url().startsWith(origin+"/") && r.status()>=400) issues.add(r.status()+" "+r.url());
+  });
   page.setDefaultTimeout(20000);
   page.on("pageerror",e=>issues.add(page.url()+" "+e.message));
   await page.addInitScript(()=>localStorage.setItem("materialguides_consent_accepted","true"));
@@ -44,6 +54,7 @@ try {
     if(info.canonical!=="https://materialguides.com"+path || info.h1!==1 || info.publisher!=="ca-"+publisher || info.ad) issues.add(path+" head");
     for(const link of info.links) if(!existsSync(file(link))) issues.add(path+" -> "+link);
     if(path==="/project-planner/"){
+      await page.waitForSelector("main astro-island:not([ssr]) form");
       await page.getByPlaceholder("Floor tile, box").fill("Tiles");
       await page.getByLabel("Quantity",{exact:true}).fill("3");
       await page.getByLabel("Price per unit ($)").fill("12.10");
@@ -51,6 +62,21 @@ try {
       await page.getByText("Materials total $36.30").waitFor();
       await page.reload();
       await page.getByText("Materials total $36.30").waitFor();
+      const pending=page.waitForEvent("download");
+      await page.getByRole("button",{name:"Download CSV"}).click();
+      const csv=readFileSync(await (await pending).path(),"utf8");
+      assert.match(csv,/"Tiles",3,12\.10?,36\.30?/);
+      assert.match(csv,/Total,,,36\.30?$/);
+      await page.emulateMedia({media:"print"});
+      assert.ok((await page.pdf()).length>1000);
+      await page.emulateMedia({media:"screen"});
+      await page.getByRole("button",{name:"Remove",exact:true}).click();
+      await page.getByPlaceholder("Floor tile, box").fill("Gravel");
+      await page.getByLabel("Quantity",{exact:true}).fill("1.005");
+      await page.getByLabel("Price per unit ($)").fill("1.00");
+      await page.getByRole("button",{name:"Add material"}).click();
+      const total=await page.getByText(/^Materials total/).innerText();
+      if(!total.includes("$1.01")) issues.add("Half-cent rounding: "+total);
       await page.getByRole("button",{name:"Remove",exact:true}).click();
     }
     if(/^\/[^/]+-calculator\/$/.test(path)){
@@ -79,4 +105,4 @@ try {
   await import("./guide-review.mjs");
   console.log(paths.length,"pages",guides.length,"guides", [...issues]);
   assert.equal(issues.size,0);
-} finally { server.close(); await browser.close(); }
+} finally { if(!live) server.close(); await browser.close(); }
