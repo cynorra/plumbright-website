@@ -1,9 +1,9 @@
 ---
-title: "How Many Bundles of Shingles in a Square?"
+title: "Shingle Bundles by Roof Area: How Many in a Square?"
 description: "Most asphalt shingles come 3 bundles to a 100 sq ft square; some heavier lines take 4 or 5. A bundle chart by roof size, with waste, ridge cap and starter."
 published: 2026-11-02
 tool: roofing
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Most asphalt shingles come 3 bundles to a square, which covers 100 sq ft of roof.** Some heavy designer lines take 4 or 5; GAF notes that its Woodland line is 4. The wrapper is the figure to trust.
@@ -27,7 +27,7 @@ updated: 2026-12-21
 
 ## Starting from the footprint
 
-Multiply the footprint, overhangs included, by the pitch factor, add waste and convert to bundles. Waste is about 10% for a simple gable and 15% with hips and valleys. A 44 × 30 ft gable at 6/12 is 1,476 sq ft, 16.23 squares with 10%, so **49 bundles**. It also needs about 44 ft of ridge cap and 155 ft of starter.
+Multiply the footprint, overhangs included, by the pitch factor, add waste and convert to bundles. Waste is about 10% for a simple gable and 15% with hips and valleys. A 44 × 30 ft gable at 6/12 has about 1,475.805 sq ft of sloped area (rounded to 1,476 in the chart). Applying 10% before rounding gives 16.23 squares, so **49 bundles**. It also needs about 44 ft of ridge cap and 155 ft of starter.
 
 ## Pitch matters more than roof style
 
@@ -49,25 +49,32 @@ From 4/12 to 12/12 adds 16 bundles. Changing gable to hip at one pitch adds 2 or
 ## Do not round each plane
 
 <figure class="my-6">
-<svg viewBox="0 0 260 104" role="img" aria-labelledby="planes-t" class="w-full max-w-lg">
-  <title id="planes-t">A roof with one slope shaded</title>
-  <polygon points="20,80 70,20 190,20 240,80" fill="var(--muted)" stroke="var(--foreground)" />
-  <polygon points="20,80 70,20 45,80" fill="none" stroke="var(--foreground)" />
-  <line x1="20" y1="80" x2="240" y2="80" stroke="var(--foreground)" />
-  <text x="130" y="55" font-size="12" text-anchor="middle" fill="var(--foreground)">one plane</text>
-  <text x="130" y="98" font-size="12" text-anchor="middle" fill="var(--foreground)">each plane ends in part bundles</text>
+<svg viewBox="0 0 350 152" role="img" aria-labelledby="planes-t" class="w-full max-w-lg">
+  <title id="planes-t">One order takes 49 bundles. Four separate orders take 52.</title>
+  <g fill="currentColor" font-size="13">
+    <text x="10" y="17">One order · 48.708 rounds up to 49</text>
+    <rect x="10" y="26" width="294" height="21" rx="3" fill="#168674"/>
+    <text x="311" y="42">49</text>
+    <text x="10" y="75">Four orders · 12.177 rounds up to 13 each</text>
+    <path d="M10 86h312v21H10z" fill="#4365ac"/>
+    <path d="M88 86v21m78-21v21m78-21v21" stroke="white"/>
+    <g fill="white" text-anchor="middle"><text x="49" y="101">13</text><text x="127" y="101">13</text><text x="205" y="101">13</text><text x="283" y="101">13</text></g>
+    <text x="328" y="101">52</text>
+    <path d="M304 114v5h18v-5" stroke="currentColor" fill="none"/>
+    <text x="322" y="139" text-anchor="end">3 extra bundles</text>
+  </g>
 </svg>
-<figcaption class="text-sm text-muted-foreground mt-2">Add the planes before rounding.</figcaption>
+<figcaption class="text-sm text-muted-foreground mt-2">Both orders include 10% waste. Only the rounding changes.</figcaption>
 </figure>
 
-Take a 1,476 sq ft roof with four equal planes, 10% waste and three bundles per square:
+For a separate example, take exactly 1,476 sq ft of roof with four equal planes, 10% waste and three bundles per square:
 
 <div class="table-wrap">
 <table>
 <thead><tr><th>Method</th><th>Working</th><th>Bundles</th></tr></thead>
 <tbody>
-<tr><td>Total first, then round</td><td>1,476 × 1.10 = 16.23 squares</td><td>49</td></tr>
-<tr><td>Round each plane, then add</td><td>4 × (369 × 1.10 = 4.06 squares, 13 bundles)</td><td>52</td></tr>
+<tr><td>Total first, then round</td><td>1,476 × 1.10 ÷ 100 = 16.236 squares → 48.708 bundles</td><td>49</td></tr>
+<tr><td>Round each plane, then add</td><td>369 × 1.10 ÷ 100 = 4.059 squares per plane → 12.177 bundles each, rounded to 13</td><td>52</td></tr>
 </tbody>
 </table>
 </div>
@@ -105,6 +112,12 @@ For a repair, take a sample or the wrapper to the supplier. Even the same produc
 Check the colour code and manufacturing lot printed on each wrapper before loading bundles onto the roof. Shingles from different production runs can show subtle shade banding once laid side by side across a wide slope, especially on lighter greys and browns. If you have two lots in one delivery, keep one lot on the front elevation and the other on the rear rather than mixing them mid-slope.
 
 Store bundles flat on a dry, level surface out of direct sun until installation day. Stacking bundles over a ridge or leaving them draped across a roof plane in hot weather warps the asphalt mat and makes the tabs harder to seal flat once nailed.
+
+## Comparing bundles of shingles at the counter
+
+Suppose two compatible product options cost $36 and $29 per bundle. The first covers a square in three bundles and the second in four. A full square costs $108 with the first product and $116 with the second. For 12 whole squares that difference reaches $96 before accessories.
+
+Repeat the comparison using the actual rounded bundle totals for a fractional order. Then add matching starter and cap products to each quote separately. A lower field price can disappear when the matching accessories require an extra package for a short ridge.
 
 ## Sources
 

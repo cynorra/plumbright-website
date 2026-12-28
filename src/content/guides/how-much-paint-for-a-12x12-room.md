@@ -3,7 +3,7 @@ title: "How Much Paint for a 12x12 Room? Coverage Chart by Room Size"
 description: "A 12x12 room with 8 ft walls takes about 2 gallons of paint for two coats. See the coverage chart for 10x10 to 20x20 rooms, with and without the ceiling."
 published: 2026-10-15
 tool: paint
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **A 12 × 12 ft room with 8 ft walls, one door and one window needs about 2 gallons of wall paint for two coats at 350 sq ft per gallon.** The ceiling takes another gallon of ceiling paint.
@@ -11,6 +11,22 @@ updated: 2026-12-21
 ## The working
 
 The walls are 48 ft around and 8 ft high, 384 sq ft. Take off about 21 for the door and 15 for the window to get 348. Two coats is 696 sq ft, or 1.99 gallons. That leaves no margin: buy an extra quart for touch-ups or a rough wall. With 9 ft walls it is 2.26 gallons.
+
+## What to put on the shopping list
+
+The 348 sq ft of walls and 144 sq ft of ceiling need different cans if the walls are eggshell and the ceiling is flat. At 350 sq ft per gallon for both products, here is what a 10% allowance changes.
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Finish</th><th>Two coats</th><th>With 10% extra</th><th>Buy with allowance</th></tr></thead>
+<tbody>
+<tr><td>Wall eggshell</td><td>1.99 gal</td><td>2.19 gal</td><td>2 gallons + 1 quart</td></tr>
+<tr><td>Ceiling flat</td><td>0.82 gal</td><td>0.91 gal</td><td>1 gallon</td></tr>
+</tbody>
+</table>
+</div>
+
+Check that the wall product comes in a matching quart. Leftover flat paint cannot top up a short can of eggshell without changing the sheen. The room-size chart below uses the original 21 and 15 sq ft openings and excludes the optional 10%.
 
 ## Other room sizes
 
@@ -107,6 +123,10 @@ For your own door and window count, use the [paint calculator](/paint-calculator
 ## Checking as you go
 
 After the first wall, look at how much of the can has gone. One wall is about a quarter of the room, so after one coat on it you should have used roughly a quarter gallon. If it is much more, the surface is drinking paint, and it is better to buy extra now, while the store can still match the batch.
+
+## A single accent color changes the shopping list
+
+One 12 foot wall at an 8 foot height takes 192 square feet of coverage for two coats before openings. At 350 square feet per gallon, a half gallon covers only 175. The remaining three walls may leave surplus paint, but their different tint prevents using it to finish this wall.
 
 ## Sources
 

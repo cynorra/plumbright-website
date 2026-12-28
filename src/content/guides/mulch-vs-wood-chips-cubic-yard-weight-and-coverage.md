@@ -2,7 +2,7 @@
 title: "Mulch vs Wood Chips vs Bark: Cubic Yard Weight & Breakdown Rates"
 description: "Compare double-shredded hardwood, cedar and wood chips by weight per cubic yard, coverage at 2 to 4 inches deep, and settling for mulch estimates."
 published: 2026-11-13
-updated: 2026-12-21
+updated: 2026-12-28
 tool: mulch
 ---
 
@@ -147,6 +147,14 @@ To check the quantity, level the pile into a rough rectangle or cone and measure
 ## Fresh arborist chips
 
 Tree services sometimes give away chipped branches. They are fine on paths and around established trees and shrubs, kept clear of the trunk. Avoid them around seedlings and annual vegetables, and do not dig them into the soil, where decomposing wood competes for nitrogen. You rarely get to choose the species or size, so ask what was chipped.
+
+## Compare bark and wood chips with a sample bucket
+
+Weigh an empty container, then fill it loosely to a repeatable mark with the first product. Subtract the empty weight. Empty the container and repeat with the second material. For a relative comparison, the precise capacity cancels out as long as both samples reach the same mark.
+
+Suppose the empty bucket weighs 2 pounds. Filled with bark it weighs 10 pounds, and filled with chips it weighs 14. The net samples weigh 8 and 12 pounds respectively. Dividing 12 by 8 gives 1.5. In this comparison the chips weigh half again as much for equal volume. Dividing the two gross readings would have given only 1.4.
+
+Repeat with material from a few different spots in the pile. Record whether the surface has been exposed to rain. A single wet sample can reverse the ranking you saw at the supplier. Treat the result as a comparison for handling and delivery discussions. For an actual load weight, request a scale ticket from the yard. If a sample contains unusually large chunks, repeat the comparison in a larger container.
 
 ## Sources
 

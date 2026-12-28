@@ -2,7 +2,7 @@
 title: "Calculate Carpet Square Feet & Yardage: Full Formula Guide"
 description: "Convert room square feet to square yards, then add what the roll width and trim cost you. A chart for 12 ft and 15 ft rolls and a worked L-shaped room."
 published: 2026-11-06
-updated: 2026-12-21
+updated: 2026-12-23
 tool: carpet
 ---
 
@@ -109,6 +109,12 @@ When a room needs two pieces, the seam position is a choice, not a fixed result.
 
 Write the final plan on a sketch with each piece's size and pile direction, and keep it with the receipt. It helps if a section is ever damaged and you need to match it.
 
+## Check a quote that mixes feet and yards
+
+Suppose the quote for an 11 × 14 ft bedroom lists a 14 ft cut of 12 ft wide Shaw Propel before trim. The room covers 154 sq ft, but the cut measures 168 sq ft. At an illustrative $27 per square yard, divide 168 by nine and multiply by $27 to get **$504**. Pricing the floor alone gives $462. The $42 difference buys the strip left along the wall.
+
+If the quote bills whole square yards, 19 square yards cost $513. Ask whether the extra $9 comes from billing increments or extra material. For roll direction see [the bedroom seam example](/guides/how-much-carpet-do-i-need/).
+
 ## Sources
 
-- [Carpet and Rug Institute](https://carpet-rug.org/). Trade association for carpet. The figures on this page are our own arithmetic.
+- [Shaw Propel, Linen 5C733](https://shawfloors.com/en-us/carpet/propel-linen-12-ft-100-anso-bcf-nylon/5c733-00101), specifications for roll width and pattern repeat.

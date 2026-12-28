@@ -57,7 +57,8 @@ const principles = [
         <p class="text-muted-foreground mt-5 text-lg md:text-xl max-w-[64ch] leading-relaxed">
           Construction coverage equations and material planning guides by <a href={`/author/${AUTHOR.slug}/`} class="text-foreground font-semibold hover:underline">{AUTHOR.name}</a>. Guides show their formulas, cite the code or manufacturer data they rely on, and include worked examples.
         </p>
-        <div class="mt-6 flex flex-wrap gap-4">
+        <p class="mt-4 text-brand font-semibold"><a href="/project-planner/">Plan a material order</a> &middot; <a href="/research/">Explore waste studies</a></p>
+          <div class="mt-6 flex flex-wrap gap-4">
           <a href="/guides/" class="inline-flex items-center justify-center rounded-lg bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground shadow-sm hover:bg-primary/90 no-underline transition-colors">
             Browse All {allGuides.length} Technical Guides →
           </a>
@@ -393,7 +394,7 @@ const principles = [
       <div>
         <h2 id="who-h" class="text-2xl font-extrabold">Written & Maintained by {AUTHOR.name}</h2>
         <p class="text-muted-foreground mt-2 max-w-[68ch] text-sm leading-relaxed">
-          {SITE.name} is founded and written by <a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a>. Eren holds a B.Sc. from Düzce University in Computer Engineering with a double major in Industrial Engineering, and an M.Sc. in Computer Engineering from Kocaeli University. He has also worked as an industrial engineer at a building and construction factory, and has completed internships.
+          {SITE.name} is founded and written by <a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a>. Eren develops the calculators and publishes the assumptions behind the <a href="/research/">room layout studies</a>.
         </p>
         <div class="mt-3 flex gap-4 text-xs font-medium">
           <a href={`/author/${AUTHOR.slug}/`} class="text-brand hover:underline">Full Author Bio & Verification →</a>

@@ -2,22 +2,24 @@
 title: "Concrete Slab Thickness Guide: Patio, Driveway, Shed, Garage"
 description: "How thick to pour a concrete patio, driveway, shed pad or garage floor, what each extra inch costs in concrete, and what goes under the slab."
 published: 2026-10-14
-updated: 2026-12-21
+updated: 2026-12-23
 tool: concrete
 ---
 
-**Most residential slabs are 4 inches thick: patios, walks, shed floors, ordinary garage floors and driveways for cars. Use 5 or 6 inches where trucks, RVs or trailers will sit.** The International Residential Code minimum for a concrete floor slab is 3 1/2 inches.
+**An extra inch of thickness over 100 sq ft adds 8.33 cu ft of concrete, or about 0.31 cu yd.** Compare thicknesses for budgeting, then use the approved section for your order. The 2021 IRC R506.1 floor provision gives a 3½ in minimum within its scope. It does not establish a pavement design for a driveway or a loaded trailer.
+
+## Thicknesses to compare
 
 <div class="table-wrap">
 <table>
-<thead><tr><th>Project</th><th>Typical thickness</th><th>Notes</th></tr></thead>
+<thead><tr><th>Project</th><th>Budget example</th><th>Notes</th></tr></thead>
 <tbody>
 <tr><td>Walkway or garden path</td><td>4 in</td><td>Foot traffic only</td></tr>
 <tr><td>Patio</td><td>4 in</td><td>Furniture, grills, people</td></tr>
 <tr><td>Shed floor</td><td>4 in</td><td>Thicken the edges for heavier sheds</td></tr>
 <tr><td>Hot tub pad</td><td>4 to 6 in</td><td>Follow the hot tub maker's spec; a filled tub is heavy</td></tr>
 <tr><td>Driveway, cars</td><td>4 in</td><td>5 in is a common upgrade</td></tr>
-<tr><td>Driveway, trucks, RVs or trailers</td><td>5 to 6 in</td><td>Heavier loads need more thickness and reinforcement</td></tr>
+<tr><td>Driveway, trucks, RVs or trailers</td><td>5 to 6 in</td><td>Confirm axle loads, subgrade and pavement design before ordering</td></tr>
 <tr><td>Garage floor</td><td>4 in</td><td>The IRC minimum for floor slabs is 3 1/2 in</td></tr>
 </tbody>
 <caption>Typical practice for residential work on firm, well-prepared ground. Local codes and soil conditions can call for more.</caption>
@@ -123,19 +125,9 @@ One inch low is a quarter more concrete, well beyond a 10% allowance. Before ord
 
 ## What goes underneath
 
-What you need below the slab depends on what it is and where it sits:
+Separate the subgrade, base course, vapor retarder and concrete on the estimate. A 4 in layer of aggregate under a 4 in slab doubles the combined layer depth but leaves the concrete quantity unchanged.
 
-<div class="table-wrap">
-<table>
-<thead><tr><th>Project</th><th>4 in gravel base</th><th>Vapor retarder</th></tr></thead>
-<tbody>
-<tr><td>Patio, walk, driveway</td><td>Code requires it only below grade; widely used on clay or wet ground</td><td>Exempt</td></tr>
-<tr><td>Garage or unheated shed</td><td>Same rule</td><td>Exempt in the model code, worth adding if you store things that rust</td></tr>
-<tr><td>Room that is or will be heated</td><td>Required below grade unless the soil drains well</td><td>Required, 10 mil in the 2021 code</td></tr>
-</tbody>
-<caption>Based on IRC 2021 R506.2.2 and R506.2.3. States and counties amend both, so check yours.</caption>
-</table>
-</div>
+For floors covered by the 2021 IRC, check R506.2.2 for the base requirement and the soil exception. Check R506.2.3 for vapor retarder specifications and exceptions. Where that provision requires a retarder, the model code specifies a minimum 10 mil Class A material under ASTM E1745 and at least 6 in of overlap at joints. Verify the adopted edition, planned use and location with the building department before omitting a layer.
 
 1. Remove topsoil and roots and compact what is left. Never pour on loose fill.
 2. Place and compact the stone, then check its level with a string line.
@@ -178,5 +170,4 @@ Thickness alone will not keep a slab from cracking randomly as it shrinks. Tool 
 ## Sources
 
 - [Quikrete, Concrete Mix 1101 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf), Quikrete. The manufacturer's yield per bag of standard concrete mix, which the bag counts use.
-- [IRC R506.2.2 as adopted in Colorado](https://up.codes/s/concrete-floors-on-ground), UpCodes. When a base course is required under a floor slab.
-- [IRC R506.2.3 as adopted in South Carolina](https://www.law.cornell.edu/regulations/south-carolina/R-8-1225), Cornell Law School. Vapor retarder thickness, lap and exceptions.
+- [2021 IRC, Chapter 5](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-5-floors), R506.1 and R506.2.2–3. Floor slab thickness, base course and vapor retarder.

@@ -2,7 +2,7 @@
 title: "Stair Baluster Spacing: Code Rules and How Many Balusters You Need"
 description: "How to space balusters so no opening lets a 4-inch sphere through: the formula, a table for common rail lengths and a worked example."
 published: 2026-11-16
-updated: 2026-12-21
+updated: 2026-12-28
 tool: stairs
 ---
 
@@ -117,6 +117,12 @@ Surface-mounted, mortised and metal-shoe systems each change the baluster width 
 ## The 6-inch triangle rule on stairs
 
 On sloped stair guards, the code checks a second opening besides the 4-inch vertical gap: the triangular space formed where the riser, the tread and the bottom rail meet. Under IRC R312.1.3, that triangle must not allow a 6-inch sphere to pass through. Checking the bottom rail height over each tread nose before drilling baluster holes avoids failing final inspection over a bottom rail mounted an inch too high.
+
+## Avoid accumulating rounding error
+
+For a layout with eleven equal gaps, rounding each calculated gap upward by just a sixteenth of an inch consumes an extra eleven sixteenths across the assembly. That discrepancy usually shows up at the far post.
+
+On the drawing, calculate the distance to each successive center from a fixed origin. Round each cumulative location only when transferring it to the measuring scale. Verify the last center independently from the opposite end. Include the actual width of the outermost member when checking the end opening. Review every resulting opening against the applicable approved detail before fastening. Record the narrowest and widest measured openings on the layout sketch.
 
 ## Sources
 

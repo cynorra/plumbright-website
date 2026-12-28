@@ -3,7 +3,7 @@ title: "Roof Pitch Factor Chart & Multiplier: Slopes from 1/12 to 18/12"
 description: "Complete roof pitch factor chart and multiplier table from 1/12 to 18/12. Convert footprint area to actual sloped roof area with hip and valley factors."
 published: 2026-10-23
 tool: roofing
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Roof area = footprint, overhangs included, × √(1 + (rise ÷ 12)²).** At 6/12 the multiplier is 1.118, so 1,176 sq ft of footprint is about 1,315 sq ft of roof.
@@ -116,6 +116,12 @@ Shingle makers set a minimum pitch. Below about 4/12 extra underlayment is usual
 
 The [roofing calculator](/roofing-calculator/) turns area into bundles, ridge cap, starter and drip edge. See also [underlayment rolls](/guides/roofing-underlayment-rolls-per-square-synthetic-vs-felt/).
 
+## Two slopes on the same footprint
+
+A main roof and porch can have different pitches. Suppose the horizontal projections are 900 square feet at 8 in 12 and 180 square feet at 3 in 12. The first multiplier is about 1.20185 and the second about 1.03078. Applying them separately gives about 1,082 and 186 square feet respectively.
+
+Using the steeper roof pitch for the entire 1,080 square feet gives about 1,298 square feet. That overstates the combined area by roughly 31 square feet before waste. Retain the unrounded factors until you total the planes. Check that the porch projection excludes any area already counted in the main roof drawing. On a sketch, shade each projection as it enters the calculation.
+
 ## Sources
 
-- [National Roofing Contractors Association](https://www.nrca.net/). Trade association for roofing contractors. The figures on this page are our own arithmetic.
+- [Owens Corning estimating guide](https://www.owenscorning.com/en-us/roofing/blog/diy-roofing). See the slope chart and the measurement of rise over a 12-inch run. Our multipliers use the right-triangle formula above.

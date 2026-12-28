@@ -2,7 +2,7 @@
 title: "How Many Bags of Concrete Do You Need per Fence Post?"
 description: "Bags of concrete per fence post by hole size and depth, for 4x4 and 6x6 posts, with the formula, a worked example for a whole fence and setting tips."
 published: 2026-10-13
-updated: 2026-12-21
+updated: 2026-12-28
 tool: concrete
 ---
 
@@ -104,6 +104,14 @@ Mark every post position with a string line, check whether the end posts land wh
 How deep to go is covered in [fence post depth and frost line](/guides/fence-post-depth-frost-line-rules-how-deep-to-dig/). For your own sizes, the [concrete calculator](/concrete-calculator/) has a post hole mode.
 
 If the posts will carry a solid panel in an exposed spot, ask the panel supplier for their footing size before you drill; a wind-loaded fence may need wider holes than the table shows.
+
+## When a few holes change the whole order
+
+For a batch order, measure a sample at each end of the run and wherever the soil changes. A nominal 10 inch auger can leave a wider opening near the top. A tape across the mouth alone can overstate the volume just as easily as the nominal diameter can understate it.
+
+Consider a hole with an 8 inch diameter for the lower 24 inches and a 12 inch diameter for the upper 6 inches. Model those sections separately. The gross volume is pi times (4 squared times 24 plus 6 squared times 6), or about 1,885 cubic inches. Dividing by 1,728 gives 1.09 cubic feet. Treating the entire 30 inches as 12 inches wide gives 1.96 cubic feet.
+
+Deduct the post volume only over the portion actually encased. Keep a separate tally for each group of holes. Multiply the unrounded net volumes by their counts, add them and round once if you can share batches. If the work spans several days, calculate each day's unopened bags separately and carry intact leftovers forward.
 
 ## Sources
 

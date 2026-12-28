@@ -3,10 +3,12 @@ title: "How Many Fence Pickets Do I Need? Count per Section and per Foot"
 description: "Divide the fence length in inches by picket width plus gap. Picket counts per 6 and 8 ft section for 1×4 and 1×6 boards, with a full-fence example."
 published: 2026-11-11
 tool: fence
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Pickets = fence length in inches ÷ (picket width + gap).** A solid 8 ft section of 1×6 boards, really 5.5 in wide, takes 18. A 100 ft run takes about 219, before roughly 5% for bad boards.
+
+This estimate allows one gap per board, split between the ends if needed. For a section that must start and finish with wood against each post, there is one fewer gap. Add one gap to the clear span before dividing, then round up and trim the end pieces to fit. For example, sixteen 3.5 inch boards with fifteen 2.5 inch gaps span 93.5 inches. A 96 inch opening with those exact interior gaps and no end clearance needs a seventeenth piece.
 
 ## Per section
 
@@ -46,11 +48,13 @@ A round gap seldom ends neatly at a post. Choose a whole number of pickets and w
 </tbody>
 </table></div>
 
-Cut a spacer to that size and every section matches.
+This table leaves half a gap at each end. For twelve 5.5 in boards such as Alta 63024, the wood takes 66 in of a 96 in opening. The remaining 30 in gives eleven 2.5 in gaps and two 1.25 in ends.
+
+If the outside boards must sit flush against the posts, only eleven gaps share those 30 in. Each is about **2.73 in**. Measure the clear opening between posts before cutting the spacer. An 8 ft post spacing measured centre to centre gives less than 96 in of clear space.
 
 ## Example: 80 ft with a gate
 
-Take 4 ft for the gate, leaving 912 in. That is 166 pickets, 175 with 5%, plus 9 for the gate. With posts 8 ft apart the same plan needs 12 posts, 30 rails and 21 bags of 80 lb concrete.
+Take 4 ft for the gate, leaving 912 in. That is 166 pickets, 175 with 5%, plus 9 for the gate. With the gate at one end and posts at most 8 ft apart the same plan needs 12 posts, 30 rails and 21 bags of 80 lb concrete.
 
 ## Measure the width of the stack you buy
 
@@ -116,6 +120,10 @@ On a slope, either step the sections, keeping each top level, or rake them to fo
 
 Keep the stack flat, off the ground and shaded until you fix them, or boards will cup in the sun before they reach the rail.
 
+## Sort fence pickets before distributing the gap
+
+Lay ten pieces side by side and measure the group. A total of 54 inches means the average face is 5.4 inches. If you planned for 5.5 inches, a run of twenty pieces now has 2 inches more space than expected. Across nineteen interior gaps that changes each gap by roughly a tenth of an inch. Dry lay one section with actual boards before making a spacer for the full fence.
+
 ## Sources
 
-- [American Fence Association](https://www.americanfenceassociation.com/). Trade association for fence contractors. The figures on this page are our own arithmetic.
+- [Alta Forest Products flat-top cedar picket, model 63024](https://www.homedepot.com/p/327411220). The listed face width is 5-1/2 in. Check the actual stock before laying out the gaps.

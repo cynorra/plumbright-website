@@ -1,3 +1,4 @@
+import { countInput, reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { UNITS, wallArea, masonryEstimate } from "@/lib/calc/masonry.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -9,11 +10,11 @@ const DEFAULTS = { l: "20", h: "4", doors: "0", windows: "0", unit: "modular", w
 export default function BrickCalculator({ compact = false }: { compact?: boolean }) {
   const [s, set, reset] = useUrlState(DEFAULTS, !compact);
   const { result, error } = safe(() => {
-    const w = num(s.waste);
+    const w = reading(s.waste, "waste percentage");
     return masonryEstimate({
-      areaSqFt: wallArea({ lengthFt: num(s.l), heightFt: num(s.h), doors: num(s.doors) || 0, windows: num(s.windows) || 0 }),
+      areaSqFt: wallArea({ lengthFt: num(s.l), heightFt: num(s.h), doors: countInput(s.doors, "doors", 0), windows: countInput(s.windows, "windows", 0) }),
       unit: s.unit,
-      wastePct: Number.isFinite(w) ? w : 0,
+      wastePct: w,
     });
   });
   const field = (key: keyof typeof DEFAULTS, label: string, unit?: string, hint?: string) => (

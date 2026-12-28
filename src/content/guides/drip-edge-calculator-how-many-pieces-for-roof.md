@@ -2,7 +2,7 @@
 title: "Drip Edge Calculator: How Many 10 ft Pieces for Eaves and Rakes"
 description: "How many 10-foot drip edge pieces your roof needs: measure eaves and rakes, allow for the lap at each joint, add 10% waste and round up."
 published: 2026-11-07
-updated: 2026-12-21
+updated: 2026-12-28
 tool: roofing
 ---
 
@@ -131,6 +131,14 @@ Choose a calm, dry day. Long thin metal catches wind and bends easily.
 ## Corners
 
 Where an eave meets a rake, snip the back flange and fold the face around the corner so no gap is left behind the fascia.
+
+## Can a leftover finish the next edge?
+
+Draw a cut list before discarding short pieces. Suppose two independent straight runs measure 16 feet and 13 feet. With 10 foot stock and an assumed 2 inch overlap, the first needs a full length plus 6 feet 2 inches. The second needs a full length plus 3 feet 2 inches.
+
+Those two shorter lengths total 9 feet 4 inches. If they can come from opposite ends of a single piece, three stock lengths cover both runs with 8 inches left before trimming. Rounding each run separately buys four. The calculator gives the independent counts so you can decide whether the saving is real.
+
+Write the required profile and finish beside each cut. A different color, incompatible end treatment or extra allowance at a corner can eliminate the saving. Keep eave and rake profiles on separate lists whenever the specified products differ.
 
 ## Sources
 

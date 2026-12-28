@@ -2,7 +2,7 @@
 title: "Retaining Wall Block Calculator: Trench, Capstone & Geogrid Math"
 description: "How many retaining wall blocks you need: wall face area, the buried starter course, capstones, the gravel base, geogrid and a 10% waste allowance."
 published: 2026-11-04
-updated: 2026-12-21
+updated: 2026-12-28
 tool: brick
 ---
 
@@ -160,6 +160,12 @@ Dig for the gravel plus the buried course, compact the soil, then compact and le
 **Does the ground slope along the wall?** Then the base is stepped in whole block heights, with each step still buried. Count the courses for each section separately instead of using one height for the whole length, and add a few blocks for the steps.
 
 **Two walls close together?** Terraces can load each other. Do not assume two short walls behave like two separate ones without checking the spacing rule for your block system.
+
+## End blocks on alternating courses
+
+A drawing showing ten full units per course may require a half unit at each end of every other course. Over four courses, two plain rows take twenty full units. Two offset rows take eighteen full units plus four halves. The face area still equals forty full blocks.
+
+If factory halves are sold separately, the order is 38 full units and four halves. If the manufacturer permits cutting and both halves are usable, forty full units may suffice. Check exposed ends and connector positions before relying on that saving.
 
 ## Sources
 

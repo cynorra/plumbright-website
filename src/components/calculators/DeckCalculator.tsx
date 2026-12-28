@@ -1,3 +1,4 @@
+import { reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { BOARD_LENGTHS, deckEstimate } from "@/lib/calc/deck.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -12,15 +13,15 @@ export default function DeckCalculator({ compact = false }: { compact?: boolean 
   const [s, set, reset] = useUrlState(DEFAULTS, !compact);
 
   const { result, error } = safe(() => {
-    const waste = num(s.waste);
+    const waste = reading(s.waste, "waste percentage");
     return deckEstimate({
       lengthFt: num(s.l),
       widthFt: num(s.w),
       boardWidthIn: num(s.bw),
-      gapIn: num(s.gap) || 0,
+      gapIn: reading(s.gap, "gap", 0),
       boardLengthFt: num(s.bl),
       joistSpacingIn: num(s.js),
-      wastePct: Number.isFinite(waste) ? waste : 0,
+      wastePct: waste,
     });
   });
 

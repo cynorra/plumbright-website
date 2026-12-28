@@ -3,7 +3,7 @@ title: "How Much Does a Cubic Yard of Gravel Weigh?"
 description: "A cubic yard of gravel weighs about 1.3 to 1.5 tons. See weights for crushed stone, crusher run, pea gravel, sand and topsoil, and convert yards to tons."
 published: 2026-10-20
 tool: gravel
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **A cubic yard of gravel or crushed stone weighs about 2,600 to 3,000 lb, or 1.3 to 1.5 tons.**
@@ -109,6 +109,14 @@ Ask the smallest step the yard sells and the minimum load. Rounding up to it usu
 ## Hauling in a pickup or trailer
 
 If you plan to pick up stone yourself, check the vehicle's payload sticker on the driver's door jamb before the loader drops a bucket. A half-ton pickup is typically rated around 1,500 to 1,800 pounds for passengers, gear and cargo combined—barely half a cubic yard of dry crushed stone and even less when the pile is rain-soaked. Overloading springs and brakes turns a short trip from the quarry into a safety hazard and can damage tyres or axles. For anything over one yard, a single tandem-axle dump delivery is usually cheaper and safer than making three or four small trips.
+
+## Reconcile a delivery ticket with the order
+
+Suppose the ticket lists 47,200 pounds gross and 28,600 pounds tare. The difference is 18,600 pounds, or 9.3 US short tons. If the yard measured six loose cubic yards into that truck, the implied density for this load is 3,100 pounds per cubic yard.
+
+Keep the measured volume alongside the ticket. Dividing by the truck's advertised maximum capacity instead would understate the density on a partial load. Using the finished compacted volume would answer a different question.
+
+If you need a second delivery, ask whether it comes from the same stockpile. A change of source or moisture can shift the weight even when the loader fills the same number of buckets.
 
 ## Sources
 

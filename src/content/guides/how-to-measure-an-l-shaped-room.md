@@ -2,14 +2,14 @@
 title: "How to Measure an L-Shaped Room (and Other Odd Shapes)"
 description: "Measure the square footage of L-shaped and irregular rooms by splitting them into rectangles, with diagrams, formulas for odd shapes and a worked example."
 published: 2026-10-13
-updated: 2026-12-21
+updated: 2026-12-28
 tool: tile
 ---
 
 **Split an L-shaped room into two rectangles, work out each area and add them.** A 14 × 12 ft room with a 6 × 5 ft corner missing comes to 138 sq ft.
 
 <figure class="my-6">
-<svg viewBox="0 0 370 250" role="img" aria-labelledby="lshape-title" class="w-full max-w-md">
+<svg viewBox="-12 0 382 250" role="img" aria-labelledby="lshape-title" class="w-full max-w-md">
   <title id="lshape-title">An L-shaped room split into rectangle A, 8 by 12 feet, and rectangle B, 6 by 7 feet</title>
   <rect x="40" y="20" width="160" height="200" fill="var(--brand-soft)" stroke="var(--foreground)" stroke-width="2"/>
   <rect x="200" y="103" width="120" height="117" fill="var(--card)" stroke="var(--foreground)" stroke-width="2"/>
@@ -32,6 +32,10 @@ tool: tile
 **Subtract the notch.** Measure the big outer box, 14 × 12 = 168 sq ft, and take away the 6 × 5 corner. This is quicker for a small bite such as a chimney or closet.
 
 Doing both is the easiest check there is. If they disagree by more than a square foot, a reading is wrong. The answer must also be smaller than the outer box and larger than either piece alone.
+
+## Catch a missing doorway measurement
+
+Check the wall lengths before multiplying. The horizontal spans must add to 14 ft and the two rises must add to 12 ft. If your notes say 7 ft for the right wall and 4 ft 8 in for the notch, you are 4 in short. On the 6 ft leg that discrepancy changes the area by 2 sq ft. Recheck where the tape stopped before adding any waste allowance.
 
 ## Split it the other way
 
@@ -118,6 +122,14 @@ A T, U or stepped room works the same way: cut the sketch into rectangles that d
 
 Photograph the finished sketch with the date. It settles questions when a second box or roll is needed months later.
 
+## Resolve a mismatch between opposite walls
+
+Draw arrows along the outside boundary and group horizontal measurements by direction. On a square-cornered L, the total distance walked left must equal the total walked right. The same check applies to upward and downward distances on the sketch.
+
+For instance, a long wall of 19 feet should match return sections of 11 feet 4 inches and 7 feet 8 inches. If the second reading says 7 feet 2 inches, the sketch is missing 6 inches. Check whether a measurement stopped at the face of a cabinet or the inside of a doorway.
+
+Leave the discrepancy visible until you can remeasure. Assigning it to the wrong leg changes the area by different amounts depending on the length of that leg. A second person can independently check the two totals from the annotated sketch.
+
 ## Sources
 
-- [Home Innovation Research Labs](https://www.homeinnovation.com/). Publisher of work on ANSI Z765, which covers finished house area rather than flooring takeoffs. The figures on this page are our own arithmetic.
+- [TERC, Measurement, page 8](https://investigations.terc.edu/wp-content/uploads/2023/12/Measurement.pdf#page=8). Adding the areas of non-overlapping rectangles. The dimensions here are our own example.

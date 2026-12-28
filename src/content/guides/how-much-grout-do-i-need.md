@@ -1,8 +1,8 @@
 ---
-title: "How Much Grout Do You Need? Pounds per 100 Sq Ft by Tile Size"
+title: "Grout Coverage per 100 Sq Ft by Joint Width and Tile Thickness"
 description: "Grout depends on tile size, joint width and thickness. The formula, a chart in pounds per 100 sq ft, and why small tiles and wide joints take more grout."
 published: 2026-11-05
-updated: 2026-12-21
+updated: 2026-12-28
 tool: tile
 ---
 
@@ -116,7 +116,16 @@ Count the tile with [how many tiles are in a box](/guides/how-many-tiles-in-a-bo
 
 Check that the thinset has cured for the time on its label, and rake out any mortar that has squeezed into the joints, or the grout will show light patches where it is too thin. Dry the joints and pull spacers. On porous stone, ask whether it needs sealing before grouting so the pigment does not stain the face.
 
+## Buying a premixed pail instead
+
+A chart in pounds of dry mix cannot tell you how many gallons of premixed grout to buy. CUSTOM lists **296 sq ft per gallon** of SimpleGrout for 18 × 18 × 3/8 in tile with 1/8 in joints. At 1/4 in the same gallon covers about **150 sq ft**.
+
+For a 200 sq ft floor with an assumed 10% allowance, compare 220 sq ft with each figure. The narrower joints take one gallon pail and the wider joints take two. Check the joint width on a dry layout before buying the second pail.
+
+## Check grout coverage against the first batch
+
+If a 10 pound batch covers 42 square feet of a consistent mosaic, the observed rate is about 0.238 pounds per square foot. With 84 square feet left, budget 20 more pounds at that rate. Subtract any unopened stock before ordering. Use the dry product quantity for this check so added water does not inflate the coverage estimate.
+
 ## Sources
 
-- [Tile Council of North America](https://tcnatile.com/). Trade association for the tile industry. The figures on this page are our own arithmetic.
-- [Custom Building Products](https://www.custombuildingproducts.com/). A grout maker; see the coverage chart for your product. The figures on this page are our own arithmetic.
+- [CUSTOM SimpleGrout technical data sheet, page 3](https://www.custombuildingproducts.com/wp-content/uploads/SimpleGrout%C2%AE-Pre-Mixed-Grout-1-14-26.pdf), one-gallon coverage table for premixed grout.

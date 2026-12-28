@@ -3,7 +3,7 @@ title: "How Much Paint Do You Need for Kitchen Cabinets?"
 description: "Most kitchens need about a gallon of primer and one to two gallons of cabinet paint for two coats. Estimate by linear feet of cabinets, with a chart."
 published: 2026-11-09
 tool: paint
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **A medium kitchen with about 20 ft of base cabinets and 16 ft of uppers has roughly 197 sq ft to paint. That is about 1 gallon of bonding primer and 1 gallon plus 1 quart of cabinet enamel for two coats.**
@@ -21,7 +21,7 @@ Primer at 300 sq ft per gallon and paint at 350:
 <tr><td>Large (L or U)</td><td>30 ft base, 24 ft upper</td><td>295</td><td>1 gal</td><td>2 gal</td></tr>
 <tr><td>Bathroom vanity only</td><td>5 ft base, 0 ft upper</td><td>38</td><td>1 qt</td><td>1 qt</td></tr>
 </tbody>
-<caption>Estimates from the model above. Spraying uses more paint than brushing and rolling because of overspray, often a third more or so.</caption>
+<caption>Illustrative cabinet areas. Verify the faces, edges and exposed panels separately before ordering.</caption>
 </table>
 </div>
 
@@ -64,9 +64,13 @@ Using the 15 × 30 in door above, 6.72 sq ft each, brushed:
 
 Thirty doors alone already pass a gallon of enamel. Count before buying, because kitchens with the same footage can have very different door counts.
 
+## What the product label changes
+
+The satin cabinet paint listed in Sources covers 400 to 500 sq ft per gallon according to its manufacturer. The 197 sq ft kitchen needs 394 sq ft of coverage for two coats. At the lower end, one gallon leaves just 6 sq ft of capacity. At the higher end it leaves 106 sq ft. Check a representative door and frame before relying on the higher rate. The tables use a separate 350 sq ft planning assumption.
+
 ## Brush or sprayer
 
-A sprayer loses paint to overspray; this guide allows a third more.
+The spray column uses a **33% allowance** for comparison. Multiply the unrounded brush estimate by 1.33. For 197 sq ft the result is 1.4972 gal. A gallon and two quarts leave almost no margin. A small change in transfer efficiency can push the order past that size.
 
 <div class="table-wrap"><table>
 <thead><tr><th>Cabinet area</th><th>Brush: needed</th><th>Brush: buy</th><th>Spray: needed</th><th>Spray: buy</th></tr></thead>
@@ -104,6 +108,12 @@ Cabinet finishes fail most often from grease, not thin paint. Wash every door an
 
 Apply thin, even coats with a fine-finish foam or flock roller—or a sprayer—and respect the recoat window on the can. Even when cabinet enamel feels dry to the touch in a few hours, full chemical cure takes one to three weeks; reinstall doors gently, add silicone bumpers, and avoid slamming drawers during the first fortnight.
 
+## Kitchen cabinets with removable shelves
+
+Set aside adjustable shelves before measuring the boxes. Six shelves measuring 30 by 12 inches add 15 square feet per face, or 30 if both faces receive paint. Count the front edges separately if they will receive a contrasting finish.
+
 ## Sources
+
+- [Benjamin Moore ADVANCE Interior Satin 0792](https://www.benjaminmoore.com/en-us/product/advance-interior-paint-satin-1-gallon/0792), coverage range in product specifications.
 
 - [PPG Sico 383-50X technical data sheet](https://buyat.ppg.com/rep_pafpainttools_files/Sico/SC_3835XX_CAEN.pdf), PPG. An example of the spread rate printed on a manufacturer's data sheet; always use the figure for your own paint.

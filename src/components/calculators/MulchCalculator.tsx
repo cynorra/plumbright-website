@@ -1,3 +1,4 @@
+import { reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { bedArea, mulchEstimate } from "@/lib/calc/mulch.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -12,7 +13,7 @@ export default function MulchCalculator({ compact = false }: { compact?: boolean
     mulchEstimate({
       areaSqFt: bedArea({ shape: s.shape, lengthFt: num(s.l), widthFt: num(s.w), diameterFt: num(s.d) }),
       depthIn: num(s.depth),
-      existingIn: num(s.have) || 0,
+      existingIn: reading(s.have, "existing depth", 0),
     }),
   );
   const field = (key: keyof typeof DEFAULTS, label: string, unit?: string, hint?: string) => (

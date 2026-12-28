@@ -17,9 +17,24 @@ export function round(x, decimals = 2) {
 /** Parse a user-typed value; returns NaN for empty or invalid input. */
 export function num(value) {
   if (value === null || value === undefined) return NaN;
-  const s = String(value).trim().replace(/,/g, "");
-  if (s === "") return NaN;
-  return Number(s);
+  const s = String(value).trim();
+  if (!/^[+-]?(?:(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d*)?|\.\d+)$/.test(s)) return NaN;
+  const n = Number(s.replace(/,/g, ""));
+  return Math.abs(n) <= Number.MAX_SAFE_INTEGER ? n : NaN;
+}
+
+// Only an explicitly blank optional field may use the fallback.
+export function reading(raw, label, fallback) {
+  if (String(raw).trim() === "" && fallback !== undefined) return fallback;
+  const value = num(raw);
+  requireNonNegative(value, label);
+  return value;
+}
+
+export function countInput(raw, label, fallback) {
+  const value = reading(raw, label, fallback);
+  if (!Number.isSafeInteger(value)) throw new RangeError("Enter a whole number for " + label + ".");
+  return value;
 }
 
 /** Format a number for display with US separators. */

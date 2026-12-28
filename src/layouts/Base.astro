@@ -2,7 +2,6 @@
 import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import CookieBanner from "../components/CookieBanner.astro";
 import { SITE, AUTHOR } from "../site.config.js";
 
 interface Props {
@@ -105,27 +104,7 @@ const allSchema = [...siteSchema, ...schema];
     {allSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 
     {SITE.adsensePublisherId && <meta name="google-adsense-account" content={SITE.adsensePublisherId} />}
-    {SITE.adsensePublisherId && (
-      <script is:inline define:vars={{ client: SITE.adsensePublisherId }}>
-        // The ad script is added only after the visitor accepted (localStorage "materialguides_consent_accepted" === "true").
-        // Without consent, or after "Reject", it is never requested. The cookie banner fires "materialguides:consent" on Accept.
-        (function () {
-          function load() {
-            if (document.getElementById("adsense-js")) return;
-            var s = document.createElement("script");
-            s.id = "adsense-js";
-            s.async = true;
-            s.crossOrigin = "anonymous";
-            s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + client;
-            document.head.appendChild(s);
-          }
-          var ok = false;
-          try { ok = localStorage.getItem("materialguides_consent_accepted") === "true"; } catch (e) {}
-          if (ok) load();
-          window.addEventListener("materialguides:consent", function (e) { if (e.detail === "accepted") load(); });
-        })();
-      </script>
-    )}
+    <!-- Ownership verification only. No ad requests until the CMP is configured. -->
   </head>
   <body class="min-h-screen flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 bg-card px-3 py-2 rounded-md border">Skip to content</a>
@@ -134,6 +113,5 @@ const allSchema = [...siteSchema, ...schema];
       <slot />
     </main>
     <Footer />
-    <CookieBanner />
   </body>
 </html>

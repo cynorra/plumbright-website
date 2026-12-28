@@ -3,7 +3,7 @@ title: "4x8 vs 4x12 Drywall Sheets: Fewer Seams or Easier Handling?"
 description: "4x12 drywall cuts down on butt joints, the hardest seams to finish. 4x8 sheets are lighter and fit up stairs. Seam counts by wall length and how to choose."
 published: 2026-11-07
 tool: drywall
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Choose 4 × 12 board when you have help and can get it indoors: fewer butt joints, less finishing. Choose 4 × 8 when working alone, going up stairs or fitting small rooms.**
@@ -127,15 +127,23 @@ A miscut 4 × 12 wastes more board than a miscut 4 × 8, and a cracked long shee
 
 ## 4 × 12 sheets across 325 room sizes
 
-The count covers sheets for walls and ceiling of every room from 8 to 20 ft in 6 in steps, 8 ft high, walls hung horizontally, offcuts reused, doors and windows ignored.
+[Download the 325 room comparisons (CSV)](/studies/drywall.csv). Filter the first two columns by the long and short sides in inches. Each rectangle appears once, from 8 to 20 ft in 6 in steps. The model uses two horizontal courses on every 8 ft wall and ceiling runs parallel to the long wall. It ignores openings. It fits the longest leftover requirements first into available sheets, allowing 1/8 in of loss per cut in the first comparison.
 
 - 4 × 12 sheets used less board than 4 × 8 in 23% of rooms, the same in 11% and more in 66%.
 - In the typical room they used 48 sq ft more board.
 - Typical butt joint length fell from 72 ft to 28 ft.
 
-So in most of these rooms the long sheet does not save board. It buys less finishing work.
+## How much does the cutting assumption matter?
+
+A 12 × 12 ft room needs eleven 12 ft runs across walls and ceiling. With 8 ft sheets, each run needs a 4 ft end piece. If you can split a sheet into two usable halves, eleven full boards plus six for the ends make **17 boards**. Allow even 1/8 in of loss per cut and a second exact 4 ft piece no longer fits. The same simple layout jumps to **22 boards**. Check the framing and actual cut dimensions before committing to either count.
+
+The last two CSV columns repeat the study with zero cutting loss. In that version, 4 × 12 sheets use more board area in 217 rooms, the same in 39 and less in 69. The overall tradeoff holds, even though the order for one particular room can change sharply. Joint lengths count 4 ft per butt joint, including the last ceiling course, so a ripped course can make the estimate high.
 
 This is a computer simulation of the cutting rules listed here, not a measurement from a job site. The code assumes square walls and counts no breakage or defects. Tapered edges and which end of an offcut was cut are not tracked.
+
+## Can the drywall sheets reach the room?
+
+Mark a 12 ft length on a strip of cardboard cut to the width of the stair landing. Even if that narrow strip clears the turn, check the full 48 inch width against the handrail and ceiling before committing to delivery. Cutting a long sheet in the hallway can put the very joint you meant to avoid back into the room.
 
 ## Sources
 

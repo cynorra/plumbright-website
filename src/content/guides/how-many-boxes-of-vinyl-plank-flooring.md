@@ -3,7 +3,7 @@ title: "How Many Boxes of Vinyl Plank Flooring Do I Need?"
 description: "Work out boxes of vinyl plank flooring from your square footage and the coverage on the box, with a chart for common box sizes and a worked example."
 published: 2026-10-17
 tool: flooring
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Divide the floor area plus waste by the square feet printed on one box, and round up.** A 200 sq ft room with 23.64 sq ft boxes: 220 ÷ 23.64 = 9.3, so 10 boxes.
@@ -114,12 +114,20 @@ For the reasoning behind the percentages see [flooring waste factor](/guides/flo
 
 Measure each wall run at floor level and note the longest figure, since few rooms are perfectly square. Include closet floors and the strip that runs under doorways to the transition. Subtract only fixed items that planks will stop against, such as kitchen islands; appliances that move usually have flooring beneath them. Check the subfloor for flatness while you are down there, because the installation sheet states how much unevenness the product tolerates, and levelling compound is a separate purchase.
 
-## Planning the first and last rows
+## When one square foot changes the order
 
-Divide the room width by the plank width. If the last row would come out as a thin sliver, trim the first row too so both edges get a respectable strip. That changes where cuts fall, not much the box count.
+Shaw lists 23.69 sq ft per carton for Starting Line 3060V. Ten cartons cover 236.90 sq ft. With a 10% allowance, a 215 sq ft floor needs 236.50 sq ft, leaving just 0.40 sq ft above target. Include one more square foot at the doorway and the target rises to 237.60 sq ft. That takes **11 cartons**.
+
+Only count a sealed carton as a spare if the remaining cartons still cover the target. At 216 sq ft, returning the eleventh carton leaves you 0.70 sq ft short of the planned allowance.
 
 Write the final count on the box lid with the room name, so a leftover box can be matched to its floor years later.
 
+## Keep vinyl plank flooring repairs separate
+
+For a 410 square foot order including cuts, a 22 square foot carton gives 19 cartons and 418 square feet of stock. The nominal surplus is 8 square feet. That surplus may consist entirely of narrow rips and unusable ends.
+
+If you want an unopened carton for repairs, enter 20 cartons on the purchase list. Label the spare with the room, color code and batch. If two rooms share the same product, decide whether a single reserve will cover both. Check the return deadline before counting on a refund for unneeded boxes. Store the purchase receipt with the batch label for future matching.
+
 ## Sources
 
-- [Resilient Floor Covering Institute](https://rfci.com/). Trade association for vinyl and other resilient flooring. The figures on this page are our own arithmetic.
+- [Shaw Floors, Starting Line 3060V in Natural Tone](https://shawfloors.com/en-us/vinyl/starting-line-natural-tone-7-/3060v-02100), specifications for coverage per carton.

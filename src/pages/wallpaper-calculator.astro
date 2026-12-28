@@ -24,7 +24,7 @@ const accent = wallpaperEstimate({ wallWidthFt: 14, heightFt: 8, rollWidthIn: R.
   facts={[
     { label: "US double roll (typical)", value: "20.5 in × 33 ft" },
     { label: "European roll", value: "20.9 in × 32.8 ft" },
-    { label: "Trim allowance per strip", value: `${TRIM_IN} in` },
+    { label: "Default trim per strip", value: `${TRIM_IN} in` },
     { label: "12 × 12 room, 21 in repeat", value: `${lead.rolls} rolls` },
   ]}
   sources={[
@@ -41,8 +41,8 @@ const accent = wallpaperEstimate({ wallWidthFt: 14, heightFt: 8, rollWidthIn: R.
   <h2>Why strips, not square feet</h2>
   <p>Dividing wall area by roll area underestimates. Each roll is cut into full-height strips, and whatever is left at the end of the roll is usually too short for another strip. With a pattern, every strip also has to start at the same point in the pattern, which wastes more. Counting strips handles both:</p>
   <ul>
-    <li><strong>Strip length</strong> = wall height + {TRIM_IN} in trim, rounded up to a whole number of pattern repeats</li>
-    <li><strong>Half-drop match</strong>: add half a repeat per strip on average</li>
+    <li><strong>Strip length</strong> = wall height + total trim ({TRIM_IN} in by default), rounded up to a whole number of pattern repeats</li>
+    <li><strong>Half-drop match</strong> adds half a repeat per strip as a planning allowance. Check the first motif before cutting.</li>
     <li><strong>Strips per roll</strong> = roll length ÷ strip length, rounded down</li>
     <li><strong>Strips needed</strong> = (wall width − {DOOR_WIDTH_FT} ft per door) ÷ roll width, rounded up</li>
     <li><strong>Rolls</strong> = strips needed ÷ strips per roll, rounded up</li>
@@ -62,6 +62,7 @@ const accent = wallpaperEstimate({ wallWidthFt: 14, heightFt: 8, rollWidthIn: R.
   </div>
 
   <h2>Worked example: an accent wall</h2>
+  <p>Enter the combined trim at both ends. For 3 in above and 3 in below, enter 6 in. The example here uses the default 4 in.</p>
   <p>One 14 ft wall, 8 ft high, with a large 25 1/4 in half-drop pattern, US double rolls.</p>
   <ol>
     <li>Strip length: 96 + 4 = 100 in, rounded up to 4 repeats = 101 in, plus half a repeat for the drop match = <strong>{fmt(accent.dropIn, 1)} in</strong>.</li>

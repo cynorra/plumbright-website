@@ -1,22 +1,23 @@
 import * as React from "react";
-import { ROLLS, wallpaperEstimate } from "@/lib/calc/wallpaper.js";
+import { roomPerimeter, ROLLS, TRIM_IN, wallpaperEstimate } from "@/lib/calc/wallpaper.js";
 import { num, fmt } from "@/lib/calc/util.js";
 import { Separator } from "@/components/ui/separator";
 import { NumField, BigResult, Breakdown, ErrorNote, useUrlState, ToolActions, safe, SegField, SelectField, CalcShell } from "./parts";
 
-const DEFAULTS = { mode: "room", l: "12", w: "12", wall: "12", h: "8", doors: "1", roll: "usDouble", rw: "20.5", rl: "33", rep: "21", match: "straight" };
+const DEFAULTS = { mode: "room", l: "12", w: "12", wall: "12", h: "8", doors: "1", roll: "usDouble", rw: "20.5", rl: "33", rep: "21", trim: String(TRIM_IN), match: "straight" };
 
 export default function WallpaperCalculator({ compact = false }: { compact?: boolean }) {
   const [s, set, reset] = useUrlState(DEFAULTS, !compact);
   const { result, error } = safe(() =>
     wallpaperEstimate({
-      wallWidthFt: s.mode === "room" ? 2 * (num(s.l) + num(s.w)) : num(s.wall),
+      wallWidthFt: s.mode === "room" ? roomPerimeter(num(s.l), num(s.w)) : num(s.wall),
       heightFt: num(s.h),
       rollWidthIn: num(s.rw),
       rollLengthFt: num(s.rl),
-      repeatIn: num(s.rep) || 0,
+      repeatIn: num(s.rep),
       match: s.match,
-      doors: s.mode === "room" ? num(s.doors) || 0 : 0,
+      trimIn: num(s.trim),
+      doors: s.mode === "room" ? num(s.doors) : 0,
     }),
   );
   const field = (key: keyof typeof DEFAULTS, label: string, unit?: string, hint?: string) => (
@@ -61,6 +62,7 @@ export default function WallpaperCalculator({ compact = false }: { compact?: boo
               <div className="grid gap-4 sm:grid-cols-3">
                 {field("rw", "Roll width", "in", "From the label")}
                 {field("rl", "Roll length", "ft")}
+                {field("trim", "Trim per strip", "in", "Top and bottom combined")}
               </div>
             </>
           )}
@@ -75,12 +77,15 @@ export default function WallpaperCalculator({ compact = false }: { compact?: boo
           <Breakdown
             rows={[
               ["Wall area", result ? `${fmt(result.wallSqFt)} sq ft` : "–"],
-              ["Each strip", result ? `${fmt(result.dropIn, 1)} in` : "–"],
+              ["Length budget per strip", result ? `${fmt(result.dropIn, 2)} in` : "–"],
+              ["Left after a full set", result ? `${fmt(result.remainingIn, 2)} in per roll` : "–"],
               ["One roll", result ? `${fmt(result.rollSqFt)} sq ft` : "–"],
               ["Paper used on the wall", result ? `${result.usedPct}%` : "–"],
             ]}
           />
-          {!compact && <p className="text-muted-foreground text-xs">Buy one extra roll from the same batch for repairs.</p>}
+          {!compact && <p className="text-muted-foreground text-xs">{s.match === "half" && num(s.rep) > 0
+            ? "Half-drop includes a half-repeat allowance per strip. Check the first motif on each roll before cutting."
+            : "Leftover length assumes the maximum number of strips from one roll. Allow for the first motif and any repairs separately."}</p>}
         </>
       }
     />

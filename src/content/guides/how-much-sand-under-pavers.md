@@ -1,8 +1,8 @@
 ---
-title: "How Much Sand Do You Need Under Pavers?"
+title: "Bedding Sand for Pavers: How Much for a 1-Inch Layer?"
 description: "Pavers sit on a 1 inch layer of bedding sand over a compacted gravel base. How much sand and base to order for a patio, by size, in yards, tons and bags."
 published: 2026-10-30
-updated: 2026-12-21
+updated: 2026-12-28
 tool: gravel
 ---
 
@@ -101,6 +101,15 @@ A common planning range is 3 to 4 in of compacted base for foot traffic, 4 to 5 
 
 Fit edge restraint, keep a slight fall away from the house and call 811 before you dig. The [gravel calculator](/gravel-calculator/) handles other depths. Its sand preset adds 10%, so it shows a little more than the table here.
 
+## How much sand belongs on the bedding invoice?
+
+A quote may combine bedding and joint material under a single heading. Ask the supplier to break out the quantity and unit price for each. A volume in cubic yards describes the bedding layer. A bag chart based on paver dimensions and joint width describes a different part of the job.
+
+For a patio measuring 18 by 14 feet with a 4 by 6 foot planting opening, the paved surface covers 228 square feet. A 1 inch bed takes 19 cubic feet. At half a cubic foot per bag that is 38 bags. If the yard sells bulk material in quarter yard increments, divide 19 by 27 and round up to the next quarter. You would buy 0.75 cubic yards, equivalent to 20.25 cubic feet.
+
+At $5 per bag the bagged order costs $190. At $60 per cubic yard plus an $85 delivery fee the bulk option costs $130 for the same design. Check whether the yard applies a minimum charge before treating the $60 difference as available savings.
+
 ## Sources
 
+- [CMHA, Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/). Nominal loose bedding thickness before compaction.
 - [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.

@@ -19,7 +19,7 @@ const ftIn = (inches: number) => {
   tool="stairs"
   title="Stair Calculator"
   description="Lay out stairs from the total rise: number of risers, riser height, treads, total run and stringer length, checked against IRC riser and tread limits."
-  lead={`Divide the total rise by your target riser height and round up to get the number of risers; divide the rise by that count for the exact riser. A 108 in rise gives ${lead.risers} risers of ${toFraction(lead.riserIn)} in and ${lead.treads} treads, which meets the IRC limit of ${toFraction(IRC.maxRiserIn)} in.`}
+  lead={`Divide the total rise by your target riser height and round up to get the number of risers; divide the rise by that count for the exact riser. A 108 in rise gives ${lead.risers} risers of ${lead.riserIn} in and ${lead.treads} treads, which meets the IRC limit of ${toFraction(IRC.maxRiserIn)} in.`}
   published={d.published}
   updated={d.updated}
   facts={[
@@ -56,9 +56,9 @@ const ftIn = (inches: number) => {
     <table>
       <thead><tr><th>Total rise</th><th>Risers</th><th>Riser height</th><th>Treads</th><th>Total run</th><th>Stringer</th></tr></thead>
       <tbody>
-        {rises.map((r) => <tr><td class="num">{r.rise} in</td><td class="num">{r.risers}</td><td class="num">{toFraction(r.riserIn)} in</td><td class="num">{r.treads}</td><td class="num">{ftIn(r.totalRunIn)}</td><td class="num">{ftIn(r.stringerIn)}</td></tr>)}
+        {rises.map((r) => <tr><td class="num">{r.rise} in</td><td class="num">{r.risers}</td><td class="num">{r.riserFraction} in</td><td class="num">{r.treads}</td><td class="num">{ftIn(r.totalRunIn)}</td><td class="num">{ftIn(r.stringerIn)}</td></tr>)}
       </tbody>
-      <caption>Riser heights rounded to the nearest 1/16 in for marking. 96 to 120 in covers most floor-to-floor heights in houses.</caption>
+      <caption>Fractions are rounded to the nearest 1/16 in for comparison. Mark elevations from the total rise to avoid accumulating rounding errors. 96 to 120 in covers most floor-to-floor heights in houses.</caption>
     </table>
   </div>
 

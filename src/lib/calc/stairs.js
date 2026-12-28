@@ -70,15 +70,18 @@ export function stairLayout({ totalRiseIn, targetRiserIn = 7.5, treadIn = 10.5, 
   const stringers = Math.max(2, ceilSafe(widthIn / stringerSpacingIn) + 1);
 
   const checks = [
-    { label: `Riser ≤ ${toFraction(IRC.maxRiserIn)} in`, ok: riserIn <= IRC.maxRiserIn + 1e-9, value: `${toFraction(riserIn)} in` },
-    { label: `Tread ≥ ${IRC.minTreadIn} in`, ok: treadIn >= IRC.minTreadIn - 1e-9, value: `${toFraction(treadIn)} in` },
-    { label: `Width ≥ ${IRC.minWidthIn} in`, ok: widthIn >= IRC.minWidthIn - 1e-9, value: `${toFraction(widthIn)} in` },
+    { label: `Riser ≤ ${toFraction(IRC.maxRiserIn)} in`, ok: riserIn <= IRC.maxRiserIn + 1e-9, value: `${round(riserIn, 4)} in` },
+    { label: `Tread ≥ ${IRC.minTreadIn} in`, ok: treadIn >= IRC.minTreadIn - 1e-9, value: `${treadIn} in` },
+    { label: `Width ≥ ${IRC.minWidthIn} in`, ok: widthIn >= IRC.minWidthIn - 1e-9, value: `${widthIn} in` },
   ];
 
   return {
     risers,
     treads,
     riserIn: round(riserIn, 4),
+    // Derive both display values from the full-precision rise, including near half-sixteenths.
+    riserFraction: toFraction(riserIn),
+    riseDriftIn: round(Math.round(riserIn * 16) * risers / 16 - totalRiseIn, 6),
     treadIn,
     totalRunIn: round(totalRunIn, 3),
     stringerIn: round(stringerIn, 2),

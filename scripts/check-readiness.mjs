@@ -1,0 +1,82 @@
+import { chromium } from "playwright-core";
+import { readFileSync, existsSync, writeFileSync } from "node:fs";
+import { resolve, sep } from "node:path";
+import assert from "node:assert/strict";
+
+const root = resolve("dist");
+const file = path => resolve(root, "."+decodeURIComponent(path)+(path.endsWith("/")?"index.html":""));
+const read = path => readFileSync(file(path),"utf8");
+const paths = Array.from(read("/sitemap-0.xml").matchAll(/<loc>([^<]+)/g),m=>new URL(m[1]).pathname);
+const publisher = read("/ads.txt").match(/pub-\d+/)[0];
+const issues = new Set(), seen = new Set();
+const guides = [];
+const {createServer} = await import("node:http");
+const server = createServer((req,res)=>{
+  const f=file(new URL(req.url,"http://localhost").pathname);
+  if(!f.startsWith(root+sep)||!existsSync(f)||!f.includes(".")) return res.writeHead(404).end();
+  res.setHeader("Content-Type",({js:"text/javascript",css:"text/css",html:"text/html; charset=utf-8",svg:"image/svg+xml",webp:"image/webp",woff2:"font/woff2"})[f.split(".").pop()]||"application/octet-stream");
+  res.end(readFileSync(f));
+});
+await new Promise(done=>server.listen(0,"127.0.0.1",done));
+const origin = "http://127.0.0.1:"+server.address().port;
+const browser = await chromium.launch({channel:process.env.BROWSER_CHANNEL || "chrome",args:["--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1"]});
+try {
+  const page = await browser.newPage({viewport:{width:375,height:810}});
+  page.setDefaultTimeout(20000);
+  page.on("pageerror",e=>issues.add(page.url()+" "+e.message));
+  await page.addInitScript(()=>localStorage.setItem("materialguides_consent_accepted","true"));
+  for(const path of paths){
+    console.log(path); await page.goto(origin+path,{waitUntil:"domcontentloaded"});
+    const info = await page.evaluate(()=>({
+      title:document.title,description:document.querySelector('meta[name="description"]')?.content,
+      h1:document.querySelectorAll("h1").length,
+      canonical:document.querySelector("link[rel=canonical]")?.href,
+      publisher:document.querySelector('meta[name="google-adsense-account"]')?.content,
+      ad:!!document.querySelector("#adsense-js, #cookie-consent-banner") || document.documentElement.innerHTML.includes("adsbygoogle.js"),
+      tables:document.querySelectorAll("main table").length,
+      sources:new Set([...document.querySelectorAll('main a[href^="https://"]')].map(a=>a.hostname).filter(h=>!h.endsWith("materialguides.com"))).size,
+      links:[...document.links].filter(a=>["127.0.0.1","materialguides.com"].includes(a.hostname)).map(a=>a.pathname)
+    }));
+    for(const v of [info.title,info.description]){
+      if(!v || seen.has(v)) issues.add(path+" duplicate/missing metadata");
+      seen.add(v);
+    }
+    if(info.canonical!=="https://materialguides.com"+path || info.h1!==1 || info.publisher!=="ca-"+publisher || info.ad) issues.add(path+" head");
+    for(const link of info.links) if(!existsSync(file(link))) issues.add(path+" -> "+link);
+    if(path==="/project-planner/"){
+      await page.getByPlaceholder("Floor tile, box").fill("Tiles");
+      await page.getByLabel("Quantity",{exact:true}).fill("3");
+      await page.getByLabel("Price per unit ($)").fill("12.10");
+      await page.getByRole("button",{name:"Add material"}).click();
+      await page.getByText("Materials total $36.30").waitFor();
+      await page.reload();
+      await page.getByText("Materials total $36.30").waitFor();
+      await page.getByRole("button",{name:"Remove",exact:true}).click();
+    }
+    if(/^\/[^/]+-calculator\/$/.test(path)){
+      const input=page.locator('main input[inputmode=decimal]').first();
+      await page.waitForSelector("main astro-island:not([ssr]) input[inputmode=decimal]");
+      if(await page.locator("main [role=alert]").count()) issues.add(path+" default inputs");
+      for(const bad of ["-1","0","","1,2","1e500","abc"]){
+        await input.fill(bad);
+        if(!await page.locator("main [role=alert]").count()) issues.add(path+" accepted "+JSON.stringify(bad));
+      }
+      await input.fill("13.25");
+      await page.waitForURL(/13\.25/);
+      await page.reload();
+      await page.waitForFunction(()=>document.querySelector('main input[inputmode=decimal]')?.value==="13.25");
+      await page.getByRole("button",{name:"Reset",exact:true}).first().click();
+      await page.waitForURL(origin+path);
+    }
+    for(const width of [375,1366]){
+      await page.setViewportSize({width,height:810});
+      if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)) issues.add(path+" overflow "+width);
+    }
+    await page.setViewportSize({width:375,height:810});
+    if(path.startsWith("/guides/") && path!=="/guides/") guides.push([path,info.tables,info.sources,info.links.find(x=>x.endsWith("-calculator/"))||"-"].join(","));
+  }
+  writeFileSync("guide-readiness.csv",["path,tables,external_domains,calculator",...guides].join("\n")+"\n");
+  await import("./guide-review.mjs");
+  console.log(paths.length,"pages",guides.length,"guides", [...issues]);
+  assert.equal(issues.size,0);
+} finally { server.close(); await browser.close(); }

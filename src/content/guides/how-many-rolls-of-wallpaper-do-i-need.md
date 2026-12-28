@@ -3,10 +3,10 @@ title: "How Many Rolls of Wallpaper Do I Need? Count Strips, Not Square Feet"
 description: "Count wallpaper the way installers do: strips around the room, and strips per roll from the wall height and pattern repeat. Charts by room and an example."
 published: 2026-11-13
 tool: wallpaper
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
-**Count strips: width to cover ÷ paper width. Then count strips per roll: roll length ÷ strip length. Divide the first by the second and round up.** Square footage alone orders too little.
+**Count strips: width to cover ÷ paper width. Then count strips per roll: roll length ÷ strip length. Divide the first by the second and round up.** An area estimate can leave you a full strip short.
 
 ## The method
 
@@ -40,10 +40,12 @@ The perimeter is 46 ft, 43 without the door, 516 in. On 20.5 in paper that is 26
 
 ## Height thresholds
 
-For 26 strips from 33 ft rolls without a repeat:
+For 26 strips from 33 ft rolls without a repeat, using 4 in of total trim per strip:
+
+A 396 in roll gives four strips only if each stays at or below 99 in. With 4 in of trim that leaves a maximum wall height of 95 in. On a 94 in wall, changing the trim to 6 in takes each strip from 98 to 100 in. The same 26 strips then require **nine rolls instead of seven**. Set the combined top and bottom allowance in the calculator before ordering.
 
 <div class="table-wrap"><table>
-<thead><tr><th>Wall height</th><th>Strip length</th><th>Strips per roll</th><th>Rolls for 26 strips</th><th>Left on each roll</th></tr></thead>
+<thead><tr><th>Wall height</th><th>Strip length</th><th>Strips per roll</th><th>Rolls for 26 strips</th><th>Left after a full set</th></tr></thead>
 <tbody>
 <tr><td>7 ft 10 in</td><td>98 in</td><td>4</td><td>7</td><td>4 in</td></tr>
 <tr><td>8 ft</td><td>100 in</td><td>3</td><td>9</td><td>96 in</td></tr>
@@ -108,6 +110,10 @@ Prepare before opening the paper: fill and sand, let repairs dry and prime or si
 Avoid wrapping a full-width strip deeply around an inside corner, because few walls are truly plumb and the paper will pull or wrinkle as it dries. Instead, measure to the corner, add roughly half an inch to lap onto the return wall, trim the strip, and start the next wall with a fresh plumb line using the remaining offcut so the pattern stays visually aligned.
 
 Match the adhesive to the backing—paste-the-wall non-woven papers need far less booking time than traditional paper-backed rolls, which expand when wet and must rest before hanging. Close windows and turn down forced-air heat while the paste cures so seams do not dry too quickly and pull open.
+
+## Record the batch
+
+Keep a photograph of the dye lot beside the roll count. A later replacement can match the pattern number yet differ slightly in shade.
 
 ## Sources
 

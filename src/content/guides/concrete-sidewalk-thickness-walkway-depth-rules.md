@@ -2,7 +2,7 @@
 title: "Concrete Sidewalk Thickness: Standard Depth for Walkways & Paths"
 description: "Standard concrete sidewalk thickness for residential walkways: 4 inches for foot traffic, 6 inches at driveway crossings, plus gravel base and bag counts."
 published: 2026-11-08
-updated: 2026-12-21
+updated: 2026-12-28
 tool: concrete
 ---
 
@@ -142,6 +142,14 @@ With ready-mix, have helpers and wheelbarrows ready, since a truck will not wait
 ## Check before ordering
 
 Ask whether the walk is on your property or in the public right-of-way. A public sidewalk often needs a permit, a set width and slope, and an inspection of the forms before the pour.
+
+## A concrete sidewalk with a flared entrance
+
+Split the sketch where the parallel edges begin to spread. Say the straight portion measures 36 feet by 4 feet and the last 6 feet widens evenly from 4 to 8 feet. The straight portion covers 144 square feet. The flare averages 6 feet wide over its length, adding 36 square feet.
+
+At a uniform 4 inch depth on the drawing, those 180 square feet require 60 cubic feet, or 2.22 cubic yards before waste. Treating all 42 feet as a constant 4 foot strip misses 12 square feet and leaves you short by 4 cubic feet.
+
+Mark where the two portions meet on the takeoff sketch. If a separate driveway estimate already includes the entrance, assign that area to just one order. For a curved edge, measure widths at several stations and average adjacent readings over each interval. Shorten the intervals where the curve tightens. Multiply each interval length by its average width before adding the areas.
 
 ## Sources
 

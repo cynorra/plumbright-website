@@ -2,7 +2,7 @@
 title: "Drywall Joint Compound Per Sheet: Gallons and Pails to Buy"
 description: "How much joint compound a drywall sheet needs: about 0.29 gallon per 4x8 sheet, how to turn that into pails, and why finish level and seams change it."
 published: 2026-12-06
-updated: 2026-12-21
+updated: 2026-12-23
 tool: "drywall"
 ---
 
@@ -34,7 +34,13 @@ A 16 × 20 ft room with 8 ft walls has 576 sq ft of wall and 320 of ceiling, 896
 </table>
 </div>
 
-Openings are not subtracted here, which roughly pays for the extra compound around them.
+This table leaves openings in the area. The extra material can help with the finishing around openings. The pail column shows fractions for comparison. Round up only after adding the rooms that use the same compound.
+
+## Why the calculator shows 4.9 gallons for a 12 × 12 room
+
+The table uses 528 sq ft of walls and ceiling, then adds 10%. At 0.009 gallon per sq ft that gives **5.23 gallons**. The [drywall calculator](/drywall-calculator/) deducts a door and window when you enter them, adds sheet waste and rounds walls and ceiling separately. Seventeen 4 × 8 sheets provide 544 sq ft of board, which gives **4.90 gallons** at the same rate.
+
+Both estimates call for two 4.5 gallon pails. Use one method consistently. Adding another 10% to the 17-sheet estimate would apply a second allowance.
 
 ## How far whole pails go
 

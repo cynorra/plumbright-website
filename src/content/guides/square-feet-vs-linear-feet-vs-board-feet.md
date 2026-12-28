@@ -2,7 +2,7 @@
 title: "Square Feet vs Linear Feet vs Board Feet: What Each Measures"
 description: "Square feet measure area, linear feet measure length and board feet measure lumber volume. How to convert between them, with charts for boards and lumber."
 published: 2026-10-24
-updated: 2026-12-21
+updated: 2026-12-28
 tool: area
 ---
 
@@ -45,7 +45,7 @@ Use the actual width, not the nominal name, and add the gap if there is one.
 
 ## Board feet
 
-Board feet use nominal sizes:
+For the softwood tally below, use nominal sizes:
 
 <div class="table-wrap">
 <table>
@@ -65,7 +65,7 @@ Board feet use nominal sizes:
 </table>
 </div>
 
-At $1.10 per board foot, a 12 ft 2×6 (12 BF) costs $13.20.
+At $1.10 per board foot, a 12 ft 2×6 (12 BF) costs $13.20. The same board has 12 linear feet of length but covers only **5.5 sq ft** laid flat with no gap. A quote for 120 board feet of those boards buys ten boards and covers 55 sq ft before cuts. Check the unit on the invoice before using that number as deck area.
 
 ## A board foot is not a full foot of wood
 
@@ -135,6 +135,12 @@ Divide square feet by 9 for square yards, square inches by 144 for square feet a
 
 Rooms that are not rectangles are covered in [measuring an L-shaped room](/guides/how-to-measure-an-l-shaped-room/). The [square footage calculator](/square-footage-calculator/) converts areas, and the [deck calculator](/deck-calculator/) counts boards.
 
+## Decode an invoice with mixed units
+
+A mill lists a machining fee of $0.40 for each running foot and a material charge of $6 for each board foot. Consider ten blanks, each billed at 1 inch thick, 6 inches wide and 8 feet long. They represent 80 running feet and 40 board feet. Machining costs $32 and lumber costs $240.
+
+Suppose milling leaves an exposed face of 5 inches. The available coverage then becomes 80 times 5 divided by 12, about 33.33 square feet before trimming. The combined invoice of $272 works out to $8.16 for each square foot of usable face. Dividing by the original nominal width would understate the installed cost.
+
 ## Sources
 
-- [American Lumber Standard Committee](https://www.alsc.org/). The body behind the PS 20 softwood lumber size standard. The figures on this page are our own arithmetic.
+- [NIST, American Softwood Lumber Standard PS 20-25](https://www.nist.gov/system/files/documents/2024/12/11/PS%2020-25%20Final.pdf). Nominal and minimum dressed sizes for dry softwood lumber.

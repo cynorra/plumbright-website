@@ -2,11 +2,11 @@
 title: "Stair Rise and Run: Code Limits and Comfortable Dimensions"
 description: "The IRC allows risers up to 7 3/4 in and treads down to 10 in, but comfortable stairs sit nearer 7 in by 11 in. Rules of thumb, a chart and an example."
 published: 2026-10-22
-updated: 2026-12-21
+updated: 2026-12-23
 tool: stairs
 ---
 
-**Under the International Residential Code a riser can be at most 7 3/4 in and a tread at least 10 in, and risers or treads in one flight may not differ by more than 3/8 in.** A comfortable stair is gentler: about 7 in of rise and 11 in of tread.
+**For ordinary straight residential stairs under the 2021 IRC model provisions a riser can be at most 7 3/4 in and a tread at least 10 in, and risers or treads in one flight may not differ by more than 3/8 in.** A comfortable stair is gentler: about 7 in of rise and 11 in of tread.
 
 <figure class="my-6">
 <svg viewBox="0 0 420 260" role="img" aria-labelledby="stair-t" class="w-full max-w-lg">
@@ -68,7 +68,9 @@ At 7 3/4 in by 10 in a stair is legal but steep, the kind found in many basement
 
 ## Worked example: 105 1/2 in floor to floor
 
-Dividing by a 7 1/2 in target gives 14.07, so use **15 risers** of 7.033 in, about 7 1/16 in. There is one tread fewer than risers: 14 treads at 10 1/2 in give a run of 147 in. The check is 2 × 7.03 + 10.5 = 24.57 in. Fourteen risers would also be legal, at 7 9/16 in each, and would save one tread of floor space.
+Dividing by a 7 1/2 in target gives 14.07, so try **15 risers**. Each rise is 105.5 ÷ 15, about 7.033 in. The upper floor serves as the last landing, so 14 treads at 10 1/2 in give 147 in of run. Twice the exact rise plus one tread is about 24.57 in. A 14-riser alternative gives 7.536 in and saves one tread of run. Check the other requirements before choosing either layout.
+
+**Avoid cumulative rounding.** Repeating 7 1/16 in fifteen times would give 105 15/16 in, overshooting the upper floor by 7/16 in. If the entire discrepancy lands on one step it exceeds the 3/8 in variation limit. Mark each finished elevation from one datum using the total rise times the step number divided by 15. The fifth mark is about 35.167 in, the tenth about 70.333 in and the last exactly 105.5 in.
 
 ## Measure to finished floors
 
@@ -130,5 +132,7 @@ Each extra riser costs one more tread of floor space. Where the hall can spare 1
 Deck stairs follow the same basic limits. Shallower risers and deeper treads are easier in wet weather, and the bottom step needs a solid level landing, not soft soil. Open risers, handrails and guards have their own rules, so show your drawing to the building department. The [stair calculator](/stair-calculator/) runs these checks for any rise.
 
 ## Sources
+
+- [Montana Department of Labor and Industry, Means of Egress](https://bsd.dli.mt.gov/_docs/Training/IRC-Means-of-Egress-2021-IRC.pdf#page=36), training illustrations for 2021 IRC stair geometry.
 
 - [Knox County: residential stair requirements, IRC R311.7](https://www.KnoxCounty.org/codes/pdfs/construction_info/Stairs.pdf), Knox County Codes Administration. Riser, tread, headroom and handrail limits.

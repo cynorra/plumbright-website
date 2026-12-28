@@ -2,7 +2,7 @@
 title: "French Drain Gravel Depth & Trench Volume Calculation Guide"
 description: "How much gravel a French drain trench takes per linear foot, with a volume table, a 50-foot worked example and the geotextile fabric you need."
 published: 2026-11-10
-updated: 2026-12-21
+updated: 2026-12-28
 tool: gravel
 ---
 
@@ -113,6 +113,14 @@ A simple test: dig a hole where the drain would go, and look after a wet spell. 
 ## Keeping it working
 
 Put a vertical clean-out pipe at the high end so the line can be flushed. Keep the outlet clear of leaves and soil, and mark its position. Roots from nearby trees and shrubs can fill a pipe, so route the trench away from them where possible.
+
+## Estimate a widened collection pocket separately
+
+Suppose a 40 foot trench includes a 4 foot stretch that widens from 12 inches to 24 inches. The gravel envelope is 18 inches deep throughout. You can price the standard width along the entire route and then add only the extra strip. That strip measures 4 feet by 1 foot by 1.5 feet, adding 6 cubic feet or about 0.22 cubic yards.
+
+A second approach gives the same result. The narrow 36 feet takes 54 cubic feet and the wide 4 feet takes 12. Both sketches total 66 cubic feet before displacement.
+
+If a basin sits in the wider pocket, subtract only its submerged exterior volume within the gravel envelope. Mark where the pipe enters the basin so the same space is not deducted twice. Keep any separate surface dressing off this trench worksheet.
 
 ## Sources
 

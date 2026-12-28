@@ -21,6 +21,7 @@ export const TRIM_IN = 4; // 2 in at the ceiling and 2 in at the baseboard
 export function dropLengthIn({ heightFt, repeatIn = 0, match = "straight", trimIn = TRIM_IN }) {
   requirePositive(heightFt, "wall height");
   requireNonNegative(repeatIn, "pattern repeat");
+  requireNonNegative(trimIn, "trim allowance");
   const raw = heightFt * 12 + trimIn;
   if (!repeatIn) return raw;
   const base = Math.ceil(raw / repeatIn - 1e-9) * repeatIn;
@@ -32,14 +33,21 @@ export function dropLengthIn({ heightFt, repeatIn = 0, match = "straight", trimI
  * Doors are subtracted by width; windows are not, because the strips above
  * and below a window rarely come from offcuts that match.
  */
-export function wallpaperEstimate({ wallWidthFt, heightFt, rollWidthIn, rollLengthFt, repeatIn = 0, match = "straight", doors = 0 }) {
+export function roomPerimeter(length, width) {
+  requirePositive(length, "room length");
+  requirePositive(width, "room width");
+  return 2 * (length + width);
+}
+
+export function wallpaperEstimate({ wallWidthFt, heightFt, rollWidthIn, rollLengthFt, repeatIn = 0, match = "straight", trimIn = TRIM_IN, doors = 0 }) {
   requirePositive(wallWidthFt, "wall width");
   requirePositive(rollWidthIn, "roll width");
   requirePositive(rollLengthFt, "roll length");
   requireNonNegative(doors, "number of doors");
+  if (!Number.isSafeInteger(doors)) throw new RangeError("Enter a whole number of doors.");
   const coverWidthFt = wallWidthFt - doors * DOOR_WIDTH_FT;
   if (coverWidthFt <= 0) throw new RangeError("The doors are wider than the walls. Check the measurements.");
-  const drop = dropLengthIn({ heightFt, repeatIn, match });
+  const drop = dropLengthIn({ heightFt, repeatIn, match, trimIn });
   const stripsPerRoll = Math.floor((rollLengthFt * 12) / drop + 1e-9);
   if (stripsPerRoll < 1) throw new RangeError("One strip is longer than a roll. Check the wall height and roll length.");
   const strips = ceilSafe((coverWidthFt * 12) / rollWidthIn);
@@ -49,6 +57,7 @@ export function wallpaperEstimate({ wallWidthFt, heightFt, rollWidthIn, rollLeng
   return {
     wallSqFt: round(wallSqFt, 1),
     dropIn: round(drop, 2),
+    remainingIn: round(Math.max(0, rollLengthFt * 12 - stripsPerRoll * drop), 3),
     stripsPerRoll,
     strips,
     rolls,

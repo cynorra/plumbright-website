@@ -2,7 +2,7 @@
 title: "Carpet Padding Thickness & Density: 7/16 vs 1/2 Inch Rebond"
 description: "Compare 7/16 vs 1/2 inch carpet padding thickness and 6 lb vs 8 lb rebond density. Learn how to calculate square yardage and meet warranty requirements."
 published: 2026-11-06
-updated: 2026-12-21
+updated: 2026-12-28
 tool: carpet
 ---
 
@@ -104,6 +104,14 @@ If a store offers a free pad upgrade, run the same check on it. A thicker pad is
 ## When something feels wrong afterwards
 
 Ripples that appear in the weeks after installation can come from poor stretching, humidity or a pad that is too soft. Furniture dents that do not recover suggest a low-density pad or very heavy loads on small feet, where cups under the legs help. Report problems to the installer early, in writing, with the pad label to hand.
+
+## Compare carpet padding quotes on the same area
+
+Suppose an installer quotes $4.50 per square yard for cushion and a retailer lists a similar product at $0.55 per square foot. A square yard contains nine square feet, so the installer is quoting $0.50 per square foot. For 360 square feet the difference is $18 before delivery or minimum purchases.
+
+Now ask whether you can buy exactly 40 square yards. If the cheaper offer requires buying 45 square yards, the invoice becomes $202.50 against $198 for the exact cut. The lower rate lost its advantage. Separate removal, disposal and installation charges before comparing those totals.
+
+Photograph the product code on the wrapping before the installer covers it. Keep the receipt and the carpet warranty together. A sales description such as premium rebond gives you little to check later if the floor feels different from the showroom sample.
 
 ## Sources
 

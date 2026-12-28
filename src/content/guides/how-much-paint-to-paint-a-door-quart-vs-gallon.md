@@ -1,8 +1,8 @@
 ---
-title: "How Much Paint to Paint a Door: Quart & Gallon Guide"
+title: "How Much Door Paint for Both Sides? One Quart or a Gallon?"
 description: "Does one quart paint a door? Area for flat and paneled doors, coats, primer and waste, with a chart for one to four doors and a worked front-door example."
 published: 2026-11-06
-updated: 2026-12-21
+updated: 2026-12-28
 tool: paint
 ---
 
@@ -10,7 +10,7 @@ tool: paint
 
 ## Quart or gallon by job
 
-At 375 sq ft per gallon (use the figure on your can):
+The table counts faces only, with 10% waste, at 375 sq ft per gallon for paint and 250 for primer. Check the edges separately below.
 
 <div class="table-wrap">
 <table>
@@ -85,6 +85,10 @@ A flat 36 × 80 in door has little spare room in one quart once its four edges a
 
 With a rougher surface or a lower coverage figure on the can, plan on a second quart.
 
+## Check the break-even coverage on the label
+
+The 1¾ in door above needs about 94.2 sq ft of coverage. One quart supplies a quarter of the gallon rating, so the label must show roughly **377 sq ft per gallon** to cover that estimate. A 350–400 range straddles the cutoff. At the low end you have 87.5 sq ft per quart, at the high end 100. If the two faces take different finishes, work out each purchase separately and assign the edges to the matching finish.
+
 ## Worked example: a front door
 
 36 × 80 in, 1 3/4 in thick, paneled, dark to light, both sides.
@@ -112,6 +116,10 @@ Remove hardware, clean off grease, sand glossy surfaces and prime bare wood. Pai
 ## Door on or off the frame?
 
 Laying a door flat on supports reduces runs and lets you reach every edge, but you can only do one face at a time and need clean space for it to dry. Painting it hanging is quicker for a repaint in the same colour: remove or mask the hardware, wedge the door steady and watch for drips at the bottom.
+
+## Which door faces share a quart?
+
+A door painted white inside and blue outside needs a separate allowance for each color. Assign the edges to their intended finish before rounding the two purchases.
 
 ## Sources
 

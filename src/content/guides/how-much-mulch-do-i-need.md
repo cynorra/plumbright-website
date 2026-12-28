@@ -2,7 +2,7 @@
 title: "How Much Mulch Do I Need? Cubic Yards and Bags by Area"
 description: "Square feet × depth in inches ÷ 324 gives cubic yards of mulch. Charts by area for 2, 3 and 4 inch depths, bag counts and a whole-yard example."
 published: 2026-11-10
-updated: 2026-12-21
+updated: 2026-12-28
 tool: mulch
 ---
 
@@ -123,6 +123,14 @@ If you are hauling bulk yourself, mulch is light for its size, so the truck bed 
 ## Rain, slopes and dyed loads
 
 Check the forecast before spreading dyed black or red mulch. Freshly coloured wood chips need 24 to 48 hours of dry weather to set; a heavy downpour right after spreading can wash pigment onto adjacent concrete walks and stone edging. On steep banks where rainwater channels fast, coarse shredded bark knits together far better than light pine straw or rounded nuggets, which tend to float down to the curb.
+
+## Price a small top-up after delivery
+
+Imagine the truck leaves you with a 9 by 12 foot patch still uncovered. At a planned depth of 2 inches the missing volume is 18 cubic feet, or two thirds of a cubic yard. Nine bags labeled 2 cubic feet cover that amount exactly in the estimate.
+
+If bags cost $4 each, the top-up is $36. A supplier offering bulk mulch at $30 per cubic yard with a one yard minimum and $25 delivery would charge $55. Picking it up yourself changes the arithmetic again. You would spend $30 and have 9 cubic feet left for another bed before counting travel.
+
+Check depth at the finished boundary before pricing the gap. If the first bed was spread too thick, moving half an inch from a 432 square foot area frees those same 18 cubic feet without purchasing anything else.
 
 ## Sources
 

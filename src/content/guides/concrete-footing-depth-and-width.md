@@ -2,11 +2,11 @@
 title: "Concrete Footing Depth and Width: Frost Line and Load Sizing"
 description: "How to size a concrete footing from the post load and soil bearing capacity, how deep to dig below the frost line, and how much concrete it takes."
 published: 2026-10-29
-updated: 2026-12-21
+updated: 2026-12-28
 tool: concrete
 ---
 
-**Footing area = load on the post ÷ soil bearing capacity. Depth comes from local frost depth, and the International Residential Code (R403.1.4) sets a minimum of 12 in below the undisturbed ground surface.** The footing must sit on undisturbed soil.
+**For a centered vertical load, divide the post load by the allowable soil pressure to estimate bearing area.** A 3,000 lb load at 1,500 lb per sq ft gives 2 sq ft. This check alone cannot determine footing thickness, reinforcement or depth. Use the approved footing schedule for the concrete order.
 
 ## Size by load and soil
 
@@ -15,11 +15,11 @@ tool: concrete
 <thead>
 <tr>
 <th>Supported Load (lbs)</th>
-<th>Clay Soil (1,500 psf)</th>
-<th>Sandy Silt (2,000 psf)</th>
-<th>Dense Gravel (3,000 psf)</th>
-<th>Footing Thickness</th>
-<th>80 lb Bags (clay-soil footing)</th>
+<th>1,500 psf</th>
+<th>2,000 psf</th>
+<th>3,000 psf</th>
+<th>Example thickness</th>
+<th>80 lb Bags (1,500 psf example)</th>
 </tr>
 </thead>
 <tbody>
@@ -28,7 +28,7 @@ tool: concrete
 <tr><td>4,500 lbs</td><td>22 in square</td><td>18 in square</td><td>16 in square</td><td>8 inches</td><td>4 bags</td></tr>
 <tr><td>6,000 lbs</td><td>24 in square</td><td>22 in square</td><td>18 in square</td><td>10 inches</td><td>6 bags</td></tr>
 </tbody>
-<caption>psf = pounds per square foot of soil bearing capacity. Each size is the smallest square, rounded up to an even inch, with area = load ÷ bearing capacity (a 1,500 lb load on 1,500 psf clay needs 1 sq ft, or 12 in square). The last column is the concrete for the clay-soil footing at the thickness shown, in 80 lb bags (0.60 cu ft each), no waste. Confirm the allowable bearing pressure of your soil locally.</caption>
+<caption>psf = pounds per square foot of soil bearing capacity. Each size is the smallest square, rounded up to an even inch, with area = load ÷ bearing capacity (a 1,500 lb load on a 1,500 psf bearing surface needs 1 sq ft, or 12 in square). The last column is the concrete for the 1,500 psf example at the thickness shown, in 80 lb bags (0.60 cu ft each), no waste. Confirm the allowable bearing pressure of your soil locally.</caption>
 </table>
 </div>
 
@@ -50,7 +50,7 @@ A deck post carrying a 6 × 8 ft share of deck has 48 sq ft above it. At 50 psf,
 </tbody>
 </table></div>
 
-A 16 in round footing has 1.40 sq ft against 1.78 for a 16 in square, so do not read square sizes as diameters. The soil matters just as much: 3,000 lb on a 16 in square presses about 1,690 psf, fine on 2,000 psf ground and about 13% too much on 1,500 psf clay.
+A 16 in round footing has 1.40 sq ft against 1.78 for a 16 in square, so do not read square sizes as diameters. The soil matters just as much: 3,000 lb on a 16 in square presses about 1,690 psf, below an assumed limit of 2,000 psf and about 13% above a limit of 1,500 psf.
 
 ## Square size into tube diameter
 
@@ -81,11 +81,13 @@ Tables often give square sizes, while forms are sold round. A round footing need
 </table>
 </div>
 
-Round up to the next form size you can buy. Using a tube the same width as the square leaves you about 21% short of bearing area.
+Use the unrounded area for comparisons. Have a change of footing shape or size approved before ordering a different form. Using a tube the same width as the square leaves you about 21% short of bearing area.
 
 ## Depth
 
-Frost depth is set town by town and ranges from a foot or two in the south to five feet in the far north. Dig to the depth your department states, and if you add a stone layer underneath, dig that much deeper so the concrete still reaches the required level. A footing is generally at least as thick as it sticks out beyond the post, with local minimums for deck piers.
+The 2021 IRC separates two questions. Section R403.1.4 gives a general exterior footing minimum of 12 in below undisturbed ground and refers deck footings to R507.3. Section R403.1.4.1 addresses frost protection. Ask which local frost depth or approved alternative applies before marking the excavation.
+
+Record the elevation of the footing bottom and the concrete thickness separately. A deeper excavation can change the pier length without changing the pad volume. For example, an 18 in square pad 8 in thick contains 1.5 cu ft of concrete regardless of its elevation. At 0.60 cu ft per bag that is three whole bags for one pad. For four identical pads poured together, 6 cu ft takes ten bags before waste. Rounding each pad separately would order twelve.
 
 ## Excavating
 
@@ -101,6 +103,13 @@ For volumes and bags use the [concrete calculator](/concrete-calculator/). The l
 
 Where a permit applies, the inspector usually wants to see the empty hole: depth, width, firm bottom and any reinforcement. Pouring first can mean digging it out again. The failures worth avoiding are a footing set on topsoil or loose backfill, one that stops above frost depth, a post load that grew after a roof or tub was added, and water ponding against the pier. Finish the grade so that it falls away, and mark each footing position against the drawing before the forms go in, since a pier a few inches out is hard to correct later.
 
+## Reading a concrete footing schedule
+
+A drawing might label several locations F1 and a single corner F2. Count each mark on the plan once, then look up its dimensions in the schedule. Six identical locations and a larger corner require two volume calculations. Check the revision date on both sheets before ordering. A newer detail can supersede the dimensions printed beside an older plan view. Cross off each mark as you transfer it to the order sheet.
+
 ## Sources
+
+- [2021 IRC, foundations](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-4-foundations), R403.1.4 and R403.1.4.1.
+- [2021 IRC, deck footings](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-5-floors), R507.3.
 
 - [Quikrete, Concrete Mix 1101 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf), Quikrete. The manufacturer's yield per bag of standard concrete mix, which the bag counts use.

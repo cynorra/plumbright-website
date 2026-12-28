@@ -3,7 +3,7 @@ title: "How Much Carpet Do I Need? Square Yards from a 12 ft Roll"
 description: "Room square feet divided by 9 gives square yards, but carpet is cut from 12 ft rolls, so you buy more. How to work out what you will pay for, with a chart."
 published: 2026-11-14
 tool: carpet
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 **Square feet ÷ 9 gives square yards of floor, but carpet comes off a roll, usually 12 ft wide, so you pay for full-width pieces plus trim.** A 12 × 15 ft room is 20 sq yd of floor and 20.67 to buy.
@@ -122,6 +122,12 @@ Keep seams out of main walking paths and perpendicular to bright windows whereve
 
 Order the underlay (pad) to match the room's actual net area rather than the gross roll yardage, and check the manufacturer's maximum pad thickness and density requirements so the warranty stays valid. For stairs, measure each tread plus riser and add an inch or two for the nosing turn, noting whether the steps are waterfall-wrapped or bullnosed.
 
+## Which direction avoids a seam?
+
+On a 12 ft roll such as Shaw Propel, try both orientations for an 11 × 14 ft bedroom. Run the roll down the 14 ft wall and the full width covers the 11 ft span with a foot to spare. Turn it through 90 degrees and the 14 ft span needs a 2 ft strip alongside the first cut.
+
+Mark the doorway on the sketch. If the pile must continue from a hall in the second direction, ask the installer to mark the seam and pattern match before converting the cuts to [square yards for a quote](/guides/how-to-calculate-square-feet-and-yardage-for-carpet/). These dimensions exclude trimming allowances.
+
 ## Sources
 
-- [Carpet and Rug Institute](https://carpet-rug.org/). Trade association for carpet. The figures on this page are our own arithmetic.
+- [Shaw Propel, Linen 5C733](https://shawfloors.com/en-us/carpet/propel-linen-12-ft-100-anso-bcf-nylon/5c733-00101), specifications for roll width and pattern repeat.

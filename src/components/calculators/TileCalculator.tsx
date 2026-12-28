@@ -1,3 +1,4 @@
+import { reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { LAYOUTS, tileEstimate, rectArea } from "@/lib/calc/tile.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -22,13 +23,13 @@ export default function TileCalculator({ compact = false }: { compact?: boolean 
   const { result, error } = safe(() => {
     const area = s.area === "dims" ? rectArea(num(s.l), num(s.w)) : num(s.sqft);
     const perBox = num(s.perbox);
-    const waste = num(s.waste);
+    const waste = reading(s.waste, "waste percentage");
     return tileEstimate({
       areaSqFt: area,
       tileWidthIn: num(s.tw),
       tileLengthIn: num(s.tl),
-      groutIn: num(s.grout) || 0,
-      wastePct: Number.isFinite(waste) ? waste : 0,
+      groutIn: reading(s.grout, "grout joint", 0),
+      wastePct: waste,
       tilesPerBox: s.boxtype === "tiles" ? perBox : undefined,
       sqFtPerBox: s.boxtype === "sqft" ? perBox : undefined,
     });

@@ -8,3 +8,4 @@ dist/
 !.env.example
 .continue/
 cover-originals/
+.publication-backups/

@@ -85,6 +85,7 @@ export function BigResult({ label, value, decimals = 2, unit, sub }: { label: st
         )}{" "}
         <span className="text-muted-foreground">{unit}</span>
       </p>
+      {value !== null && value > 0 && Number.isFinite(value) && <a className="text-sm text-brand underline" href={"/project-planner/?" + new URLSearchParams({item:label+" ("+unit+")", amount:String(value)})}>Use quantity in project planner</a>}
       {sub && <p className="text-muted-foreground num mt-1 text-sm">{sub}</p>}
     </div>
   );

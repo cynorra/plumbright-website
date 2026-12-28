@@ -1,3 +1,4 @@
+import { countInput, reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { fenceEstimate } from "@/lib/calc/fence.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -13,10 +14,10 @@ export default function FenceCalculator({ compact = false }: { compact?: boolean
       lengthFt: num(s.len),
       heightFt: num(s.h),
       spacingFt: num(s.sp),
-      gates: num(s.gates) || 0,
-      gateWidthFt: num(s.gw) || 0,
+      gates: countInput(s.gates, "gates", 0),
+      gateWidthFt: reading(s.gw, "gate width", 0),
       picketWidthIn: num(s.pw),
-      gapIn: num(s.gap) || 0,
+      gapIn: reading(s.gap, "gap", 0),
       holeDiameterIn: num(s.hole),
       holeDepthIn: num(s.depth),
     }),

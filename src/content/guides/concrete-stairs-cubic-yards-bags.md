@@ -2,7 +2,7 @@
 title: "Concrete for Solid Stairs: Cubic Yards and Bags by Number of Steps"
 description: "How much concrete a solid concrete staircase takes: the stacked-step formula, a table for 2 to 7 steps and a worked example in cubic yards and bags."
 published: 2026-11-17
-updated: 2026-12-21
+updated: 2026-12-28
 tool: stairs
 ---
 
@@ -118,6 +118,10 @@ Stairs need a stiffer mix than a flat slab. If the concrete is too wet, weight f
 Once the bleed water leaves the surface, strip the riser boards carefully while the concrete is still green enough to rub smooth with a float, then edge every nosing and broom the treads for grip. Cover the finished steps with plastic sheeting or damp burlap for several days so the exposed corners do not dry out faster than the core and develop shrinkage cracks.
 
 See [rise and run](/guides/stair-rise-and-run/), [footing depth](/guides/concrete-footing-depth-and-width/) and [slab thickness](/guides/concrete-slab-thickness/), or lay out the steps in the [stair calculator](/stair-calculator/).
+
+## Checking solid stairs from the side
+
+Draw a rectangle around the stair profile. For four equal treads with filled heights of 6, 12, 18 and 24 inches, the mean filled height is 15 inches. With a combined horizontal run of 40 inches and a width of 48 inches, that gives 28,800 cubic inches. Divide by 1,728 to get 16.67 cubic feet. The enclosing box would take 26.67 cubic feet. The 10 cubic foot difference represents the empty space above the steps, a useful check for a spreadsheet that accidentally prices a rectangular slab.
 
 ## Sources
 

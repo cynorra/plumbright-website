@@ -2,11 +2,11 @@
 title: "Exterior Paint Gallons per 1,000 Sq Ft: Siding & Stucco"
 description: "Calculate exterior paint needs for siding (350-400 sq ft/gal) and stucco (150-250 sq ft/gal). Learn how many gallons per 1,000 sq ft for 1-2 coats."
 published: 2026-11-12
-updated: 2026-12-21
+updated: 2026-12-28
 tool: paint
 ---
 
-**For every 1,000 sq ft of exterior wall, one coat takes about 2.5 to 2.9 gallons on smooth siding and 4 to 5 gallons on smooth stucco, before waste.** Rough or porous stucco can take well over 6. The coverage figure on your can overrides these planning ranges.
+**For 1,000 sq ft of exterior wall, divide 1,000 by the spread rate on the can for one coat.** At 400 sq ft per gallon that takes 2.5 gallons. At 250 it takes 4 gallons. Use the rate for the actual texture and product before adding waste.
 
 ## Gallons per 1,000 sq ft
 
@@ -18,7 +18,7 @@ With 10% waste:
         <tr>
             <th>Surface Type</th>
             <th>Texture/Condition</th>
-            <th>Avg. Coverage (Sq Ft/Gallon)</th>
+            <th>Example Coverage (Sq Ft/Gallon)</th>
             <th>Gallons per 1,000 Sq Ft (1 Coat, incl. 10% waste)</th>
             <th>Gallons per 1,000 Sq Ft (2 Coats, incl. 10% waste)</th>
         </tr>
@@ -62,6 +62,10 @@ With 10% waste:
     </tbody>
 </table>
 </div>
+
+## Check the texture range on one product
+
+The flat masonry paint data sheet in Sources lists 250 to 300 sq ft per gallon for rough surfaces and 400 for smooth surfaces. For one coat over 1,000 sq ft with 10% extra, that gives 3.67 to 4.40 gallons on rough masonry and 2.75 gallons on smooth masonry. Buying whole gallons means **four or five versus three**. Those label values replace the example rates in the table for this paint.
 
 ## Measure the walls, then the gables
 
@@ -137,6 +141,12 @@ Two products at the same price can state quite different coverage, and the label
 
 Buy the main color in one visit if you can, and keep the receipt. Many stores will not take back tinted paint, so for a large job it is reasonable to order slightly under, paint the first walls, and then buy the remainder once you have seen how far each gallon really went. Keep some back for repairs, sealed and stored away from freezing.
 
+## A check on exterior paint gallons
+
+A test area of 75 square feet that consumes a measured quart implies 300 square feet per gallon. Repeat on a rough section before extending that rate to the whole elevation. If the second quart covers only 50 square feet, give that surface its own line at 200 square feet per gallon.
+
 ## Sources
+
+- [BEHR Masonry, Stucco & Brick Paint, flat finish](https://www.behr.com/binaries/content/documents/behrbrxm/products/specialty-paint/masonry-stucco-and-brick-paint/behr-masonry-stucco-brick-paint-flat/behr-masonry-stucco-brick-paint-flat-product-detail-header/behr-masonry-stucco-brick-paint-flat-product-detail-header/behrbrxm%3Aprintablepdf), spread rates by texture.
 
 - [PPG Sico 383-50X technical data sheet](https://buyat.ppg.com/rep_pafpainttools_files/Sico/SC_3835XX_CAEN.pdf), PPG. An example of the spread rate printed on a manufacturer's data sheet; always use the figure for your own paint.

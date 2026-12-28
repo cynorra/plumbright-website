@@ -3,7 +3,7 @@ title: "Drywall Screws, Mud and Tape: Quantities per Sheet"
 description: "How many screws, how much joint compound and tape each drywall sheet needs, with per-sheet tables for 4x8, 4x10 and 4x12 board and a basement example."
 published: 2026-10-29
 tool: drywall
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **For one 4 × 8 sheet on walls framed at 16 in: about 28 screws, 0.3 gallons of joint compound and 12 ft of paper tape.** The same sheet on a ceiling takes about 35 screws.
@@ -93,6 +93,12 @@ For a 14 × 12 ft room with 13 wall and 6 ceiling sheets in 4 × 8, or 9 and 4 i
 
 The sheet size barely changes the screw count, because screws follow the framing. What long sheets reduce is taping, not fastening.
 
+## Check the order against the framing
+
+The 14 × 12 ft example assumes one door, two windows and 10% sheet waste. Twelve-foot sheets cut the board count from 19 to 13, yet the screw estimate only drops by 14. The longer panels cross more studs. Transferring the 28-screw allowance from an 8 ft wall sheet to nine 12 ft wall sheets would leave you short by 108 screws on the walls alone.
+
+A 10 ft sheet spans 7½ intervals on 16 in framing. The per-sheet estimate counts rows along that length. Check where the cut end lands and which backing the assembly specifies before treating it as a full panel in the layout.
+
 ## Compound
 
 USG's planning figure is about two 4.5 gallon pails of premixed all-purpose compound per 1,000 sq ft. The finish level moves it most:
@@ -101,7 +107,7 @@ USG's planning figure is about two 4.5 gallon pails of premixed all-purpose comp
 <table>
 <thead><tr><th>Level</th><th>What is done</th><th>Typical use</th></tr></thead>
 <tbody>
-<tr><td>0</td><td>No taping or finishing</td><td>Temporary construction</td></tr><tr><td>1</td><td>Tape embedded in compound at joints and angles</td><td>Hidden areas such as above ceilings</td></tr><tr><td>2</td><td>One coat of compound over joints, angles and fastener heads, over the embedded tape</td><td>Garages, where appearance is secondary</td></tr><tr><td>3</td><td>Two coats of compound over joints and angles</td><td>Heavy textures</td></tr><tr><td>4</td><td>Three coats over joints and angles, two over fastener heads</td><td>Flat or light-textured walls with flat paint</td></tr><tr><td>5</td><td>Level 4 plus a skim coat over the whole surface</td><td>Gloss paint or strong side lighting</td></tr>
+<tr><td>0</td><td>No taping or finishing</td><td>Temporary construction</td></tr><tr><td>1</td><td>Tape embedded in compound at joints and angles</td><td>Hidden areas such as above ceilings</td></tr><tr><td>2</td><td>Tape embedded and wiped to leave a thin coat. One coat on fasteners and accessories</td><td>Garages, where appearance is secondary</td></tr><tr><td>3</td><td>One coat over taped joints and angles. Two coats on fasteners and accessories</td><td>Heavy textures</td></tr><tr><td>4</td><td>After taping, two coats on flat joints and one on interior angles. Three on fasteners and accessories</td><td>Flat or light-textured walls with flat paint</td></tr><tr><td>5</td><td>Level 4 plus a skim coat over the whole surface</td><td>Gloss paint or strong side lighting</td></tr>
 </tbody>
 <caption>Summary of GA-214. Always follow the project specification if there is one.</caption>
 </table>
@@ -133,7 +139,13 @@ Drive each screw so the head sits just below the surface without tearing the pap
 
 Paper tape resists joint cracking better on inside corners and standard tapered seams because it does not stretch under seasonal framing movement, and it pairs cleanly with premixed all-purpose compound. Self-adhesive fibreglass mesh speeds up flat patches, but it should be bedded in setting-type powder compound rather than premixed drying mud; setting compound hardens chemically and holds the mesh stiff enough to prevent hairline cracks later.
 
+## Buying drywall screws by weight
+
+If the carton lists 800 fasteners and the plan calls for 825, compare a small matching box against a second carton. Confirm length and thread on both labels.
+
 ## Sources
+
+- [National Gypsum construction guide](https://www.menards.com/main/items/media/NATIO036/Prod_Tech_Spec/PFConstructionGuide.PDF#page=15), gypsum board finish levels.
 
 - [USG: how much joint compound to finish 1,000 sq ft of wallboard](https://assemblies-tools.usg.com/content/usgcom/en/resource-center/faqs/1977.html), USG. The joint compound planning figure.
 - [Walls & Ceilings, All things gypsum: attachment of gypsum board](https://wconline.com/articles/84977-all-things-gypsum-attachment-of-gypsum-board), Walls & Ceilings. Screw spacing from ASTM C840 and GA-216.

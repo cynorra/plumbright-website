@@ -3,7 +3,7 @@ title: "Gravel Driveway Depth and Layers: How Much Stone to Order"
 description: "A durable gravel driveway is built in layers 8 to 12 inches deep in total. Layers, tons of stone per layer for common driveway sizes, and how to stop ruts."
 published: 2026-11-06
 tool: gravel
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **A new gravel driveway is usually 8 to 12 inches deep, built in three compacted layers: large crushed stone, then #57 stone, then crusher run or another dense-graded top that packs hard.**
@@ -102,6 +102,10 @@ Ask how the driver will place the stone. Spreading from a moving truck saves hou
 ## Geotextile fabric and wet subgrades
 
 On soft clay or low ground that stays damp after rain, lay a woven or non-woven separation geotextile directly over the graded subgrade before dumping the base course. Without fabric, wheel loads gradually pump mud upward into the voids of the base stone while pushing expensive rock down into the soil, cutting effective thickness in half within a few winters. Overlap adjacent fabric rolls by at least 18 inches and pin the seams flat before spreading stone; never drive a loaded dump truck directly onto bare fabric without a buffer layer of base stone ahead of the tyres.
+
+## Separate the turnout from the travel lane
+
+A 100 foot lane that is 10 feet wide covers 1,000 square feet. A parking turnout measuring 12 by 20 feet adds 240 square feet only if it lies entirely outside that lane. If the sketch includes 3 feet of overlap along the 20 foot side, subtract 60 square feet. At a compacted depth of 6 inches, counting that strip twice adds 30 cubic feet to the estimate before converting to loose material.
 
 ## Sources
 

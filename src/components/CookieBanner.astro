@@ -57,6 +57,7 @@ import { SITE } from "../site.config.js";
     function choose(value) {
       try { localStorage.setItem(KEY, value ? "true" : "false"); } catch (e) {}
       banner.hidden = true;
+      if (!value && document.getElementById("adsense-js")) location.reload();
       window.dispatchEvent(new CustomEvent("materialguides:consent", { detail: value ? "accepted" : "rejected" }));
     }
     if (stored() === null) banner.hidden = false;

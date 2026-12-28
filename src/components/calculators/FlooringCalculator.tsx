@@ -1,3 +1,4 @@
+import { reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { FLOORING_LAYOUTS, flooringEstimate, flooringWaste } from "@/lib/calc/flooring.js";
 import { rectArea } from "@/lib/calc/tile.js";
@@ -16,11 +17,11 @@ export default function FlooringCalculator({ compact = false }: { compact?: bool
 
   const { result, error } = safe(() => {
     const area = s.area === "dims" ? rectArea(num(s.l), num(s.w)) : num(s.sqft);
-    const waste = num(s.waste);
+    const waste = reading(s.waste, "waste percentage");
     return flooringEstimate({
       areaSqFt: area,
       sqFtPerBox: num(s.perbox),
-      wastePct: Number.isFinite(waste) ? waste : 0,
+      wastePct: waste,
       pricePerSqFt: num(s.price),
       underlaymentRollSqFt: num(s.roll),
     });

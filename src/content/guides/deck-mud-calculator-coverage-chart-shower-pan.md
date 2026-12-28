@@ -2,7 +2,7 @@
 title: "Deck Mud Calculator & Coverage Chart: Shower Pan Dry Pack Ratios"
 description: "Calculate deck mud for shower pans. Estimate 4:1 or 5:1 sand-to-cement mix, pre-slope, and total bags per square foot for your project."
 published: 2026-11-06
-updated: 2026-12-21
+updated: 2026-12-28
 tool: tile
 ---
 
@@ -99,6 +99,12 @@ It is tempting to split the finished volume into five parts and buy four of them
 - Follow the liner and drain maker's instructions and your local code, including any flood test, before tile goes on.
 
 For irregular pans, split the area into rectangles as in [how to measure an L-shaped room](/guides/how-to-measure-an-l-shaped-room/). The [tile calculator](/tile-calculator/) and [tile waste factor guide](/guides/tile-waste-factor-by-layout/) cover the finish surface.
+
+## Audit the depth readings before pricing a batch
+
+Sketch a plan view and divide the footprint into equal rectangles. Record a representative thickness near the center of each cell. Include recesses and raised areas in the sketch. If a bench occupies an entire corner, outline its footprint separately and exclude any portion that receives no mortar.
+
+Unequal zones require weighting. Imagine a broad section covering 12 square feet at an average thickness of 1.5 inches and a narrow strip covering 4 square feet at 2 inches. Together they consume (12 times 1.5 plus 4 times 2) divided by 12, or 2.17 cubic feet. Simply averaging both readings assigns too much influence to the narrow strip. This exercise checks quantities against an established detail. It cannot establish drainage performance or waterproofing compatibility.
 
 ## Sources
 

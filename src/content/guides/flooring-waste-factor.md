@@ -2,15 +2,15 @@
 title: "Flooring Waste Factor: 5%, 10% or 15%?"
 description: "How much extra laminate, vinyl plank or wood flooring to buy. We modeled cutting waste row by row to show when 5% is enough and when you need 15%."
 published: 2026-10-28
-updated: 2026-12-21
+updated: 2026-12-23
 tool: flooring
 ---
 
-**Use 10% extra for a straight plank layout in an ordinary room, 15% for small or busy rooms and diagonal layouts, and about 20% for herringbone.** A large, plain room laid by an experienced installer can manage with 5 to 7%.
+**Our starting estimates are 10% extra for a straight plank layout in an ordinary room, 15% for small or busy rooms and diagonal layouts, and about 20% for herringbone.** A large, plain room laid by an experienced installer can manage with 5 to 7%.
 
 ## What cutting alone wastes
 
-We modelled a straight layout row by row: joints in neighbouring rows at least 8 in apart, no piece under 8 in, longer offcuts reused and the last row ripped to fit.
+We modelled straight rows with reusable offcuts, an 8 in target for short pieces and stagger, and a final row ripped to fit. Check the actual end joints against your installation sheet before cutting.
 
 <div class="table-wrap">
 <table>
@@ -142,16 +142,20 @@ Write the percentage you used on the order, so a later top-up starts from the sa
 
 ## What room size does to plank waste
 
-The simulation covered the same 3,721 rooms with 48 × 7 in planks: offcuts start the next row when they are at least 8 in, end joints are staggered at least 8 in, and the last row is ripped from a whole plank.
+We tested 61 lengths against 61 widths, from 60 to 240 in at 3 in intervals. Each of the 3,721 cases runs 48 × 7 in planks along the first dimension. The model allows 1/8 in for the saw cut when saving an offcut. It tries to stagger starters by 8 in before trimming short ends. That final trim can change the stagger, so treat the counts as estimates.
 
 <div class="table-wrap">
 <table>
-<thead><tr><th>Shorter side of room</th><th>Typical waste</th><th>9 rooms in 10 stay under</th><th>Rooms needing more than 7%</th></tr></thead>
+<thead><tr><th>Shorter side of room</th><th>Typical waste</th><th>9 rooms in 10 stay under</th><th>Orders short after 7% and rounding</th></tr></thead>
 <tbody>
-<tr><td>5 to 8 ft</td><td>5.8%</td><td>9.8%</td><td>6.8%</td></tr><tr><td>8 to 12 ft</td><td>4.0%</td><td>6.7%</td><td>0.9%</td></tr><tr><td>12 to 20 ft</td><td>2.9%</td><td>4.6%</td><td>none</td></tr>
+<tr><td>5 to 8 ft</td><td>5.8%</td><td>9.8%</td><td>6.8%</td></tr><tr><td>Over 8 to 12 ft</td><td>4.0%</td><td>6.7%</td><td>0.9%</td></tr><tr><td>Over 12 to 20 ft</td><td>2.9%</td><td>4.6%</td><td>none</td></tr>
 </tbody>
 </table>
 </div>
+
+[Download all 3,721 plank layouts (CSV)](/studies/planks.csv). Filter length and width in inches. In a 10 × 12 ft room the model uses **53 planks** along the 10 ft wall and **55** along the 12 ft wall. Both directions start with the same 120 sq ft.
+
+Why can waste exceed 7% yet the order still work? A 5 × 5 ft closet covers 3,600 sq in. Divide by 336 sq in per plank and you get 10.71 planks. Adding 7% and rounding up buys 12. Those 12 cover 4,032 sq in, or 12% extra. The model uses all 12, so the shortage column shows zero. Carton rounding comes later.
 
 Small rooms waste a larger share. These figures cover cutting only, so add your own allowance for damaged boards and future repairs.
 
@@ -159,4 +163,4 @@ This is a computer simulation of the cutting rules listed here, not a measuremen
 
 ## Sources
 
-- [National Wood Flooring Association](https://nwfa.org/). Trade association for wood flooring. The figures on this page are our own arithmetic.
+- [Floor & Decor, HydroShield installation](https://www.flooranddecor.com/blogslegacy/get-floored-name/name-c-install/blog-article-2222.html). The 10% cutting allowance is an example for this laminate. The layout estimates and simulated results here are our own.

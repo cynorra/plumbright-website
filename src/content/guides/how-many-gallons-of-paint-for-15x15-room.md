@@ -2,7 +2,7 @@
 title: "How Many Gallons of Paint for a 15x15 Room (Walls & Ceiling)?"
 description: "How many gallons of paint a 15 x 15 foot room takes for walls and ceiling: subtract doors and windows, count the coats, and add primer if you need it."
 published: 2026-10-30
-updated: 2026-12-21
+updated: 2026-12-28
 tool: paint
 ---
 
@@ -28,6 +28,12 @@ Two coats at 375 sq ft per gallon with 10% waste:
 
 Two colors mean about half a gallon more than one. The wall paint leaves roughly a third of a gallon for touch-ups; label the can with the room and date.
 
+## How close is the four-gallon limit?
+
+At 375 sq ft per gallon, four gallons cover 1,500 sq ft of brushwork. Allow for two coats and 10% extra and the maximum surface area is about 681.8 sq ft. The measured room leaves only **5.5 sq ft** of headroom.
+
+Each extra inch of height adds 5 sq ft around the 60 ft perimeter. With the same openings, an 8 ft 1 in wall still fits the four-gallon estimate. At 8 ft 2 in the target rises to 4.03 gallons. Measure from the top of the baseboard to the bottom of the crown moulding if both trims take a different finish.
+
 ## If your room is a different size
 
 <div class="table-wrap"><table>
@@ -50,8 +56,8 @@ Two colors mean about half a gallon more than one. The wall paint leaves roughly
   <rect x="100" y="30" width="90" height="48" fill="none" stroke="var(--foreground)" />
   <rect x="190" y="30" width="90" height="48" fill="none" stroke="var(--foreground)" />
   <rect x="280" y="30" width="90" height="48" fill="none" stroke="var(--foreground)" />
-  <rect x="30" y="45" width="16" height="33" fill="var(--muted)" stroke="var(--foreground)" />
-  <rect x="128" y="42" width="30" height="18" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="30" y="38" width="15" height="40" fill="var(--muted)" stroke="var(--foreground)" />
+  <rect x="128" y="42" width="18" height="24" fill="var(--muted)" stroke="var(--foreground)" />
   <text x="190" y="20" font-size="12" text-anchor="middle" fill="var(--foreground)">Four 15 ft walls unrolled: 60 × 8 ft</text>
   <text x="190" y="98" font-size="12" text-anchor="middle" fill="var(--foreground)">shaded: one door, one window</text>
 </svg>
@@ -71,7 +77,7 @@ Same room, one paint on walls and ceiling, two coats with 10% waste:
 </table>
 </div>
 
-At 8 ft, four gallons leave only 0.03 gallon to spare. Treat that as no margin and add a quart if the walls are textured.
+These totals include the 10% allowance. If a test patch shows that the surface absorbs more paint than expected, replace the coverage rate and recalculate before buying.
 
 ## Why your total may be higher
 
@@ -94,6 +100,10 @@ When you take the can to the counter for a second batch later, bring the lid or 
 ## Boxing gallons and roller nap
 
 When a 15×15 room takes more than one gallon of the same colour, pour the cans together into a clean five-gallon bucket and stir thoroughly before cutting in. Even computer-tinted cans mixed on the same day can drift slightly in sheen or tone, and boxing prevents a visible seam halfway down a long wall. Match the roller cover to the surface too: a 3/8-inch nap works on smooth drywall, while textured walls need a 1/2-inch or 3/4-inch nap and will drink noticeably more paint per coat.
+
+## Separate the ceiling order in a 15x15 room
+
+A single 225 square foot ceiling coat at 350 square feet per gallon leaves nominal coverage for 125 square feet. Keep that surplus with the ceiling finish.
 
 ## Sources
 

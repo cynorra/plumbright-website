@@ -2,7 +2,7 @@
 title: "40 lb vs 60 lb vs 80 lb Concrete Bags: Yield and Cost"
 description: "How much concrete each bag size makes, how many bags fill a cubic yard, how to compare cost per cubic foot, and when 80 lb bags are worth the weight."
 published: 2026-10-26
-updated: 2026-12-21
+updated: 2026-12-28
 tool: concrete
 ---
 
@@ -131,6 +131,14 @@ Wet concrete burns skin. Wear gloves, eye protection and long sleeves, and a dus
 Unopened bags draw moisture straight through paper wrappers from damp concrete floors and humid air. Stack spares off the floor on a dry pallet, wrap the pile tightly in plastic sheeting, and check the manufacture date stamped on the bag—old cement that feels lumpy or rock-hard along the corners will not reach full strength and should be discarded rather than mixed into structural posts or pads.
 
 Run your sizes in the [concrete calculator](/concrete-calculator/). Posts have their own guide, [bags per fence post](/guides/concrete-for-fence-posts/), and flat work is covered in [slab thickness](/guides/concrete-slab-thickness/).
+
+## What a mixed order of concrete bags covers
+
+A store has only 14 large bags left. Your forms need 10 cubic feet including the allowance you chose. At a printed yield of 0.60 cubic feet each, those 14 bags supply 8.40 cubic feet. The remaining 1.60 cubic feet takes four smaller bags rated at 0.45 cubic feet each. Together they yield 10.20 cubic feet.
+
+Before paying, compare the receipt with an order made entirely from the smaller size. That would take 23 bags. If the large bags cost $6 and the smaller ones $4.50, the mixed cart costs $102 against $103.50. A special trip for that saving may cost more than it saves.
+
+This comparison assumes the same specified mix is available in both sizes. Match the product name and instructions on each package. Keep the different water quantities visible so nobody applies the larger bag's directions to the smaller batch.
 
 ## Sources
 

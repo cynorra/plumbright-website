@@ -1,3 +1,4 @@
+import { reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { ROOF_STYLES, roofEstimate, pitchAngle } from "@/lib/calc/roofing.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -11,13 +12,13 @@ export default function RoofingCalculator({ compact = false }: { compact?: boole
   const [s, set, reset] = useUrlState(DEFAULTS, !compact);
 
   const { result, error } = safe(() => {
-    const waste = num(s.waste);
+    const waste = reading(s.waste, "waste percentage");
     return roofEstimate({
       lengthFt: num(s.l),
       widthFt: num(s.w),
       rise: num(s.pitch),
       style: s.style,
-      wastePct: Number.isFinite(waste) ? waste : undefined,
+      wastePct: waste,
       bundlesPerSquare: num(s.bps),
     });
   });

@@ -1,3 +1,4 @@
+import { countInput } from "@/lib/calc/util.js";
 import * as React from "react";
 import { roomArea, paintEstimate, DOOR_SQFT, WINDOW_SQFT, DEFAULT_COVERAGE } from "@/lib/calc/paint.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -25,11 +26,11 @@ export default function PaintCalculator({ compact = false }: { compact?: boolean
       lengthFt: num(s.l),
       widthFt: num(s.w),
       heightFt: num(s.h),
-      doors: num(s.doors) || 0,
-      windows: num(s.windows) || 0,
+      doors: countInput(s.doors, "doors", 0),
+      windows: countInput(s.windows, "windows", 0),
       includeCeiling: s.ceiling === "1",
     });
-    const p = paintEstimate({ areaSqFt: a.total, coats: num(s.coats), coverageSqFtPerGal: num(s.cov), primer: s.primer === "1" });
+    const p = paintEstimate({ areaSqFt: a.total, coats: countInput(s.coats, "coats"), coverageSqFtPerGal: num(s.cov), primer: s.primer === "1" });
     return { a, p };
   });
 

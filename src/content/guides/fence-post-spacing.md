@@ -3,7 +3,7 @@ title: "Fence Post Spacing: 6 or 8 Feet Apart?"
 description: "Wood fence posts usually go 8 ft apart to match 8 ft rails; 6 ft is stiffer for heavy or windy fences. What each costs in posts, rails and concrete."
 published: 2026-11-17
 tool: fence
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Wood fences usually have posts 8 ft apart on centre, matching 8 ft rails. Go to 6 ft for heavy boards, tall or windy fences, soft ground or 6 ft panels.**
@@ -109,6 +109,14 @@ A tree root, a drain or a buried pipe can force a hole to move. Shift the post a
 ## Property lines
 
 Confirm where the boundary is before setting a post, from a survey if there is doubt. Moving a fence that sits a foot over the line costs far more than checking.
+
+## Fence post spacing around a fixed gate
+
+Imagine a straight 63 foot boundary. The gate posts have already been located and their centers are 5 feet apart. From the left endpoint to the first gate center is 25 feet. From the second gate center to the right endpoint is 33 feet.
+
+For a layout limited to 8 foot bays, the left side needs four bays at 6 feet 3 inches. The right needs five at about 6 feet 7.2 inches. Mark the two gate centers first. Add three intermediate locations on the left and four on the right, then both endpoints. That gives eleven posts including the gate pair.
+
+Dividing the combined 58 feet by eight and rounding up would suggest eight ordinary bays. That misses one because a rail cannot cross the opening. If you buy fixed panels, draw the cut widths beside each bay and confirm whether a shortened panel can still accept its brackets. Allow for the width occupied by mounting hardware at both ends.
 
 ## Sources
 

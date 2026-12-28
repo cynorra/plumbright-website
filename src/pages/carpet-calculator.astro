@@ -27,7 +27,11 @@ const ex = carpetEstimate({ lengthFt: 18, widthFt: 15 });
     { label: "Trim allowance per cut end", value: `${TRIM_IN} in` },
     { label: "Carpet to buy, 12 × 14 ft room", value: `${fmt(lead.buySqYd)} sq yd` },
   ]}
-  sources={[{ label: "Methodology: carpet formulas", href: "/methodology/" }, { label: "Square footage calculator", href: "/square-footage-calculator/" }]}
+  sources={[
+    { label: "Shaw Propel 5C733, 12 ft roll and pattern repeat", href: "https://shawfloors.com/en-us/carpet/propel-linen-12-ft-100-anso-bcf-nylon/5c733-00101" },
+    { label: "Methodology: carpet formulas", href: "/methodology/" },
+    { label: "Square footage calculator", href: "/square-footage-calculator/" },
+  ]}
 >
   <CarpetCalculator slot="calculator" client:load />
 

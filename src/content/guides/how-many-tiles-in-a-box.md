@@ -3,7 +3,7 @@ title: "How Many Tiles in a Box? Coverage by Tile Size"
 description: "Tiles per box vary by brand, but the label gives pieces and square feet. Convert between them and see per-tile coverage by size, with and without grout."
 published: 2026-10-27
 tool: tile
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 **There is no standard box. The label gives both the number of pieces and the square feet they cover, and those are the figures to plan with.**
@@ -125,6 +125,12 @@ Before mixing thinset, open three or four boxes and pull tiles from each carton 
 
 How much extra to allow depends on the layout: see [tile waste factor](/guides/tile-waste-factor-by-layout/). The [tile calculator](/tile-calculator/) includes the joint in its count, and [grout quantity](/guides/how-much-grout-do-i-need/) and [thinset coverage](/guides/thinset-mortar-coverage-per-bag-trowel-notch-guide/) cover the rest of the order.
 
+## When six pieces make three pairs
+
+Florida Tile lists six pieces per carton for its Cellar M2x12HER herringbone mosaic. Three are side A and three are side B. One carton covers 5.7 sq ft. For 32 sq ft including your allowance, five cartons cover only 28.5 sq ft. Six cover **34.2 sq ft** and give you 18 pairs.
+
+Count the sides before opening the last carton. If the remaining pattern needs two A pieces and you have three B pieces left, the leftover area alone makes the job look finished.
+
 ## Sources
 
-- [Tile Council of North America](https://tcnatile.com/). Trade association for the tile industry. The figures on this page are our own arithmetic.
+- [Florida Tile Cellar](https://www.floridatile.com/products/cellar/), packaging note for the M2x12HER mosaic.

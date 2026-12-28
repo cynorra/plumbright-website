@@ -1,16 +1,18 @@
 ---
 title: "How Many Deck Blocks for a Floating Deck? Spacing & Layout Guide"
-description: "How many deck blocks a floating deck needs: one block every 5 to 6 feet along each beam, the layout grid, perimeter support and a material table."
+description: "Count supports from an approved floating deck plan. See a 12 × 16 ft example and when a beam layout falls outside the IRC pier block exception."
 published: 2026-11-06
-updated: 2026-12-21
+updated: 2026-12-28
 tool: deck
 ---
 
-**A floating deck needs a block at both ends of every beam and others no farther apart than your lumber can span, often planned at about 5 ft.** A 12 × 16 ft deck with three 16 ft beams and blocks every 5 ft takes 15 blocks, or 17 with a couple spare.
+**A 12 × 16 ft plan with three support lines and five support points per line has 15 positions.** Whether a precast block can go at any of those positions depends on the support detail. Check that detail before ordering.
 
 ## Check whether blocks are allowed
 
-Rules differ by place. The 2021 International Residential Code allows certain freestanding decks on precast blocks without frost-depth footings, with conditions that include an area of no more than 200 sq ft; larger, higher or attached decks generally need footings. Ask your building department which edition and amendments apply before you buy anything. Several of the larger sizes below are over 200 sq ft.
+The 2021 IRC R507.3 exception for freestanding decks on precast pier blocks at grade has three tests. The joists must bear directly on the blocks without beams or posts. The deck area must be at most 200 sq ft. The walking surface must stay within 20 in of grade at every point within 36 in horizontally of the edge.
+
+Our 192 sq ft example passes the area test. **The beams in the sketch rule out that exception.** A smaller deck with the same beams would still fall outside it. Ask the building department which footing details and frost provisions apply locally. The counts below describe a hypothetical beam layout with supports at both ends. Use them only if your approved design specifies that arrangement.
 
 ## Counting
 
@@ -20,7 +22,7 @@ Rules differ by place. The 2021 International Residential Code allows certain fr
 
 ## Blocks by deck size
 
-Blocks at 5 ft along beams, beams up to 6 ft apart, 4 in of gravel over the whole footprint, 10% waste:
+Budget assumptions for comparison only: a 5 ft maximum interval along each beam, up to 6 ft between beams, 4 in of gravel over the footprint and 10% extra material.
 
 <div class="table-wrap"><table>
 <thead>
@@ -88,7 +90,7 @@ Blocks per beam come in whole numbers, so some changes of spacing cost nothing:
 </table>
 </div>
 
-On a 16 ft beam, going from 5 ft to 4 ft needs no extra blocks and leaves each span shorter. On a 20 ft beam, 6 ft and 5 ft give the same count, so use the closer one.
+On a 16 ft beam, either a 5 ft or a 4 ft maximum gives four intervals. Equal spacing puts the supports at 0, 4, 8, 12 and 16 ft in both cases. On a 20 ft beam, the 6 ft and 5 ft limits both give four 5 ft intervals. Changing the maximum in the estimate need not change the physical layout.
 
 ## Gravel everywhere, or only under the blocks
 
@@ -106,7 +108,7 @@ Pads save about 60 cu ft of hauling. A full bed is easier to level and drains th
 
 ## Laying the blocks out
 
-Mark the outline with strings and check that the two diagonals match; if they do not, the corners are not square. Remove sod and topsoil under every block, compact the soil, add gravel and tamp it. Set the corner blocks first, bring them to height with a long level or string line, then fill in between. Adjust height with the gravel, not by stacking shims under a rocking block.
+Check the plan dimensions against the marked corners. A 12 × 16 ft rectangle has two 20 ft diagonals. Check all four sides as well, since equal diagonals alone can also describe a trapezoid. Mark every support from the same reference end to avoid carrying a small error down the row. Follow the approved bearing and drainage detail for the site.
 
 ## Plan for later
 
@@ -120,7 +122,15 @@ Blocks suit a low, freestanding platform on firm, fairly level ground. They are 
 
 Check the label on the block itself too. Landscaping blocks and precast deck blocks can look similar, but only a block made to carry a post or joist has the slot and the strength for it. Ask the supplier what load it is rated for, and discard any that arrive cracked.
 
+## Audit the support drawing by coordinates
+
+Label beam lines with letters and positions along each beam with numbers. A rectangular drawing containing A1 through A4, B1 through B4 and C1 through C4 yields twelve distinct locations. If two separate deck sections both list B1 through B4, highlighting those identifiers shows exactly where the counts overlap.
+
+Shared coordinates alone do not establish that one block can carry both sections. Ask the designer whether the marks represent one bearing location or two independent supports. Keep the answer beside the drawing revision so a later material substitution does not silently change the count. Identify any separate stair landing on the same sketch.
+
 ## Sources
+
+- [2021 IRC, Chapter 5](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-5-floors), R507.3, exception 2. Direct joist bearing, area and height conditions.
 
 - [Town of Easton, MD: deck packet, 2021 IRC](https://eastonmd.gov/DocumentCenter/View/1806/Deck-Packet---2021-IRC), footing exceptions for freestanding decks.
 - [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Prescriptive joist, beam and post tables for residential decks.

@@ -1,12 +1,12 @@
 ---
-title: "Wallpaper for Accent Walls: Calculate Pattern Drops & Rolls Without Waste"
-description: "Precisely calculate wallpaper rolls for accent walls. Learn strip count, pattern repeat alignment, and waste allowances for a perfect feature wall."
+title: "Wallpaper for Accent Walls: Strip Layout and Half-Drop Matching"
+description: "Compare a centered strip with a centered seam on a 12 ft wall, then plan alternating pattern starts for a half-drop wallpaper."
 published: 2026-11-15
-updated: 2026-12-21
+updated: 2026-12-28
 tool: wallpaper
 ---
 
-**For an accent wall, count strips, not square feet: wall width ÷ paper width, rounded up. Then see how many full strips one roll gives once the pattern repeat and trim are included, and divide.** Rounding strips to the repeat already builds in the waste, so don't add a percentage on top.
+**For an accent wall, count strips, not square feet: wall width ÷ paper width, rounded up. Then see how many full strips one roll gives once the pattern repeat and trim are included, and divide.** These examples use 6 in of total trim. Enter 6 in the calculator to match them. Allow separately for positioning the first motif.
 
 ## The method
 
@@ -130,7 +130,7 @@ Centring a seam is the clear choice here. It keeps the edge pieces wide enough t
 
 ## A second example: 10 × 9 ft with a large repeat
 
-Paper 27 in wide, 27 ft (324 in) rolls, 24 in repeat. Strips: 120 ÷ 27 = 4.44, so 5. Cut length: 114 in rounds to 120 in. Strips per roll: 324 ÷ 120 = 2. Rolls: **3**, with one spare strip. Here each roll leaves 84 in unused, so a paper with a smaller repeat could save a roll.
+Paper 27 in wide, 27 ft (324 in) rolls, 24 in repeat. Strips: 120 ÷ 27 = 4.44, so 5. Cut length: 114 in rounds to 120 in. Strips per roll: 324 ÷ 120 = 2. Rolls: **3**, with one spare strip. Two strips leave 84 in. Even plain paper would need 342 in for three 114 in strips. A smaller repeat alone cannot save a roll at this height.
 
 ## Hanging
 
@@ -138,14 +138,30 @@ Prepare a smooth, primed wall, mark a plumb line, and dry-match the first few st
 
 ## Match type changes the cut length
 
-The label shows how the pattern lines up. With a **free match**, strips need no alignment. With a **straight match**, the same point of the design sits at the same height on every strip, which is what the method above assumes. With a **drop match**, every second strip is shifted, usually by half the repeat. Cutting from one roll, that shift can add waste, so allow up to half a repeat extra on alternate strips and check the strips-per-roll figure again.
+The label shows how the pattern lines up. With a **free match**, strips need no alignment. With a **straight match**, the same point of the design sits at the same height on every strip, which is what the method above assumes. With a **drop match**, every second strip is shifted, usually by half the repeat. Label successive strips A, B, A, B to keep track of the alternating starts.
 
-For example, with a 96 in wall, 6 in of trim and a 21 in half-drop, cut strips are 105 in. Each shifted strip can cost up to 10 1/2 in more, so three strips use at most about 336 in and still fit a 396 in roll. A taller wall or a longer repeat can drop you to two per roll. Lay the strips out on the floor before cutting the whole roll.
+For a 96 in wall, 6 in of trim and a 21 in repeat, allow 105 in for each strip plus 10½ in between successive starts to shift the design. If the first motif is at the beginning of the roll, mark this sequence:
+
+<div class="table-wrap"><table>
+<thead><tr><th>Strip</th><th>Start on roll</th><th>End on roll</th><th>Pattern at top</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>0 in</td><td>105 in</td><td>A</td></tr>
+<tr><td>2</td><td>115½ in</td><td>220½ in</td><td>B</td></tr>
+<tr><td>3</td><td>231 in</td><td>336 in</td><td>A</td></tr>
+</tbody></table></div>
+
+The third strip ends at 336 in. The calculator budgets 346½ in for three strips because it reserves a half-repeat after every strip, including the last. Here both methods fit three strips on 396 in. Check where the B motif starts on the next roll before cutting strip four.
 
 ## What usually goes wrong
 
 A first strip that is not plumb makes every later strip lean, which shows at the corners. Overlapped seams leave ridges, and stretched seams open as they dry. Bubbles are easiest to brush out right away. Turn off power before cutting around sockets and switches.
 
+## Paired accent walls in the same pattern
+
+Two walls needing four strips each can share stock if the paper, batch and starting pattern position match. At three usable strips per roll, buying separately takes four rolls. Pooling eight strips takes three. Label the top of each cut and reserve the sequence for each wall before assuming a remaining strip can start the second run.
+
 ## Sources
+
+- [Graham & Brown, offset match](https://support.grahambrown.com/hc/en-us/articles/203803561-What-is-offset-match). Alternating pattern positions.
 
 - [Selected Wallpapers: European rolls vs double rolls](https://www.selectedwallpapers.com/pages/european-rolls-vs-double-rolls), Selected Wallpapers. How roll lengths and coverage are labeled; check the label on your own paper.

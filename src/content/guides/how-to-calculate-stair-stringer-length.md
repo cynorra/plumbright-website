@@ -3,10 +3,10 @@ title: "How to Calculate Stair Stringer Length"
 description: "Stringer length is the number of risers times one step's diagonal. The formula, a chart by total rise, board length to buy and the wood left after cutting."
 published: 2026-10-31
 tool: stairs
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
-**Stringer length ≈ number of risers × √(riser² + tread²).** Four risers of 7 in with 11 in treads give 4 × 13.04 = 52.2 in. Buy the next standard board up.
+**Stringer length ≈ number of risers × √(riser² + tread²).** Four risers of 7 in with 11 in treads give 4 × 13.04 = 52.2 in. Allow for the bearing and attachment cuts on the actual template before choosing stock.
 
 <figure class="my-6">
 <svg viewBox="0 0 440 250" role="img" aria-labelledby="str-t" class="w-full max-w-lg">
@@ -116,7 +116,9 @@ A 2×10 would keep only around 3 to 3 1/2 in with these steps, which is why stri
 
 ## Example: a 40 in deck
 
-Risers: 40 ÷ 7.5 rounds up to 6, each 6 11/16 in. Five 11 in treads make 55 in of run. The diagonal is 12.86 in and the stringer 77.2 in, so 8 ft 2×12 stock. A 4 ft wide stair with stringers about 16 in apart needs four.
+A 40 in finished rise divided into six equal steps gives exactly **6⅔ in per riser**. Five 11 in treads give 55 in of horizontal run. The estimated board length is 77.18 in, which fits an 8 ft board before checking the connection details. The 55 in run is the dimension to compare with horizontal span limits.
+
+For a 48 in width and a maximum interval of 16 in, three intervals need four stringers. Check the tread product and the support drawing for closer spacing. For the height marks, the third rise should land exactly at 20 in. Repeating the nearest sixteenth (6 11/16 in) six times would finish 1/8 in high.
 
 ## Marking and cutting
 
@@ -158,6 +160,12 @@ DCA 6 asks for at least 2×12 stock, at least 5 in of solid wood at the throat, 
 Composite decking used as treads often needs closer support than wood. The maker's stair span governs, so read it before cutting anything.
 
 Check the rise and run against [stair limits](/guides/stair-rise-and-run/) first, have the drawing approved, and use the [stair calculator](/stair-calculator/) for your own figures.
+
+## Compare the template with the stock list
+
+Trace the approved profile on a full scale paper strip before ordering lumber. Mark both endpoints, including the upper attachment detail and the bottom bearing cut. Place the template inside a rectangle representing the available blank. A diagonal measurement alone gives no indication of where the extreme corners land.
+
+Label mirrored pieces and note any difference between interior and outside members. A skirt board or finish trim can require a separate pattern even when the stair flight looks symmetrical. Save the drawing revision alongside the measurements so a change in landing elevation triggers a fresh check before fabrication. A useful record includes photographs of the upper connection, a labeled elevation sketch, the proposed finish thickness upstairs and downstairs, and the exact product designation printed on the supplier quotation. Flag conflicts between architectural dimensions and actual site measurements for resolution by the responsible designer. Reordering stock after fabrication is especially expensive when several identical blanks have already been traced from an obsolete pattern.
 
 ## Sources
 

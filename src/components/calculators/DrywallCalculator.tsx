@@ -1,3 +1,4 @@
+import { countInput, reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { SHEETS, DOOR_SQFT, WINDOW_SQFT, drywallArea, drywallEstimate } from "@/lib/calc/drywall.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -18,16 +19,16 @@ export default function DrywallCalculator({ compact = false }: { compact?: boole
     if (s.mode === "room") {
       const a = drywallArea({
         lengthFt: num(s.l), widthFt: num(s.w), heightFt: num(s.h),
-        doors: num(s.doors) || 0, windows: num(s.windows) || 0, includeCeiling: s.ceiling === "1",
+        doors: countInput(s.doors, "doors", 0), windows: countInput(s.windows, "windows", 0), includeCeiling: s.ceiling === "1",
       });
       wallSqFt = a.walls;
       ceilingSqFt = a.ceiling;
     } else {
-      wallSqFt = num(s.walls) || 0;
-      ceilingSqFt = num(s.ceil) || 0;
+      wallSqFt = reading(s.walls, "wall area", 0);
+      ceilingSqFt = reading(s.ceil, "ceiling area", 0);
     }
-    const waste = num(s.waste);
-    return drywallEstimate({ wallSqFt, ceilingSqFt, sheet: s.sheet, wastePct: Number.isFinite(waste) ? waste : 0, framingIn: num(s.framing) || 16 });
+    const waste = reading(s.waste, "waste percentage");
+    return drywallEstimate({ wallSqFt, ceilingSqFt, sheet: s.sheet, wastePct: waste, framingIn: reading(s.framing, "framing spacing") });
   });
 
   const field = (key: keyof typeof DEFAULTS, label: string, unit?: string, hint?: string) => (

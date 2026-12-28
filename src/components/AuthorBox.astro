@@ -21,7 +21,6 @@ const initials = AUTHOR.name.split(" ").map((p) => p[0]).join("");
     <p class="font-semibold">
       Written by <a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a>
     </p>
-    <p class="text-sm text-muted-foreground mt-1">{AUTHOR.shortBio}</p>
     {(published || updated) && (
       <p class="text-xs text-muted-foreground mt-2 num">
         {published && <>Published <time datetime={published.toISOString()}>{fmt(published)}</time></>}

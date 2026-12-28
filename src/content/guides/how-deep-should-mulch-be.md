@@ -1,9 +1,9 @@
 ---
-title: "How Deep Should Mulch Be? 2 to 4 Inches, and Why Not More"
+title: "Mulch Depth by Situation: How Deep Should Mulch Be?"
 description: "Wood chip and bark mulch works best 2 to 4 inches deep, kept clear of trunks. Depth by situation, what each extra inch costs and how to top up."
 published: 2026-11-16
 tool: mulch
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Spread wood chip or shredded bark mulch 3 to 4 inches deep on well-drained soil, 2 to 3 inches on heavy clay, and keep it at least 6 inches from tree trunks.** That is Iowa State University Extension's guidance.
@@ -124,6 +124,12 @@ Write down the date and depth for each bed. It tells you next spring whether the
 Most beds do not need a fresh three-inch blanket every spring. Coarse bark and wood chips often lose only half an inch to an inch over a year, so adding another full layer on top quickly pushes total depth past four inches and starves shallow feeder roots of oxygen. Before ordering new material, poke a trowel or ruler down to the native soil in three or four spots across the bed and measure what is already there.
 
 If the old surface has matted into a grey, water-repellent crust, break it up lightly with a bow rake first so rainwater can penetrate, then top up with just enough fresh mulch to bring the total back to two or three inches.
+
+## How deep should mulch be under an existing canopy?
+
+Map the uncovered patches separately from areas with material left over. Suppose half a 300 square foot bed has an inch remaining and half already meets your chosen 2 inch target. The top-up goes on just 150 square feet. At 1 inch deep that takes 12.5 cubic feet, or seven 2 cubic foot bags. Spreading those bags uniformly across both halves would leave the thin side short.
+
+Mark bare spaces you plan to leave open around trunks before measuring. Exclude exposed paving stones and any strip reserved for edging from the bed dimensions.
 
 ## Sources
 

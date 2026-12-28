@@ -3,10 +3,10 @@ title: "Tile Waste Factor by Layout: Straight, Diagonal, Herringbone"
 description: "How much extra tile to buy for straight, offset, diagonal and herringbone layouts, why small rooms waste more, and how waste changes the box count."
 published: 2026-10-16
 tool: tile
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
-**Allow 10% for straight or offset tile, 15% for diagonal and 20% for herringbone.** Add more for small rooms, many corners and very large tile.
+**For a first estimate, allow 10% for straight or offset tile, 15% for diagonal and 20% for herringbone.** Add more for small rooms, many corners and very large tile.
 
 <div class="table-wrap">
 <table>
@@ -175,10 +175,20 @@ The simulation laid a straight grid in every rectangle from 5 to 20 ft per side,
 </table>
 </div>
 
+[Download the 11,163 tile results (CSV)](/studies/tiles.csv). Each room has three tile sizes. The estimate divides floor area by the tile module, including one joint in each direction. The model allows 1/8 in per saw cut, ignores edge strips up to 1/4 in and counts a separate corner piece when both edges need cuts. It keeps the lower count of the two orientations.
+
+**Try the 60 × 75 in floor with 24 × 24 in tiles.** Six whole tiles form a two-by-three block. The long edge needs three narrow pieces that fit two per tile. The short edge takes two strips from another tile. The model sets aside one more for the corner. That gives ten tiles against a rounded 10% order of nine. Saving a corner from the strip offcut could close the gap, so mark that cut on the drawing before buying.
+
 For small tile, 10% covered the cuts in almost every room and the spare is your margin for breakage. For 24 × 24 in tile it did not cover them in about 1 room in 11, so lay out your own room before ordering.
 
 This is a computer simulation of the cutting rules listed here, not a measurement from a job site. The code assumes square walls and counts no breakage or defects. A directional or patterned tile reuses fewer offcuts than this.
 
+Keep repair stock separate from the cuts. Daltile suggests saving about 10% extra for later repairs. If you already have matching whole tiles left after installation, count those toward the reserve.
+
+## Read a tile waste factor alongside the box count
+
+A layout saving three tiles changes the invoice only if it crosses a carton boundary. With eight tiles per box, moving from 42 to 39 pieces saves one carton. Moving from 39 to 36 leaves the order at five.
+
 ## Sources
 
-- [Tile Council of North America](https://tcnatile.com/). Trade association for the tile industry. The figures on this page are our own arithmetic.
+- [Daltile FAQ, “What is Attic Stock?”](https://www.daltile.com/how-to/faqs). The manufacturer describes reserving matching tile for repairs. The cutting study above uses our own layout rules.

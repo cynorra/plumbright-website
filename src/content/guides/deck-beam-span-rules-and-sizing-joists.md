@@ -2,21 +2,23 @@
 title: "Deck Beam Span Rules and Sizing: How to Find the Right Beam"
 description: "How deck beam loads work, how to find tributary width, post load and footing size, and where to read the allowed beam span for your lumber."
 published: 2026-11-03
-updated: 2026-12-21
+updated: 2026-12-23
 tool: deck
 ---
 
-**Read the allowed beam span from a code table (IRC R507.5, or the American Wood Council's DCA 6) using your lumber species, beam size and joist length.** What you can calculate yourself is how much deck each beam carries, the load on each post and the footing it needs.
+**Read the allowed beam span from a code table (IRC R507.5, or the American Wood Council's DCA 6) using your lumber species, beam size and joist length.** The examples below estimate reactions for simple supports under uniform load. Use the approved design for footing dimensions.
 
 We do not copy the beam table here. Spans change with species, grade, plies, joist length, cantilever and local design loads, and a shortened copy is easy to misread.
 
 ## Tributary width
 
-A beam carries half the joist span on each side of it. A beam at the outer end of joists hung from a ledger carries half that span plus any overhang beyond it. A middle beam adds half of the span on one side to half of the span on the other.
+Start with a uniformly loaded joist spanning between two supports with no overhang. Each support carries half the load. For a beam between two independent simple spans, add half the span on each side. Continuous joists and overhangs change the reactions.
+
+For the example below a joist runs from the ledger to an outer beam and continues past that beam. The total uniform load acts at the midpoint of the full joist length. Balance moments about the ledger to calculate the outer support reaction. This is an idealized two-support calculation. The adopted span tables have their own loading and cantilever conditions.
 
 ## Loads
 
-A common residential design figure is 40 psf live plus 10 psf dead, 50 in total; snow country can require more. Load per foot of beam is tributary width × 50. Multiply by the post spacing for the load on an interior post. End posts take about half.
+Assume a uniform 50 psf for comparison. Multiply the effective width carried by the beam by 50 to get pounds per foot. The post columns assume equal, simply supported beam segments, each delivering half its load to each end. An interior post supports two ends. A continuous beam can give a different result.
 
 <div class="table-wrap">
 <table>
@@ -35,22 +37,24 @@ A common residential design figure is 40 psf live plus 10 psf dead, 50 in total;
 
 ## Worked example: 16 × 12 ft deck
 
-Joists run 10 ft from the ledger to the beam and overhang it 2 ft. The tributary width is 5 + 2 = 7 ft, or 350 lb per foot. With posts 8 ft apart, each interior post takes 2,800 lb. On 2,000 psf soil that needs 1.4 sq ft of footing, a square a little over 14 in on a side, so build at least 15 or 16 in. Then check in the table that your beam can span 8 ft while carrying 10 ft joists, and that the overhang is allowed.
+Take a 1 ft wide strip of deck extending 12 ft out from the ledger. At 50 psf the strip carries 600 lb, acting 6 ft out. The outer beam is 10 ft from the ledger. Balancing moments gives 600 × 6 ÷ 10 = **360 lb** at the beam and the remaining 240 lb at the ledger. The beam therefore sees 360 lb per linear foot, equivalent to a 7.2 ft loaded width.
+
+Two independent 8 ft beam segments meeting at an interior post each contribute 1,440 lb. The post total is **2,880 lb** in this example. Confirm the actual reactions, span limits and connections for the specific framing plan before sizing footings.
 
 ## What moving the beam does
 
 On a 12 ft deep deck with posts 8 ft apart:
 
 <div class="table-wrap"><table>
-<thead><tr><th>Overhang past the beam</th><th>Joist span</th><th>Tributary width</th><th>Interior post load</th></tr></thead>
+<thead><tr><th>Overhang past the beam</th><th>Joist span</th><th>Effective width</th><th>Interior post load</th></tr></thead>
 <tbody>
 <tr><td>none</td><td>12 ft</td><td>6 ft</td><td>2,400 lb</td></tr>
-<tr><td>1 ft</td><td>11 ft</td><td>6.5 ft</td><td>2,600 lb</td></tr>
-<tr><td>2 ft</td><td>10 ft</td><td>7 ft</td><td>2,800 lb</td></tr>
+<tr><td>1 ft</td><td>11 ft</td><td>6.55 ft</td><td>2,618 lb</td></tr>
+<tr><td>2 ft</td><td>10 ft</td><td>7.2 ft</td><td>2,880 lb</td></tr>
 </tbody>
 </table></div>
 
-Pulling the beam toward the house shortens the joists but loads the beam more. Adding a fourth post to a 16 ft beam, giving three spans of 5 ft 4 in, lowers the interior load at 7 ft tributary width to about 1,870 lb, for one more hole.
+Moving the beam inward keeps the same 12 ft of decking and the same 600 lb on each strip. The shorter lever arm raises the beam reaction. The table uses unrounded reactions before rounding post loads to whole pounds.
 
 ## Soil changes the footing size
 
@@ -65,10 +69,10 @@ Pulling the beam toward the house shortens the joists but loads the beam more. A
   <text x="150" y="95" font-size="12" text-anchor="middle" fill="var(--foreground)">beam</text>
   <text x="150" y="137" font-size="12" text-anchor="middle" fill="var(--foreground)">shaded: deck carried by the beam</text>
 </svg>
-<figcaption class="text-sm text-muted-foreground mt-2">Half the joist span plus the overhang goes to the beam.</figcaption>
+<figcaption class="text-sm text-muted-foreground mt-2">The shaded area illustrates a tributary strip. Use the support reactions above when the joists overhang.</figcaption>
 </figure>
 
-Side of a square footing for one post load on three soil bearing values:
+For comparison, these are bearing-area equivalents for centered loads. Footing thickness, minimum dimensions and soil values must come from the project design.
 
 <div class="table-wrap">
 <table>
@@ -76,11 +80,11 @@ Side of a square footing for one post load on three soil bearing values:
 <tbody>
 <tr><td>1,600 lb</td><td>12.4 in</td><td>10.7 in</td><td>8.8 in</td></tr>
 <tr><td>2,400 lb</td><td>15.2 in</td><td>13.1 in</td><td>10.7 in</td></tr>
-<tr><td>2,800 lb</td><td>16.4 in</td><td>14.2 in</td><td>11.6 in</td></tr>
+<tr><td>2,880 lb</td><td>16.6 in</td><td>14.4 in</td><td>11.8 in</td></tr>
 <tr><td>3,200 lb</td><td>17.5 in</td><td>15.2 in</td><td>12.4 in</td></tr>
 <tr><td>4,000 lb</td><td>19.6 in</td><td>17.0 in</td><td>13.9 in</td></tr>
 </tbody>
-<caption>Square root of load ÷ bearing. Round up; your code's minimum size and depth still apply.</caption>
+<caption>Side in inches = 12 × √(load in lb ÷ allowable pressure in psf). Values are rounded to the nearest tenth for comparison.</caption>
 </table>
 </div>
 
@@ -109,4 +113,4 @@ Fasten multi-ply beams together according to the prescriptive schedule using cor
 ## Sources
 
 - [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Prescriptive beam, joist and post tables for residential decks.
-- [International Code Council, 2021 International Residential Code, section R507 (exterior decks)](https://codes.iccsafe.org/content/IRC2021P1/chapter-5-floors), International Code Council. Table R507.5 gives the maximum deck beam spans; local adoption varies.
+- [International Code Council, 2021 International Residential Code, section R507 (exterior decks)](https://codes.iccsafe.org/content/IRC2021P1/chapter-5-floors), International Code Council. The R507.5 tables give the maximum deck beam spans; local adoption varies.

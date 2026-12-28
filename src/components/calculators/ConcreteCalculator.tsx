@@ -1,3 +1,4 @@
+import { countInput, reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { slabVolume, columnVolume, postHoleVolume, concreteOrder } from "@/lib/calc/concrete.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -23,20 +24,20 @@ export default function ConcreteCalculator({ compact = false }: { compact?: bool
     if (s.shape === "slab") {
       net = slabVolume({ lengthFt: num(s.l), widthFt: num(s.w), thicknessIn: num(s.t) });
     } else if (s.shape === "column") {
-      const count = num(s.n);
+      const count = countInput(s.n, "columns");
       if (!Number.isFinite(count) || count < 1) throw new RangeError("Enter how many columns, 1 or more.");
       net = columnVolume({ diameterIn: num(s.d), heightFt: num(s.h) }) * count;
     } else {
       net = postHoleVolume({
-        holes: num(s.holes),
+        holes: countInput(s.holes, "holes"),
         holeDiameterIn: num(s.hd),
         holeDepthIn: num(s.depth),
-        gravelBaseIn: num(s.gravel) || 0,
-        postWidthIn: num(s.post) || 0,
+        gravelBaseIn: reading(s.gravel, "gravel depth", 0),
+        postWidthIn: reading(s.post, "post width", 0),
       });
     }
-    const waste = num(s.waste);
-    return concreteOrder(net, Number.isFinite(waste) ? waste : 0);
+    const waste = reading(s.waste, "waste percentage");
+    return concreteOrder(net, waste);
   });
 
   const field = (key: keyof typeof DEFAULTS, label: string, unit: string, hint?: string) => (

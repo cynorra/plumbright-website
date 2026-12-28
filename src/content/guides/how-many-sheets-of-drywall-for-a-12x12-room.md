@@ -3,7 +3,7 @@ title: "How Many Sheets of Drywall for a 12x12 Room?"
 description: "A 12x12 room with 8 ft walls takes 12 sheets of 4x8 drywall for the walls and 5 for the ceiling. See counts for 9 and 10 ft walls and 4x12 sheets."
 published: 2026-10-19
 tool: drywall
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **A 12 × 12 ft room with 8 ft walls takes about 12 sheets of 4 × 8 drywall for the walls and 5 for the ceiling, 17 in total,** with one door and one window taken out and 10% added for cuts. With 4 × 12 sheets the total is 12.
@@ -12,7 +12,11 @@ updated: 2026-12-21
 
 By area: 384 sq ft of wall less about 36 sq ft of openings leaves 348. With 10% that is 382.8 sq ft, or 12 sheets of 32 sq ft. The ceiling is 144 sq ft, or 5 sheets.
 
-By layout: each 12 ft wall takes three 4 × 8 sheets hung sideways in two rows, so 12 for the room. Hangers usually run board over the openings and cut them out afterwards, and those cutouts are what the 10% pays for.
+By layout: each 12 ft wall takes three 4 × 8 sheets hung sideways in two rows, so 12 for the room. That layout assumes the 4 ft ends can be paired on a single sheet. The 382.8 sq ft wall allowance is just under the 384 sq ft supplied by twelve sheets, leaving only 1.2 sq ft above the target. Mark the cutouts on the layout before assuming the waste factor covers them.
+
+## Check the ceiling separately
+
+Draw three 4 ft wide lanes, each 12 ft long. Each lane takes one full 8 ft sheet and a 4 ft end. If two ends can share a sheet, three full sheets plus two for ends give five. With 4 × 12 stock the three lanes each take one sheet, but the calculator orders four because 144 sq ft plus 10% exceeds three sheets. Decide whether you want that uncut spare after checking joist direction and the joint layout. See the [cutting comparison](/guides/4x8-vs-4x12-drywall/) for the effect of losing even a fraction of an inch.
 
 ## Other heights and sheet lengths
 
@@ -117,6 +121,10 @@ Have board delivered close to hanging day and stacked flat on supports in a dry 
 Always hang the ceiling sheets before the walls so the top wall boards help support the perimeter edge of the ceiling and tighten the inside corner joint. On walls, hang sheets horizontally when framing is straight and 8 ft tall: horizontal hanging reduces the total length of tapered seams, bridges minor stud irregularities, and puts the main horizontal joint at a comfortable height for taping.
 
 Stagger vertical butt joints between upper and lower rows by at least one stud bay, and avoid landing a seam directly on the vertical edge of a door or window opening where seasonal framing movement is most likely to crack the tape.
+
+## Drywall for a 12x12 room with a closet
+
+A closet partition projecting 2 feet from a wall has two exposed faces. At an 8 foot height those faces add 32 square feet before any return or opening. A room perimeter alone misses both.
 
 ## Sources
 

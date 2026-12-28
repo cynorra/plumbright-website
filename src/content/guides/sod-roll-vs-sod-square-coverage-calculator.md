@@ -1,8 +1,8 @@
 ---
-title: "Sod Calculator: Square Feet to Rolls and Pallets"
+title: "How Many Sod Rolls or Pallets for 2,500 Sq Ft?"
 description: "How much sod to order: measure the lawn, add waste, then divide by the size of a roll, slab or pallet. Includes a worked 2,500 sq ft example."
 published: 2026-12-08
-updated: 2026-12-21
+updated: 2026-12-28
 tool: area
 ---
 
@@ -106,6 +106,14 @@ A backyard with curved beds and a path, measured at 2,500 sq ft. The farm sells 
 4. **Order:** 6 pallets (3,000 sq ft), or 5 pallets plus 25 loose rolls (250 sq ft) if the supplier sells them separately. Ask the supplier before deciding.
 
 Plan the delivery for the day you will lay the sod, since it keeps best when it goes down soon after cutting.
+
+## Will the supplier split a pallet of sod rolls?
+
+Suppose the adjusted order is 2,625 square feet and each roll covers 10 square feet. You need 263 rolls. With 50 rolls on a pallet, five full pallets and thirteen loose rolls supply 2,630 square feet. Six full pallets supply 3,000 square feet.
+
+If the yard offers a pallet for $180 and individual rolls at $5, the split order costs $965. Six pallets cost $1,080. Ask about handling fees and refundable pallet deposits before comparing the cash due on delivery.
+
+Write down the dimensions of the actual pieces offered that week. A substitution to a different cut size changes both the number of pieces and the count that fits on each pallet, even though the lawn outline stays exactly the same.
 
 ## Sources
 

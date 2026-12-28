@@ -1,0 +1,15 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import Planner from "../components/Planner";
+import Estimate from "../components/Estimate";
+---
+<PageLayout title="Project material planner" description="Build a shopping list from calculator quantities, total your own prices, compare package sizes and test both laying directions." updated={new Date("2026-12-28")}>
+  <p>Start with a <a href="/calculators/">calculator</a> or enter materials below. Use the same unit for quantity and price. For example, 115 tiles sold in boxes of 12 require 10 boxes at the box price. Check order rounding before adding each line.</p>
+  <Planner client:load />
+  <p>This list stays in this browser when storage is available. Remove lines to clear it. Totals exclude labor, tax and delivery.</p>
+  <div class="print:hidden">
+    <Estimate client:visible kind="packages"/>
+    <Estimate client:visible kind="cuts"/>
+    <p>See how fixed allowances performed across thousands of room sizes in the <a href="/research/">room simulations</a>.</p>
+  </div>
+</PageLayout>

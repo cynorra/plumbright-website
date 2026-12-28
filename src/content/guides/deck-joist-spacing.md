@@ -3,7 +3,7 @@ title: "Deck Joist Spacing: 12, 16 or 24 Inches?"
 description: "Joist spacing depends on the decking: 16 in suits most 5/4 boards and composites, 12 in diagonals, 24 in 2x decking. IRC span limits and joist counts."
 published: 2026-11-03
 tool: deck
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **Space joists 16 in on center for 5/4 wood and most composite boards laid square to them. Use 12 in for diagonal decking and where the board maker asks, and 24 in only under 2x decking or boards rated for it.**
@@ -174,6 +174,10 @@ Where board ends meet, one 1 1/2 in joist gives little bearing for two ends and 
 ## Before building
 
 Joist size, beam, footing and ledger attachment are all set by the local code, and most decks need a permit. See [beam span and sizing](/guides/deck-beam-span-rules-and-sizing-joists/), [counting deck boards](/guides/how-many-deck-boards-do-i-need/), [floating deck blocks](/guides/how-many-deck-blocks-do-i-need-floating-deck/) and the [deck calculator](/deck-calculator/).
+
+## Where to measure deck joist spacing
+
+A 16 inch layout measured between matching edges of identical joists also gives 16 inches between centers. A 16 inch clear gap between members each 1.5 inches thick gives 17.5 inches between centers. Mark the reference edge on your sketch so a helper measuring from the other end can reproduce the count.
 
 ## Sources
 

@@ -2,11 +2,11 @@
 title: "Roofing Underlayment Rolls per Square: Felt vs Synthetic"
 description: "How many rolls of 15 lb felt, 30 lb felt or synthetic underlayment you need: coverage after laps, rolls per square, waste and a worked 28 x 40 ft roof."
 published: 2026-11-11
-updated: 2026-12-21
+updated: 2026-12-28
 tool: roofing
 ---
 
-**Divide roof area by what one roll really covers after the laps, add about 10% for cuts and round up.** A 15 lb felt roll holds 432 sq ft of material but covers about 408 with a 2 in lap.
+**Divide roof area by what one roll really covers after the laps, add about 10% for cuts and round up.** A 36 in wide felt roll with 432 sq ft of material gives about 408 sq ft after a 2 in course overlap, before end laps and cuts.
 
 ## What a roll covers
 
@@ -25,7 +25,7 @@ Effective area = roll area × (width − lap) ÷ width.
 </table>
 </div>
 
-These are common sizes with a 4 in lap assumed for synthetic. Use the width, length and lap printed on your roll. The code calls for felt to run parallel to the eave with 2 in side laps and 6 in end laps.
+These are common sizes with a 4 in lap assumed for synthetic. Use the width, length and lap printed on your roll. Check the roof covering, slope, wind provisions and approved product instructions for both the course overlap and the end lap. The table models only the overlap between successive courses.
 
 ## Worked example: 28 × 40 ft at 7/12
 
@@ -37,7 +37,7 @@ The footprint is 1,120 sq ft. The 7/12 multiplier, 1.1577, gives 1,297 sq ft of 
 
 ## Low slopes change everything
 
-From 2:12 up to 4:12, shingle roofs need a double layer: a 19 in starter strip, then 36 in sheets lapped 19 in over the course below. Only 17 in of each course is new cover, so a 15 lb roll covers about 204 sq ft.
+For a shingle assembly using the two-layer felt detail from 2:12 to below 4:12, budget for a 19 in starter strip, then 36 in sheets lapped 19 in over the course below. Only 17 in of each course is new cover, so a 15 lb roll covers about 204 sq ft.
 
 <div class="table-wrap"><table>
 <thead><tr><th>15 lb felt</th><th>Roof area</th><th>Effective sq ft per roll</th><th>Rolls with 10% waste</th></tr></thead>
@@ -100,13 +100,21 @@ Count whole rolls and think about what happens if you run short with the roof op
 
 ## Reading the label
 
+Owens Corning lists **929 sq ft** of coverage for ProArmor with a 3 in overlap. Where that detail applies, enter 929 directly. Deducting the 3 in again would count the same overlap twice.
+
+Take a 1,750 sq ft roof and assume 5% extra for cuts and end laps. The order target is 1,837.5 sq ft. Two rolls provide 1,858 sq ft, leaving 20.5 sq ft above target. With 10% extra the target becomes 1,925 sq ft, so the order rises to **three rolls**. Check the actual cut plan before choosing the allowance.
+
 Check the roll size, the required lap for your slope, the fastener type, the exposure limit and whether the product is listed to the standard your code names.
 
 ## Valleys, eaves and ice barrier
 
 Where ice damming is a known problem, the code calls for an ice barrier from the eave edge to at least 24 in inside the exterior wall line (R905.1.2). Many shingle makers also ask for self-adhering membrane in valleys and around skylights and chimneys. It is sold in its own rolls, so measure those areas and order them separately.
 
+## When roofing underlayment rolls cross a package boundary
+
+An effective coverage of 950 square feet gives two rolls for 1,900 square feet exactly. Adding a separate 45 square foot projection raises the order to three. Before buying, confirm that the drawing actually calls for the same membrane on that projection. A different specified product needs its own takeoff.
+
 ## Sources
 
 - [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.1.1 sets the underlayment lap and application rules; local adoption and amendments vary.
-- [National Roofing Contractors Association](https://www.nrca.net/). Trade association for roofing contractors. The figures on this page are our own arithmetic.
+- [Owens Corning ProArmor product data](https://www.owenscorning.com/en-us/roofing/components/products/proarmor), coverage at the stated overlap.

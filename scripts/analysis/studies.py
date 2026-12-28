@@ -69,12 +69,12 @@ def plank_study():
               "over 10pct %.1f%%" % pct(sum(v[2] for v in s), len(s)))
 
 # shared: first-fit decreasing
-def pack(pieces, stock):
+def pack(pieces, stock, kerf=KERF):
     bins = []
     for p in sorted(pieces, reverse=True):
         for i, free in enumerate(bins):
-            if p <= free + EPS: bins[i] = free - p - KERF; break
-        else: bins.append(stock - p - KERF)
+            if p <= free + EPS: bins[i] = free - p - kerf; break
+        else: bins.append(stock - p - kerf)
     return len(bins)
 
 def course(length, S):
@@ -82,13 +82,13 @@ def course(length, S):
     return full, ([r] if r > EPS else [])
 
 # 3. Drywall: 8 ft walls hung horizontally plus ceiling, openings ignored
-def drywall(L, W, S):
+def drywall(L, W, S, kerf=KERF):
     pieces, sheets, joints = [], 0, 0
     runs = [L, L, W, W] * 2 + [L] * math.ceil(W / 48 - EPS)
     for run in runs:
         f, r = course(run, S); sheets += f; pieces += r
         joints += math.ceil(run / S - EPS) - 1
-    return sheets + pack(pieces, S), joints * 4
+    return sheets + pack(pieces, S, kerf), joints * 4
 
 def drywall_study():
     print("\n## drywall")
@@ -125,4 +125,8 @@ def deck_study():
         short = min((s for s in res if s >= ft), default=None)
         print(ft, "ft best", best, "ft %.1f%%" % res[best], "| shortest covering", short, "%.1f%%" % res[short])
 
-tile_study(); plank_study(); drywall_study(); deck_study()
+if __name__ == "__main__":
+    tile_study()
+    plank_study()
+    drywall_study()
+    deck_study()

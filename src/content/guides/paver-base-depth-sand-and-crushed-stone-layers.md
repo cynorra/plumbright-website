@@ -2,7 +2,7 @@
 title: "Paver Base Depth: Excavation for Sand & Crushed Stone"
 description: "How deep to excavate for pavers: 4 to 6 inches of compacted crushed stone plus 1 inch of bedding sand, and the total dig depth for patios and walkways."
 published: 2026-11-02
-updated: 2026-12-21
+updated: 2026-12-28
 tool: gravel
 ---
 
@@ -147,6 +147,15 @@ Sunken areas can often be repaired by lifting those pavers, adding and compactin
 
 Plan where the material and the soil will go. A delivery dropped on the driveway has to be barrowed to the patio, so measure the narrowest gate on the way. Excavated soil needs a destination before you dig, not after. Hire the plate compactor for the days you will actually be placing stone, and have the string lines set before the first load, so each layer can be checked as it goes down instead of at the end when it is expensive to change.
 
+## The base may extend past the visible paving
+
+Read the section drawing for the specified extension on each side. Consider a 10 by 16 foot rectangle with a detail showing 6 inches of extra base beyond all four edges. Both dimensions increase by a full foot, so the footprint becomes 11 by 17 feet. That is 187 square feet against 160 for the paving.
+
+At a specified compacted thickness of 4 inches, the additional 27 square feet consumes 9 cubic feet of compacted aggregate. Multiplying perimeter by the extension alone would give 26 extra square feet and miss the four little corner squares.
+
+Measure each side individually where paving meets a building or existing curb. Apply the wider footprint only to layers that actually extend that far. The bedding and surface quantities can still follow the smaller outline.
+
 ## Sources
 
+- [CMHA, Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/). Base preparation, compaction and checks before screeding.
 - [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.

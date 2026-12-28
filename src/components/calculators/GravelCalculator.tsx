@@ -1,3 +1,4 @@
+import { reading } from "@/lib/calc/util.js";
 import * as React from "react";
 import { MATERIALS, gravelVolume, gravelOrder } from "@/lib/calc/gravel.js";
 import { num, fmt } from "@/lib/calc/util.js";
@@ -15,7 +16,7 @@ export default function GravelCalculator({ compact = false }: { compact?: boolea
 
   const { result, error } = safe(() => {
     const v = gravelVolume({ shape: s.shape, lengthFt: num(s.l), widthFt: num(s.w), diameterFt: num(s.d), depthIn: num(s.depth) });
-    const o = gravelOrder({ cuFt: v.cuFt, lbPerYd: num(s.lb), compactPct: num(s.comp) || 0, bagCuFt: num(s.bag) || 0 });
+    const o = gravelOrder({ cuFt: v.cuFt, lbPerYd: num(s.lb), compactPct: reading(s.comp, "compaction percentage", 0), bagCuFt: reading(s.bag, "bag volume", 0) });
     return { v, o };
   });
 

@@ -138,7 +138,7 @@ import { TRIM_IN as CARPET_TRIM } from "../lib/calc/carpet.js";
 
   <h2>Wallpaper</h2>
   <ul>
-    <li>Strip length = wall height + {WP_TRIM} in, rounded up to whole pattern repeats; half-drop adds half a repeat. Strips per roll = roll length ÷ strip length, rounded down.</li>
+    <li>Strip length = wall height plus the trim entered for both ends ({WP_TRIM} in by default), rounded up to whole pattern repeats. Half-drop adds half a repeat per strip as an estimate. Strips per roll = roll length ÷ strip length, rounded down.</li>
     <li>Strips = (wall width − 3 ft per door) ÷ roll width, rounded up. Rolls = strips ÷ strips per roll, rounded up. Windows are not subtracted.</li>
   </ul>
 
@@ -166,4 +166,5 @@ import { TRIM_IN as CARPET_TRIM } from "../lib/calc/carpet.js";
 
   <h2>Corrections</h2>
   <p>If you find an error, please <a href="/contact/">tell us</a>. Confirmed corrections are made promptly and the page's updated date changes.</p>
+  <p><strong id="history">December 28, 2026.</strong> The <a href="/wallpaper-calculator/">wallpaper estimator</a> now checks each room side before computing perimeter. Previously a negative side could be offset by a longer positive side. Fractional door counts are also rejected.</p>
 </PageLayout>

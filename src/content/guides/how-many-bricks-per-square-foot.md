@@ -2,7 +2,7 @@
 title: "How Many Bricks per Square Foot? Modular, Queen and King"
 description: "About 6.75 modular bricks cover a square foot of wall with 3/8 inch joints. Bricks per sq ft for common sizes, the math behind it and wall examples."
 published: 2026-11-12
-updated: 2026-12-21
+updated: 2026-12-28
 tool: brick
 ---
 
@@ -122,6 +122,14 @@ If bricks are running out faster than planned, check three things before orderin
 ## Cold weather and wet-wall precautions
 
 Never lay bricks that are saturated with rain or dusted with frost. Frozen units prevent mortar from bonding properly, while overly dry clay bricks can suck water out of fresh mortar too fast and weaken the joint. In freezing weather, cover stacked cubes tightly with breathable tarps and follow cold-weather masonry curing limits so fresh joints do not freeze during the first 24 hours.
+
+## Count the return at a window opening
+
+Subtracting a rectangular opening removes the flat face area. The reveals can still consume brick. Picture a window 4 feet wide by 5 feet tall with a 6 inch deep return down each side. The opening removes 20 square feet. Two side returns add 5 square feet back. If the top also has a matching return, add another 2 square feet. The combined deduction is then 13 square feet. This example assumes a separate sill.
+
+Mark each return on the elevation before multiplying by the face rate. A corner unit that wraps from the front into the reveal may already account for part of both faces. Check the actual corner detail before ordering those pieces twice.
+
+List any contrasting sill, arch or soldier course separately by length. Deduct the area occupied by that band from the field brick calculation and count its units with their exposed dimension in the installed orientation.
 
 ## Sources
 

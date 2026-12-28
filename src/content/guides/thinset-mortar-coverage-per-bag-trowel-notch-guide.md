@@ -3,7 +3,7 @@ title: "Thinset Mortar Coverage per Bag: Trowel Notch Sizing Rules"
 description: "A 50 lb bag of thinset covers about 34 to 95 sq ft depending on the trowel notch. Coverage figures, bag counts and a kitchen floor example."
 published: 2026-11-09
 tool: tile
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 **A 50 lb bag of thinset covers roughly 85 to 95 sq ft with a 1/4 in square-notch trowel, 60 to 67 sq ft with a 1/4 × 3/8 in notch, and 34 to 38 sq ft with a large 3/4 × 9/16 × 3/8 in U-notch.** These are one manufacturer's estimating figures; use the chart on the bag you buy.
@@ -116,6 +116,10 @@ For the tile itself, see [how many tiles are in a box](/guides/how-many-tiles-in
 ## Mixing
 
 Measure clean water to the range printed on the bag, mix at low speed so you do not whip air into the paste, and let the batch rest for the slake time on the label before a short remix. Do not add water once the mortar starts to stiffen.
+
+## Track open bags by weight
+
+Subtract the empty packaging weight before treating a partial bag as available stock. Exclude material that no longer meets the manufacturer's storage conditions.
 
 ## Sources
 

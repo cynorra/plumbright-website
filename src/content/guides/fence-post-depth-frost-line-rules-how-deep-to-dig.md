@@ -2,7 +2,7 @@
 title: "Fence Post Depth & Frost Line Rules: How Deep to Dig"
 description: "How deep to set fence posts: the one-third rule, the local frost line, and how much concrete, gravel and post length that means for a stable fence."
 published: 2026-10-31
-updated: 2026-12-21
+updated: 2026-12-28
 tool: fence
 ---
 
@@ -184,6 +184,10 @@ Going from an 8 in auger to a 12 in one more than doubles the order, while diggi
 These posts carry more than line posts. Corner and end posts take the pull of the fence from one side, and a gate post carries a swinging weight every day. Give them the deeper figure in your range, and a wider hole for a heavy gate. Set them first, run a string between them and set the line posts to it.
 
 Call 811 before digging. Then use the [fence calculator](/fence-calculator/) for your own height, hole size and number of posts, and see [concrete for fence posts](/guides/concrete-for-fence-posts/) for bag counts by hole.
+
+## Record the reference elevation
+
+On sloping ground, label the uphill and downhill faces on a photograph and identify the finished grade used by the approved detail. Landscaping crews may later remove topsoil or raise a planting bed. A pencil mark measured from temporary spoil makes the original excavation difficult to reconstruct. Photograph a visible scale alongside each unusual location and retain the permit drawing with the inspection record.
 
 ## Sources
 
