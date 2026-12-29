@@ -33,9 +33,15 @@ tool: tile
 
 Doing both is the easiest check there is. If they disagree by more than a square foot, a reading is wrong. The answer must also be smaller than the outer box and larger than either piece alone.
 
-## Catch a missing doorway measurement
+## Walk the six walls before ordering
 
-Check the wall lengths before multiplying. The horizontal spans must add to 14 ft and the two rises must add to 12 ft. If your notes say 7 ft for the right wall and 4 ft 8 in for the notch, you are 4 in short. On the 6 ft leg that discrepancy changes the area by 2 sq ft. Recheck where the tape stopped before adding any waste allowance.
+Start at the bottom left of the drawing. Walk up 12 ft, right 8, down 5, right 6, down 7 and left 14. You should finish at the same pencil mark. [Download the six-wall worksheet (.xlsx)](/floor-order.xlsx) to check your own readings. Enter decimal feet, so 6 ft 6 in goes in as 6.5.
+
+Try entering 6.5 instead of 7 for the right edge. The walk ends 6 inches above the start. The worksheet pauses the [carton comparison](/guides/how-many-boxes-of-vinyl-plank-flooring/#compare-boxes-not-shelf-prices) because two plausible corrections give different floor areas.
+
+There is one error the walk cannot catch. If you record the top edge as 9 ft and the notch width as 5 ft, the horizontal runs still total 14 ft. Yet the calculated floor grows by 5 sq ft. Mark the inside corner on your sketch before moving the tape.
+
+If the notch really is 5 ft deep, restoring the right edge to 7 ft gives 138 sq ft. If the right edge really is 6.5 ft and the full height is 12 ft, the notch must be 5.5 ft deep. The floor then measures 135 sq ft. Remeasure both short walls and the full height to settle those 3 sq ft.
 
 ## Split it the other way
 
@@ -114,25 +120,9 @@ An inside corner means more cuts than a plain rectangle. With 10% extra, 138 sq 
 
 Return to the 14 × 12 ft room with the 6 × 5 ft corner removed. The missing corner subtracts 30 sq ft from the floor but removes no net perimeter. Each outside segment lost is replaced by a return of equal length. The outline still measures 52 ft. Move the same rectangle into the middle of the 14 ft wall as an inward notch and two extra 5 ft returns appear. Both floors are 138 sq ft, yet one needs 10 ft more trim before doors.
 
-## Several rooms at once
-
-Give each room or section its own letter on the sketch, total them in a list and keep the list with your receipt. If one section gets a different material, keep it on its own line.
-
 ## Rooms that are more than one L
 
 A T, U or stepped room works the same way: cut the sketch into rectangles that do not overlap and check that every part of the floor belongs to exactly one. Shade each rectangle as you calculate it, which catches the common error of counting the corner where two pieces meet twice. For a curve, measure it as a rectangle and treat the small extra as part of the waste allowance. If the room is badly out of square, make a cardboard or paper template of the odd corner and take it when ordering sheet materials.
-
-## Keeping the record
-
-Photograph the finished sketch with the date. It settles questions when a second box or roll is needed months later.
-
-## Resolve a mismatch between opposite walls
-
-Draw arrows along the outside boundary and group horizontal measurements by direction. On a square-cornered L, the total distance walked left must equal the total walked right. The same check applies to upward and downward distances on the sketch.
-
-For instance, a long wall of 19 feet should match return sections of 11 feet 4 inches and 7 feet 8 inches. If the second reading says 7 feet 2 inches, the sketch is missing 6 inches. Check whether a measurement stopped at the face of a cabinet or the inside of a doorway.
-
-Leave the discrepancy visible until you can remeasure. Assigning it to the wrong leg changes the area by different amounts depending on the length of that leg. A second person can independently check the two totals from the annotated sketch.
 
 ## Sources
 

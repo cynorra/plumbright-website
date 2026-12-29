@@ -88,7 +88,7 @@ At 10 and 13 ft, rip the first row before you lay it. Finding the sliver at the 
 
 ## Compare boxes, not shelf prices
 
-Box sizes differ, which changes your leftover:
+Take a 200 sq ft floor and allow 10% for cuts. Every offer has to cover 220 sq ft. The last column includes the 20 sq ft allowance, so only the amount above 20 is extra stock beyond the plan.
 
 <div class="table-wrap"><table>
 <thead><tr><th>Box coverage</th><th>Boxes</th><th>Sq ft bought</th><th>Beyond the 200 sq ft floor</th></tr></thead>
@@ -100,7 +100,11 @@ Box sizes differ, which changes your leftover:
 </tbody>
 </table></div>
 
-At an equal price per square foot, the 20.1 sq ft box costs about 7% less for this room than the 26.5 sq ft one. Divide each box price by its coverage before comparing products.
+Suppose the 20.1 sq ft carton costs $40.20 and the 26.5 sq ft carton costs $53. Both shelf labels say $2 per sq ft. At checkout, 11 small cartons cost $442.20 and nine large ones cost $477. The smaller carton saves **$34.80**.
+
+Now price the [138 sq ft L-shaped room](/guides/how-to-measure-an-l-shaped-room/) with the same allowance. The target falls to 151.8 sq ft. Eight small cartons cost $321.60, while six large ones cost $318. The larger carton wins by **$3.60**. Compare the price of the whole order for your room before picking a product.
+
+[Download the two-offer workbook (.xlsx)](/floor-order.xlsx). It opens on the L-shaped example. To try the 200 sq ft rectangle, enter 10, 20, 0, 0, 10, 20 down the blue column on Room. Replace both carton prices on Quotes with your store's offers.
 
 ## Underlayment and trim
 
