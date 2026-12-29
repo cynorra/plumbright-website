@@ -67,7 +67,7 @@ Going from 4 to 5 in adds a quarter to the concrete. On a 12 × 40 ft driveway w
 
 ## Order sizes for common slabs
 
-Cubic yards and 80 lb bags, with 10% waste included:
+Cubic yards and 80 lb bags, with 10% waste included. Both columns start from the unrounded volume. For a 12 × 12 ft slab at 4 in, the order is 48 × 1.10 = 52.8 ft³. Divide by 0.60 for exactly **88 bags**. Converting the displayed 1.96 yd³ back into cubic feet instead gives 52.92 ft³ and sends you to the checkout with an unnecessary 89th bag.
 
 <div class="table-wrap">
 <table>
@@ -76,10 +76,10 @@ Cubic yards and 80 lb bags, with 10% waste included:
 <tr><td>8 × 10 ft</td><td>1.09 yd³ / 49</td><td>1.36 yd³ / 62</td><td>1.63 yd³ / 74</td></tr>
 <tr><td>10 × 10 ft</td><td>1.36 yd³ / 62</td><td>1.70 yd³ / 77</td><td>2.04 yd³ / 92</td></tr>
 <tr><td>10 × 12 ft</td><td>1.63 yd³ / 74</td><td>2.04 yd³ / 92</td><td>2.44 yd³ / 110</td></tr>
-<tr><td>12 × 12 ft</td><td>1.96 yd³ / 89</td><td>2.44 yd³ / 110</td><td>2.93 yd³ / 132</td></tr>
-<tr><td>12 × 16 ft</td><td>2.61 yd³ / 118</td><td>3.26 yd³ / 147</td><td>3.91 yd³ / 177</td></tr>
+<tr><td>12 × 12 ft</td><td>1.96 yd³ / 88</td><td>2.44 yd³ / 110</td><td>2.93 yd³ / 132</td></tr>
+<tr><td>12 × 16 ft</td><td>2.61 yd³ / 118</td><td>3.26 yd³ / 147</td><td>3.91 yd³ / 176</td></tr>
 <tr><td>20 × 20 ft</td><td>5.43 yd³ / 245</td><td>6.79 yd³ / 306</td><td>8.15 yd³ / 367</td></tr>
-<tr><td>24 × 24 ft</td><td>7.82 yd³ / 353</td><td>9.78 yd³ / 440</td><td>11.73 yd³ / 528</td></tr>
+<tr><td>24 × 24 ft</td><td>7.82 yd³ / 352</td><td>9.78 yd³ / 440</td><td>11.73 yd³ / 528</td></tr>
 <tr><td>12 × 40 ft</td><td>6.52 yd³ / 294</td><td>8.15 yd³ / 367</td><td>9.78 yd³ / 440</td></tr>
 </tbody>
 </table>
@@ -145,7 +145,7 @@ Where a shed wall sits on the rim, or a driveway meets the street, the outer 8 t
 <thead><tr><th>Slab</th><th>Extra concrete</th><th>Extra 80 lb bags, 10% waste</th></tr></thead>
 <tbody>
 <tr><td>8 × 10 ft</td><td>10.7 cu ft</td><td>20</td></tr>
-<tr><td>10 × 10 ft</td><td>12.0 cu ft</td><td>23</td></tr>
+<tr><td>10 × 10 ft</td><td>12.0 cu ft</td><td>22</td></tr>
 <tr><td>10 × 12 ft</td><td>13.3 cu ft</td><td>25</td></tr>
 <tr><td>12 × 12 ft</td><td>14.7 cu ft</td><td>27</td></tr>
 <tr><td>12 × 16 ft</td><td>17.3 cu ft</td><td>32</td></tr>
@@ -167,7 +167,7 @@ Thickness alone will not keep a slab from cracking randomly as it shrinks. Tool 
 - Measure the depth inside the forms in several places, not just at the form boards.
 - Settle the thickness, edge detail and permit before digging, because each changes the excavation depth.
 - Ask the supplier for the minimum load and the short-load fee.
-- Have enough hands: a 12 × 16 ft pad is about 3.3 yd³, and it all has to be screeded before it stiffens.
+- Tell the crew both the volume and the thickness. A 12 × 16 ft pad at 5 in takes 3.26 yd³ including 10% extra, before thickened edges. At 4 in the same footprint takes 2.61 yd³ with that allowance.
 
 ## Sources
 
