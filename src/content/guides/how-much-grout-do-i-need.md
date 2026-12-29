@@ -2,7 +2,7 @@
 title: "Grout Coverage per 100 Sq Ft by Joint Width and Tile Thickness"
 description: "Grout depends on tile size, joint width and thickness. The formula, a chart in pounds per 100 sq ft, and why small tiles and wide joints take more grout."
 published: 2026-11-05
-updated: 2026-12-28
+updated: 2026-12-29
 tool: tile
 ---
 
@@ -101,6 +101,10 @@ A 200 sq ft floor of 3/8 in tile fits in one bag; the same floor in 1/2 in stone
 ## A bathroom
 
 A 40 sq ft floor of 12 × 24 porcelain with 1/8 in joints needs about 3.1 lb with 10% extra. Another 75 sq ft of 3 × 6 subway wall tile with 1/16 in joints needs about 9.7 lb. The two usually take different grout: unsanded for the narrow wall joints, sanded on the floor.
+
+## Count the joint that changes color
+
+A 6 × 4 grid of square tiles has five internal vertical lines and three horizontal lines. At a 12 inch module that is 20 ft running vertically and 18 ft horizontally. If a contrasting band follows one vertical line, move 4 ft from the main color to the accent order. The overall joint length stays at 38 ft. Use the actual detail at intersections and keep perimeter movement joints outside this count.
 
 ## Choosing the type
 

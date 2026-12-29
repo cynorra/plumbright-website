@@ -3,7 +3,7 @@ title: "Drywall Screws, Mud and Tape: Quantities per Sheet"
 description: "How many screws, how much joint compound and tape each drywall sheet needs, with per-sheet tables for 4x8, 4x10 and 4x12 board and a basement example."
 published: 2026-10-29
 tool: drywall
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **For one 4 × 8 sheet on walls framed at 16 in: about 28 screws, 0.3 gallons of joint compound and 12 ft of paper tape.** The same sheet on a ceiling takes about 35 screws.
@@ -118,6 +118,10 @@ USG's planning figure is about two 4.5 gallon pails of premixed all-purpose comp
 ## Tape and bead
 
 Allow about 370 ft of paper tape per 1,000 sq ft. Self-adhesive mesh is handy for patches; on new seams pair it with setting compound. Count corner bead by the piece: four outside corners on 8 ft walls need four lengths.
+
+## Can the last piece of bead cover the opening?
+
+A room needs six uninterrupted outside corners, each 8 ft high. A supplier offers 10 ft sticks. The total is 48 linear feet, which appears to fit five sticks. Try labeling those five pieces by corner. Each yields one full height and a 2 ft remnant. The sixth corner still has no stock. Keep short window returns on a separate list so you can assign those remnants where the specified profile matches.
 
 ## Two examples
 

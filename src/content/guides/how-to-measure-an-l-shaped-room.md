@@ -2,7 +2,7 @@
 title: "How to Measure an L-Shaped Room (and Other Odd Shapes)"
 description: "Measure the square footage of L-shaped and irregular rooms by splitting them into rectangles, with diagrams, formulas for odd shapes and a worked example."
 published: 2026-10-13
-updated: 2026-12-28
+updated: 2026-12-29
 tool: tile
 ---
 
@@ -109,6 +109,10 @@ Longer marks show errors better. If the diagonal is out by more than about 1/2 i
 ## Turning area into an order
 
 An inside corner means more cuts than a plain rectangle. With 10% extra, 138 sq ft becomes about 152; with 15% for a diagonal layout, about 159. [Flooring waste factor](/guides/flooring-waste-factor/) explains which to use. Then enter the total in the [tile calculator](/tile-calculator/) with the "I know the sq ft" option for tile and box counts.
+
+## Which perimeter belongs on the trim order?
+
+Return to the 14 × 12 ft room with the 6 × 5 ft corner removed. The missing corner subtracts 30 sq ft from the floor but removes no net perimeter. Each outside segment lost is replaced by a return of equal length. The outline still measures 52 ft. Move the same rectangle into the middle of the 14 ft wall as an inward notch and two extra 5 ft returns appear. Both floors are 138 sq ft, yet one needs 10 ft more trim before doors.
 
 ## Several rooms at once
 

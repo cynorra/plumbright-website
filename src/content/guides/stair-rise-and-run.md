@@ -2,7 +2,7 @@
 title: "Stair Rise and Run: Code Limits and Comfortable Dimensions"
 description: "The IRC allows risers up to 7 3/4 in and treads down to 10 in, but comfortable stairs sit nearer 7 in by 11 in. Rules of thumb, a chart and an example."
 published: 2026-10-22
-updated: 2026-12-23
+updated: 2026-12-29
 tool: stairs
 ---
 
@@ -95,6 +95,10 @@ Take the 7.03 in riser above, laid out without the finish on the upper floor. Th
 </div>
 
 A 3/4 in hardwood floor left out of the sum breaks two limits at once. Write both finish thicknesses on the drawing before dividing the rise.
+
+## The last mark on a rounded story pole
+
+Take the 105½ inch example and divide it into 14 equal rises on paper. The exact increment is about 7.5357 inches. Repeating a rounded 7½ inch mark fourteen times ends at 105 inches. The missing half inch belongs to the rounding calculation. Keep the finished elevations fixed and compare cumulative marks from a single origin. Never push the entire discrepancy into the final riser.
 
 ## The stairwell opening
 

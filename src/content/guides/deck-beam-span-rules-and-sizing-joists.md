@@ -2,7 +2,7 @@
 title: "Deck Beam Span Rules and Sizing: How to Find the Right Beam"
 description: "How deck beam loads work, how to find tributary width, post load and footing size, and where to read the allowed beam span for your lumber."
 published: 2026-11-03
-updated: 2026-12-23
+updated: 2026-12-29
 tool: deck
 ---
 
@@ -95,6 +95,10 @@ Weak soil at 1,500 psf needs a footing about 15% wider than 2,000 psf does. If y
 The plies of a built-up beam must be fastened on the schedule in the code or from the screw maker, and splices have to fall where the drawing allows. Use connectors rated for treated lumber. Long cantilevers also feel bouncy, which no span table measures.
 
 Next steps: [footing depth and width](/guides/concrete-footing-depth-and-width/), [joist spacing](/guides/deck-joist-spacing/), [counting deck boards](/guides/how-many-deck-boards-do-i-need/) and the [deck calculator](/deck-calculator/). Have the drawing approved before you dig.
+
+## A post center is not a board end
+
+A beam order based on three post centers at 0, 6 and 12 ft totals 144 inches between the outside marks. If the approved detail shows a projection at both ends, a 12 ft member has already run out of length. At 4 inches per end the cut list reads 152 inches per ply. Across three plies the omitted length adds up to 2 ft, but a loose 2 ft scrap cannot extend the specified continuous pieces. Read the end dimensions and splice locations from the plan.
 
 ## What to bring to the plan check
 

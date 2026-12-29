@@ -1,0 +1,71 @@
+---
+import { scenarios } from "../lib/calc/guide-scenarios.js";
+
+const { slug } = Astro.props;
+const example = scenarios[slug as keyof typeof scenarios];
+const points = example?.values.map((x:number)=>[x,...example.calculate(x)]) ?? [];
+const initial = example?.values.indexOf(example.initial);
+const format = (v:number)=>v.toLocaleString("en-US",{maximumFractionDigits:4});
+---
+{example && <template data-example={example.heading}>
+  <section class="not-prose my-5 rounded-xl border bg-card p-4" data-scenario data-points={JSON.stringify(points)} aria-label={example.heading}>
+    <div class="flex flex-wrap justify-between gap-2 text-sm">
+      <label class="font-semibold" for="example-value">{example.input}</label>
+      <output for="example-value" class="font-bold tabular-nums">{format(example.initial)}</output>
+    </div>
+    <input id="example-value" class="my-1 block h-8 w-full cursor-pointer accent-teal-700" type="range"
+      min={points[0][0]} max={points.at(-1)![0]} step={points[1][0]-points[0][0]} value={example.initial}/>
+    <div class="flex justify-between text-xs text-muted-foreground">
+      <span>{format(points[0][0])}</span>
+      <button type="button" class="text-brand underline print:hidden">Reset to {format(example.initial)}</button>
+      <span>{format(points.at(-1)![0])}</span>
+    </div>
+    <div class="mt-3 grid gap-4 sm:grid-cols-2" aria-live="polite">
+      {example.outputs.map((label:string,i:number)=>{
+        const values=points.map(p=>p[i+1]);
+        const min=Math.min(...values), max=Math.max(...values);
+        const y=(v:number)=>max===min?24:44-40*(v-min)/(max-min);
+        const x=(j:number)=>4+j*232/(points.length-1);
+        return <div class="min-w-0 border-t pt-2 text-sm">
+          <div>{label}</div>
+          <div data-answer class="font-bold text-xl tabular-nums">{format(values[initial])}</div>
+          <svg class="mt-1 block w-full text-brand" aria-hidden="true" viewBox="0 0 240 48">
+            <polyline points={values.map((v,j)=>x(j)+","+y(v)).join(" ")} fill="none" stroke="currentColor" stroke-width="1.75"/>
+            <circle cx={x(initial)} cy={y(values[initial])} r="4" fill="currentColor"/>
+          </svg>
+          <div class="text-xs text-muted-foreground">{min===max?"Constant across this range":`Range: ${format(min)} to ${format(max)}`}</div>
+        </div>;
+      })}
+    </div>
+  </section>
+</template>}
+<script>
+  for(const template of document.querySelectorAll<HTMLTemplateElement>("template[data-example]")){
+    const article=template.closest("article");
+    const heading=Array.from(article?.querySelectorAll("h2")??[]).find(h=>h.textContent?.trim()===template.dataset.example);
+    const paragraph=heading?.nextElementSibling;
+    if(!paragraph)continue;
+    const box=template.content.querySelector<HTMLElement>("[data-scenario]")!;
+    const points:number[][]=JSON.parse(box.dataset.points!);
+    const input=box.querySelector("input")!;
+    const output=box.querySelector("output")!;
+    const answers=box.querySelectorAll<HTMLElement>("[data-answer]");
+    const lines=box.querySelectorAll("polyline");
+    const dots=box.querySelectorAll("circle");
+    const fmt=new Intl.NumberFormat("en-US",{maximumFractionDigits:4});
+    function update(){
+      const i=Math.round((input.valueAsNumber-Number(input.min))/Number(input.step));
+      output.value=fmt.format(points[i][0]);
+      answers.forEach((node,k)=>{
+        node.textContent=fmt.format(points[i][k+1]);
+        const point=lines[k].points.getItem(i);
+        dots[k].setAttribute("cx",String(point.x));
+        dots[k].setAttribute("cy",String(point.y));
+      });
+    }
+    input.addEventListener("input",update);
+    box.querySelector("button")!.addEventListener("click",()=>{input.value=input.defaultValue;update();});
+    paragraph.after(box);
+    update();
+  }
+</script>

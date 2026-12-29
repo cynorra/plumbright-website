@@ -2,7 +2,7 @@
 title: "How Many Deck Boards Do I Need? Count by Rows, Not Area"
 description: "Count deck boards row by row: rows from board width plus gap, boards per row from board length, and a chart of the best board length for each deck size."
 published: 2026-10-21
-updated: 2026-12-21
+updated: 2026-12-29
 tool: deck
 ---
 
@@ -123,6 +123,10 @@ Every butt joint needs support under both ends, usually doubled framing. Stagger
 Fascia and stair treads are extra. A 14 × 12 ft deck with 12 joists and 26 rows takes about 624 face screws; grooved composite uses clips instead. Treated wood shrinks as it dries and is often laid tight, while composite needs the gap its maker states. Check the joist spacing the board allows in [joist spacing](/guides/deck-joist-spacing/).
 
 The [deck calculator](/deck-calculator/) plans rows, reuses offcuts of 2 ft or more and adds joists and screws.
+
+## What is a usable 14 ft length worth?
+
+A run of 26 rows, each 14 ft long, uses 364 linear feet on the deck. Buying 16 ft boards leaves 52 linear feet in separate 2 ft ends. At $32 per long board the cart totals $832. If the supplier stocks a usable 14 ft length at $30, the shorter board costs more per foot yet saves $52 on the job. Check that the actual usable length allows for end trimming. Both orders assume one unbroken board per row.
 
 ## Buying the boards
 

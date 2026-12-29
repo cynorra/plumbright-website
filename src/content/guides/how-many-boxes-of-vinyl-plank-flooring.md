@@ -3,7 +3,7 @@ title: "How Many Boxes of Vinyl Plank Flooring Do I Need?"
 description: "Work out boxes of vinyl plank flooring from your square footage and the coverage on the box, with a chart for common box sizes and a worked example."
 published: 2026-10-17
 tool: flooring
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Divide the floor area plus waste by the square feet printed on one box, and round up.** A 200 sq ft room with 23.64 sq ft boxes: 220 ÷ 23.64 = 9.3, so 10 boxes.
@@ -43,7 +43,11 @@ With 10% waste:
 
 The living room is 18 × 14 ft, 252 sq ft, which with 10% is 277.2 and takes 12 boxes of 23.64. The hall is 3.5 × 14 ft, mostly edge cuts, so give it 15%: 56.35 sq ft or 3 boxes. Total 15. At $2.49 per sq ft, the 12 living room boxes cover 283.68 sq ft and cost $706.36: you pay for whole boxes.
 
-When the floor runs unbroken between spaces, offcuts carry over and one combined count is fine. When rooms are separated by thresholds, count them one at a time.
+Unused full planks can cross a threshold if both spaces use the same compatible stock. Count room-specific cuts first. Carry an offcut into the next room only if its length, locking edge and orientation fit a planned position.
+
+## The hall length that releases a carton
+
+The living room leaves 6.48 sq ft above its target. Two more cartons bring the available coverage for the hall to 53.76 sq ft. Divide that by the adjusted hall width, 3.5 × 1.15, and the limit is about 13 ft 4¼ in. A 13 ft hall can share a 14-carton order. At 14 ft the combined target exceeds 14 cartons by 2.59 sq ft. There is no unopened fifteenth carton to return on that estimate. Confirm actual cut losses and the seller’s terms before treating any carton as refundable.
 
 ## Will your last row be a sliver?
 
@@ -106,7 +110,7 @@ Add transitions at doorways and baseboard or quarter round, measured in feet, to
 
 ## At the store
 
-Check that lot numbers match across your boxes, since shades drift between runs. Keep one sealed box for repairs. If your count lands just past a whole number, as 13.21 boxes does, take the extra box now; buying it later may mean a different lot.
+Compare the lot numbers before opening any cartons. If the installation estimate is 13.21 boxes, carton 14 is already committed to the floor. Keeping a sealed repair box would bring the purchase to 15.
 
 For the reasoning behind the percentages see [flooring waste factor](/guides/flooring-waste-factor/). The [flooring calculator](/flooring-calculator/) handles other box sizes and adds cost.
 

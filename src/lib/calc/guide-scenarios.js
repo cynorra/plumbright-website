@@ -1,0 +1,242 @@
+import {ceilSafe as up} from "./util.js";
+
+const range=(lo,hi,step)=>Array.from({length:Math.round((hi-lo)/step)+1},(_,i)=>lo+i*step);
+
+// Each example is tied to its article heading. Calculate all points at build
+// time so a reader only downloads the numeric pairs for the current guide.
+export const scenarios = {
+  "carpet-padding-thickness-and-density-rebond-guide": {
+    heading: "Can the hallway come out of the bedroom roll?",
+    input: "Hall length (ft)", values: range(12,42,1), initial: 30,
+    outputs: ["Continuous strip shortfall (ft)","Shortfall with one join (ft)"],
+    calculate: x=>[Math.max(0,x-19),Math.max(0,x-38)],
+  },
+  "concrete-footing-depth-and-width": {
+    heading: "Which dimension changed on the revision?",
+    input: "Increase on the drawing (in)", values: range(0,8,1), initial: 3,
+    outputs: ["Extra if thicker (ft³)","Extra if both sides grow (ft³)"],
+    calculate: x=>[8*4*x/12,8*((24+x)**2-576)/144],
+  },
+  "concrete-for-fence-posts": {
+    heading: "How much does rounding at each hole cost?",
+    input: "Identical holes", values: range(1,30,1), initial: 12,
+    outputs: ["Bags counted per hole","Bags from total fill"],
+    calculate: x=>[2*x,up(92*x/60)],
+  },
+  "concrete-sidewalk-thickness-walkway-depth-rules": {
+    heading: "The crossing has already been counted once",
+    input: "Length of crossing (ft)", values: range(2,20,1), initial: 10,
+    outputs: ["Actual addition (ft³)","Double-counted volume (ft³)"],
+    calculate: x=>[4*x*2/12,4*x*4/12],
+  },
+  "concrete-stairs-cubic-yards-bags": {
+    heading: "Find the overlap on the side elevation",
+    input: "Shared horizontal length (in)", values: range(0,18,1), initial: 10,
+    outputs: ["Duplicate fill (ft³)","Duplicate fill (yd³)"],
+    calculate: x=>[48*24*x/1728,48*24*x/46656],
+  },
+  "deck-beam-span-rules-and-sizing-joists": {
+    heading: "A post center is not a board end",
+    input: "Specified projection per end (in)", values: range(0,12,1), initial: 4,
+    outputs: ["Cut length per ply (in)","Omitted across 3 plies (ft)"],
+    calculate: x=>[144+2*x,x/2],
+  },
+  "deck-joist-spacing": {
+    heading: "Why a centered seam can cost two extra marks",
+    input: "Number of 16 in bays", values: range(4,16,1), initial: 9,
+    outputs: ["Midpoint (in)","Distance to nearest mark (in)"],
+    calculate: x=>[8*x,x%2?8:0],
+  },
+  "deck-mud-calculator-coverage-chart-shower-pan": {
+    heading: "A drain reading is not half the floor",
+    input: "Perimeter thickness in the sketch (in)", values: range(1,3,0.25), initial: 2,
+    outputs: ["Volume over 15 ft² (ft³)","Halfway estimate misses (ft³)"],
+    calculate: x=>[15*(2*x+1)/36,15*(x-1)/72],
+  },
+  "drywall-joint-compound-calculator-weight-per-sheet": {
+    heading: "How much is really left in the open pail?",
+    input: "Open pail, gross weight (lb)", values: range(4,52,2), initial: 20,
+    outputs: ["Usable volume estimate (gal)","Gross-weight shortcut (gal)"],
+    calculate: x=>[4.5*(x-4)/48,4.5*x/52],
+  },
+  "drywall-screws-mud-and-tape": {
+    heading: "Can the last piece of bead cover the opening?",
+    input: "Number of 8 ft corners", values: range(1,16,1), initial: 6,
+    outputs: ["Sticks by footage alone","Sticks for unbroken corners"],
+    calculate: x=>[up(8*x/10),x],
+  },
+  "exterior-paint-gallons-per-1000-sq-ft-siding-stucco": {
+    heading: "One bucket for two textures",
+    input: "Rough area out of 1,000 ft²", values: range(0,1000,50), initial: 300,
+    outputs: ["Gallons per coat","Whole gallons for two coats"],
+    calculate: x=>[(1000-x)/400+x/200,up((1000+x)/200)],
+  },
+  "fence-post-depth-frost-line-rules-how-deep-to-dig": {
+    heading: "Keep three marks on the same tape",
+    input: "Bedding shown inside the 36 in hole (in)", values: range(0,8,1), initial: 6,
+    outputs: ["Post below grade (in)","Total post length (in)"],
+    calculate: x=>[36-x,108-x],
+  },
+  "french-drain-gravel-depth-and-trench-volume": {
+    heading: "A fabric overlap can consume the entire last roll",
+    input: "Trench length (ft)", values: range(95,105,1), initial: 100,
+    outputs: ["50 ft rolls","Cut from third roll (ft)"],
+    calculate: x=>[x>99?3:2,x>99?x-98:0],
+  },
+  "gravel-driveway-depth-and-layers": {
+    heading: "When two half loads cannot travel together",
+    input: "Supplier’s delivery limit (tons per trip)", values: range(5,16,1), initial: 10,
+    outputs: ["Trips if combined","Trips with grades separate"],
+    calculate: x=>[up(20/x),up(13/x)+up(7/x)],
+  },
+  "how-many-boxes-of-vinyl-plank-flooring": {
+    heading: "The hall length that releases a carton",
+    input: "Hall length (ft)", values: range(10,16,0.25), initial: 14,
+    outputs: ["Cartons bought separately","Cartons with shared stock"],
+    calculate: x=>[12+up(4.025*x/23.64),up((277.2+4.025*x)/23.64)],
+  },
+  "how-many-bricks-per-square-foot": {
+    heading: "Trace the corner in two colors",
+    input: "Courses sharing the same corner unit", values: range(1,40,1), initial: 28,
+    outputs: ["Duplicates at one corner","Duplicates at four corners"],
+    calculate: x=>[x,4*x],
+  },
+  "how-many-bundles-of-shingles-in-a-square": {
+    heading: "The tiny porch that changes a bundle order",
+    input: "Porch target including cuts (ft²)", values: range(1,75,1), initial: 21,
+    outputs: ["Same field product","Separate products"],
+    calculate: x=>[up((980+x)*3/100),30+up(x*3/100)],
+  },
+  "how-many-deck-blocks-do-i-need-floating-deck": {
+    heading: "The missing square on an L-shaped plan",
+    input: "Absent positions confirmed on a 20-point grid", values: range(0,8,1), initial: 4,
+    outputs: ["Marked locations","Packs of four if sold together"],
+    calculate: x=>[20-x,up((20-x)/4)],
+  },
+  "how-many-deck-boards-do-i-need": {
+    heading: "What is a usable 14 ft length worth?",
+    input: "Price of a usable 14 ft board ($)", values: range(26,36,0.5), initial: 30,
+    outputs: ["26 shorter boards ($)","26 longer boards ($)"],
+    calculate: x=>[26*x,832],
+  },
+  "how-many-fence-pickets-do-i-need": {
+    heading: "A full bundle can hide a short section",
+    input: "Separate 91 in spans", values: range(1,20,1), initial: 10,
+    outputs: ["Continuous face estimate","Boards with a rip per bay"],
+    calculate: x=>[up(91*x/5.5),17*x],
+  },
+  "how-many-retaining-wall-blocks-formula": {
+    heading: "When the cap stays level but the base steps",
+    input: "Columns with five courses out of 12", values: range(0,12,1), initial: 4,
+    outputs: ["Blocks in stepped profile","Excess from using tallest count"],
+    calculate: x=>[36+2*x,24-2*x],
+  },
+  "how-many-sheets-of-drywall-for-a-12x12-room": {
+    heading: "Pair the eight half sheets before adding spares",
+    input: "Unusable 4 × 4 ends out of eight", values: range(0,8,1), initial: 2,
+    outputs: ["Replacement sheets","Wall sheets purchased"],
+    calculate: x=>[up(x/2),12+up(x/2)],
+  },
+  "how-many-tiles-in-a-box": {
+    heading: "What can you exchange without opening a box?",
+    input: "Damaged pieces among the first 80", values: range(0,16,1), initial: 8,
+    outputs: ["Usable pieces","Extra cartons without replacements"],
+    calculate: x=>[80-x,up(Math.max(0,x-7)/8)],
+  },
+  "how-much-does-a-cubic-yard-of-gravel-weigh": {
+    heading: "Why a short ton and a tonne change the ticket",
+    input: "Metric quote ($ per tonne)", values: range(35,50,0.25), initial: 42,
+    outputs: ["Same mass at metric price ($)","US ticket ($)"],
+    calculate: x=>[24*0.45359237*x,456],
+  },
+  "how-much-grout-do-i-need": {
+    heading: "Count the joint that changes color",
+    input: "Vertical lines in the accent color", values: range(0,5,1), initial: 1,
+    outputs: ["Main field joints (ft)","Accent joints (ft)"],
+    calculate: x=>[38-4*x,4*x],
+  },
+  "how-much-paint-for-kitchen-cabinets": {
+    heading: "What the sample door says about the whole kitchen",
+    input: "Fluid ounces for four doors, one coat", values: range(8,20,0.5), initial: 12,
+    outputs: ["20 doors, two coats (fl oz)","Quarts rounded up"],
+    calculate: x=>[10*x,up(10*x/32)],
+  },
+  "how-much-paint-to-paint-a-door-quart-vs-gallon": {
+    heading: "How much paint stays on the test card?",
+    input: "Fluid ounces already used from a quart", values: range(0,8,0.5), initial: 2,
+    outputs: ["Coverage remaining (ft²)","Short of the 88 ft² target (ft²)"],
+    calculate: x=>[(32-x)*375/128,Math.max(0,88-(32-x)*375/128)],
+  },
+  "how-to-calculate-stair-stringer-length": {
+    heading: "Why two templates miss a 12 ft board",
+    input: "Length of each blank (in)", values: range(70,74,0.0625), initial: 72,
+    outputs: ["Pair plus one cut (in)","Additional length needed (in)"],
+    calculate: x=>[2*x+0.125,Math.max(0,2*x+0.125-144)],
+  },
+  "how-to-measure-an-l-shaped-room": {
+    heading: "Which perimeter belongs on the trim order?",
+    input: "Depth of a 6 ft wide cutout (ft)", values: range(1,10,0.5), initial: 5,
+    outputs: ["Either floor (ft²)","Extra trim for centered notch (ft)"],
+    calculate: x=>[168-6*x,2*x],
+  },
+  "mortar-mix-ratio-brick-laying-type-n-vs-s": {
+    heading: "Can the crew reproduce the sample batch?",
+    input: "Gallons at the replacement fill mark", values: range(2,5,0.25), initial: 5,
+    outputs: ["Volume in six fills (gal)","Fills to deliver 18 gal"],
+    calculate: x=>[6*x,18/x],
+  },
+  "mulch-vs-wood-chips-cubic-yard-weight-and-coverage": {
+    heading: "A wet sample can reverse the bargain",
+    input: "Second load density (lb per yd³)", values: range(400,1000,20), initial: 800,
+    outputs: ["Second quote ($ per yd³)","Second minus first, 4 yd³ ($)"],
+    calculate: x=>[75*x/2000,4*(75*x/2000-27)],
+  },
+  "primer-and-second-coats": {
+    heading: "When a partial gallon changes the primer order",
+    input: "Usable primer in the opened quart (fl oz)", values: range(0,32,1), initial: 24,
+    outputs: ["Primer coverage with 1 full gallon (ft²)","Uncovered area (ft²)"],
+    calculate: x=>[300*(1+x/128),Math.max(0,360-300*(1+x/128))],
+  },
+  "rebar-spacing-and-size-for-concrete-slabs": {
+    heading: "A stock length can pass the footage test and fail the cut list",
+    input: "Number of 12 ft and 9 ft pairs", values: range(1,20,1), initial: 8,
+    outputs: ["20 ft lengths","22 ft lengths"],
+    calculate: x=>[x+up(x/2),x],
+  },
+  "roof-pitch-multiplier-chart": {
+    heading: "Where to put the overhang in the calculation",
+    input: "Horizontal overhang on each side (in)", values: range(0,30,1), initial: 12,
+    outputs: ["Projected area (ft²)","Missed sloping corners (ft²)"],
+    calculate: x=>[(30+x/6)*(40+x/6),4*(x/12)**2*Math.sqrt(1.25)],
+  },
+  "roofing-underlayment-rolls-per-square-synthetic-vs-felt": {
+    heading: "The leftover roll that cannot finish another course",
+    input: "Length of each of seven runs (ft)", values: range(30,52,1), initial: 40,
+    outputs: ["Rolls by total length","Rolls for uninterrupted runs"],
+    calculate: x=>[up(7*x/144),up(7/Math.floor(144/x))],
+  },
+  "square-feet-vs-linear-feet-vs-board-feet": {
+    heading: "When a higher price per board saves money",
+    input: "Wall width (in)", values: range(86,112,1), initial: 96,
+    outputs: ["5 in profile total ($)","6 in profile total ($)"],
+    calculate: x=>[12*up(x/5),14*up(x/6)],
+  },
+  "stair-baluster-spacing-how-many-balusters": {
+    heading: "Two panels, one misleading average",
+    input: "Balusters on the 72 in side, out of 30", values: range(13,17,1), initial: 15,
+    outputs: ["72 in side gap (in)","78 in side gap (in)"],
+    calculate: x=>[(72-x*1.25)/(x+1),(78-(30-x)*1.25)/(31-x)],
+  },
+  "stair-rise-and-run": {
+    heading: "The last mark on a rounded story pole",
+    input: "Riser number on the drawing", values: range(1,14,1), initial: 14,
+    outputs: ["Cumulative exact rise (in)","Repeated 7½ in marks (in)"],
+    calculate: x=>[105.5*x/14,7.5*x],
+  },
+  "thinset-mortar-coverage-per-bag-trowel-notch-guide": {
+    heading: "A mosaic strip can decide the last bag",
+    input: "Accent area within 150 ft²", values: range(0,90,1), initial: 42,
+    outputs: ["Bag equivalents used","Whole bags before reserve"],
+    calculate: x=>[(150-x)/60+x/35,up((150-x)/60+x/35)],
+  },
+};

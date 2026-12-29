@@ -2,7 +2,7 @@
 title: "Concrete Sidewalk Thickness: Standard Depth for Walkways & Paths"
 description: "Standard concrete sidewalk thickness for residential walkways: 4 inches for foot traffic, 6 inches at driveway crossings, plus gravel base and bag counts."
 published: 2026-11-08
-updated: 2026-12-28
+updated: 2026-12-29
 tool: concrete
 ---
 
@@ -117,6 +117,10 @@ The bag count assumes the gravel is flat. If the average slab ends up thicker, t
 </div>
 
 Half an inch extra uses more than a 10% allowance can cover. Check depth under a string line across the forms in several places before ordering.
+
+## The crossing has already been counted once
+
+A takeoff lists a 50 × 4 ft walk at 4 inches thick. The drawing shows a 10 ft portion at 6 inches. Highlight that footprint on the original sheet. It already owns four inches of concrete, so the revision adds just 40 × 2 ÷ 12 = 6.67 ft³. Adding the entire six-inch crossing would double-count 13.33 ft³. The same correction works for other crossing lengths when the two specified thicknesses stay fixed.
 
 ## Control joints
 

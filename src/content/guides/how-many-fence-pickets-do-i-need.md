@@ -3,7 +3,7 @@ title: "How Many Fence Pickets Do I Need? Count per Section and per Foot"
 description: "Divide the fence length in inches by picket width plus gap. Picket counts per 6 and 8 ft section for 1×4 and 1×6 boards, with a full-fence example."
 published: 2026-11-11
 tool: fence
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Pickets = fence length in inches ÷ (picket width + gap).** A solid 8 ft section of 1×6 boards, really 5.5 in wide, takes 18. A 100 ft run takes about 219, before roughly 5% for bad boards.
@@ -25,7 +25,7 @@ This estimate allows one gap per board, split between the ends if needed. For a 
 <tr><td>1×6 (5.5 in)</td><td>2.5 in</td><td>12</td><td>9</td></tr>
 <tr><td>1×6 (5.5 in)</td><td>3.5 in</td><td>11</td><td>8</td></tr>
 </tbody>
-<caption>Rounded up per section. Over a long fence the fractions add up across sections, so calculate the whole run at once for the total.</caption>
+<caption>These are separate section counts. Combine lengths only where the face continues across posts or the cut list shows that offcuts can be reused.</caption>
 </table>
 </div>
 
@@ -54,7 +54,7 @@ If the outside boards must sit flush against the posts, only eleven gaps share t
 
 ## Example: 80 ft with a gate
 
-Take 4 ft for the gate, leaving 912 in. That is 166 pickets, 175 with 5%, plus 9 for the gate. With the gate at one end and posts at most 8 ft apart the same plan needs 12 posts, 30 rails and 21 bags of 80 lb concrete.
+Take 4 ft for the gate, leaving 912 in of continuous face. That is 166 pickets, 175 with 5%, plus 9 for the gate. With the gate at one end and posts at most 8 ft apart the same plan needs 12 posts and 30 rails. The [fence calculator](/fence-calculator/) gives 21 bags of 80 lb concrete using its default holes. A gate in the middle can change the number of bays, so enter its position if known.
 
 ## Measure the width of the stack you buy
 
@@ -91,6 +91,10 @@ Boards sold as 1×6 are not all exactly 5.5 in. Over 100 ft the difference adds 
 </div>
 
 A quarter inch short costs ten extra boards on a solid fence. Measure a few boards from the actual pile before settling the count.
+
+## A full bundle can hide a short section
+
+Lay out ten separate clear spans of 91 inches with 5½ inch pickets and no spacing. Each span takes 16 whole faces and a 3 inch rip. Two 3 inch rips cannot come from one picket. The ten bays therefore consume 170 boards before rejects. Treating 910 inches as a single face suggests 166. If the boards run continuously across post faces, that second calculation describes a different layout. Mark the stopping points on your sketch.
 
 ## Shadowbox
 

@@ -2,7 +2,7 @@
 title: "How Many Bricks per Square Foot? Modular, Queen and King"
 description: "About 6.75 modular bricks cover a square foot of wall with 3/8 inch joints. Bricks per sq ft for common sizes, the math behind it and wall examples."
 published: 2026-11-12
-updated: 2026-12-28
+updated: 2026-12-29
 tool: brick
 ---
 
@@ -104,6 +104,10 @@ A garden wall drawn at 36 in comes out half a course off. Choosing 37-1/3 in (14
 Bricks on edge or on end for sills and soldiers use more per foot. Corners show two faces. A wall two bricks thick doubles the number and needs ties or header courses.
 
 Veneer on a framed house also needs an air space, usually at least 1 in, flashing and weep holes at the base, and corrugated ties. The code (R703.8) limits each tie to 2.67 sq ft of wall, about 56 ties per 1,000 modular bricks, plus extras at openings and edges. A building department will want to see these.
+
+## Trace the corner in two colors
+
+Take two outside wall lengths that meet at a right angle. If each elevation counts the same corner brick once per course, the combined count includes a duplicate on every course. For 28 courses that is 28 bricks. On a courtyard with four such corners the discrepancy reaches 112. Mark each shared unit on one elevation only. Separate special corner units and courses interrupted by openings before applying the check.
 
 ## Buying
 

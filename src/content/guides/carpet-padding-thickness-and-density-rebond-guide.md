@@ -2,7 +2,7 @@
 title: "Carpet Padding Thickness & Density: 7/16 vs 1/2 Inch Rebond"
 description: "Compare 7/16 vs 1/2 inch carpet padding thickness and 6 lb vs 8 lb rebond density. Learn how to calculate square yardage and meet warranty requirements."
 published: 2026-11-06
-updated: 2026-12-28
+updated: 2026-12-29
 tool: carpet
 ---
 
@@ -78,6 +78,10 @@ Weight per square yard is thickness and density multiplied together, so differen
 </div>
 
 A 1/2 in, 6 lb pad and a 3/8 in, 8 lb pad both weigh 2.25 lb per square yard, yet one is soft and tall and the other low and firm. Weigh a roll if you like, but measure the thickness as well.
+
+## Can the hallway come out of the bedroom roll?
+
+Sketch a 12 × 13 ft bedroom and a 3 ft wide hall. A 6 × 45 ft pad roll supplies two 13 ft bedroom lengths. The remaining 19 ft splits lengthwise into two hall strips, each 3 ft wide. A 30 ft hall can use both with one join, leaving 8 linear feet of narrow stock. If the job calls for an uninterrupted hall piece, the same roll stops working at 19 ft. Ask about seam placement before pricing the remnant.
 
 ## Laying it
 

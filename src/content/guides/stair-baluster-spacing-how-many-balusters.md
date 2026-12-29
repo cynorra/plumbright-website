@@ -2,7 +2,7 @@
 title: "Stair Baluster Spacing: Code Rules and How Many Balusters You Need"
 description: "How to space balusters so no opening lets a 4-inch sphere through: the formula, a table for common rail lengths and a worked example."
 published: 2026-11-16
-updated: 2026-12-28
+updated: 2026-12-29
 tool: stairs
 ---
 
@@ -84,6 +84,10 @@ Thin metal balusters need three to five more pieces per section than 1-1/2 in wo
 ## Example: a 90 in deck section
 
 With 1 1/2 in balusters: (90 − 3.75) ÷ 5.25 = 16.43, so 17. The gap is (90 − 25.5) ÷ 18 = 3.58 in and the centres 5.08 in. Set the first one a gap away from the post, step off the rest and dry-fit a few before fastening.
+
+## Two panels, one misleading average
+
+A drawing shows 72 and 78 inches of clear horizontal run on opposite sides of a post. The takeoff lists thirty 1¼ inch balusters. Splitting them fifteen per panel leaves different openings. On the longer panel the sixteen gaps average 3.703 inches, versus 3.328 on the shorter one. Transferring even one piece changes both the occupied width and the number of gaps. Check each panel against the approved opening detail, including its end gaps.
 
 ## Marking a sloped rail
 

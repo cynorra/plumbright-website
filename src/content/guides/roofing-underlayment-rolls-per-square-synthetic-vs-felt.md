@@ -2,7 +2,7 @@
 title: "Roofing Underlayment Rolls per Square: Felt vs Synthetic"
 description: "How many rolls of 15 lb felt, 30 lb felt or synthetic underlayment you need: coverage after laps, rolls per square, waste and a worked 28 x 40 ft roof."
 published: 2026-11-11
-updated: 2026-12-28
+updated: 2026-12-29
 tool: roofing
 ---
 
@@ -93,6 +93,10 @@ Cold-climate eaves, valleys and the area around chimneys and skylights may need 
 Underlayment can be slick, more so when damp or dusty. Fasten it as the maker states, keep off it in wind and use fall protection. A steep roof is a job for a roofer.
 
 Find your factor in the [pitch multiplier chart](/guides/roof-pitch-multiplier-chart/), add shingles with [bundles per square](/guides/how-many-bundles-of-shingles-in-a-square/), or run the [roofing calculator](/roofing-calculator/).
+
+## The leftover roll that cannot finish another course
+
+The supplier’s sample roll measures 144 ft long. Your cut list calls for seven uninterrupted runs of 40 ft, already including end allowances. The 280 ft total looks like two rolls. Each roll yields three lengths and a 24 ft tail. Neither tail can supply the seventh run by itself. Under a no-splice requirement the order is three rolls. Use this check only after establishing the required course count and permitted joints.
 
 ## Before you buy
 

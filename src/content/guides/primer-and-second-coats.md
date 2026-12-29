@@ -3,7 +3,7 @@ title: "Primer and Second Coats: When Paint Coverage Changes"
 description: "When you need primer, when one coat is enough and when to plan three. How each choice changes the gallons for a room, with a decision table and an example."
 published: 2026-11-04
 tool: paint
-updated: 2026-12-23
+updated: 2026-12-29
 ---
 
 **Plan two coats of paint on almost every wall, and prime new drywall, patches, stains, glossy surfaces and big colour changes first.** One coat is for refreshing sound walls in the same colour.
@@ -153,6 +153,10 @@ Labels often quote 350 to 400 sq ft per gallon on smooth sealed walls. Texture, 
 A 12 × 12 ft room with 8 ft walls and 36 sq ft of openings has 348 sq ft of walls and 144 sq ft of ceiling. One primer for both surfaces at 300 sq ft per gallon takes 1.64 gallons, so buy 2. Two finish coats at 350 sq ft per gallon take 2.81 gallons in total.
 
 For separate finishes, the walls take 1.99 gallons and the ceiling 0.82. If you add 10% for application losses the wall order rises to 2 gallons plus a quart, while a gallon of ceiling flat still suffices. That last quart is easy to miss if you round the combined quantity before separating finishes. See the [room shopping list](/guides/how-much-paint-for-a-12x12-room/) for the side-by-side figures.
+
+## When a partial gallon changes the primer order
+
+The finish needs two coats over 360 sq ft. At 360 sq ft per gallon that consumes exactly two gallons. Primer has a separate label rate of 300 sq ft per gallon. A full gallon plus an opened quart containing 24 fluid ounces gives 1.1875 gallons of primer, enough for 356.25 sq ft. A container that looks nearly full can still leave the last patch uncovered. Count only compatible material that remains usable.
 
 ## Timing
 

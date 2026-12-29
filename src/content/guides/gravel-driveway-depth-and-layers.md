@@ -3,7 +3,7 @@ title: "Gravel Driveway Depth and Layers: How Much Stone to Order"
 description: "A durable gravel driveway is built in layers 8 to 12 inches deep in total. Layers, tons of stone per layer for common driveway sizes, and how to stop ruts."
 published: 2026-11-06
 tool: gravel
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **A new gravel driveway is usually 8 to 12 inches deep, built in three compacted layers: large crushed stone, then #57 stone, then crusher run or another dense-graded top that packs hard.**
@@ -61,6 +61,10 @@ Each layer is a different stone, so each needs its own load or compartment. Assu
 </div>
 
 Ordering by layer costs about one extra delivery. The top layer of the smallest drive is 10.7 tons, just over one load: ask whether the yard can send it in one larger truck, or price the two loads before settling the depth.
+
+## When two half loads cannot travel together
+
+A quote lists 13 tons of base stone and 7 tons of surface aggregate. With a 10 ton delivery limit, a combined 20 tons suggests two trips. Separate grades on a truck without compartments take three. Ask the dispatcher to price each grade and identify any separate short-load charges. A higher quoted capacity only changes the trip count when one of the two orders crosses its own threshold.
 
 ## Which depth for your ground
 

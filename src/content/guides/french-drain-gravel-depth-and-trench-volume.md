@@ -2,7 +2,7 @@
 title: "French Drain Gravel Depth & Trench Volume Calculation Guide"
 description: "How much gravel a French drain trench takes per linear foot, with a volume table, a 50-foot worked example and the geotextile fabric you need."
 published: 2026-11-10
-updated: 2026-12-28
+updated: 2026-12-29
 tool: gravel
 ---
 
@@ -68,6 +68,10 @@ Fabric wraps the bottom, both sides and the top, so each extra inch of trench wi
 </div>
 
 Rolls come in set widths, so compare your figure with what the store carries before fixing the trench depth.
+
+## A fabric overlap can consume the entire last roll
+
+Lay a 100 ft strip on paper using 50 ft rolls. With a specified 12 inch end overlap, the first two rolls reach only 99 ft. Finishing that last foot needs a 2 ft cut because the third piece has its own lap. A 98 ft trench leaves 1 ft unused on the second roll instead. This is a length check for one continuous strip after the required wrap width has been established.
 
 ## The slope adds gravel
 

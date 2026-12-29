@@ -2,7 +2,7 @@
 title: "Rebar Spacing & Size for Concrete Slabs & Patios: #3 vs #4 Grid"
 description: "How to count rebar, chairs and ties for a slab: grid runs, 20 ft bars, #3 vs #4 spacing, lap splices and a worked 12 x 18 ft patio."
 published: 2026-10-31
-updated: 2026-12-28
+updated: 2026-12-29
 tool: concrete
 ---
 
@@ -88,6 +88,10 @@ The gross tally gives 18 stock lengths if you simply divide 360 by 20. Now suppo
 The installed lengths add to 347.5 ft. The order is **25 bars**, or 500 ft of stock. That leaves 152.5 ft before cutting loss. At 0.376 lb per foot, the full #3 order weighs about 188 lb, even though only about 131 lb goes into the grid. Ask the supplier for a cut-to-length quote using the two rows above.
 
 A splice changes the cut list. CRSI identifies bar grade, concrete strength, spacing and cover among the variables affecting lap length. Use the splice locations and lengths on the structural drawing. If none are shown, keep the one-piece estimate and ask the designer before counting any offcuts toward another run.
+
+## A stock length can pass the footage test and fail the cut list
+
+A fabrication list calls for eight uninterrupted 12 ft pieces and eight 9 ft pieces. That is 168 ft, apparently nine 20 ft lengths. But a 12 and a 9 cannot share a length. The eight long cuts consume eight lengths, and the eight short cuts need four more. Compare a supplier offering 22 ft lengths: each pair fits with a foot left for trims. This comparison keeps every scheduled piece continuous and does not assume field splices.
 
 ## Check the delivery
 

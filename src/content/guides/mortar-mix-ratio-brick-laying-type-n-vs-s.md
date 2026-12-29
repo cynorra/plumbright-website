@@ -2,7 +2,7 @@
 title: "Mortar Mix Ratio for Brick Laying: Type N vs Type S Proportions"
 description: "Type N (1:1:6) and Type S (1:0.5:4.5) mortar for brick walls, with ready quantities for four wall sizes: bagged mix versus cement, lime and sand."
 published: 2026-11-01
-updated: 2026-12-28
+updated: 2026-12-29
 tool: brick
 ---
 **Type N mortar is 1 part Portland cement, 1 part hydrated lime and 6 parts sand by volume. Type S is 1 : 0.5 : 4.5.** For modular brick with 3/8 in joints, the Brick Industry Association (BIA) puts the net mortar at 8.1 cu ft per 1,000 brick, before 15 to 25% waste.
@@ -102,6 +102,10 @@ Using BIA's modular figures of 8.1 and 10.3 cu ft per 1,000 brick, with the same
 </div>
 
 That is about 27% more mortar. Thicker joints also make the wall slightly longer and taller, so the brick count per square foot drops a little; this table keeps the brick count fixed to isolate the joint. Decide the joint before ordering, and hold it with a story pole or line.
+
+## Can the crew reproduce the sample batch?
+
+A sample card says six pails of sand. The mark on the original pail holds 3 gallons. Someone replaces it with a 5 gallon pail filled to the rim and still counts six trips. The sand measure has jumped from 18 to 30 gallons. Mark the replacement at the calibrated volume or convert the total before counting. This checks the measuring vessel only. Use the project’s specified mortar proportions and batching procedure.
 
 ## Which type to use
 

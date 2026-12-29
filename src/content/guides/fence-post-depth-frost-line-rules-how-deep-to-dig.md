@@ -2,7 +2,7 @@
 title: "Fence Post Depth & Frost Line Rules: How Deep to Dig"
 description: "How deep to set fence posts: the one-third rule, the local frost line, and how much concrete, gravel and post length that means for a stable fence."
 published: 2026-10-31
-updated: 2026-12-28
+updated: 2026-12-29
 tool: fence
 ---
 
@@ -159,6 +159,10 @@ Exposed height plus buried depth gives the shortest usable post. Rounded up to c
 </div>
 
 The jumps matter. A 6 ft fence over a 30 in frost line needs 8.5 ft, so it moves up to a 10 ft post, and at 36 in buried it needs the same post with less to cut off.
+
+## Keep three marks on the same tape
+
+On a drawing, mark the post top 72 inches above finished grade and the hole bottom 36 inches below it. If the specified bedding occupies the bottom 6 inches, the post ends at the 30 inch mark below grade. Its cut length is 102 inches. The excavation still reaches 36 inches. Confusing the two dimensions adds half a foot to every post on the purchase list. Use the signed detail for the required embedment and bedding.
 
 ## Hole width costs more than depth
 

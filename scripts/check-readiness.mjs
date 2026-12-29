@@ -2,6 +2,8 @@ import { chromium } from "playwright-core";
 import { readFileSync, existsSync, writeFileSync } from "node:fs";
 import { resolve, sep } from "node:path";
 import assert from "node:assert/strict";
+import { scenarios } from "../src/lib/calc/guide-scenarios.js";
+let checkedPoints=0;
 
 const root = resolve("dist");
 const file = path => resolve(root, "."+decodeURIComponent(path)+(path.endsWith("/")?"index.html":""));
@@ -54,6 +56,28 @@ try {
     }
     if(info.canonical!=="https://materialguides.com"+path || info.h1!==1 || info.publisher!=="ca-"+publisher || info.ad) issues.add(path+" head");
     for(const link of info.links) if(!existsSync(file(link))) issues.add(path+" -> "+link);
+    const scenario=scenarios[path.split("/")[2]];
+    if(scenario){
+      const box=page.locator("article [data-scenario]");
+      await box.waitFor({state:"attached",timeout:6000});
+      const readings=await box.evaluate(el=>{
+        const input=el.querySelector("input");
+        const read=()=>[el.querySelector("output"),...el.querySelectorAll("[data-answer]")].map(node=>node.textContent);
+        const before=read();
+        const values=[];
+        for(let v=Number(input.min);v<=Number(input.max);v+=Number(input.step)){
+          input.value=String(v);
+          input.dispatchEvent(new Event("input",{bubbles:true}));
+          values.push(read());
+        }
+        el.querySelector("button").click();
+        return {before,values,after:read()};
+      });
+      assert.deepEqual(readings.before,readings.after,path+" reset");
+      assert.deepEqual(readings.values,scenario.values.map(x=>[x,...scenario.calculate(x)].map(n=>
+        n.toLocaleString("en-US",{maximumFractionDigits:4}))),path+" scenario outputs");
+      checkedPoints+=readings.values.length;
+    }
     const studies = {
       "/guides/tile-waste-factor-by-layout/":["Short by 1","layout uses 22. 2 whole tiles left","4"],
       "/guides/flooring-waste-factor/":["53 planks in 8 cartons","Along A 53 planks in 9 cartons","6"],
@@ -200,6 +224,7 @@ try {
   }
   writeFileSync("guide-readiness.csv",["path,tables,external_domains,calculator",...guides].join("\n")+"\n");
   await import("./guide-review.mjs");
-  console.log(paths.length,"pages",guides.length,"guides", [...issues]);
+  assert.equal(checkedPoints,Object.values(scenarios).reduce((sum,s)=>sum+s.values.length,0));
+  console.log(paths.length,"pages",guides.length,"guides",checkedPoints,"scenario inputs", [...issues]);
   assert.equal(issues.size,0);
 } finally { if(!live) server.close(); await browser.close(); }

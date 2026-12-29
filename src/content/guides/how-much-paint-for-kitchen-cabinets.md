@@ -3,7 +3,7 @@ title: "How Much Paint Do You Need for Kitchen Cabinets?"
 description: "Most kitchens need about a gallon of primer and one to two gallons of cabinet paint for two coats. Estimate by linear feet of cabinets, with a chart."
 published: 2026-11-09
 tool: paint
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **A medium kitchen with about 20 ft of base cabinets and 16 ft of uppers has roughly 197 sq ft to paint. That is about 1 gallon of bonding primer and 1 gallon plus 1 quart of cabinet enamel for two coats.**
@@ -67,6 +67,10 @@ Thirty doors alone already pass a gallon of enamel. Count before buying, because
 ## What the product label changes
 
 The satin cabinet paint listed in Sources covers 400 to 500 sq ft per gallon according to its manufacturer. The 197 sq ft kitchen needs 394 sq ft of coverage for two coats. At the lower end, one gallon leaves just 6 sq ft of capacity. At the higher end it leaves 106 sq ft. Check a representative door and frame before relying on the higher rate. The tables use a separate 350 sq ft planning assumption.
+
+## What the sample door says about the whole kitchen
+
+Record how much finish leaves the can over four comparable doors, including backs and edges. If one coat consumes 12 fluid ounces in total, 20 matching doors need 120 fluid ounces for two coats. A gallon holds 128. If the sample actually used 13 ounces, the estimate rises to 130. That extra ounce in the trial changes the purchase. Record one-time sprayer priming loss separately so it does not get multiplied by every batch.
 
 ## Brush or sprayer
 

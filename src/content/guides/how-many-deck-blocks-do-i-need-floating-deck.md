@@ -2,7 +2,7 @@
 title: "How Many Deck Blocks for a Floating Deck? Spacing & Layout Guide"
 description: "Count supports from an approved floating deck plan. See a 12 × 16 ft example and when a beam layout falls outside the IRC pier block exception."
 published: 2026-11-06
-updated: 2026-12-28
+updated: 2026-12-29
 tool: deck
 ---
 
@@ -91,6 +91,10 @@ Blocks per beam come in whole numbers, so some changes of spacing cost nothing:
 </div>
 
 On a 16 ft beam, either a 5 ft or a 4 ft maximum gives four intervals. Equal spacing puts the supports at 0, 4, 8, 12 and 16 ft in both cases. On a 20 ft beam, the 6 ft and 5 ft limits both give four 5 ft intervals. Changing the maximum in the estimate need not change the physical layout.
+
+## The missing square on an L-shaped plan
+
+Imagine a support drawing with five numbered columns and four lettered rows. A 2 × 2 cluster of grid positions falls entirely inside a cutout. The drawing has 16 marked locations, although multiplying the outside dimensions of the grid gives 20. Cross out the absent coordinates by name. A notch spanning two spaces can touch three grid lines, so count the marked symbols on the approved drawing before subtracting anything.
 
 ## Gravel everywhere, or only under the blocks
 

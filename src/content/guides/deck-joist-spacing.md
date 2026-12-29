@@ -3,7 +3,7 @@ title: "Deck Joist Spacing: 12, 16 or 24 Inches?"
 description: "Joist spacing depends on the decking: 16 in suits most 5/4 boards and composites, 12 in diagonals, 24 in 2x decking. IRC span limits and joist counts."
 published: 2026-11-03
 tool: deck
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Space joists 16 in on center for 5/4 wood and most composite boards laid square to them. Use 12 in for diagonal decking and where the board maker asks, and 24 in only under 2x decking or boards rated for it.**
@@ -166,6 +166,10 @@ A 4 in bay uses a whole joist for almost no deck. While the design is on paper, 
 ## Laying out the marks
 
 Spacing is measured center to center, but you mark an edge. Hook the tape on the outside face of the first rim joist and mark at 15 1/4 in, then every 16 in after that (31 1/4, 47 1/4 and so on), with the joist sitting beyond the mark. For 12 in spacing start at 11 1/4 in. Mark the ledger and the beam from the same end, or the joists will run out of square.
+
+## Why a centered seam can cost two extra marks
+
+Draw a 144 inch line with marks at 0, 16, 32 and so on through 144. The midpoint is 72, halfway between 64 and 80. On a 192 inch line the midpoint is 96, directly on a mark. If a drawing calls for a pair of supports at the seam, the first layout introduces two new positions and the second already has one member there. This sketch checks coincidence only. The framing detail determines what must actually be installed.
 
 ## Seams and picture frames
 

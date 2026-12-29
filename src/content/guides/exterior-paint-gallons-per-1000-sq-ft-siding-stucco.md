@@ -2,7 +2,7 @@
 title: "Exterior Paint Gallons per 1,000 Sq Ft: Siding & Stucco"
 description: "Calculate exterior paint needs for siding (350-400 sq ft/gal) and stucco (150-250 sq ft/gal). Learn how many gallons per 1,000 sq ft for 1-2 coats."
 published: 2026-11-12
-updated: 2026-12-28
+updated: 2026-12-29
 tool: paint
 ---
 
@@ -120,6 +120,10 @@ On a low house with a steep roof, leaving the gables out leaves you about a quar
 - Total: 17.4 gal. If both take the same product and color, buy 18 gallons; otherwise round each up, to 11 and 7.
 
 Large jobs are often cheaper in 5 gallon pails. If you use more than one container of a color, mix them together so the shade stays even across a wall.
+
+## One bucket for two textures
+
+Suppose a 1,000 sq ft elevation includes 300 sq ft of rough finish. Test patches give 200 sq ft per gallon on rough areas and 400 on smooth areas. One coat consumes 300 ÷ 200 plus 700 ÷ 400, or 3.25 gallons. Averaging the two rates equally would predict 3.33 gallons even if the rough patch shrank to a single panel. Add each surface’s paint requirement before rounding when both take the same product.
 
 ## Trim is its own order
 

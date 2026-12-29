@@ -3,7 +3,7 @@ title: "Roof Pitch Factor Chart & Multiplier: Slopes from 1/12 to 18/12"
 description: "Complete roof pitch factor chart and multiplier table from 1/12 to 18/12. Convert footprint area to actual sloped roof area with hip and valley factors."
 published: 2026-10-23
 tool: roofing
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Roof area = footprint, overhangs included, × √(1 + (rise ÷ 12)²).** At 6/12 the multiplier is 1.118, so 1,176 sq ft of footprint is about 1,315 sq ft of roof.
@@ -109,6 +109,10 @@ For the same footprint on a gable roof with 10% waste:
 </table></div>
 
 Guessing 6/12 on a 10/12 roof leaves you 7 bundles short, half way up a steep roof.
+
+## Where to put the overhang in the calculation
+
+A 30 × 40 ft wall outline has 140 ft of perimeter. Add a horizontal foot of overhang on all four sides and the roof projection measures 32 × 42 ft. Multiplying perimeter by the extension alone misses the four corner squares. At a uniform 6/12 pitch, those corners account for about 4.47 sq ft of roof surface. Use the outer edge dimensions directly if the drawing already includes them.
 
 ## Limits by slope
 

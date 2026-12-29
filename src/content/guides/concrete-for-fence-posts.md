@@ -2,7 +2,7 @@
 title: "How Many Bags of Concrete Do You Need per Fence Post?"
 description: "Bags of concrete per fence post by hole size and depth, for 4x4 and 6x6 posts, with the formula, a worked example for a whole fence and setting tips."
 published: 2026-10-13
-updated: 2026-12-28
+updated: 2026-12-29
 tool: concrete
 ---
 
@@ -80,6 +80,10 @@ For 4×4 posts every 8 ft, 10 in holes, 10% extra and no gates:
 </table></div>
 
 Add a post for each gate. Past 100 ft you are handling more than a ton of dry mix, so decide where the pallet will be dropped before it arrives.
+
+## How much does rounding at each hole cost?
+
+Suppose the measured net fill is 0.92 ft³ per hole and the package yield is 0.60 ft³. Two bags per hole sounds harmless until you mark 12 posts. That gives 24 bags, against 19 when you total the volume first. The five-bag difference is a rounding effect. It assumes dry stock can be allocated across the job and excludes a separate waste allowance. If the specified installation requires complete bags per location, price that constraint explicitly.
 
 ## Mailbox posts and gate posts
 

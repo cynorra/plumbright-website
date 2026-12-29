@@ -2,7 +2,7 @@
 title: "How Much Door Paint for Both Sides? One Quart or a Gallon?"
 description: "Does one quart paint a door? Area for flat and paneled doors, coats, primer and waste, with a chart for one to four doors and a worked front-door example."
 published: 2026-11-06
-updated: 2026-12-28
+updated: 2026-12-29
 tool: paint
 ---
 
@@ -98,6 +98,10 @@ The 1¾ in door above needs about 94.2 sq ft of coverage. One quart supplies a q
 3. One coat of everything: 50.8 sq ft.
 4. Primer: 55.9 sq ft with waste, at 250 sq ft per gallon: 0.89 qt, so **1 quart**.
 5. Paint: two coats with waste, 111.8 sq ft: 1.19 qt, so **2 quarts**.
+
+## How much paint stays on the test card?
+
+The 88 sq ft example assumes the entire quart is available. At 375 sq ft per gallon, the two-coat target consumes about 30.04 fluid ounces. Tint samples and test panels using 2 fluid ounces leave 30, enough for only 87.89 sq ft at that rate. The room for testing is smaller than it looks. Mark the starting level on a graduated mixing cup if you intend to use a partial can.
 
 ## For a better finish
 

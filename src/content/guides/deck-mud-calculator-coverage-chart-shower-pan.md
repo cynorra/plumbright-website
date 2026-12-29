@@ -2,7 +2,7 @@
 title: "Deck Mud Calculator & Coverage Chart: Shower Pan Dry Pack Ratios"
 description: "Calculate deck mud for shower pans. Estimate 4:1 or 5:1 sand-to-cement mix, pre-slope, and total bags per square foot for your project."
 published: 2026-11-06
-updated: 2026-12-28
+updated: 2026-12-29
 tool: tile
 ---
 
@@ -91,6 +91,10 @@ It is tempting to split the finished volume into five parts and buy four of them
 3. Average pre-slope: 1 + 2/3 × 0.73 = 1.49 in. Add the 1.25 in final bed.
 4. Volume: 15 × (1.49 + 1.25) ÷ 12, plus 10% = 3.76 cu ft.
 5. Sand: 3.76 ÷ 0.5, so **8 bags**. Cement at 4:1: a quarter of the volume, so **2 bags** of 50 lb.
+
+## A drain reading is not half the floor
+
+For a rectangular pan with a level perimeter and four flat triangular faces meeting at the drain, each face has two perimeter corners and one drain vertex. Its mean thickness is the sum of those three depths divided by three. With 2 inches at the perimeter and 1 inch at the drain, the mean is 1⅔ inches. A simple halfway average gives 1½. Across 15 sq ft that shortcut misses 0.208 ft³. Use this geometry only when the underlying surface is level and the faces are planar.
 
 ## Before you mix
 

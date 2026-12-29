@@ -3,7 +3,7 @@ title: "How to Calculate Stair Stringer Length"
 description: "Stringer length is the number of risers times one step's diagonal. The formula, a chart by total rise, board length to buy and the wood left after cutting."
 published: 2026-10-31
 tool: stairs
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Stringer length ≈ number of risers × √(riser² + tread²).** Four risers of 7 in with 11 in treads give 4 × 13.04 = 52.2 in. Allow for the bearing and attachment cuts on the actual template before choosing stock.
@@ -140,6 +140,10 @@ At 7 in rise and 10 1/2 in tread:
 </table></div>
 
 Near the top of a row there is little spare for a split end. Buy longer instead of squeezing the treads.
+
+## Why two templates miss a 12 ft board
+
+A shop drawing calls for two identical blanks. Each needs 72 inches along the board, including the end details. The stock measures 144 inches. A single ⅛ inch saw cut makes the second blank short even if the factory ends are usable. The largest equal pair is 71 15/16 inches each. Compare the measured template with that limit before deciding how many boards to buy. Keep the required template dimensions unchanged.
 
 ## How many stringers
 

@@ -3,7 +3,7 @@ title: "Shingle Bundles by Roof Area: How Many in a Square?"
 description: "Most asphalt shingles come 3 bundles to a 100 sq ft square; some heavier lines take 4 or 5. A bundle chart by roof size, with waste, ridge cap and starter."
 published: 2026-11-02
 tool: roofing
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Most asphalt shingles come 3 bundles to a square, which covers 100 sq ft of roof.** Some heavy designer lines take 4 or 5; GAF notes that its Woodland line is 4. The wrapper is the figure to trust.
@@ -80,6 +80,10 @@ For a separate example, take exactly 1,476 sq ft of roof with four equal planes,
 </div>
 
 Rounding every plane adds three bundles here. Keep areas exact until the end, unless the planes take different colours or are roofed at different times.
+
+## The tiny porch that changes a bundle order
+
+Suppose the main planes already need 980 sq ft of field shingles including their allowance. At three bundles per 100 sq ft, 30 bundles cover 1,000 sq ft. A matching porch needing 20 sq ft can fit inside that balance. At 21 sq ft it tips the order to 31. If the porch uses a different product, its first bundle must be ordered separately even at 20 sq ft. The chart uses exact thirds of a square and excludes trim products.
 
 ## What bundles do not include
 

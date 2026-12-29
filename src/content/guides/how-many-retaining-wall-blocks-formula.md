@@ -2,7 +2,7 @@
 title: "Retaining Wall Block Calculator: Trench, Capstone & Geogrid Math"
 description: "How many retaining wall blocks you need: wall face area, the buried starter course, capstones, the gravel base, geogrid and a 10% waste allowance."
 published: 2026-11-04
-updated: 2026-12-28
+updated: 2026-12-29
 tool: brick
 ---
 
@@ -121,6 +121,10 @@ A 16 in block fits a whole number of times only when the wall length is a multip
 </div>
 
 If the wall's end is flexible, stretching 18 ft to 20 ft adds 1.5 blocks per course and removes that cut.
+
+## When the cap stays level but the base steps
+
+A wall schedule shows 12 columns of units along a level top. The first eight columns have three courses and the last four have five. Multiplying all 12 by the tallest count produces 60 blocks. Counting the steps gives 24 + 20 = 44. The cap still crosses 12 positions if its module matches the block. Use the total courses on the drawing, including any buried rows, and keep corners and special ends on their own lines.
 
 ## Drainage stone behind the wall
 

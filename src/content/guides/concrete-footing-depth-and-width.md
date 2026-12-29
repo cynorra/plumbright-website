@@ -2,7 +2,7 @@
 title: "Concrete Footing Depth and Width: Frost Line and Load Sizing"
 description: "How to size a concrete footing from the post load and soil bearing capacity, how deep to dig below the frost line, and how much concrete it takes."
 published: 2026-10-29
-updated: 2026-12-28
+updated: 2026-12-29
 tool: concrete
 ---
 
@@ -82,6 +82,10 @@ Tables often give square sizes, while forms are sold round. A round footing need
 </div>
 
 Use the unrounded area for comparisons. Have a change of footing shape or size approved before ordering a different form. Using a tube the same width as the square leaves you about 21% short of bearing area.
+
+## Which dimension changed on the revision?
+
+A square pad marked 24 × 24 × 12 inches appears eight times on a schedule. A penciled “+3” beside the detail could mean 3 inches more thickness or 3 inches more on both plan dimensions. Increasing thickness adds 8 cubic feet across the eight pads. Increasing both sides adds 8½. At a 6 inch change the difference grows to 2 cubic feet. Mark all three dimensions on the takeoff and resolve the revision with the designer before ordering.
 
 ## Depth
 

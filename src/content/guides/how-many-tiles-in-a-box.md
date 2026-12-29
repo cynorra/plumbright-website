@@ -3,7 +3,7 @@ title: "How Many Tiles in a Box? Coverage by Tile Size"
 description: "Tiles per box vary by brand, but the label gives pieces and square feet. Convert between them and see per-tile coverage by size, with and without grout."
 published: 2026-10-27
 tool: tile
-updated: 2026-12-23
+updated: 2026-12-29
 ---
 
 **There is no standard box. The label gives both the number of pieces and the square feet they cover, and those are the figures to plan with.**
@@ -98,6 +98,10 @@ A floor of 83 sq ft technically fits in six boxes at 10%, with nothing in hand f
 ## Two ways to count, two answers
 
 For 85 sq ft of 12 × 24 with 1/8 in joints and 10% extra: counting pieces gives 47 tiles, or 6 boxes of 8; dividing 93.5 sq ft by 15.5 gives 6.03, or 7 boxes. The difference is the joint. Take the higher figure.
+
+## What can you exchange without opening a box?
+
+A carton holds eight tiles. Your layout needs 73 usable pieces including the planned cuts, so ten cartons supply 80. Seven chipped pieces can be set aside before the count drops below 73. The eighth chip creates a one-piece shortage. Before opening an eleventh carton, ask whether the store replaces individual damaged pieces. A replacement from a different shade lot may solve the count and still leave a visible patch.
 
 ## Compare cost per job
 

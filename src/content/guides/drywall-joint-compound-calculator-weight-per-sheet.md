@@ -2,7 +2,7 @@
 title: "Drywall Joint Compound Per Sheet: Gallons and Pails to Buy"
 description: "How much joint compound a drywall sheet needs: about 0.29 gallon per 4x8 sheet, how to turn that into pails, and why finish level and seams change it."
 published: 2026-12-06
-updated: 2026-12-23
+updated: 2026-12-29
 tool: "drywall"
 ---
 
@@ -91,6 +91,10 @@ A 10 × 10 room and a 16 × 20 room both finish almost dry, with no room for a h
 ## What pushes the number up
 
 **Finish level:** a garage finish uses less, a full skim coat far more; the levels are listed in [screws, mud and tape](/guides/drywall-screws-mud-and-tape/). **Butt joints** have no recess and need a wider feather. **Many short walls and corners** use more per square foot than big plain ones. **A new hand** applies more and sands more off.
+
+## How much is really left in the open pail?
+
+An unopened pail weighs 52 lb and holds 4.5 gallons. An empty matching container weighs 4 lb. If the open pail reads 20 lb, its contents weigh 16 lb out of the original 48. That leaves 1.5 gallons. Dividing gross weights would credit the job with 1.73 gallons. Use matching lids and weigh before adding water. Dried residue or a different formulation breaks the comparison.
 
 ## Which compound
 

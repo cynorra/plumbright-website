@@ -2,7 +2,7 @@
 title: "Square Feet vs Linear Feet vs Board Feet: What Each Measures"
 description: "Square feet measure area, linear feet measure length and board feet measure lumber volume. How to convert between them, with charts for boards and lumber."
 published: 2026-10-24
-updated: 2026-12-28
+updated: 2026-12-29
 tool: area
 ---
 
@@ -128,6 +128,10 @@ A quote of $1.45 per linear foot and one of $2.32 per board foot are the same pr
 </table></div>
 
 Price per square foot is price per linear foot × 12 ÷ actual width. The prices shown are examples. A wider board covers more for each foot bought, but it can also cup and move more with moisture.
+
+## When a higher price per board saves money
+
+Compare two profiles sold in 8 ft lengths for a 96 inch wide wall, installed vertically. Profile A costs $12 and exposes 5 inches. Profile B costs $14 and exposes 6 inches. You need 20 of A or 16 of B. The wider profile saves $16 here. Widen the wall to 97 inches and one more B board leaves just $2 of that advantage. At 103 inches the wider profile costs $252 and 21 narrower boards also cost $252. Compare exposed faces after the overlap.
 
 ## Other conversions
 

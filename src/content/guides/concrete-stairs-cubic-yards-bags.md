@@ -2,7 +2,7 @@
 title: "Concrete for Solid Stairs: Cubic Yards and Bags by Number of Steps"
 description: "How much concrete a solid concrete staircase takes: the stacked-step formula, a table for 2 to 7 steps and a worked example in cubic yards and bags."
 published: 2026-11-17
-updated: 2026-12-28
+updated: 2026-12-29
 tool: stairs
 ---
 
@@ -87,6 +87,10 @@ A stoop landing poured solid on the ground is a tall block, not a thin slab. Thr
 </div>
 
 The landing holds more than twice what the steps do. The total is about 57 bags of 80 lb. A landing that rests on a frame or spans between walls is a different structure and needs its own design.
+
+## Find the overlap on the side elevation
+
+A landing and a stair flight may be dimensioned from the same reference line. On a solid stair 48 inches wide, shade the part that appears in both volume sketches. If both counts include a common block 24 inches deep vertically and 10 inches long horizontally, the duplicate is 6.67 ft³. Subtract only the solid they actually share. A landing slab above a void has a different section, even if its plan outline looks identical.
 
 ## Where to trim the order
 

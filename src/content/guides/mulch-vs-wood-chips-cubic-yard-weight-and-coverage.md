@@ -2,7 +2,7 @@
 title: "Mulch vs Wood Chips vs Bark: Cubic Yard Weight & Breakdown Rates"
 description: "Compare double-shredded hardwood, cedar and wood chips by weight per cubic yard, coverage at 2 to 4 inches deep, and settling for mulch estimates."
 published: 2026-11-13
-updated: 2026-12-28
+updated: 2026-12-29
 tool: mulch
 ---
 
@@ -137,6 +137,10 @@ For that 4.5 cu yd, with a vehicle limited to 1,000 lb of payload per trip:
 Mulch is bulky, so a small bed or trailer often fills before it reaches its weight limit. Use your own payload label, and compare the trips with the delivery fee.
 
 For quantities by bed size, see [how much mulch you need](/guides/how-much-mulch-do-i-need/) or the [mulch calculator](/mulch-calculator/).
+
+## A wet sample can reverse the bargain
+
+Compare two example deliveries priced by weight for the same material. A $90 short ton at 600 lb per cubic yard costs $27 per yard. A cheaper $75 ton at 800 lb per yard costs $30 per yard. The break-even density for the second quote is 720 lb per cubic yard. Ask for a current weight and volume from the same load. Moisture, particle size and packing all affect the comparison.
 
 ## Checking a load before you spread it
 
