@@ -25,7 +25,9 @@ Cover is the clear distance to the outside of the steel. The ACI example of 3 in
 
 For a quick budget the table uses the full slab dimensions. For fabrication, measure between the outer bar centers instead. For example, two 3 in clear margins and one #3 diameter leave 137.625 in between centers across 144 in. That still takes nine intervals at a 16 in maximum, hence ten runs. Check both axes before cutting.
 
-## Worked example: 12 × 18 ft patio at 16 in
+## Counting both bar directions on a 12 × 18 ft patio
+
+Mark the 12 ft and 18 ft edges in different colors. Read the number of 12 ft runs by moving along the **18 ft** edge. Counting on the same edge as the bar length pairs the larger number of bars with the wrong cut.
 
 1. Long runs: 144 ÷ 16 = 9, plus 1 = **10 runs** of 18 ft.
 2. Short runs: 216 ÷ 16 = 13.5, rounded up to 14, plus 1 = **15 runs** of 12 ft.
@@ -112,6 +114,6 @@ Circle each changed callout. A spacing revision in one direction changes the num
 ## Sources
 
 - [CRSI, Splicing Bars](https://www.crsi.org/reinforcing-basics/reinforcing-steel/splicing-bars/). Lap lengths and where to find the splice detail.
-- [Caltrans, Reinforcing Steel Bar Chart, Figure 1](https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/bcrp-vol2/bcm-52-1-att03-a11y.pdf#page=2). Nominal bar sizes and weights only.
+- [Washington State DOT, Field Formulas, reinforcing steel table](https://www.wsdot.wa.gov/publications/manuals/fulltext/M22-24/FieldFormulas.pdf#page=37). Nominal diameter and pounds per foot for each bar size.
 
 - [American Concrete Institute: FAQ on concrete cover](https://www.concrete.org/tools/frequentlyaskedquestions.aspx?faqid=903), cover for concrete cast against ground.

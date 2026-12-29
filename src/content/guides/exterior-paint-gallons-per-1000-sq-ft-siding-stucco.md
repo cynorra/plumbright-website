@@ -63,9 +63,9 @@ With 10% waste:
 </table>
 </div>
 
-## Check the texture range on one product
+## Can one label justify both spread rates?
 
-The flat masonry paint data sheet in Sources lists 250 to 300 sq ft per gallon for rough surfaces and 400 for smooth surfaces. For one coat over 1,000 sq ft with 10% extra, that gives 3.67 to 4.40 gallons on rough masonry and 2.75 gallons on smooth masonry. Buying whole gallons means **four or five versus three**. Those label values replace the example rates in the table for this paint.
+BEHR’s data sheet for No. 270 gives an overall range of **250 to 400 sq ft per gallon**. For a 1,000 sq ft wall with 10% extra, 1,100 ÷ 250 takes 4.4 gallons and 1,100 ÷ 400 takes 2.75. Those endpoints mean five or three whole gallons. To finish with four, the job has to deliver at least 275 sq ft per gallon. The 200 sq ft rate in the two-texture exercise below is a separate hypothetical case outside this product’s published range.
 
 ## Measure the walls, then the gables
 
@@ -147,10 +147,12 @@ Buy the main color in one visit if you can, and keep the receipt. Many stores wi
 
 ## A check on exterior paint gallons
 
-A test area of 75 square feet that consumes a measured quart implies 300 square feet per gallon. Repeat on a rough section before extending that rate to the whole elevation. If the second quart covers only 50 square feet, give that surface its own line at 200 square feet per gallon.
+Use the Paint tab of the [blank coverage log (.xlsx)](/measurement-log.xlsx). For a practice calculation, start with 48 US fl oz and finish with 32 after covering 40 sq ft. That works out to 320 sq ft per gallon. Another 640 sq ft at the same rate takes two gallons. The remaining quart covers 80 sq ft of that work. The sheet assumes the roller starts and ends equally loaded.
+
+One ounce matters on a small patch. If the final reading was 31 fl oz, the same wall took 17 fl oz and the projected rate drops to about 301 sq ft per gallon. Repeat the measurement on a larger patch if the difference could change your purchase.
 
 ## Sources
 
-- [BEHR Masonry, Stucco & Brick Paint, flat finish](https://www.behr.com/binaries/content/documents/behrbrxm/products/specialty-paint/masonry-stucco-and-brick-paint/behr-masonry-stucco-brick-paint-flat/behr-masonry-stucco-brick-paint-flat-product-detail-header/behr-masonry-stucco-brick-paint-flat-product-detail-header/behrbrxm%3Aprintablepdf), spread rates by texture.
+- [BEHR 270 technical data sheet](https://s7d9.scene7.com/is/content/behr/270_tds_uspdf#page=1). Coverage range for the flat masonry product, page 1.
 
 - [PPG Sico 383-50X technical data sheet](https://buyat.ppg.com/rep_pafpainttools_files/Sico/SC_3835XX_CAEN.pdf), PPG. An example of the spread rate printed on a manufacturer's data sheet; always use the figure for your own paint.

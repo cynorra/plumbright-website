@@ -8,7 +8,9 @@ updated: 2026-12-29
 
 **A cubic yard of gravel or crushed stone weighs about 2,600 to 3,000 lb, or 1.3 to 1.5 tons.**
 
-## By material
+## What a yard means on two different tickets
+
+Grindstone Landscape Supply lists 1.4 short tons per cubic yard for washed gravel and 1.5 for #57 limestone. On a ten-yard quote those two lines differ by a full ton. Ask which product code appears on the scale ticket. The ranges below are planning estimates across materials, not measurements from a single stockpile.
 
 <div class="table-wrap">
 <table>
@@ -90,6 +92,8 @@ A quote says 12 tons at $38 each. If it means US short tons, the load is 24,000 
 
 ## Checking what arrived
 
+[Download the blank scale-ticket log (.xlsx)](/measurement-log.xlsx) and use the Delivery tab. To check the arithmetic, try a 42,600 lb gross weight and a 14,600 lb tare on a ten-yard order. The resulting 28,000 lb matches ten yards at 2,800 lb per yard. Enter 3,000 instead and it looks like 9.33 yards. The truck has not changed. Ask which density the quote used before reporting a short delivery.
+
 A quarry bills from its scale ticket: loaded truck minus empty truck. Convert that weight with the supplier's own pounds-per-yard figure, and ask about a large gap. A pile also looks smaller or larger depending on how it was dumped, so weight is a better check than eye. The [gravel calculator](/gravel-calculator/) lets you type in your supplier's weight.
 
 ## Why the number matters beyond ordering
@@ -124,4 +128,4 @@ If you need a second delivery, ask whether it comes from the same stockpile. A c
 
 ## Sources
 
-- [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.
+- [Grindstone Landscape Supply, stone and sand conversion factors](https://www.grindstonelandscapesupply.com/stone-sand/). Supplier figures for comparing the two ten-yard tickets.

@@ -52,7 +52,9 @@ Eaves are the level lower edges. Rakes are the sloped gable edges, longer than t
 </table>
 </div>
 
-## Example
+## Two eaves and four rake edges on the same roof
+
+Keep six lines on the cut list even if the invoice shows one total. The two straight runs and the four sloping runs each have their own last cut.
 
 Two 40 ft eaves make 80 ft. Four rake edges, each 12.5 × 1.118 = 13.98 ft, add 55.9. The 135.9 ft total ÷ 9.75 is 13.94, and with 10% that is 15.33, so 16.
 
@@ -161,4 +163,4 @@ Write the required profile and finish beside each cut. A different color, incomp
 
 ## Sources
 
-- [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.2.8.5 covers drip edge placement, laps and fastening; local adoption varies.
+- [2021 IRC §R905](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-9-roof-assemblies). Drip edge location, fastening and laps in R905.2.8.5.

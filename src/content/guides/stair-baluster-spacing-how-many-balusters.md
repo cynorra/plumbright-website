@@ -81,7 +81,9 @@ With a 3.75 in target gap:
 
 Thin metal balusters need three to five more pieces per section than 1-1/2 in wood. Price the whole set, not one baluster.
 
-## Example: a 90 in deck section
+## How 17 balusters divide a 90 in opening
+
+Check the denominator on your sketch. With a post at either end, the spaces include the two at the posts. Seventeen balusters make eighteen gaps. Dividing the leftover width by seventeen would push the last mark out of line.
 
 With 1 1/2 in balusters: (90 − 3.75) ÷ 5.25 = 16.43, so 17. The gap is (90 − 25.5) ÷ 18 = 3.58 in and the centres 5.08 in. Set the first one a gap away from the post, step off the rest and dry-fit a few before fastening.
 
@@ -130,4 +132,4 @@ On the drawing, calculate the distance to each successive center from a fixed or
 
 ## Sources
 
-- [International Code Council, 2021 International Residential Code, section R312 (guards and window fall protection)](https://codes.iccsafe.org/content/IRC2021P1/chapter-3-building-planning): the 4 in sphere rule for guard openings. Local adoption and amendments vary.
+- [2021 IRC §R312.1.3](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-3-building-planning). Guard openings and the exceptions for stair locations.

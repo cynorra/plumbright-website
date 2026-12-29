@@ -148,7 +148,9 @@ On the 144 in wall with 20.5 in paper, where you start decides what the edges lo
 
 Centring a seam is the clear choice here. It keeps the edge pieces wide enough to hang and needs no extra strip. Centring a strip would use all nine strips from three rolls, with no spare.
 
-## A second example: 10 × 9 ft with a large repeat
+## Why a shorter repeat still leaves you buying three rolls
+
+Mark the 324 in roll at 120 and 240 in. The remaining 84 in can look generous on the floor, but it is shorter than the bare 108 in wall even before trimming.
 
 Paper 27 in wide, 27 ft (324 in) rolls, 24 in repeat. Strips: 120 ÷ 27 = 4.44, so 5. Cut length: 114 in rounds to 120 in. Strips per roll: 324 ÷ 120 = 2. Rolls: **3**, with one spare strip. Two strips leave 84 in. Even plain paper would need 342 in for three 114 in strips. A smaller repeat alone cannot save a roll at this height.
 
@@ -184,6 +186,6 @@ Instead, pencil the destinations on the backing. Cut **A B A** for the bedroom, 
 
 ## Sources
 
-- [Graham & Brown, offset match](https://support.grahambrown.com/hc/en-us/articles/203803561-What-is-offset-match). Alternating pattern positions.
+- [Spoonflower, Wallpaper Terms and FAQ](https://support.spoonflower.com/hc/en-us/articles/360061068511-Wallpaper-Terms-and-FAQ). The half-drop illustration explains why alternate strips start half a repeat lower.
 
 - [Selected Wallpapers: European rolls vs double rolls](https://www.selectedwallpapers.com/pages/european-rolls-vs-double-rolls), Selected Wallpapers. How roll lengths and coverage are labeled; check the label on your own paper.

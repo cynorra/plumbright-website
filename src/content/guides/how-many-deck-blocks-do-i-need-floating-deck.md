@@ -14,7 +14,9 @@ The 2021 IRC R507.3 exception for freestanding decks on precast pier blocks at g
 
 Our 192 sq ft example passes the area test. **The beams in the sketch rule out that exception.** A smaller deck with the same beams would still fall outside it. Ask the building department which footing details and frost provisions apply locally. The counts below describe a hypothetical beam layout with supports at both ends. Use them only if your approved design specifies that arrangement.
 
-## Counting
+## Which grid marks belong on the order?
+
+Use the support identifiers printed on the plan. If a beam schedule includes a location that also appears in a corner detail, one physical support can have two references. Circle the matching ID on both sheets before totaling.
 
 1. **Blocks per beam** = beam length ÷ spacing, rounded up, plus 1.
 2. **Beams** = deck width ÷ beam spacing, rounded up, plus 1.
@@ -136,6 +138,5 @@ Shared coordinates alone do not establish that one block can carry both sections
 
 - [2021 IRC, Chapter 5](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-5-floors), R507.3, exception 2. Direct joist bearing, area and height conditions.
 
-- [Town of Easton, MD: deck packet, 2021 IRC](https://eastonmd.gov/DocumentCenter/View/1806/Deck-Packet---2021-IRC), footing exceptions for freestanding decks.
 - [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Prescriptive joist, beam and post tables for residential decks.
 - [Anne Arundel County deck guide, based on the 2021 IRC](https://www.aacounty.org/sites/default/files/2023-03/Deck_Guide.pdf), Anne Arundel County. Plain-language summary of IRC Tables R507.6 and R507.7.

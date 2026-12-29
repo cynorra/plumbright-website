@@ -48,11 +48,13 @@ A round gap seldom ends neatly at a post. Choose a whole number of pickets and w
 </tbody>
 </table></div>
 
-This table leaves half a gap at each end. For twelve 5.5 in boards such as Alta 63024, the wood takes 66 in of a 96 in opening. The remaining 30 in gives eleven 2.5 in gaps and two 1.25 in ends.
+This table leaves half a gap at each end. For twelve 5.5 in boards with the face width in the Alta listing, the wood takes 66 in of a 96 in opening. The remaining 30 in gives eleven 2.5 in gaps and two 1.25 in ends.
 
 If the outside boards must sit flush against the posts, only eleven gaps share those 30 in. Each is about **2.73 in**. Measure the clear opening between posts before cutting the spacer. An 8 ft post spacing measured centre to centre gives less than 96 in of clear space.
 
-## Example: 80 ft with a gate
+## Separating the gate from an 80 ft fence
+
+Write the gate width against both lists. It is a deduction on the fixed fence and the starting dimension on the moving leaf. Whether its pickets share the fence spacing is a separate decision.
 
 Take 4 ft for the gate, leaving 912 in of continuous face. That is 166 pickets, 175 with 5%, plus 9 for the gate. With the gate at one end and posts at most 8 ft apart the same plan needs 12 posts and 30 rails. The [fence calculator](/fence-calculator/) gives 21 bags of 80 lb concrete using its default holes. A gate in the middle can change the number of bays, so enter its position if known.
 
@@ -130,4 +132,4 @@ Lay ten pieces side by side and measure the group. A total of 54 inches means th
 
 ## Sources
 
-- [Alta Forest Products flat-top cedar picket, model 63024](https://www.homedepot.com/p/327411220). The listed face width is 5-1/2 in. Check the actual stock before laying out the gaps.
+- [Alta Forest Products, 5½ in dog-ear cedar picket, listed by Super Arbor](https://superarbor.io/collections/alta-forest-products/products/207171159-5-8-in-x-5-1-2-in-x-6-ft-western-red-cedar-1-dog-ear-fence-picket-10-pack). A 5½ in face is the example width used for the gap calculation.

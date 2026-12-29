@@ -121,9 +121,9 @@ Hang the ceiling first, so the wall sheets support its edges. Overhead, run shee
 
 Keep butt joints away from the middle of a wall and from the corners of doors and windows, where movement tends to crack them. Notching board around an opening, so the seam falls above the middle of the door rather than at its corner, is the usual method. Stagger joints between rows, and consider a backing board that pulls a butt joint slightly inward so the compound has somewhere to sit.
 
-## Cost of a mistake
+## What is left after a bad cut?
 
-A miscut 4 × 12 wastes more board than a miscut 4 × 8, and a cracked long sheet is harder to reuse. Measure twice for long pieces.
+A 4 × 12 panel cut at the wrong end can still supply a 4 × 8 wall piece if the intact length reaches 96 in. Mark the usable length from the undamaged factory end. At 95¾ in, the same piece belongs on the shorter cut list. Its remaining area alone cannot tell you which full panel it replaces.
 
 ## 4 × 12 sheets across 325 room sizes
 
@@ -150,4 +150,3 @@ Mark a 12 ft length on a strip of cardboard cut to the width of the stair landin
 - [USG: how much joint compound to finish 1,000 sq ft of wallboard](https://assemblies-tools.usg.com/content/usgcom/en/resource-center/faqs/1977.html), USG. The joint compound planning figure.
 - [Drywall/Wood Framed Systems, SA924](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/drywall-wood-framed-systems-SA924.pdf), USG. Hanging order, direction, end joints, screw spacing and back-blocking.
 - [Interior and exterior panels catalog, WB2816](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/usg-wallboard-catalog-en-WB2816.pdf), USG. Panel weights.
-- [Walls & Ceilings, All things gypsum: attachment of gypsum board](https://wconline.com/articles/84977-all-things-gypsum-attachment-of-gypsum-board), Walls & Ceilings. Screw spacing from ASTM C840 and GA-216.

@@ -8,7 +8,9 @@ tool: stairs
 
 **A solid stair poured on the ground holds width × tread × riser × N(N + 1) ÷ 2 of concrete, where N is the number of steps.** Each step is a block reaching down to the ground, so the second is two risers tall and the fifth is five.
 
-## Using the formula
+## Add the solid steps from the side view
+
+For a solid stair with equal treads, label each tread-sized slice by its height in risers. A three-step profile has six equal blocks in side view, arranged 1 + 2 + 3. A full bounding rectangle has nine. The three missing blocks are the air above the lower steps.
 
 Work in inches, divide by 1,728 for cubic feet and add 10% for an uneven base. For five steps, 42 in wide, with 7 in risers and 11 in treads:
 
@@ -129,5 +131,5 @@ Draw a rectangle around the stair profile. For four equal treads with filled hei
 
 ## Sources
 
-- [Knox County: residential stair requirements, IRC R311.7](https://www.KnoxCounty.org/codes/pdfs/construction_info/Stairs.pdf), Knox County Codes Administration. The 7 3/4 in riser and 10 in tread limits used in the example.
+- [2021 IRC §R311.7, stairways](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-3-building-planning). Riser height, tread depth and stair geometry. Local amendments can change the limits.
 - [Quikrete, Concrete Mix 1101 data sheet](https://www.quikrete.com/PDFs/DATA_SHEET-Concrete%20Mix%201101.pdf), Quikrete. The manufacturer's yield per bag of standard concrete mix, which the bag counts use.

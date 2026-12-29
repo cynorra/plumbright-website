@@ -14,7 +14,9 @@ By area: 384 sq ft of wall less about 36 sq ft of openings leaves 348. With 10% 
 
 By layout: each 12 ft wall takes three 4 × 8 sheets hung sideways in two rows, so 12 for the room. That layout assumes the 4 ft ends can be paired on a single sheet. The 382.8 sq ft wall allowance is just under the 384 sq ft supplied by twelve sheets, leaving only 1.2 sq ft above the target. Mark the cutouts on the layout before assuming the waste factor covers them.
 
-## Check the ceiling separately
+## Three ceiling lanes from five sheets
+
+A shortfall on the ceiling can be hidden in a combined area estimate. Reserve the three full-length pieces first, then count the ends that actually remain available to the walls.
 
 Draw three 4 ft wide lanes, each 12 ft long. Each lane takes one full 8 ft sheet and a 4 ft end. If two ends can share a sheet, three full sheets plus two for ends give five. With 4 × 12 stock the three lanes each take one sheet, but the calculator orders four because 144 sq ft plus 10% exceeds three sheets. Decide whether you want that uncut spare after checking joist direction and the joint layout. See the [cutting comparison](/guides/4x8-vs-4x12-drywall/) for the effect of losing even a fraction of an inch.
 
@@ -135,4 +137,4 @@ A closet partition projecting 2 feet from a wall has two exposed faces. At an 8 
 ## Sources
 
 - [USG: how much joint compound to finish 1,000 sq ft of wallboard](https://assemblies-tools.usg.com/content/usgcom/en/resource-center/faqs/1977.html), USG. The joint compound planning figure.
-- [Walls & Ceilings, All things gypsum: attachment of gypsum board](https://wconline.com/articles/84977-all-things-gypsum-attachment-of-gypsum-board), Walls & Ceilings. Screw spacing from ASTM C840 and GA-216.
+- [USG, Drywall/Wood Framed Systems (SA924)](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/drywall-wood-framed-systems-SA924.pdf). Attachment schedules for wood framing. Match the fastener spacing to the assembly.

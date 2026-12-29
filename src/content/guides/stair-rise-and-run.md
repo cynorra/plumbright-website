@@ -66,7 +66,9 @@ Add twice the riser to the tread. A result of about 24 to 25 in matches a normal
 
 At 7 3/4 in by 10 in a stair is legal but steep, the kind found in many basements. For stairs used every day, work toward the middle rows.
 
-## Worked example: 105 1/2 in floor to floor
+## Two ways to divide a 105½ in rise
+
+A single pencil line can settle the layout choice. Mark the available run on the plan. At a fixed 10½ in tread depth the two options below occupy 136½ and 147 in. Check that the landing still fits beyond the last tread.
 
 Dividing by a 7 1/2 in target gives 14.07, so try **15 risers**. Each rise is 105.5 ÷ 15, about 7.033 in. The upper floor serves as the last landing, so 14 treads at 10 1/2 in give 147 in of run. Twice the exact rise plus one tread is about 24.57 in. A 14-riser alternative gives 7.536 in and saves one tread of run. Check the other requirements before choosing either layout.
 
@@ -139,4 +141,4 @@ Deck stairs follow the same basic limits. Shallower risers and deeper treads are
 
 - [Montana Department of Labor and Industry, Means of Egress](https://bsd.dli.mt.gov/_docs/Training/IRC-Means-of-Egress-2021-IRC.pdf#page=36), training illustrations for 2021 IRC stair geometry.
 
-- [Knox County: residential stair requirements, IRC R311.7](https://www.KnoxCounty.org/codes/pdfs/construction_info/Stairs.pdf), Knox County Codes Administration. Riser, tread, headroom and handrail limits.
+- [2021 IRC §R311.7, stairways](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-3-building-planning). Riser height, tread depth and stair geometry. Local amendments can change the limits.

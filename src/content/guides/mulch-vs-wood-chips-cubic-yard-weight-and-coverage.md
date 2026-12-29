@@ -78,7 +78,9 @@ Weights and lifespans are rough planning ranges; the supplier's figure governs.
 
 Keep any of them a few inches clear of trunks and stems. Iowa State University Extension advises 3 to 4 in on well-drained soil and less on heavy clay.
 
-## Worked example: two beds
+## Combining two beds before rounding to yards
+
+The beds differ in area by 40 sq ft. At the same 3 in depth that difference alone fills five 2 cu ft bags. Label the piles by bed before opening them so the smaller bed does not consume half the delivery.
 
 A 25 × 8 ft bed and a 40 × 6 ft bed, 3 in of shredded hardwood.
 
@@ -162,6 +164,6 @@ Repeat with material from a few different spots in the pile. Record whether the 
 
 ## Sources
 
-- [UMass Extension: sour mulch](https://www.umass.edu/agriculture-food-environment/landscape/fact-sheets/sour-mulch), how to recognize it.
+- [University of Connecticut Extension, Mulch Basics](https://homegarden.cahnr.uconn.edu/factsheets/mulch-basics/). Odor clues for identifying sour mulch.
 - [Oregon State University Extension: mulching woody ornamentals](https://extension.oregonstate.edu/catalog/ec-1629-mulching-woody-ornamentals-organic-materials), wood mulch and nitrogen.
 - [Iowa State University Extension: how deep should the mulch layer be around trees and shrubs](https://yardandgarden.extension.iastate.edu/faq/how-deep-should-mulch-layer-be-around-trees-and-shrubs), Iowa State University Extension and Outreach. Recommended mulch depths.

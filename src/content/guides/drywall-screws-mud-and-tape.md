@@ -123,7 +123,9 @@ Allow about 370 ft of paper tape per 1,000 sq ft. Self-adhesive mesh is handy fo
 
 A room needs six uninterrupted outside corners, each 8 ft high. A supplier offers 10 ft sticks. The total is 48 linear feet, which appears to fit five sticks. Try labeling those five pieces by corner. Each yields one full height and a 2 ft remnant. The sixth corner still has no stock. Keep short window returns on a separate list so you can assign those remnants where the specified profile matches.
 
-## Two examples
+## Ten wall sheets on the shopping list
+
+Separate the units on the invoice. Compound scales with surface area, tape follows joints and screws follow framing intersections. A change in sheet length can leave the first line unchanged while moving the other two.
 
 **Ten wall sheets** (320 sq ft): 280 screws, about 2.9 gallons of compound, 118 ft of tape.
 
@@ -149,7 +151,7 @@ If the carton lists 800 fasteners and the plan calls for 825, compare a small ma
 
 ## Sources
 
-- [National Gypsum construction guide](https://www.menards.com/main/items/media/NATIO036/Prod_Tech_Spec/PFConstructionGuide.PDF#page=15), gypsum board finish levels.
+- [National Gypsum, gypsum board finish levels](https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/gypsum-board-finish-levels). Finish descriptions from Level 0 through Level 5.
 
 - [USG: how much joint compound to finish 1,000 sq ft of wallboard](https://assemblies-tools.usg.com/content/usgcom/en/resource-center/faqs/1977.html), USG. The joint compound planning figure.
-- [Walls & Ceilings, All things gypsum: attachment of gypsum board](https://wconline.com/articles/84977-all-things-gypsum-attachment-of-gypsum-board), Walls & Ceilings. Screw spacing from ASTM C840 and GA-216.
+- [USG, Drywall/Wood Framed Systems (SA924)](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/drywall-wood-framed-systems-SA924.pdf). Attachment schedules for wood framing. Match the fastener spacing to the assembly.

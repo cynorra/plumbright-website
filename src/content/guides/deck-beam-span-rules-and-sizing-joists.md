@@ -35,7 +35,9 @@ Assume a uniform 50 psf for comparison. Multiply the effective width carried by 
 </table>
 </div>
 
-## Worked example: 16 × 12 ft deck
+## What reaches the beam on a 16 × 12 ft deck?
+
+On the drawing, mark the ledger, the beam line and the outside edge separately. A 12 ft deck depth gives the overall dimension. You still need the beam position to calculate how the load divides.
 
 Take a 1 ft wide strip of deck extending 12 ft out from the ledger. At 50 psf the strip carries 600 lb, acting 6 ft out. The outer beam is 10 ft from the ledger. Balancing moments gives 600 × 6 ÷ 10 = **360 lb** at the beam and the remaining 240 lb at the ledger. The beam therefore sees 360 lb per linear foot, equivalent to a 7.2 ft loaded width.
 
@@ -117,4 +119,4 @@ Fasten multi-ply beams together according to the prescriptive schedule using cor
 ## Sources
 
 - [American Wood Council, DCA 6: Prescriptive Residential Wood Deck Construction Guide](https://awc.org/publications/dca/dca6/), American Wood Council. Prescriptive beam, joist and post tables for residential decks.
-- [International Code Council, 2021 International Residential Code, section R507 (exterior decks)](https://codes.iccsafe.org/content/IRC2021P1/chapter-5-floors), International Code Council. The R507.5 tables give the maximum deck beam spans; local adoption varies.
+- [2021 IRC §R507.5](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-5-floors). Beam span tables for residential decks. Check the locally adopted edition.

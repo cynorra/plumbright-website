@@ -27,7 +27,9 @@ Effective area = roll area × (width − lap) ÷ width.
 
 These are common sizes with a 4 in lap assumed for synthetic. Use the width, length and lap printed on your roll. Check the roof covering, slope, wind provisions and approved product instructions for both the course overlap and the end lap. The table models only the overlap between successive courses.
 
-## Worked example: 28 × 40 ft at 7/12
+## From a 1,120 sq ft footprint to sloped coverage
+
+A supplier can quote rolls against either figure. Ask which area went into the quote before adding a pitch factor. Applying 1.1577 a second time to 1,297 sq ft would add about 205 sq ft of roof that does not exist.
 
 The footprint is 1,120 sq ft. The 7/12 multiplier, 1.1577, gives 1,297 sq ft of roof. Dividing by the effective coverage and adding 10%:
 
@@ -120,5 +122,5 @@ An effective coverage of 950 square feet gives two rolls for 1,900 square feet e
 
 ## Sources
 
-- [International Code Council, 2021 International Residential Code, section R905 (requirements for roof coverings)](https://codes.iccsafe.org/content/IRC2021P1/chapter-9-roof-assemblies), International Code Council. R905.1.1 sets the underlayment lap and application rules; local adoption and amendments vary.
+- [2021 IRC §R905](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-9-roof-assemblies). Underlayment application and laps in R905.1.1.
 - [Owens Corning ProArmor product data](https://www.owenscorning.com/en-us/roofing/components/products/proarmor), coverage at the stated overlap.

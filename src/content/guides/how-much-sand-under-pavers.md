@@ -72,7 +72,9 @@ If the yard sells sand in half yards, small patios leave a lot over:
 
 The 16 × 20 patio has almost no margin, so one low area in the base will leave you short. The 12 × 16 patio orders far more than it needs; 32 bags may suit it better.
 
-## Worked example: 14 × 12 ft
+## Does a 14 × 12 ft patio need a full yard?
+
+For the bedding alone, 168 sq ft at one inch uses 14 cu ft. Half a cubic yard delivers 13.5 cu ft. If the supplier allows a mixed purchase, one 0.5 cu ft bag closes that exact gap before waste.
 
 - **Sand:** 14 cu ft, which is 0.52 yd³, about 0.7 tons or 28 bags of 0.5 cu ft.
 - **Base:** extended 6 in past every edge, 15 × 13 ft, 4 in deep with 15% extra: 2.77 yd³, about 4.15 tons.
@@ -114,4 +116,4 @@ Ask whether the minimum applies to the material alone or to the delivered total.
 ## Sources
 
 - [CMHA, Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/). Nominal loose bedding thickness before compaction.
-- [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.
+- [Grindstone Landscape Supply, stone and sand conversion factors](https://www.grindstonelandscapesupply.com/stone-sand/). Stone and sand sold by weight. Confirm the conversion for the bedding product.

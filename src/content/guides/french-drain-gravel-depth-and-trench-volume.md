@@ -75,7 +75,7 @@ Lay a 100 ft strip on paper using 50 ft rolls. With a specified 12 inch end over
 
 ## The slope adds gravel
 
-A drain needs a steady fall, commonly at least 1% (1 ft per 100 ft), and some suppliers suggest 2% for corrugated pipe, so the far end is deeper than the start. If you fill with stone up to the same distance below the surface, a 12 in wide trench takes this much extra on level ground, before waste:
+Washington State University Extension describes a 0.5% to 1% slope for its drainage trench. The table uses **1% on level ground**, a 12 in width and a constant soil cap. Check the outlet elevation and pipe requirements for your site. A 50 ft run with only 3 in of available fall has a 0.5% grade. That halves the extra stone in the 50 ft row to 6.25 cu ft.
 
 <div class="table-wrap"><table>
 <thead><tr><th>Run</th><th>Extra depth at the low end</th><th>Extra gravel</th></tr></thead>
@@ -88,7 +88,7 @@ A drain needs a steady fall, commonly at least 1% (1 ft per 100 ft), and some su
 
 The extra grows with the square of the length. Ground that already falls toward the outlet needs less, so check levels at both ends first.
 
-## Worked example: 50 ft drain
+## Separating the soil cap from a 50 ft stone order
 
 12 in wide, 24 in deep, with 20 in of #57 washed stone and a 4 in soil cap.
 
@@ -128,5 +128,5 @@ If a basin sits in the wider pocket, subtract only its submerged exterior volume
 
 ## Sources
 
-- [The Home Depot: how to install a French drain](https://www.homedepot.com/c/ah/how-to-install-a-french-drain/9ba683603be9fa5395fab9012cc2665), minimum slope of about 1%.
-- [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.
+- [Washington State University Extension, Improving Drainage](https://extension.wsu.edu/clark/naturalresources/smallacreageprogram/improving-drainage/). Drainage trench grade and outlet planning.
+- [Grindstone Landscape Supply, stone and sand conversion factors](https://www.grindstonelandscapesupply.com/stone-sand/). Washed gravel weights for the trench estimate.

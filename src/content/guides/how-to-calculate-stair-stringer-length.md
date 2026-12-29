@@ -114,7 +114,9 @@ The notches remove wood. The solid strip below them, the throat, carries the loa
 
 A 2×10 would keep only around 3 to 3 1/2 in with these steps, which is why stringers are cut from 2×12. Allowed span and minimum throat depend on code and species; for decks see the American Wood Council's DCA 6. Long flights may need support in the middle.
 
-## Example: a 40 in deck
+## Six rises but only five tread depths
+
+Sketch the upper landing as a horizontal line. Count how many new horizontal surfaces you pass before reaching it. Adding the landing again would lengthen this example by one 11 in tread before you even calculate the diagonal.
 
 A 40 in finished rise divided into six equal steps gives exactly **6⅔ in per riser**. Five 11 in treads give 55 in of horizontal run. The estimated board length is 77.18 in, which fits an 8 ft board before checking the connection details. The 55 in run is the dimension to compare with horizontal span limits.
 
@@ -173,5 +175,5 @@ Label mirrored pieces and note any difference between interior and outside membe
 
 ## Sources
 
-- [Knox County: residential stair requirements, IRC R311.7](https://www.KnoxCounty.org/codes/pdfs/construction_info/Stairs.pdf), Knox County Codes Administration. Riser, tread, headroom and handrail limits.
+- [2021 IRC §R311.7, stairways](https://codes-conv.iccsafe.org/content/IRC2021V3.0/chapter-3-building-planning). Riser height, tread depth and stair geometry. Local amendments can change the limits.
 - [AWC DCA 6: Prescriptive Residential Wood Deck Construction Guide (2015)](https://web-media.awc.org/wp-content/uploads/2022/02/17210514/AWC-DCA62015-DeckGuide-1804.pdf), American Wood Council. Stringer size, span, throat and spacing, figures 28 and 29.

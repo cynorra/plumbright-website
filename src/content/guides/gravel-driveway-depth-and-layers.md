@@ -24,7 +24,9 @@ updated: 2026-12-29
 <figcaption class="text-sm text-muted-foreground mt-2">A typical three-layer build. The crown sheds water to the sides.</figcaption>
 </figure>
 
-## How much stone
+## Three layers with two different allowances
+
+A delivery ticket can say “4 inches” three times and still represent three different orders. Keep a separate line for each grade. With the same footprint and depth, changing the allowance from 10% to 15% adds half a yard for every ten measured yards.
 
 Three 4 in layers, with 10% extra on the clean stone and 15% on the crusher run:
 
@@ -113,5 +115,5 @@ A 100 foot lane that is 10 feet wide covers 1,000 square feet. A parking turnout
 
 ## Sources
 
-- [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.
+- [Grindstone Landscape Supply, stone and sand conversion factors](https://www.grindstonelandscapesupply.com/stone-sand/). Separate factors for washed gravel and #57 limestone.
 - [Penn State Center for Dirt and Gravel Road Studies: crown and cross slope](https://cdgrsdev.vmhost.psu.edu/wp-content/uploads/2022/06/TB_Crown_and_Cross_Slope.pdf), Penn State. A 4 to 6% cross slope for unpaved road surfaces.

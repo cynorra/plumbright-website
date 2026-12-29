@@ -61,7 +61,9 @@ With 10% extra:
 
 Crusher run settles when compacted; if your supplier quotes loose volume, using 15% extra instead of 10% is safer.
 
-## Worked example: 12 × 20 ft patio
+## Stacking the layers under a 12 × 20 ft patio
+
+Read this section from the finished surface down. The three layers total 7½ in. On 240 sq ft, counting the 2½ in paver body as part of the aggregate order would add 50 cu ft of stone.
 
 2 1/2 in pavers, 4 in base, 1 in sand.
 
@@ -160,4 +162,4 @@ Suppose the plan for that same patio stops the base at one 16 ft wall and extend
 ## Sources
 
 - [CMHA, Construction of Interlocking Concrete Pavements](https://www.cmha.org/resource/pav-tec-002/). Base preparation, compaction and checks before screeding.
-- [Select Stone Group: how much does a yard of crushed stone weigh](https://selectsg.com/how-much-does-a-yard-of-crushed-stone-weigh/), Select Stone Group. Typical weight per cubic yard of crushed stone; your supplier's figure governs.
+- [Grindstone Landscape Supply, stone and sand conversion factors](https://www.grindstonelandscapesupply.com/stone-sand/). Aggregate weights for comparing a volume order with a tonnage quote.
