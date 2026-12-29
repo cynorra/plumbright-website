@@ -2,7 +2,7 @@
 title: "40 lb vs 60 lb vs 80 lb Concrete Bags: Yield and Cost"
 description: "How much concrete each bag size makes, how many bags fill a cubic yard, how to compare cost per cubic foot, and when 80 lb bags are worth the weight."
 published: 2026-10-26
-updated: 2026-12-28
+updated: 2026-12-29
 tool: concrete
 ---
 
@@ -106,19 +106,21 @@ For one post, three 60 lb bags are cheaper than three 80 lb ones because much of
 
 ## When a truck is cheaper
 
-Ready-mix is priced by the yard, usually with a short-load or delivery fee. The table below assumes ready-mix at $175 per cubic yard plus a $100 fee, against 80 lb bags at $326 per yard. The break-even is that fee divided by the difference between bag cost and truck price per yard:
+For this comparison the truck costs $175 per cubic yard plus a $100 fee and bills the exact volume. Each 80 lb bag costs $7.25 and yields 0.60 cu ft. Multiply the cubic yards by 45 and round up to whole bags before multiplying by the price.
 
 <div class="table-wrap">
 <table>
 <thead><tr><th>Job size</th><th>Bags</th><th>Ready-mix</th><th>Cheaper</th></tr></thead>
 <tbody>
-<tr><td>0.5 cu yd</td><td>$163</td><td>$187.50</td><td>Bags</td></tr><tr><td>0.66 cu yd</td><td>about $215</td><td>about $215</td><td>Break-even: 100 ÷ (326 − 175)</td></tr><tr><td>2 cu yd</td><td>$652</td><td>$450</td><td>Ready-mix</td></tr>
+<tr><td>0.50 cu yd</td><td>23 bags, $166.75</td><td>$187.50</td><td>Bags</td></tr>
+<tr><td>0.66 cu yd</td><td>30 bags, $217.50</td><td>$215.50</td><td>Ready-mix by $2</td></tr>
+<tr><td>2 cu yd</td><td>90 bags, $652.50</td><td>$450</td><td>Ready-mix</td></tr>
 </tbody>
 <caption>Example prices only; get local quotes.</caption>
 </table>
 </div>
 
-Money is not the whole story. A yard is 3,600 lb of dry mix to carry and mix by hand, and it has to be placed before it stiffens. A continuous truck pour also avoids cold joints.
+Ask the dispatcher for the smallest billable increment. If the same truck bills in quarter yards, the 0.66 yd³ job is billed at 0.75 yd³. That makes the delivered price $231.25 and the bags cheaper by $13.75. Compare that saving with the work of handling 30 bags weighing 2,400 lb in total.
 
 ## Lifting and mixing
 

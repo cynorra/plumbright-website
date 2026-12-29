@@ -2,7 +2,7 @@
 title: "Concrete Slab Thickness Guide: Patio, Driveway, Shed, Garage"
 description: "How thick to pour a concrete patio, driveway, shed pad or garage floor, what each extra inch costs in concrete, and what goes under the slab."
 published: 2026-10-14
-updated: 2026-12-23
+updated: 2026-12-29
 tool: concrete
 ---
 
@@ -121,7 +121,9 @@ A slab drawn as 4 in is rarely 4 in everywhere. This is the extra concrete if th
 </tbody>
 </table></div>
 
-One inch low is a quarter more concrete, well beyond a 10% allowance. Before ordering, stretch strings across the forms, measure down in a dozen places and use that average.
+One inch low across the entire footprint is a quarter more concrete, well beyond a 10% allowance. If the low spot is local, mark its boundary and calculate that volume separately. A simple average works only when each measurement represents the same area.
+
+Consider a 12 × 20 ft rectangle with a 4 × 6 ft corner averaging one inch deeper than planned. The extra volume is 24 ÷ 12 = **2 cu ft**. If you took six readings in that corner and six across the rest, the unweighted average would suggest half an inch extra everywhere, or 10 cu ft. That overstates the order by 8 cu ft. Record the area beside each group of readings and keep the allowance separate from the measured difference.
 
 ## What goes underneath
 

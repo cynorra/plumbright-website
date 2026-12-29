@@ -2,7 +2,7 @@
 title: "Bedding Sand for Pavers: How Much for a 1-Inch Layer?"
 description: "Pavers sit on a 1 inch layer of bedding sand over a compacted gravel base. How much sand and base to order for a patio, by size, in yards, tons and bags."
 published: 2026-10-30
-updated: 2026-12-28
+updated: 2026-12-29
 tool: gravel
 ---
 
@@ -108,6 +108,8 @@ A quote may combine bedding and joint material under a single heading. Ask the s
 For a patio measuring 18 by 14 feet with a 4 by 6 foot planting opening, the paved surface covers 228 square feet. A 1 inch bed takes 19 cubic feet. At half a cubic foot per bag that is 38 bags. If the yard sells bulk material in quarter yard increments, divide 19 by 27 and round up to the next quarter. You would buy 0.75 cubic yards, equivalent to 20.25 cubic feet.
 
 At $5 per bag the bagged order costs $190. At $60 per cubic yard plus an $85 delivery fee the bulk option costs $130 for the same design. Check whether the yard applies a minimum charge before treating the $60 difference as available savings.
+
+Ask whether the minimum applies to the material alone or to the delivered total. A two-yard material minimum makes this ticket $120 plus $85 delivery, or **$205**. The 38 bags then save $15. If the yard instead has a $120 minimum on the complete delivered ticket, the original $130 clears it. The same word on two quotes can reverse the choice.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "Wallpaper for Accent Walls: Strip Layout and Half-Drop Matching"
 description: "Compare a centered strip with a centered seam on a 12 ft wall, then plan alternating pattern starts for a half-drop wallpaper."
 published: 2026-11-15
-updated: 2026-12-28
+updated: 2026-12-29
 tool: wallpaper
 ---
 
@@ -159,6 +159,10 @@ A first strip that is not plumb makes every later strip lean, which shows at the
 ## Paired accent walls in the same pattern
 
 Two walls needing four strips each can share stock if the paper, batch and starting pattern position match. At three usable strips per roll, buying separately takes four rolls. Pooling eight strips takes three. Label the top of each cut and reserve the sequence for each wall before assuming a remaining strip can start the second run.
+
+For the half-drop example above, write **A B A B** on each wall sketch. Mark roll one **A B A**, roll two **B A B**, and roll three **A B**. The first strip of roll two finishes wall one. The next two start wall two. If you start every roll at A and cut three strips from each, you get six A strips and only three B strips. Even with nine pieces on the floor you are one B short.
+
+Check the second roll before cutting. Starting B half a repeat into an identical roll moves the third cut end from 336 to 346½ inches, still inside the 396 inches available.
 
 ## Sources
 

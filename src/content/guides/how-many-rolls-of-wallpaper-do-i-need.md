@@ -3,14 +3,14 @@ title: "How Many Rolls of Wallpaper Do I Need? Count Strips, Not Square Feet"
 description: "Count wallpaper the way installers do: strips around the room, and strips per roll from the wall height and pattern repeat. Charts by room and an example."
 published: 2026-11-13
 tool: wallpaper
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Count strips: width to cover ÷ paper width. Then count strips per roll: roll length ÷ strip length. Divide the first by the second and round up.** An area estimate can leave you a full strip short.
 
 ## The method
 
-1. Add the wall widths and take off about 3 ft per door. Leave windows in.
+1. Add the wall widths, including windows. Deduct a doorway only if the layout leaves enough matching paper above it. The charts below assume one 3 ft deduction.
 2. Strips = width in inches ÷ roll width, rounded up.
 3. Strip length = wall height + 4 in for trimming, rounded up to whole pattern repeats.
 4. Strips per roll = roll length ÷ strip length, rounded down.
@@ -19,6 +19,12 @@ updated: 2026-12-28
 ## Example: a 12 × 11 ft bedroom
 
 The perimeter is 46 ft, 43 without the door, 516 in. On 20.5 in paper that is 26 strips. With 8 ft walls and an 18 in repeat each strip is cut at 108 in, giving 3 per 33 ft roll, so **9 double rolls**. Dividing wall area by roll area would have said 7.
+
+### Can you cover the doorway without another roll?
+
+Count the full 552 in perimeter again, this time including the door. It takes 27 strips. Nine rolls yield exactly 27, so you can leave the door in the estimate without spending more.
+
+Now try a 13 × 11½ ft room with the same paper. Its 588 in perimeter takes 29 strips, or ten rolls. Deducting a 36 in door gives 552 in and drops the estimate to nine rolls. Before crossing off that tenth roll, draw the seams across the opening. A strip that covers a narrow section beside the frame may still need to run the full height. Check that the scraps reach across the header at the right point in the pattern.
 
 ## By room size
 

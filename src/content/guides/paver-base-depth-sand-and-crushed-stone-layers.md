@@ -2,7 +2,7 @@
 title: "Paver Base Depth: Excavation for Sand & Crushed Stone"
 description: "How deep to excavate for pavers: 4 to 6 inches of compacted crushed stone plus 1 inch of bedding sand, and the total dig depth for patios and walkways."
 published: 2026-11-02
-updated: 2026-12-28
+updated: 2026-12-29
 tool: gravel
 ---
 
@@ -154,6 +154,8 @@ Read the section drawing for the specified extension on each side. Consider a 10
 At a specified compacted thickness of 4 inches, the additional 27 square feet consumes 9 cubic feet of compacted aggregate. Multiplying perimeter by the extension alone would give 26 extra square feet and miss the four little corner squares.
 
 Measure each side individually where paving meets a building or existing curb. Apply the wider footprint only to layers that actually extend that far. The bedding and surface quantities can still follow the smaller outline.
+
+Suppose the plan for that same patio stops the base at one 16 ft wall and extends it 6 inches on the other three sides. The width becomes 10.5 ft and the length stays at 17 ft. That gives 178.5 sq ft, or 59.5 cu ft at 4 inches deep. The four-sided estimate was 62⅓ cu ft. Keep both figures in compacted units until the supplier gives you a conversion for the loose stone.
 
 ## Sources
 
