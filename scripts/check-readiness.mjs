@@ -67,6 +67,22 @@ try {
       await study.locator("select").last().selectOption(value);
       assert.ok((await study.innerText()).includes(changed),path);
     }
+    if(path==="/guides/drip-edge-calculator-how-many-pieces-for-roof/"){
+      const layout=page.locator("#edge-cuts");
+      await layout.scrollIntoViewIfNeeded();
+      await page.waitForSelector("astro-island:not([ssr]) #edge-cuts");
+      const stock=layout.locator("#edge-order strong");
+      for(const [inch,n] of [[460,16],[462,14],[480,14]]){
+        await layout.getByRole("button",{name:inch+" in eaves"}).click();
+        assert.equal(await stock.innerText(),n+" stock lengths before reserve");
+      }
+      await layout.getByRole("checkbox").check();
+      assert.match(await stock.innerText(),/^15 /);
+      await layout.getByRole("button",{name:"Enter my own measurements"}).click();
+      await layout.locator("#edge-rake").fill("0");
+      await layout.getByRole("alert").waitFor();
+      await layout.getByRole("button",{name:"Return to the 136 ft comparison"}).click();
+    }
     if(path==="/guides/sod-roll-vs-sod-square-coverage-calculator/"){
       const layout=page.locator("#sod-layout");
       await layout.scrollIntoViewIfNeeded();

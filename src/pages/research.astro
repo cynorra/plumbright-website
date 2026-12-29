@@ -2,11 +2,22 @@
 import PageLayout from "../layouts/PageLayout.astro";
 import { studies } from "../lib/gate-study.js";
 import { mulchStudy } from "../lib/mulch-study.js";
+import { equalEdges } from "../lib/calc/edge-cuts.js";
+const edges=equalEdges();
 import { readFileSync } from "node:fs";
 const rows = (name:string) => readFileSync("public/studies/"+name+".csv","utf8").trim().split("\n").slice(1).map(row=>row.split(",").map(Number));
 const tile = rows("tiles"), plank = rows("planks"), wall = rows("drywall");
 ---
 <PageLayout title="Material order research" description="Compare fence gate locations, tile cuts, plank directions and drywall orders. Download individual layouts and check the arithmetic." updated={new Date("2026-12-29")}>
+  <h2 id="edge-study">How many ways can 136 feet of drip edge fit?</h2>
+  <p>We tested 85 gable layouts with two equal eaves and four equal rakes. Each eave grows from 360 to 528 inches in two-inch steps. Each rake shrinks from 228 to 144 inches in one-inch steps. Every row in the data has 1,632 inches of edge.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Stock lengths before reserve</th><th>Same profile</th><th>Separate profiles</th></tr></thead>
+    <tbody>{[14,15,16].map(n=><tr><td>{n}</td><td>{edges.filter(e=>e.shared===n).length}</td><td>{edges.filter(e=>e.separate===n).length}</td></tr>)}</tbody>
+  </table></div>
+  <p>Sharing stock between eaves and rakes saved a length in {edges.filter(e=>e.separate > e.shared).length} layouts. The biggest change between adjacent layouts came from the rakes alone. Each of four 61 inch ends needed its own length. At 60 inches they fit in pairs, with no room left for trimming.</p>
+  <p>We use 120 inch stock and 3 inch overlaps. While a run exceeds 120 inches, subtract 117 inches and count one full length. Group the six remaining ends into the fewest lengths that hold them. The search checks combinations of ends, keeping the full lengths fixed. No cutting loss, reserve, corner folds or changes in joint placement are modeled.</p>
+  <p><a href="/guides/drip-edge-calculator-how-many-pieces-for-roof/#edge-cuts">Trace the cuts</a> · <a download href="/studies/drip-edge.csv">Download all 85 layouts</a></p>
   <h2 id="sod-cuts">Nine lawns with the same area</h2>
   <p>For a 480 ft² lawn, running 2 × 5 ft sod along the longest edge uses the fewest rolls in four of nine rectangles. The short direction wins in the other five. On the 5 × 96 ft strip the choice changes the order by ten rolls.</p>
   <p>We divided 480 by each half-foot dimension from 5 ft to the square root of 480, kept only half-foot results and tested both directions. Alternate rows start 2½ ft out of phase. The model shares crosscuts and discards trimmed width. These are geometric layouts, with no reserve for damage.</p>

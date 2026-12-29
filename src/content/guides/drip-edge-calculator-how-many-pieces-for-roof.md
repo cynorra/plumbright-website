@@ -2,11 +2,30 @@
 title: "Drip Edge Calculator: How Many 10 ft Pieces for Eaves and Rakes"
 description: "How many 10-foot drip edge pieces your roof needs: measure eaves and rakes, allow for the lap at each joint, add 10% waste and round up."
 published: 2026-11-07
-updated: 2026-12-28
+updated: 2026-12-29
 tool: roofing
 ---
 
-**Add all eaves and rakes, divide by 9.75 ft (a 10 ft piece less a 3 in lap), add 10% and round up.** A 40 × 25 ft gable roof at 6/12 needs 16 pieces.
+**A 40 × 25 ft gable at 6/12 gives a first estimate of 16 ten-foot pieces.** Whether that leaves you two spares or puts you two pieces short depends on where the cuts go. The six-run diagram above counts physical stock before reserve. The single-run calculator applies your allowance to one run at a time.
+
+## The two roofs that look identical on a receipt
+
+Both sketches below add up to 136 linear feet. A supplier working from total footage alone could put 16 lengths on either ticket: 136 ÷ 9.75 × 1.10, rounded up. Try the 480 and 432 inch eave settings in the [cut diagram](#edge-cuts). Each uses 120 inch stock with 3 inch overlaps.
+
+| Measured runs | Full lengths first | Ends still to cut | Stock used |
+| --- | --- | --- | --- |
+| Two 40 ft eaves, four 14 ft rakes | 12 | Two 12 in, four 51 in | 14 |
+| Two 36 ft eaves, four 16 ft rakes | 10 | Two 81 in, four 75 in | 16 |
+
+On the first roof, write **51 + 51 + 12** on each of two lengths. Each has 6 inches left. This works only if the same profile can serve both edges and those short ends are usable. If the profiles differ, cut the two 12 inch ends from a separate eave length. That brings the total to 15.
+
+On the second roof, even the two shortest ends add up to 150 inches. Every end needs a fresh length. The purchase still says 16, but all 16 are spoken for. The percentage added to a footage estimate has bought no spare pieces.
+
+### A one-inch change that affects four cuts
+
+Select 460 inch eaves. Each rake measures 178 inches and needs a 61 inch end after the first length. Two such ends miss fitting by 2 inches. Switch to 462 inch eaves. The rakes shrink to 177 inches and their ends land exactly at 60 inches. Four ends now fit on two lengths. Total footage has stayed fixed.
+
+This is also the most fragile saving in the comparison. Two 60 inch cuts leave nothing for a damaged tip, a cut that removes material or an extra fold. If the required cuts are even slightly longer than half the usable stock, count them separately. [See all 85 layouts](/research/#edge-study).
 
 ## Measuring
 
@@ -96,7 +115,7 @@ Steepening the roof from 4/12 to 12/12 adds 18 ft of edge and three pieces, all 
 </tbody>
 </table></div>
 
-Counting each run from a fresh piece gives 18, not 16, because offcuts are left over. You can reach 16 by cutting rake pieces from eave leftovers. If you do not want to plan cuts up on the roof, buy 18. Dormers and porch roofs add more short runs, so list each one.
+The 18 pieces here assume no reuse and no reserve. Rounding the 13.98 ft rakes up to 14 ft gives the first cut plan above. It uses 14 compatible lengths before reserve. Ordering 16 leaves two uncut. List dormers and porch roofs separately before treating either of those lengths as spare.
 
 ## Fitting order
 
