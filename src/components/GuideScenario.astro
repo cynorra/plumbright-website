@@ -1,11 +1,14 @@
 ---
 import { scenarios } from "../lib/calc/guide-scenarios.js";
 import CutPlan from "./CutPlan.astro";
+import { sketch, sectionHeadings } from "../lib/guide-sketch.js";
 
 const { slug } = Astro.props;
 const example = scenarios[slug as keyof typeof scenarios];
 const points = example?.values.map((x:number)=>[x,...example.calculate(x)]) ?? [];
 const initial = example?.values.indexOf(example.initial);
+const drawing = sketch(slug,...(points[initial] ?? []));
+const section = sectionHeadings[slug as keyof typeof sectionHeadings];
 const format = (v:number)=>v.toLocaleString("en-US",{maximumFractionDigits:4});
 ---
 {example && <template data-example={example.heading}>
@@ -39,9 +42,30 @@ const format = (v:number)=>v.toLocaleString("en-US",{maximumFractionDigits:4});
       })}
     </div>
     <CutPlan slug={slug} />
+    {drawing && <div data-diagram-slot></div>}
   </section>
 </template>}
+{drawing && <template data-diagram={slug} data-section={section}>
+  <figure class="not-prose my-5 border-t pt-4 text-sm" data-guide-sketch={slug}>
+    <strong class="block">{drawing.title}</strong>
+    <svg viewBox="0 0 300 106" class="mx-auto my-3 block w-full max-w-md rounded-lg" style="background:white;font:600 11px system-ui" role="img" aria-label={drawing.title}>
+      <g set:html={drawing.svg} />
+    </svg>
+    <figcaption class="leading-relaxed">{drawing.note}</figcaption>
+  </figure>
+</template>}
 <script>
+  import { sketch } from "../lib/guide-sketch.js";
+  for(const source of document.querySelectorAll<HTMLTemplateElement>("template[data-diagram]")){
+    const article=source.closest("article");
+    const figure=source.content.querySelector("figure")!;
+    if(source.dataset.section){
+      const heading=Array.from(article?.querySelectorAll("h2")??[]).find(h=>h.textContent?.trim()===source.dataset.section);
+      heading?.nextElementSibling?.after(figure);
+    }else{
+      article?.querySelector<HTMLTemplateElement>("template[data-example]")?.content.querySelector("[data-diagram-slot]")?.append(figure);
+    }
+  }
   for(const template of document.querySelectorAll<HTMLTemplateElement>("template[data-example]")){
     const article=template.closest("article");
     const heading=Array.from(article?.querySelectorAll("h2")??[]).find(h=>h.textContent?.trim()===template.dataset.example);
@@ -59,10 +83,18 @@ const format = (v:number)=>v.toLocaleString("en-US",{maximumFractionDigits:4});
     const lengths=box.querySelectorAll("[data-length]");
     const halves=box.querySelectorAll("[data-half]");
     const note=box.querySelector("[data-cut-note]");
+    const figure=box.querySelector<HTMLElement>("[data-guide-sketch]");
     function update(){
       const i=Math.round((input.valueAsNumber-Number(input.min))/Number(input.step));
       output.value=fmt.format(points[i][0]);
       const x=points[i][0];
+      if(figure){
+        const drawing=sketch(figure.dataset.guideSketch,x,points[i][1],points[i][2]);
+        if(drawing){
+          figure.querySelector("g")!.innerHTML=drawing.svg;
+          figure.querySelector("figcaption")!.textContent=drawing.note;
+        }
+      }
       if(note && strips.length){
         strips.forEach((strip,j)=>{
           const used=Math.min(19,Math.max(0,x-19*j));

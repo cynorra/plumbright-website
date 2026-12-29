@@ -3,6 +3,7 @@ import { readFileSync, existsSync, writeFileSync } from "node:fs";
 import { resolve, sep } from "node:path";
 import assert from "node:assert/strict";
 import { scenarios } from "../src/lib/calc/guide-scenarios.js";
+import { sketch } from "../src/lib/guide-sketch.js";
 let checkedPoints=0;
 
 const root = resolve("dist");
@@ -57,6 +58,22 @@ try {
     if(info.canonical!=="https://materialguides.com"+path || info.h1!==1 || info.publisher!=="ca-"+publisher || info.ad) issues.add(path+" head");
     for(const link of info.links) if(!existsSync(file(link))) issues.add(path+" -> "+link);
     const scenario=scenarios[path.split("/")[2]];
+    if(path.startsWith("/guides/") && path!=="/guides/"){
+      const drawing=page.locator("article [data-guide-sketch], article [data-wall-plan], article [data-pad-plan]");
+      await drawing.waitFor({state:"visible",timeout:6000});
+      const visual=await drawing.evaluate(el=>{
+        const group=el.querySelector("g");
+        if(!group)return null;
+        const {x,y,width,height}=group.getBBox();
+        return {slug:el.dataset.guideSketch,note:el.querySelector("figcaption").textContent,
+          clipped:x<-.5 || y<-.5 || x+width>300.5 || y+height>106.5 || !width};
+      });
+      if(visual){
+        assert.equal(visual.slug,path.split("/")[2]);
+        if(visual.clipped)issues.add(path+" diagram bounds");
+        if(!scenario)assert.equal(visual.note,sketch(visual.slug).note);
+      }
+    }
     if(scenario){
       const box=page.locator("article [data-scenario]");
       await box.waitFor({state:"attached",timeout:6000});
@@ -65,9 +82,12 @@ try {
         const read=()=>[el.querySelector("output"),...el.querySelectorAll("[data-answer]")].map(node=>node.textContent);
         const before=read();
         const values=[];
+        const figure=el.querySelector("[data-guide-sketch]");
+        const captions=[];
         for(let v=Number(input.min);v<=Number(input.max);v+=Number(input.step)){
           input.value=String(v);
           input.dispatchEvent(new Event("input",{bubbles:true}));
+          if(figure)captions.push(figure.querySelector("figcaption").textContent);
           if(slug==="carpet-padding-thickness-and-density-rebond-guide"){
             const strips=[...el.querySelectorAll("[data-used]")];
             const total=strips.reduce((sum,s)=>sum+parseFloat(s.style.width)*19/100,0);
@@ -83,9 +103,11 @@ try {
           values.push(read());
         }
         el.querySelector("button").click();
-        return {before,values,after:read()};
+        return {before,values,after:read(),captions};
       },path.split("/")[2]);
       assert.deepEqual(readings.before,readings.after,path+" reset");
+      const expectedNotes=scenario.values.map(x=>sketch(path.split("/")[2],x,...scenario.calculate(x))?.note).filter(Boolean);
+      assert.deepEqual(readings.captions,expectedNotes,path+" diagram labels");
       assert.deepEqual(readings.values,scenario.values.map(x=>[x,...scenario.calculate(x)].map(n=>
         (Object.is(n,-0) ? 0 : n).toLocaleString("en-US",{maximumFractionDigits:4}))),path+" scenario outputs");
       checkedPoints+=readings.values.length;
