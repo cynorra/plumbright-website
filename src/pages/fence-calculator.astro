@@ -15,14 +15,14 @@ const picket = fenceEstimate({ lengthFt: 60, heightFt: 4, gates: 1, gateWidthFt:
   tool="fence"
   title="Fence Calculator"
   description="Count posts, rails, pickets and bags of concrete for a wood privacy or picket fence, with gates, post spacing and post hole size."
-  lead={`Divide the fence length (minus gates) by the post spacing to get sections; posts = sections + 1, plus one per gate. A 100 ft privacy fence, 6 ft tall, with posts 8 ft apart and one 4 ft gate takes ${lead.posts} posts, ${lead.rails} rails, about ${fmt(lead.pickets, 0)} pickets and ${lead.bags80} bags of 80 lb concrete.`}
+  lead={`A 100 ft fence with a centered 4 ft gate span and 8 ft maximum bays takes ${lead.posts} posts. Move the gate one inch and it takes 15. Enter the first gate post position to count both runs separately.`}
   published={d.published}
   updated={d.updated}
   facts={[
     { label: "Common post spacing", value: "6 or 8 ft" },
     { label: "Rails, fences over 4 ft", value: "3 per section" },
     { label: "1×6 pickets per 8 ft section (no gap)", value: `${Math.ceil(96 / 5.5)}` },
-    { label: "100 ft privacy fence, 1 gate", value: `${lead.posts} posts` },
+    { label: "100 ft fence, centered 4 ft gate", value: `${lead.posts} posts` },
   ]}
   sources={[
     { label: "Alta 63024, example of a 5.5 in picket face", href: "https://www.homedepot.com/p/327411220" },
@@ -40,16 +40,16 @@ const picket = fenceEstimate({ lengthFt: 60, heightFt: 4, gates: 1, gateWidthFt:
   <h2>How the materials are counted</h2>
   <ul>
     <li><strong>Fence line</strong> = total length − gate openings</li>
-    <li><strong>Sections</strong> = fence line ÷ post spacing, rounded up</li>
+    <li><strong>Sections</strong> = each uninterrupted length divided by maximum spacing and rounded up separately. With no gate location, the calculator rounds the combined length once for a minimum.</li>
     <li><strong>Posts</strong> = sections + 1 + one per gate (each gate needs a post on both sides)</li>
     <li><strong>Rails</strong> = sections × 2 for fences up to 4 ft, × 3 for taller fences</li>
     <li><strong>Pickets</strong> = fence line (in) ÷ (picket width + gap), plus 5% for splits and bad boards</li>
     <li><strong>Concrete</strong>: each hole's volume minus the post and a 6 in gravel base, plus 10%, in 80 or 50 lb bags</li>
   </ul>
-  <p>The count is for one straight run. Each corner on a fence line is just another post, so if your run has corners that don't fall on a regular post position, add one post per corner.</p>
+  <p>Measure to post centers. A 48 in clear opening between two 3½ in posts gives a span of 51½ in. For multiple gates or corners, count bays along each straight piece separately and count shared posts once. See the <a href="/guides/fence-post-spacing/">one-inch gate shift</a> and <a href="/research/#gate-positions">gate position data</a>.</p>
 
   <h2>Materials by fence length</h2>
-  <p>6 ft privacy fence, 1×6 pickets with no gap, one 4 ft gate, 10 in holes 30 in deep:</p>
+  <p>Minimum counts with one 4 ft gate span at the end, 6 ft privacy fence, 1×6 pickets with no gap, 10 in holes 30 in deep:</p>
   <div class="table-wrap">
     <table>
       <thead><tr><th>Length</th><th>Posts, 8 ft spacing</th><th>Rails</th><th>Pickets</th><th>80 lb bags</th><th>Posts, 6 ft spacing</th></tr></thead>

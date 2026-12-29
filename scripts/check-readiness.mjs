@@ -103,6 +103,18 @@ try {
     if(/^\/[^/]+-calculator\/$/.test(path)){
       const input=page.locator('main input[inputmode=decimal]').first();
       await page.waitForSelector("main astro-island:not([ssr]) input[inputmode=decimal]");
+      if(path==="/fence-calculator/"){
+        const start=page.locator("#fc-start");
+        await start.fill("576");
+        assert.match(await page.locator("#gate-result").innerText(),/6 bays left .* 6 right/);
+        await start.fill("577");
+        await page.waitForURL(/start=577/);
+        await page.reload();
+        await page.locator("#gate-result").filter({hasText:"576 in and 672 in"}).waitFor();
+        await start.fill("1153");
+        await page.locator("main [role=alert]").first().waitFor();
+        await start.fill("");
+      }
       if(await page.locator("main [role=alert]").count()) issues.add(path+" default inputs");
       for(const bad of ["-1","0","","1,2","1e500","abc"]){
         await input.fill(bad);

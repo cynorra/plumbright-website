@@ -3,10 +3,31 @@ title: "Fence Post Spacing: 6 or 8 Feet Apart?"
 description: "Wood fence posts usually go 8 ft apart to match 8 ft rails; 6 ft is stiffer for heavy or windy fences. What each costs in posts, rails and concrete."
 published: 2026-11-17
 tool: fence
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Wood fences usually have posts 8 ft apart on centre, matching 8 ft rails. Go to 6 ft for heavy boards, tall or windy fences, soft ground or 6 ft panels.**
+
+## The inch that turns six bays into seven
+
+Stretch a tape along a 100 ft fence. Put the two gate post centers at 48 ft and 52 ft. You have six 8 ft bays on either side. Now move both marks one inch to the right. The picket order stays the same, but the left run is now 577 inches. Six rails laid end to end can span only 576 inches under this layout rule.
+
+The inch you gained on the right is stranded across the gate. You can spread the 577 inches over seven bays of about 82.43 inches each. The right side still needs six bays. Here is what changes on the order for a six-foot fence with three rails per bay.
+
+| First gate post | Left + right bays | Posts | Rails | 80 lb bags |
+| --- | --- | --- | --- | --- |
+| [48 ft exactly](/fence-calculator/?start=576) | 6 + 6 | 14 | 36 | 24 |
+| [48 ft 1 in](/fence-calculator/?start=577) | 7 + 6 | 15 | 39 | 26 |
+
+The bag comparison holds every hole identical to isolate the effect of position. It uses the calculator’s 10 in diameter, 30 in depth, 6 in gravel, 3½ in square post and 10% allowance. The 4 ft gate measurement runs from center to center. A gate sold for a 48 in **clear opening** between two 3½ in posts would put the centers 51½ in apart. Check the gate drawing before using the table.
+
+### Where can the gate move without changing the order?
+
+We checked every whole-inch start on three straight fences, including gates at either end. On the 100 ft line, only **13 out of 1,153** positions keep the order at 14 posts. They are the marks at 0, 8, 16 ft and so on through 96 ft. These are counts of tape marks, not estimates of where people install gates.
+
+Shorten the fence by a foot. Now the two runs share 12 inches of spare capacity. With six bays per side, the first gate post can land anywhere from **47 ft through 48 ft**. At 46 ft 11 in the right side needs a seventh bay. At 48 ft 1 in the left side does. If the path has to stay centered on a particular mark, check both sides of the opening before ordering rails.
+
+[Compare all three fence lengths and download the tape marks](/research/#gate-positions).
 
 ## What closer spacing costs
 
