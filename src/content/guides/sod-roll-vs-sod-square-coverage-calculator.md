@@ -2,11 +2,27 @@
 title: "How Many Sod Rolls or Pallets for 2,500 Sq Ft?"
 description: "How much sod to order: measure the lawn, add waste, then divide by the size of a roll, slab or pallet. Includes a worked 2,500 sq ft example."
 published: 2026-12-08
-updated: 2026-12-28
+updated: 2026-12-29
 tool: area
 ---
 
-**Sod needed = lawn area × (1 + waste), divided by the square feet in one roll, slab or pallet.** Use 5% waste for a plain rectangle and 10 to 15% for curves, beds and walkways. Pallet sizes and piece sizes differ from farm to farm, so ask your supplier for theirs before you order.
+**A 2,500 sq ft lawn takes 250 rolls of 10 sq ft before cuts.** At 50 rolls per pallet that is exactly five pallets. Whether the last piece fits depends on which edge you start from.
+
+## Where the sixth pallet comes from
+
+Picture a 25 × 100 ft lawn. Unroll a 2 × 5 ft piece along the 100 ft edge. After twelve rows you have covered 24 ft across. A strip just one foot wide still runs the entire 100 ft. If you trim every piece in that row to half width and discard the other half, you leave 100 sq ft on the ground as trimmings. That is ten rolls. The order becomes 260 rolls, or six pallets if the farm will only sell full ones.
+
+Turn the rows through 90 degrees. Now the two-foot width divides evenly into the 100 ft side. Each of the 50 rows consumes five rolls. Start alternate rows with half a roll and keep the other half for the far end of that same row. The cut plan takes exactly 250 rolls. A 50 × 50 ft square also takes 250 in either direction.
+
+The difference depends on what happens to the long, narrow cuts. If the installer can use both halves of a split roll, the ten-roll penalty can disappear. Ask where the second half will go before paying for a sixth pallet. These counts cover the modeled cuts only. Even one damaged roll would push the exact-fit order above five pallets unless the farm sells singles.
+
+## Why the shorter row sometimes wins
+
+We tried every 480 sq ft rectangle whose sides measure 5 to 100 ft in half-foot steps, counting rotations only once. There are nine. Five favor running along the short side and four favor the long side. Each has a 48-roll layout. The opposite layouts take 49 to 58 rolls.
+
+The 15 × 32 ft example shows why measuring only the final strip misses part of the loss. Run along 32 ft and the last row loses 32 sq ft to width trimming. The ends of the cut rolls account for another 8 sq ft. Together they cost four rolls. A 5% area allowance gives 51 rolls, one short of the 52 in that layout.
+
+In the [cut diagram](#sod-layout), choose the 15 × 32 ft preset and follow C1 in each plan. On the short run the two halves meet opposite ends of row two. On the long run a 4½ ft end piece leaves half a foot that cannot fill another required cut. The model ranks the cuts longest first and uses the first roll with enough length left. A different seam layout or a usable side strip can change the result.
 
 ## Measure the lawn
 
@@ -109,7 +125,7 @@ Plan the delivery for the day you will lay the sod, since it keeps best when it 
 
 ## Will the supplier split a pallet of sod rolls?
 
-Suppose the adjusted order is 2,625 square feet and each roll covers 10 square feet. You need 263 rolls. With 50 rolls on a pallet, five full pallets and thirteen loose rolls supply 2,630 square feet. Six full pallets supply 3,000 square feet.
+For a different order, allow 5% on the 2,500 sq ft rectangle. The adjusted target is 2,625 sq ft. At 10 sq ft per roll you need 263 rolls. Five full pallets and thirteen loose rolls supply 2,630 sq ft. Six full pallets supply 3,000 sq ft. Compare the allowance with the cut plan before adding anything else. If the allowance already covers trimming, counting the same trimmings twice inflates the order.
 
 If the yard offers a pallet for $180 and individual rolls at $5, the split order costs $965. Six pallets cost $1,080. Ask about handling fees and refundable pallet deposits before comparing the cash due on delivery.
 

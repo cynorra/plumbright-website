@@ -1,7 +1,7 @@
 import { ceilSafe } from "./util.js";
 
 export const tools = {
-  sod: ["Sod rolls and pallets", "Lawn (ft²)|Waste (%)|Area per roll (ft²)|Rolls per pallet", [1000,5,10,45], "Divide adjusted area by roll coverage. Round up rolls before counting full pallets."],
+  sod: ["Sod rolls and pallets", "Lawn (ft²)|Waste (%)|Area per roll (ft²)|Rolls per pallet", [2500,10,10,50], "Divide adjusted area by roll coverage. Round up rolls before counting full pallets. The separate layout comparison below uses fixed 2 × 5 ft rolls."],
   "drip-edge": ["Drip edge per run", "One run (ft)|Waste (%)|Piece (ft)|Lap (in)", [32,10,10,2], "Allow one fewer lap than pieces. Calculate separate runs individually, then add their counts. No offcut reuse."],
   "deck-mud": ["Deck mud volume", "Area (ft²)|Mean depth (in)|Bag yield (ft³)|Waste (%)", [20,1.5,0.5,10], "Multiply area by average depth divided by 12. Add waste and divide by mixed yield. Estimate each layer separately."],
   "how-many-retaining": ["Straight wall blocks", "Length (ft)|Height (ft)|Face width (in)|Course height (in)", [20,2,16,6], "Round up units in each course and round up courses, then multiply. Include buried height. Excludes caps, corners and structural design."],

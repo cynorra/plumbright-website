@@ -67,6 +67,19 @@ try {
       await study.locator("select").last().selectOption(value);
       assert.ok((await study.innerText()).includes(changed),path);
     }
+    if(path==="/guides/sod-roll-vs-sod-square-coverage-calculator/"){
+      const layout=page.locator("#sod-layout");
+      await layout.scrollIntoViewIfNeeded();
+      await page.waitForSelector("astro-island:not([ssr]) #sod-layout");
+      assert.match(await layout.innerText(),/32 ft runs · 52 rolls/);
+      await layout.locator("select").first().selectOption("2");
+      assert.match(await layout.innerText(),/Row 4, start/);
+      await layout.getByRole("button",{name:"25 × 100 ft"}).click();
+      assert.match(await layout.innerText(),/100 ft runs · 260 rolls/);
+      await layout.locator("#sod-side-0").fill("25.2");
+      await layout.getByRole("alert").waitFor();
+      await layout.getByRole("button",{name:"15 × 32 ft"}).click();
+    }
     if(path==="/project-planner/"){
       await page.waitForSelector("main astro-island:not([ssr]) form");
       await page.getByPlaceholder("Floor tile, box").fill("Tiles");

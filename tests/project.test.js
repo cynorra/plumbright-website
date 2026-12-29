@@ -35,8 +35,11 @@ test("malformed measurements cannot silently become valid dimensions",()=>{
   assert.equal(roomPerimeter(10.5,12),45);
   assert.throws(()=>wallpaperEstimate({wallWidthFt:20,heightFt:8,rollWidthIn:20,rollLengthFt:30,doors:0.5}),/whole/);
 });
+test("sod with 45 rolls per pallet",()=>{
+  assert.deepEqual(estimate("sod",[1000,5,10,45]).map(([,v])=>v),[105,3]);
+});
 const expected = {
-  sod:[105,3],"drip-edge":[4],"deck-mud":[2.75,6],"how-many-retaining":[15,4,60],
+  sod:[275,6],"drip-edge":[4],"deck-mud":[2.75,6],"how-many-retaining":[15,4,60],
   "drywall-joint":[6.96,2],"primer-and":[2,3],packages:[11,275,7,280],cuts:[60,0,72,20]
 };
 for (const [key,[,,values]] of Object.entries(tools)) test(key,()=>{
