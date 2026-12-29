@@ -30,6 +30,11 @@ export const GET: APIRoute = async () => {
 ${TOOLS.map((t) => `- [${t.name}](${u(t.href)}): ${t.blurb}`).join("\n")}
 - [All calculators](${u("/calculators/")})
 
+## Project planning
+
+- [Project material planner](${u("/project-planner/")}): Compare package sizes, total material costs and export a shopping list.
+- [Room simulations](${u("/research/")}): Compare tile and plank waste allowances across room sizes and download the CSV results.
+
 ## Guides
 
 ${guides.map((g) => `- [${g.data.title}](${u(`/guides/${g.id}/`)}): ${g.data.description}`).join("\n")}

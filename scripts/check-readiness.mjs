@@ -22,7 +22,8 @@ if(!live) await new Promise(done=>server.listen(0,"127.0.0.1",done));
 const origin = live ? "https://materialguides.com" : "http://127.0.0.1:"+server.address().port;
 const browser = await chromium.launch({channel:process.env.BROWSER_CHANNEL || "chrome",args:live?[]:["--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1"]});
 try {
-  const page = await browser.newPage({viewport:{width:375,height:810}});
+  const context = await browser.newContext({viewport:{width:375,height:810}});
+  const page = await context.newPage();
   if(live) await page.route("**/*",route=>{
     const url=new URL(route.request().url());
     if(url.origin===origin && route.request().method()==="GET") return route.continue();
@@ -62,6 +63,10 @@ try {
       await page.getByText("Materials total $36.30").waitFor();
       await page.reload();
       await page.getByText("Materials total $36.30").waitFor();
+      const second = await page.context().newPage();
+      await second.goto(page.url());
+      await second.getByText("Materials total $36.30").waitFor();
+      await second.getByPlaceholder("Floor tile, box").fill("Pending item");
       const pending=page.waitForEvent("download");
       await page.getByRole("button",{name:"Download CSV"}).click();
       const csv=readFileSync(await (await pending).path(),"utf8");
@@ -71,6 +76,9 @@ try {
       assert.ok((await page.pdf()).length>1000);
       await page.emulateMedia({media:"screen"});
       await page.getByRole("button",{name:"Remove",exact:true}).click();
+      await second.getByText("Materials total $0.00").waitFor();
+      assert.equal(await second.getByPlaceholder("Floor tile, box").inputValue(),"Pending item");
+      await second.close();
       await page.getByPlaceholder("Floor tile, box").fill("Gravel");
       await page.getByLabel("Quantity",{exact:true}).fill("1.005");
       await page.getByLabel("Price per unit ($)").fill("1.00");

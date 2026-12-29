@@ -15,12 +15,19 @@ export default function Planner(){
     const params = new URLSearchParams(location.search);
     setName((params.get("item") || "").slice(0,100));
     setQty(params.get("amount") || "");
-    try {
-      const data = JSON.parse(localStorage.getItem(key) || "[]");
-      if (!Array.isArray(data) || !data.every(r=>typeof r?.name==="string" && Number.isSafeInteger(cost(r))) ||
-          !Number.isSafeInteger(data.reduce((sum,r)=>sum+cost(r),0))) throw Error();
-      setItems(data);
-    } catch { warn("Cannot read this browser's saved list."); }
+    function refresh(event?: StorageEvent) {
+      if (event && event.key !== null && event.key !== key) return;
+      try {
+        if (event && event.storageArea !== localStorage) return;
+        const data = JSON.parse(localStorage.getItem(key) || "[]");
+        if (!Array.isArray(data) || !data.every(r=>typeof r?.name==="string" && Number.isSafeInteger(cost(r))) ||
+            !Number.isSafeInteger(data.reduce((sum,r)=>sum+cost(r),0))) throw Error();
+        setItems(data);
+      } catch { warn("Cannot read this browser's saved list."); }
+    }
+    window.addEventListener("storage", refresh);
+    refresh();
+    return () => window.removeEventListener("storage", refresh);
   },[]);
   function save(next:Item[]){
     setItems(next);
