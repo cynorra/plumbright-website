@@ -22,6 +22,8 @@ Draw three 4 ft wide lanes, each 12 ft long. Each lane takes one full 8 ft sheet
 
 For four 12 ft walls at 8 ft high, imagine two horizontal courses of 4 × 8 panels per wall. Each course needs one full panel and a 4 ft end. Eight full panels plus four divided into halves give 12 wall panels. Set aside the eight halves in pairs before the first cut. If a damaged edge makes two of the half pieces unusable, one extra sheet supplies both replacements. This is a cutting inventory for exact dimensions, before openings and support checks.
 
+Set the slider to **three** and follow sheet 14. Half 14a goes to wall B and 14b is still on the stack. If the next damaged piece is 10b, pencil “B lower left” on 14b. The fourth loss changes the cutting list without changing the receipt. The fifth loss is the one that opens sheet 15.
+
 ## Other heights and sheet lengths
 
 <div class="table-wrap">

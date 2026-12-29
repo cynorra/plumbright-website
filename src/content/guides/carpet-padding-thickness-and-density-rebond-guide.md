@@ -83,6 +83,10 @@ A 1/2 in, 6 lb pad and a 3/8 in, 8 lb pad both weigh 2.25 lb per square yard, ye
 
 Sketch a 12 × 13 ft bedroom and a 3 ft wide hall. A 6 × 45 ft pad roll supplies two 13 ft bedroom lengths. The remaining 19 ft splits lengthwise into two hall strips, each 3 ft wide. A 30 ft hall can use both with one join, leaving 8 linear feet of narrow stock. If the job calls for an uninterrupted hall piece, the same roll stops working at 19 ft. Ask about seam placement before pricing the remnant.
 
+Try **39 ft** on the slider. The roll is short by only 1 ft of hallway, but buying a 1 ft patch would put two joins in the hall. If only one join is allowed, keep the first 19 ft strip and price a continuous 20 ft piece for the other side. The unused 19 ft strip goes back on the inventory. This sketch assumes exact widths and no trimming allowance.
+
+There is a second way to cut the original 30 ft hall. Two 15 ft runs put the join in the middle and leave a single **6 × 4 ft** rectangle if you crosscut the roll at 15 ft before splitting it. The 19 + 11 plan leaves **3 × 8 ft**. Both save 24 sq ft. Only the first remnant covers a 4 × 4 ft closet in one piece.
+
 ## Laying it
 
 Pad covers the floor inside the tack strips, with seams butted and taped rather than overlapped. Fix squeaks and moisture problems in the subfloor first. For the carpet itself, which is bought by roll width, use the [carpet calculator](/carpet-calculator/).

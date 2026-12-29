@@ -60,7 +60,7 @@ try {
     if(scenario){
       const box=page.locator("article [data-scenario]");
       await box.waitFor({state:"attached",timeout:6000});
-      const readings=await box.evaluate(el=>{
+      const readings=await box.evaluate((el,slug)=>{
         const input=el.querySelector("input");
         const read=()=>[el.querySelector("output"),...el.querySelectorAll("[data-answer]")].map(node=>node.textContent);
         const before=read();
@@ -68,11 +68,23 @@ try {
         for(let v=Number(input.min);v<=Number(input.max);v+=Number(input.step)){
           input.value=String(v);
           input.dispatchEvent(new Event("input",{bubbles:true}));
+          if(slug==="carpet-padding-thickness-and-density-rebond-guide"){
+            const strips=[...el.querySelectorAll("[data-used]")];
+            const total=strips.reduce((sum,s)=>sum+parseFloat(s.style.width)*19/100,0);
+            if(strips.length!==2 || !Number.isFinite(total) || Math.abs(total-Math.min(v,38))>.001)
+              throw Error("Pad cut length at "+v);
+          }
+          if(slug==="how-many-sheets-of-drywall-for-a-12x12-room"){
+            const labels=[...el.querySelectorAll("[data-half]")].map(h=>h.textContent);
+            if(new Set(labels).size!==8 || labels.filter(l=>parseInt(l)>=13).length!==v ||
+              Math.max(...labels.map(l=>parseInt(l)))!==12+Math.ceil(v/2))
+              throw Error("Half-sheet inventory at "+v);
+          }
           values.push(read());
         }
         el.querySelector("button").click();
         return {before,values,after:read()};
-      });
+      },path.split("/")[2]);
       assert.deepEqual(readings.before,readings.after,path+" reset");
       assert.deepEqual(readings.values,scenario.values.map(x=>[x,...scenario.calculate(x)].map(n=>
         (Object.is(n,-0) ? 0 : n).toLocaleString("en-US",{maximumFractionDigits:4}))),path+" scenario outputs");

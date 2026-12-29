@@ -1,5 +1,6 @@
 ---
 import { scenarios } from "../lib/calc/guide-scenarios.js";
+import CutPlan from "./CutPlan.astro";
 
 const { slug } = Astro.props;
 const example = scenarios[slug as keyof typeof scenarios];
@@ -37,6 +38,7 @@ const format = (v:number)=>v.toLocaleString("en-US",{maximumFractionDigits:4});
         </div>;
       })}
     </div>
+    <CutPlan slug={slug} />
   </section>
 </template>}
 <script>
@@ -53,9 +55,35 @@ const format = (v:number)=>v.toLocaleString("en-US",{maximumFractionDigits:4});
     const lines=box.querySelectorAll("polyline");
     const dots=box.querySelectorAll("circle");
     const fmt=new Intl.NumberFormat("en-US",{maximumFractionDigits:4});
+    const strips=box.querySelectorAll<HTMLElement>("[data-used]");
+    const lengths=box.querySelectorAll("[data-length]");
+    const halves=box.querySelectorAll("[data-half]");
+    const note=box.querySelector("[data-cut-note]");
     function update(){
       const i=Math.round((input.valueAsNumber-Number(input.min))/Number(input.step));
       output.value=fmt.format(points[i][0]);
+      const x=points[i][0];
+      if(note && strips.length){
+        strips.forEach((strip,j)=>{
+          const used=Math.min(19,Math.max(0,x-19*j));
+          strip.style.width=100*used/19+"%";
+          lengths[j].textContent=used+" ft";
+        });
+        note.textContent=x>38
+          ? "Short by "+(x-38)+" ft. For a single join, keep C and source a continuous "+(x-19)+" ft piece instead of D."
+          : x<=19 ? "No join. C leaves "+(19-x)+" ft and D stays intact."
+          : "Join C to D at 19 ft. D leaves "+(38-x)+" ft. Confirm that join location before cutting.";
+      }
+      if(note && halves.length){
+        const label=(start:number,j:number)=>(start+Math.floor(j/2))+(j%2?"b":"a");
+        halves.forEach((half,j)=>{
+          half.toggleAttribute("data-replaced",j<x);
+          half.textContent=label(j<x?13:9,j);
+        });
+        note.textContent=x===0?"All eight halves fit. No spare half remains.":
+          "Replacement pieces (amber): "+Array.from({length:x},(_,j)=>label(13,j)).join(", ")+". "+
+          (x%2?"Keep "+label(13,x)+" as a spare 4 × 4 ft piece.":"Both halves of each new sheet are used.");
+      }
       answers.forEach((node,k)=>{
         node.textContent=fmt.format(points[i][k+1]);
         const point=lines[k].points.getItem(i);

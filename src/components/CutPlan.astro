@@ -1,0 +1,52 @@
+---
+const {slug} = Astro.props;
+---
+{slug==="carpet-padding-thickness-and-density-rebond-guide" && (
+  <figure class="cut-plan" data-pad-plan>
+    <figcaption>Cut map · 6 × 45 ft pad roll</figcaption>
+    <div class="roll">
+      <span>Room A<br/>13 ft</span><span>Room B<br/>13 ft</span>
+      <span class="tail">19 ft left</span>
+    </div>
+    <p>Split the last 19 ft down the middle. Each row below is 3 ft wide. Hatching marks unused stock.</p>
+    {["C","D"].map(letter=><div class="strip">
+      <strong>{letter}</strong><div class="track"><div data-used></div></div><span data-length></span>
+    </div>)}
+    <p data-cut-note aria-live="polite"></p>
+  </figure>
+)}
+{slug==="how-many-sheets-of-drywall-for-a-12x12-room" && (
+  <figure class="cut-plan" data-wall-plan>
+    <figcaption>Four 12 × 8 ft walls · panel inventory</figcaption>
+    <p>Sheets 1–8 stay whole. Split sheets 9–12 across the middle. For this example, damage starts at 9a and proceeds in label order.</p>
+    <div class="walls">
+      {["A","B","C","D"].map((letter,i)=><div>
+        <strong>Wall {letter}</strong>
+        <div class="wall">
+          <span>{2*i+1}</span><span data-half>{9+i}a</span>
+          <span data-half>{9+i}b</span><span>{2*i+2}</span>
+        </div>
+      </div>)}
+    </div>
+    <p data-cut-note aria-live="polite"></p>
+  </figure>
+)}
+<style>
+  .cut-plan {margin:1rem 0 0;border-top:1px solid var(--border);padding-top:1rem;font-size:.875rem;break-inside:avoid}
+  figcaption {font-weight:700}
+  p {margin:.6rem 0;line-height:1.5}
+  .roll,.wall,.strip,.walls {display:grid;gap:2px}
+  .roll {grid-template-columns:13fr 13fr 19fr;margin-top:.75rem;padding:0;min-height:3.5rem}
+  .wall,.roll,.track {background:#31465a;border:2px solid #31465a}
+  .roll span,.wall span {display:grid;place-items:center;text-align:center;background:#e3edf5;color:#172f40;font-size:.8rem;font-weight:600}
+  .roll .tail,.wall [data-half],[data-used] {background:#10695e;color:white}
+  .walls {grid-template-columns:1fr 1fr;gap:.7rem;max-width:32rem}
+  .wall {grid-template-columns:repeat(3,1fr);aspect-ratio:1.5}
+  .wall span:first-child,.wall span:last-child {grid-column:span 2}
+  .wall [data-replaced] {background:#ffdb9c;color:#442900}
+  .strip {grid-template-columns:1.5rem minmax(0,1fr) 4rem;align-items:center;margin:.25rem 0;text-align:right}
+  .strip strong {text-align:left}
+  .track {background:repeating-linear-gradient(135deg,#fff 0 5px,#cbd5df 5px 7px);height:2rem}
+  [data-used] {height:100%}
+  [data-cut-note] {font-weight:600}
+</style>
