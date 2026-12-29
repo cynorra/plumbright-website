@@ -6,16 +6,36 @@ updated: 2026-12-29
 tool: wallpaper
 ---
 
-**For an accent wall, count strips, not square feet: wall width ÷ paper width, rounded up. Then see how many full strips one roll gives once the pattern repeat and trim are included, and divide.** These examples use 6 in of total trim. Enter 6 in the calculator to match them. Allow separately for positioning the first motif.
+**A 12 ft accent wall takes eight strips of 20½ in paper.** For half-drop patterns, the order in which you cut those strips can change the number of rolls you open. The examples below use 6 inches of total trim per strip.
 
-## The method
+## Why strip 3 can sit beside strip 1 on the roll
+
+Take a wall 112 inches tall, a 26 inch half-drop repeat and a 396 inch roll. Each strip needs 118 inches including trim. Lay out the tops of strips 1, 3, 5 and 7 at the A mark. Strips 2, 4, 6 and 8 start at B, shifted 13 inches. Assume the first A cut sits right at the start of every roll.
+
+The first strip ends at 118 inches. The B mark at 117 inches is **one inch inside the piece you just cut**. The next B is at 143. An A mark comes sooner, at 130. By taking strip 3 next you leave 12 inches between cuts instead of 25. Repeat the saving once and a third strip fits.
+
+| Roll | Wall positions | Start marks (in) | Last cut ends (in) |
+| --- | --- | --- | --- |
+| 1 | 1, 3, 5 | 0, 130, 260 | 378 |
+| 2 | 2, 4, 6 | 13, 143, 273 | 391 |
+| 3 | 7, 8 | 0, 143 | 261 |
+
+Cutting 1, 2, 3 in order would put the third end at 404 inches. That forces two strips per roll and four rolls for the wall. Label the backs with the wall numbers before stacking. The pieces still go up in numerical order.
+
+### The five inches that decide whether to open roll four
+
+Use the [cut planner](#half-drop-plan) to move the first usable A cut from 5 to 6 inches. At 5, roll two ends exactly at 396. At 6, it needs 397. Only three A pieces can still fit together. Two rolls of three A pieces would leave too few B pieces for the wall, so rearranging the labels cannot rescue this order.
+
+At 13 inches the count drops again. Now the paper starts on B, so B pieces can take the earlier marks. Check the actual first usable mark on each roll. Matching batch numbers alone do not tell you where a roll was cut.
+
+## Quick estimate for a straight match
 
 1. **Strips needed** = wall width ÷ paper width, rounded up.
 2. **Cut length** = wall height + 6 in of trim, rounded up to the next multiple of the pattern repeat. For a free match, skip the rounding.
 3. **Strips per roll** = roll length ÷ cut length, rounded down.
 4. **Rolls** = strips needed ÷ strips per roll, rounded up.
 
-Example: a wall 12 ft wide and 8 ft high, paper 20.5 in wide on a 33 ft (396 in) roll, 21 in repeat. Strips: 144 ÷ 20.5 = 7.02, so 8. Cut length: 96 + 6 = 102, rounded to 105 in. Strips per roll: 396 ÷ 105 = 3. Rolls: 8 ÷ 3, so **3 rolls**, with one spare strip.
+For an 8 ft ceiling, allow 102 inches including trim. A 21 inch repeat brings that to 105. Each 396 inch roll yields three drops. To cover our 12 ft wall, buy **three rolls**. The ninth drop is available for repairs if the layout uses eight.
 
 ## Check the roll length first
 
@@ -138,9 +158,9 @@ Prepare a smooth, primed wall, mark a plumb line, and dry-match the first few st
 
 ## Match type changes the cut length
 
-The label shows how the pattern lines up. With a **free match**, strips need no alignment. With a **straight match**, the same point of the design sits at the same height on every strip, which is what the method above assumes. With a **drop match**, every second strip is shifted, usually by half the repeat. Label successive strips A, B, A, B to keep track of the alternating starts.
+Check the label for **free match** (no alignment), **straight match** (motifs line up horizontally) or **offset match**. The planner handles an offset of exactly half the vertical repeat. Other offsets need their own sequence.
 
-For a 96 in wall, 6 in of trim and a 21 in repeat, allow 105 in for each strip plus 10½ in between successive starts to shift the design. If the first motif is at the beginning of the roll, mark this sequence:
+For comparison, keep the 8 ft ceiling and 21 inch repeat but switch to half-drop. Here is a conservative cutting schedule with 105 inch pieces and 10½ inches discarded between them.
 
 <div class="table-wrap"><table>
 <thead><tr><th>Strip</th><th>Start on roll</th><th>End on roll</th><th>Pattern at top</th></tr></thead>
@@ -150,7 +170,7 @@ For a 96 in wall, 6 in of trim and a 21 in repeat, allow 105 in for each strip p
 <tr><td>3</td><td>231 in</td><td>336 in</td><td>A</td></tr>
 </tbody></table></div>
 
-The third strip ends at 336 in. The calculator budgets 346½ in for three strips because it reserves a half-repeat after every strip, including the last. Here both methods fit three strips on 396 in. Check where the B motif starts on the next roll before cutting strip four.
+Why does the [room calculator](/wallpaper-calculator/) budget 346½ inches? It reserves another half-repeat after the last cut. The schedule stops at 336. Keeping the same starts but cutting only the required 102 inches moves the final end back to 333.
 
 ## What usually goes wrong
 
@@ -158,11 +178,9 @@ A first strip that is not plumb makes every later strip lean, which shows at the
 
 ## Paired accent walls in the same pattern
 
-Two walls needing four strips each can share stock if the paper, batch and starting pattern position match. At three usable strips per roll, buying separately takes four rolls. Pooling eight strips takes three. Label the top of each cut and reserve the sequence for each wall before assuming a remaining strip can start the second run.
+Suppose a bedroom alcove and a hallway recess each need **A B A B** from the 21 inch design. Cutting three identical A B A sets gives nine pieces, yet only three B tops. You need four.
 
-For the half-drop example above, write **A B A B** on each wall sketch. Mark roll one **A B A**, roll two **B A B**, and roll three **A B**. The first strip of roll two finishes wall one. The next two start wall two. If you start every roll at A and cut three strips from each, you get six A strips and only three B strips. Even with nine pieces on the floor you are one B short.
-
-Check the second roll before cutting. Starting B half a repeat into an identical roll moves the third cut end from 336 to 346½ inches, still inside the 396 inches available.
+Instead, pencil the destinations on the backing. Cut **A B A** for the bedroom, then **B A B** across the room change, then **A B** for the hallway. The middle roll starts 10½ inches later and finishes at 346½ inches. Confirm that both ceilings use the same motif height before sharing stock.
 
 ## Sources
 

@@ -3,6 +3,7 @@ import Estimate from "../../components/Estimate";
 import RoomStudy from "../../components/RoomStudy.astro";
 import SodLayout from "../../components/SodLayout";
 import EdgeCuts from "../../components/EdgeCuts";
+import HalfDrop from "../../components/HalfDrop";
 import { tools as estimateTools } from "../../lib/calc/project.js";
 import Base from "../../layouts/Base.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
@@ -88,6 +89,7 @@ const fmtDate = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", mo
       </figure>
 
       {mini==="drip-edge" && <EdgeCuts client:visible />}
+      {guide.id==="wallpaper-accent-wall-pattern-drop-waste-guide" && <HalfDrop client:visible />}
       {mini && <Estimate kind={mini} client:visible />}
       {guide.id==="sod-roll-vs-sod-square-coverage-calculator" && <SodLayout client:visible />}
       {guide.id==="tile-waste-factor-by-layout" && <RoomStudy study="tiles" />}

@@ -3,12 +3,28 @@ import PageLayout from "../layouts/PageLayout.astro";
 import { studies } from "../lib/gate-study.js";
 import { mulchStudy } from "../lib/mulch-study.js";
 import { equalEdges } from "../lib/calc/edge-cuts.js";
+import { halfDropPlan } from "../lib/calc/half-drop.js";
+const marks=Array.from({length:26},(_,offset)=>halfDropPlan({offset}));
 const edges=equalEdges();
 import { readFileSync } from "node:fs";
 const rows = (name:string) => readFileSync("public/studies/"+name+".csv","utf8").trim().split("\n").slice(1).map(row=>row.split(",").map(Number));
 const tile = rows("tiles"), plank = rows("planks"), wall = rows("drywall");
 ---
 <PageLayout title="Material order research" description="Compare fence gate locations, tile cuts, plank directions and drywall orders. Download individual layouts and check the arithmetic." updated={new Date("2026-12-29")}>
+  <h2 id="wallpaper-starts">Where does the first wallpaper cut fall?</h2>
+  <p>We shifted the first A mark through a 26 inch repeat one inch at a time. All rolls share that start. Every wall needs four A and four B strips, each 118 inches long. A and B marks are 13 inches apart. The stock length is 396 inches.</p>
+  <figure class="my-5 rounded-xl border p-3">
+    <figcaption class="font-semibold">Rolls needed after reordering cuts</figcaption>
+    <p class="text-sm">Each box shows the first A mark in inches above the number of rolls needed.</p>
+    <div class="grid gap-1" style="grid-template-columns: repeat(13,minmax(0,1fr))">
+      {marks.map((m,i)=><div class="text-center" data-offset={i}>
+        <div class="text-xs">{i}</div>
+        <strong class:list={["block rounded text-white",m.freeOrder.length===3?"bg-teal-800":"bg-indigo-700"]}>{m.freeOrder.length}</strong>
+      </div>)}
+    </div>
+  </figure>
+  <p>Cutting in wall order took four rolls at every mark. Grouping cuts reduced the order to three at {marks.filter(m=>m.freeOrder.length===3).length} of the 26 marks. The second group starts at 13 inches because A and B trade places. These are equally spaced test points, not observed frequencies.</p>
+  <p>For each possible sequence on one roll we took the earliest usable start for every strip. We then combined rolls to meet the exact A and B counts, once in hanging order and once with any cut order allowed. No allowance was made for damaged paper or spares. <a href="/guides/wallpaper-accent-wall-pattern-drop-waste-guide/#half-drop-plan">See the numbered cuts and try another repeat</a>.</p>
   <h2 id="edge-study">How many ways can 136 feet of drip edge fit?</h2>
   <p>We tested 85 gable layouts with two equal eaves and four equal rakes. Each eave grows from 360 to 528 inches in two-inch steps. Each rake shrinks from 228 to 144 inches in one-inch steps. Every row in the data has 1,632 inches of edge.</p>
   <div class="table-wrap"><table>

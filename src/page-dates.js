@@ -20,7 +20,7 @@ export const PAGE_DATES = {
   "/mulch-calculator/": { published: "2026-10-14", updated: "2026-12-29" },
   "/fence-calculator/": { published: "2026-10-14", updated: "2026-12-29" },
   "/brick-calculator/": { published: "2026-10-14" },
-  "/wallpaper-calculator/": { published: "2026-10-14", updated: "2026-12-28" },
+  "/wallpaper-calculator/": { published: "2026-10-14", updated: "2026-12-29" },
   "/carpet-calculator/": { published: "2026-10-14", updated: "2026-12-23" },
   "/guides/": { published: "2026-10-13" },
   "/about/": { published: "2026-10-13", updated: "2026-12-28" },

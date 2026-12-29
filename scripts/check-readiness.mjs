@@ -67,6 +67,18 @@ try {
       await study.locator("select").last().selectOption(value);
       assert.ok((await study.innerText()).includes(changed),path);
     }
+    if(path==="/guides/wallpaper-accent-wall-pattern-drop-waste-guide/"){
+      const layout=page.locator("#half-drop-plan");
+      await layout.scrollIntoViewIfNeeded();
+      await page.waitForSelector("astro-island:not([ssr]) #half-drop-plan");
+      for(const [inch,n] of [[5,3],[6,4],[13,3]]){
+        await layout.getByRole("button",{name:"Example at "+inch+" in"}).click();
+        assert.ok((await layout.locator("#hd-count").innerText()).includes("Reordered: "+n));
+      }
+      await layout.locator("#hd-4").fill("26");
+      await layout.getByRole("alert").waitFor();
+      await layout.getByRole("button",{name:"Example at 0 in"}).click();
+    }
     if(path==="/guides/drip-edge-calculator-how-many-pieces-for-roof/"){
       const layout=page.locator("#edge-cuts");
       await layout.scrollIntoViewIfNeeded();
