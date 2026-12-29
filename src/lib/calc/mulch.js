@@ -40,6 +40,7 @@ export function mulchEstimate({ areaSqFt, depthIn, existingIn = 0, wastePct = 0 
   const cuFt = areaSqFt * ((depthIn - existingIn) / 12) * (1 + wastePct / 100);
   const yards = cuFt / CUBIC_FEET_PER_YARD;
   return {
+    exactCuFt: cuFt,
     areaSqFt: round(areaSqFt, 2),
     cuFt: round(cuFt, 2),
     cubicYards: round(yards, 2),

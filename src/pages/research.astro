@@ -1,11 +1,37 @@
 ---
 import PageLayout from "../layouts/PageLayout.astro";
 import { studies } from "../lib/gate-study.js";
+import { mulchStudy } from "../lib/mulch-study.js";
 import { readFileSync } from "node:fs";
 const rows = (name:string) => readFileSync("public/studies/"+name+".csv","utf8").trim().split("\n").slice(1).map(row=>row.split(",").map(Number));
 const tile = rows("tiles"), plank = rows("planks"), wall = rows("drywall");
 ---
 <PageLayout title="Material order research" description="Compare fence gate locations, tile cuts, plank directions and drywall orders. Download individual layouts and check the arithmetic." updated={new Date("2026-12-29")}>
+  <h2 id="mulch-orders">When does a delivery plus a few bags cost less?</h2>
+  <p>We priced every whole square foot from 1 to 1,080 at a depth of 3 inches, ending at exactly 10 cubic yards. We ran the same areas twice. Only the supplier’s order increment changed.</p>
+  <p>Sample prices are $4 per 2 cu ft bag, $40 per cubic yard and $75 for one delivery. Each row below counts the areas where an order type was strictly cheapest. Ties have their own column.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Increment</th><th>Bags</th><th>Bulk</th><th>Split</th><th>Tie</th></tr></thead>
+    <tbody>{mulchStudy.map(({step,counts:c})=><tr><td>{step} yd³</td><td>{c.bags}</td><td>{c.bulk}</td><td>{c.mixed}</td><td>{c.tie}</td></tr>)}</tbody>
+  </table></div>
+  <p>Both schedules give a split order 288 outright wins. They occur at different sizes. At 595 sq ft the half-yard supplier wins with 5½ yd³ and one bag for $299. With whole yards the cheapest choice is 75 bags for $300. At 649 sq ft both schedules favor 6 yd³ and a bag for $319.</p>
+  <figure class="my-6 rounded-xl border p-3" id="mulch-bands">
+    <figcaption class="font-semibold">Where split orders win, from 541 to 1,080 sq ft</figcaption>
+    <p class="text-sm">Dark bands mark areas where adding bags beats both single-source orders. No smaller area in this study had a split win.</p>
+    <svg viewBox="0 0 630 136" class="block w-full" role="img" aria-label="Half-yard deliveries have nine winning bands of 32 square feet. Whole-yard deliveries have four bands of 72 square feet.">
+      {mulchStudy.map(({rows,step},i)=><g transform={`translate(0 ${i*46+6})`}>
+        <text x="0" y="24" font-size="19" fill="currentColor">{step===1?"1 yd³":"½ yd³"}</text>
+        <rect x="62" width="540" height="33" fill="currentColor" opacity=".1"/>
+        {rows.slice(540).map((row,j)=>row[10]==="mixed" && rows[539+j][10]!=="mixed" &&
+          <rect x={62+j} width={rows.slice(540+j).findIndex(r=>r[10]!=="mixed")} height="33" fill="currentColor"/>)}
+      </g>)}
+      {[540,648,756,864,972,1080].map((a,i)=><text x={62+i*108} y="117" font-size="18" text-anchor="middle" fill="currentColor">{a}</text>)}
+    </svg>
+  </figure>
+  <h3>Why the two totals match</h3>
+  <p>A half-yard step costs $20. Four bags beat it, while five tie it. Those four bags cover 32 sq ft, and nine delivery sizes from 5½ through 9½ yd³ each start a winning band. That gives 9 × 32 = 288. A whole-yard step costs $40. Nine bags beat it and cover 72 sq ft. Only four deliveries, 6 through 9 yd³, start winning bands. That gives 4 × 72 = 288. Change the prices or stop at a different area and the equality can disappear.</p>
+  <p>To check any row, divide the area by four for cubic feet. Subtract 27 cu ft per yard delivered, then divide any remainder by two and round up to whole bags. Repeat for each delivery size up to the first one that covers the bed. Prices exclude tax and pickup costs. Blank split columns mean even the smallest delivery covers the bed.</p>
+  <p><a download href="/studies/mulch-orders.csv">Download 2,160 orders in cents</a> · <a href="/mulch-calculator/?l=35&w=17">Change the prices</a> · <a href="/guides/how-much-mulch-do-i-need/">See the planting pocket</a></p>
   <h2 id="gate-positions">Which gate positions cost another post?</h2>
   <p>We moved a 48 in gate span one inch at a time along three straight lines. Both ends count as possible starts. The maximum bay is 96 in. All distances run between post centers.</p>
   <div class="table-wrap"><table>

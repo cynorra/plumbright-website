@@ -2,7 +2,7 @@
 title: "How Much Mulch Do I Need? Cubic Yards and Bags by Area"
 description: "Square feet × depth in inches ÷ 324 gives cubic yards of mulch. Charts by area for 2, 3 and 4 inch depths, bag counts and a whole-yard example."
 published: 2026-11-10
-updated: 2026-12-28
+updated: 2026-12-29
 tool: mulch
 ---
 
@@ -63,18 +63,38 @@ That is 379 sq ft, 3.51 cu yd at 3 in: 48 bags of 2 cu ft, or 4 yards delivered.
 
 ## Bags or a load
 
+At 3 inches deep, here is what stays on the driveway if the yard sells only whole cubic yards. We count unopened bags and loose fractions of a bag together as leftover volume.
+
 <div class="table-wrap"><table>
 <thead><tr><th>Area</th><th>Mulch needed</th><th>Bulk order</th><th>Bulk leftover</th><th>2 cu ft bags</th><th>Bag leftover</th></tr></thead>
 <tbody>
 <tr><td>100 sq ft</td><td>25 cu ft</td><td>1 yd</td><td>2 cu ft</td><td>13</td><td>1 cu ft</td></tr>
 <tr><td>200 sq ft</td><td>50 cu ft</td><td>2 yd</td><td>4 cu ft</td><td>25</td><td>none</td></tr>
 <tr><td>300 sq ft</td><td>75 cu ft</td><td>3 yd</td><td>6 cu ft</td><td>38</td><td>1 cu ft</td></tr>
-<tr><td>379 sq ft</td><td>94.75 cu ft</td><td>4 yd</td><td>13 cu ft</td><td>48</td><td>1 cu ft</td></tr>
+<tr><td>379 sq ft</td><td>94.75 cu ft</td><td>4 yd</td><td>13.25 cu ft</td><td>48</td><td>1.25 cu ft</td></tr>
 <tr><td>500 sq ft</td><td>125 cu ft</td><td>5 yd</td><td>10 cu ft</td><td>63</td><td>1 cu ft</td></tr>
 </tbody>
 </table></div>
 
-A yard equals 13.5 bags of 2 cu ft. Bulk wins when yards × (13.5 × bag price − yard price) exceeds the delivery fee. With invented prices of $4 a bag, $40 a yard and $75 delivery, each yard saves $14 and the break-even is about 5.4 yards.
+## The square foot that costs $20 on a delivery ticket
+
+Imagine a 33 × 18 ft bed with one small planting pocket just outside it. At 3 inches deep the rectangle takes exactly 148.5 cu ft. That is 5½ cubic yards. The pocket is one square foot. It needs only a quarter of a cubic foot, about the volume left in the bottom of a partly used bag.
+
+We priced that pocket three ways. The example yard sells half-yard increments at $40 per cubic yard plus $75 delivery. A matching 2 cu ft bag costs $4 at pickup. These are sample prices.
+
+| Order | Rectangle alone | With the pocket |
+| --- | --- | --- |
+| Delivered only | 5½ yd³ for $295 | 6 yd³ for $315 |
+| Bags only | 75 bags for $300 | 75 bags for $300 |
+| Keep the original delivery | $295 | Add one bag for $299 total |
+
+The bag saves $16 against the larger delivery. If you have yet to book the truck, the comparison changes. Buying all 75 bags costs just **$1 more** than the split order. That dollar is the price difference between picking up one bag and picking up 75. If you already have a quarter cubic foot of matching mulch, neither order needs to grow.
+
+### When does the fifth bag stop saving money?
+
+Each 2 cu ft bag covers 8 sq ft at this depth. Four bags stretch the original 594 sq ft delivery to 626 sq ft. At 627 sq ft the fifth bag brings the total to $315, exactly the price of 6 yd³ delivered. That delivery covers 648 sq ft. If both options work, compare the extra handling with the space you have for leftovers.
+
+[Try the 595 sq ft order with local prices](/mulch-calculator/?l=35&w=17) or [check all 2,160 comparisons](/research/#mulch-orders). The calculator uses a 35 × 17 ft rectangle with the same total area as the bed and pocket.
 
 ## The same yard in three bag sizes
 

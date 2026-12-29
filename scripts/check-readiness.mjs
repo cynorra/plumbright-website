@@ -103,6 +103,15 @@ try {
     if(/^\/[^/]+-calculator\/$/.test(path)){
       const input=page.locator('main input[inputmode=decimal]').first();
       await page.waitForSelector("main astro-island:not([ssr]) input[inputmode=decimal]");
+      if(path==="/mulch-calculator/"){
+        const quote=page.locator("#mulch-order");
+        await page.locator("#mu-l").fill("35");
+        await page.locator("#mu-w").fill("17");
+        assert.ok((await quote.innerText()).includes("$299.00"));
+        await page.locator("#mu-fee").fill("80");
+        assert.ok((await quote.innerText()).includes("Lowest price · $300.00"));
+        await page.getByRole("button",{name:"Reset",exact:true}).first().click();
+      }
       if(path==="/fence-calculator/"){
         const start=page.locator("#fc-start");
         await start.fill("576");
