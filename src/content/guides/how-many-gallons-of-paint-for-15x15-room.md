@@ -2,11 +2,11 @@
 title: "How Many Gallons of Paint for a 15x15 Room (Walls & Ceiling)?"
 description: "How many gallons of paint a 15 x 15 foot room takes for walls and ceiling: subtract doors and windows, count the coats, and add primer if you need it."
 published: 2026-10-30
-updated: 2026-12-28
+updated: 2026-12-29
 tool: paint
 ---
 
-**A 15 × 15 ft room with 8 ft walls, one door and one window takes about 4 gallons for two coats on walls and ceiling, including 10% waste.** If the walls are one color and the ceiling another, buy 3 gallons of wall paint and 1 gallon plus 2 quarts for the ceiling. Priming everything adds 2 gallons and 1 quart.
+**Allow 4 gallons of paint for a 15x15 room if the walls and ceiling take the same finish.** This assumes 8 ft walls, one door, one window, two coats at 375 sq ft per gallon and 10% extra. For separate finishes, buy 3 gallons of wall paint and 1 gallon plus 2 quarts for the ceiling. Priming everything adds 2 gallons and 1 quart.
 
 ## The areas
 
@@ -101,9 +101,13 @@ When you take the can to the counter for a second batch later, bring the lid or 
 
 When a 15×15 room takes more than one gallon of the same colour, pour the cans together into a clean five-gallon bucket and stir thoroughly before cutting in. Even computer-tinted cans mixed on the same day can drift slightly in sheen or tone, and boxing prevents a visible seam halfway down a long wall. Match the roller cover to the surface too: a 3/8-inch nap works on smooth drywall, while textured walls need a 1/2-inch or 3/4-inch nap and will drink noticeably more paint per coat.
 
-## Separate the ceiling order in a 15x15 room
+## How many gallons of paint does the ceiling need?
 
-A single 225 square foot ceiling coat at 350 square feet per gallon leaves nominal coverage for 125 square feet. Keep that surplus with the ceiling finish.
+The ceiling requires 225 × 2 × 1.10 = **495 sq ft of coverage**. A gallon and a quart contain 1.25 gallons. Divide 495 by 1.25 to find the minimum spread rate for that purchase, **396 sq ft per gallon**.
+
+At the 375 rate used above, five quarts cover only 468.75 sq ft. At 400, they cover 500 sq ft and leave just 5 sq ft beyond the allowance. If the label gives a range of 350–400 and you have no test patch, six quarts cover 525 sq ft even at the lower end. Check that the ceiling finish comes in quarts before budgeting for them.
+
+The [12 × 12 room example](/guides/how-much-paint-for-a-12x12-room/) uses the calculator’s standard 21 sq ft door and 15 sq ft window. This room uses smaller measured openings. Subtracting the standard 36 sq ft instead of 28.7 would undercount the wall area by 7.3 sq ft.
 
 ## Sources
 

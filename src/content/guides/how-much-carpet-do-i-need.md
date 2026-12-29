@@ -3,7 +3,7 @@ title: "How Much Carpet Do I Need? Square Yards from a 12 ft Roll"
 description: "Room square feet divided by 9 gives square yards, but carpet is cut from 12 ft rolls, so you buy more. How to work out what you will pay for, with a chart."
 published: 2026-11-14
 tool: carpet
-updated: 2026-12-23
+updated: 2026-12-29
 ---
 
 **Square feet ÷ 9 gives square yards of floor, but carpet comes off a roll, usually 12 ft wide, so you pay for full-width pieces plus trim.** A 12 × 15 ft room is 20 sq yd of floor and 20.67 to buy.
@@ -26,7 +26,9 @@ updated: 2026-12-23
 </table>
 </div>
 
-Up to 12 ft wide, one piece does it. A 13 × 14 ft room needs a second full-width piece and buys almost twice its area.
+The waste column divides the offcut area by the carpet purchased. In the 13 × 14 ft room, two 13 ft 6 in cuts from a 12 ft roll supply 324 sq ft. The room uses 182 sq ft. That leaves 142 sq ft, or **43.8% of the purchase**. Some of it may be usable elsewhere.
+
+A single cut only works if the usable roll width spans the room at its widest point. For a nominal 12 ft bedroom, measure across both ends and the middle. If one end measures 12 ft 1 in, buying an extra foot of length will still leave a gap across the width. Ask for the actual usable width before committing to a seamless layout.
 
 ## A wider roll
 

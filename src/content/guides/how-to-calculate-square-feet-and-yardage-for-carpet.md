@@ -1,12 +1,12 @@
 ---
-title: "Calculate Carpet Square Feet & Yardage: Full Formula Guide"
+title: "How to Check a Carpet Quote Using Square Feet and Yardage"
 description: "Convert room square feet to square yards, then add what the roll width and trim cost you. A chart for 12 ft and 15 ft rolls and a worked L-shaped room."
 published: 2026-11-06
-updated: 2026-12-23
+updated: 2026-12-29
 tool: carpet
 ---
 
-**Carpet square yards = length × width in feet ÷ 9. What you actually buy is more, because carpet comes in full roll widths, usually 12 or sometimes 15 ft, plus a few inches of trim at each cut end.**
+**To check a carpet quote, multiply each cut length by the roll width in feet, add those areas and divide by nine.** That gives the billed yardage before any rounding. Compare it with the room’s square feet divided by nine to see how much extra material the layout requires.
 
 ## Floor area versus carpet bought
 
@@ -29,6 +29,15 @@ tool: carpet
 </div>
 
 Rows assume 3 in of trim at each cut end and the direction that buys less. A room up to 12 ft wide takes one piece from a 12 ft roll. Past that, a second full-width piece is needed, which is why a 15 × 15 ft room buys about two thirds more than its floor area.
+
+## Why two waste percentages can describe the same quote
+
+For a 13 × 14 ft room, a quote for 36 square yards buys 324 sq ft. Subtract 182 sq ft of floor to get 142 sq ft left over. Which percentage belongs on your estimate?
+
+- To get from floor area to the order, divide 142 by 182. The order is **78.0% extra** over the floor.
+- To check how much of the roll goes unused, divide 142 by 324. The [roll cutting chart](/guides/how-much-carpet-do-i-need/) shows **43.8% waste** for this room.
+
+Adding 43.8% to the floor would buy only about 262 sq ft, leaving the order 62 sq ft short. When comparing quotes, ask for the roll width and each cut length. Multiply them first and convert to square yards at the end.
 
 ## What you really pay per square yard of floor
 
