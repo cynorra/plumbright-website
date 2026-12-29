@@ -4,6 +4,8 @@ import { studies } from "../lib/gate-study.js";
 import { mulchStudy } from "../lib/mulch-study.js";
 import { equalEdges } from "../lib/calc/edge-cuts.js";
 import { halfDropPlan } from "../lib/calc/half-drop.js";
+import { zoneStudy } from "../lib/calc/mulch-zones.js";
+const placements=zoneStudy();
 const marks=Array.from({length:26},(_,offset)=>halfDropPlan({offset}));
 const edges=equalEdges();
 import { readFileSync } from "node:fs";
@@ -11,6 +13,15 @@ const rows = (name:string) => readFileSync("public/studies/"+name+".csv","utf8")
 const tile = rows("tiles"), plank = rows("planks"), wall = rows("drywall");
 ---
 <PageLayout title="Material order research" description="Compare fence gate locations, tile cuts, plank directions and drywall orders. Download individual layouts and check the arithmetic." updated={new Date("2026-12-29")}>
+  <h2 id="mulch-depth-map">Six readings, three beds, one misleading average</h2>
+  <p>Put three 2 inch readings and three 4 inch readings into six labeled zones of 24 sq ft each. Pair zones in beds A, B and C. Every arrangement averages 3 inches, exactly the target. We checked all 20 ways to choose which three zones are thin.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Movement allowed</th><th>No purchase</th><th>Two bags</th><th>Three bags</th></tr></thead>
+    <tbody>{([["none","None"],["bed","Within each bed"],["all","Across all beds"]] as const).map(([key,label])=>
+      <tr><td>{label}</td>{[0,2,3].map(n=><td>{placements.filter(p=>p[key]===n).length}</td>)}</tr>)}</tbody>
+  </table></div>
+  <p>When movement stops at each bed edge, a purchase is unnecessary only if every bed has one deep half and one thin half. Each bed has two ways to achieve that pairing, giving 2 × 2 × 2 = 8 layouts. The remaining 12 all leave one bed short by 4 cu ft. The counts describe this constructed set of layouts, without assigning probabilities to real gardens.</p>
+  <p><a href="/guides/how-deep-should-mulch-be/#mulch-zones">Change the readings and zone areas</a> · <a download href="/studies/mulch-depths.csv">Download the 20 layouts with 2 cu ft bag counts</a></p>
   <h2 id="wallpaper-starts">Where does the first wallpaper cut fall?</h2>
   <p>We shifted the first A mark through a 26 inch repeat one inch at a time. All rolls share that start. Every wall needs four A and four B strips, each 118 inches long. A and B marks are 13 inches apart. The stock length is 396 inches.</p>
   <figure class="my-5 rounded-xl border p-3">

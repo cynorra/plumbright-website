@@ -67,6 +67,20 @@ try {
       await study.locator("select").last().selectOption(value);
       assert.ok((await study.innerText()).includes(changed),path);
     }
+    if(path==="/guides/how-deep-should-mulch-be/"){
+      const zones=page.locator("#mulch-zones");
+      await zones.scrollIntoViewIfNeeded();
+      await page.waitForSelector("astro-island:not([ssr]) #mulch-zones");
+      const list=zones.locator("#zone-list");
+      assert.match(await list.innerText(),/Buy 2 bags/);
+      for(const [name,n] of [["Leave in place",3],["Across beds",0],["Pair deep with thin",0],["Group deep patches",2]]){
+        await zones.getByRole("button",{name:new RegExp(name)}).click();
+        assert.ok((await list.innerText()).includes("Buy "+n+" bags"));
+      }
+      await zones.locator("#mz-bag").fill("0");
+      await zones.getByRole("alert").waitFor();
+      await zones.locator("#mz-bag").fill("2");
+    }
     if(path==="/guides/wallpaper-accent-wall-pattern-drop-waste-guide/"){
       const layout=page.locator("#half-drop-plan");
       await layout.scrollIntoViewIfNeeded();

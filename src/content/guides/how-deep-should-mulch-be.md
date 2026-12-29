@@ -3,7 +3,7 @@ title: "Mulch Depth by Situation: How Deep Should Mulch Be?"
 description: "Wood chip and bark mulch works best 2 to 4 inches deep, kept clear of trunks. Depth by situation, what each extra inch costs and how to top up."
 published: 2026-11-16
 tool: mulch
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 **Spread wood chip or shredded bark mulch 3 to 4 inches deep on well-drained soil, 2 to 3 inches on heavy clay, and keep it at least 6 inches from tree trunks.** That is Iowa State University Extension's guidance.
@@ -50,6 +50,30 @@ On 400 sq ft:
 </div>
 
 With a 3 in target, bare soil needs 3.7 cu yd, 1 in of old mulch cuts that to 2.47 and 2 in to 1.23.
+
+## Write the bed letter beside every depth reading
+
+Two gardeners bring the same six numbers to the store: **2, 2, 2, 4, 4 and 4 inches**. Each reading represents 24 sq ft. Both gardeners want 3 inches. One leaves without buying mulch. The other buys two 2 cu ft bags. The difference is on the back of their measuring sheets.
+
+| Bed | First garden | Second garden |
+| --- | --- | --- |
+| A | 2 and 4 in | 2 and 2 in |
+| B | 2 and 4 in | 2 and 4 in |
+| C | 2 and 4 in | 4 and 4 in |
+
+Each inch across 24 sq ft represents 2 cu ft, exactly one bag. In the first garden, raking across each bed moves a bag’s worth from the deep half to the thin half. Nothing has to cross a path.
+
+In the second garden, bed B balances itself. Bed A needs 4 cu ft and bed C holds that much above target. If C has a different finish that you want to keep separate, its surplus cannot fill A. Cross out the two readings from B, circle A and write **two bags** on the shopping list. Decide separately what to do with the excess in C.
+
+If you cannot move any existing material, three patches each need one bag. If all the material is interchangeable and you can move it freely, the same readings call for zero bags. The average answers the last question only.
+
+[Try both arrangements](#mulch-zones) or [see all 20 ways to place the six readings](/research/#mulch-depth-map).
+
+### When a small patch gets too many votes
+
+Suppose you measure 2 inches on a 72 sq ft strip and 4 inches in a 12 sq ft corner. Their simple average is 3 inches. But the thin area is six times larger. It needs 6 cu ft, while the corner can supply just 1 cu ft. Even after moving that surplus, you still need 5 cu ft. Three 2 cu ft bags leave 1 cu ft for another patch.
+
+Keep the units on the sketch. A note reading “2 inches along the path” becomes useful at the yard when you add “3 ft wide by 24 ft long.”
 
 ## How far a yard goes
 
