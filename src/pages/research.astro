@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 const rows = (name:string) => readFileSync("public/studies/"+name+".csv","utf8").trim().split("\n").slice(1).map(row=>row.split(",").map(Number));
 const tile = rows("tiles"), plank = rows("planks"), wall = rows("drywall");
 ---
-<PageLayout title="Material waste research" description="Download room-level tile, plank and drywall simulations and check how often a fixed ordering allowance runs short." updated={new Date("2026-12-28")}>
+<PageLayout title="Material waste research" description="Download room-level tile, plank and drywall simulations and check how often a fixed ordering allowance runs short." updated={new Date("2026-12-29")}>
   <p>These are simulated rectangles, each weighted equally. Counts describe this grid of dimensions. They do not measure the odds of a shortage on a job site.</p>
   <h2>When does a fixed allowance fall short?</h2>
   <p>Both room dimensions run from 60 to 240 inches in 3-inch steps. For each layout, compare the modeled piece count with the area estimate plus the allowance, rounded up. A positive last column in the CSV means a shortage.</p>
@@ -12,6 +12,15 @@ const tile = rows("tiles"), plank = rows("planks"), wall = rows("drywall");
   <tbody>{[...[[12,12],[24,12],[24,24]].map(([l,w])=>({label:l+" × "+w,rate:10,data:tile.filter(r=>r[2]===l && r[3]===w)})),{label:"48 × 7 plank",rate:7,data:plank}].map(({label,rate,data})=><tr><td>{label}</td><td>{rate}%</td><td>{data.filter(r=>r[r.length-1]>0).length} / {data.length}</td></tr>)}</tbody></table>
   <p>Tile uses a ⅛-inch joint and the lower count from two orientations. The plank model uses an 8-inch minimum and stagger. See the <a href="/guides/tile-waste-factor-by-layout/">tile method</a> and <a href="/guides/flooring-waste-factor/">plank method</a>.</p>
   <p><a download href="/studies/tiles.csv">Tile CSV</a> · <a download href="/studies/planks.csv">Plank CSV</a></p>
+  <h2>When three inches turn a spare tile into a shortage</h2>
+  <p>In the 24-inch square tile study, keep one wall at 111 inches and move the other from 96 to 99 inches. The 10% allowance gives the same order in both rooms. The cut layout needs two more tiles in the wider room.</p>
+  <table>
+    <thead><tr><th>Room (in)</th><th>Order</th><th>Used</th><th>Balance</th></tr></thead>
+    <tbody>{tile.filter(r => [96,99].includes(r[0]) && r[1] === 111 && r[2] === 24 && r[3] === 24).map(r =>
+      <tr><td>{r[0]} × {r[1]}</td><td>{r[6]}</td><td>{r[4]}</td><td>{r[6]-r[4]}</td></tr>
+    )}</tbody>
+  </table>
+  <p>At four tiles per carton, ordering 21 or 22 pieces means buying six cartons either way. At seven per carton, 21 pieces fill three cartons and the extra tile requires a fourth. Check the last row of cuts before rounding to cartons. If you already have matching leftovers, measure those pieces against the edge cuts first.</p>
   <h2>Does a longer sheet reduce purchased area?</h2>
   <p>Across {wall.length} rectangles from 8 to 20 feet in half-foot steps, 4 × 12 sheets required more purchased area than 4 × 8 sheets in {wall.filter(r=>r[6]>0).length} cases. Multiply the long count by 48 ft² and subtract the short count times 32 ft². Compare butt joint lengths separately before choosing.</p>
   <p><a download href="/studies/drywall.csv">Drywall CSV</a> · <a href="/guides/4x8-vs-4x12-drywall/">Sheet layout assumptions</a></p>

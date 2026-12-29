@@ -29,7 +29,7 @@ export const PAGE_DATES = {
   "/methodology/": { published: "2026-10-13", updated: "2026-12-28" },
   "/editorial-policy/": { published: "2026-10-13", updated: "2026-12-28" },
   "/project-planner/": { published: "2026-12-28" },
-  "/research/": { published: "2026-12-28" },
+  "/research/": { published: "2026-12-28", updated: "2026-12-29" },
   "/privacy/": { published: "2026-10-13", updated: "2026-12-28" },
   "/terms/": { published: "2026-10-13", updated: "2026-12-28" },
   "/disclaimer/": { published: "2026-10-13", updated: "2026-12-28" },

@@ -1,4 +1,5 @@
 ---
+import EmailLink from "../components/EmailLink.astro";
 import { pageDates } from "../page-dates.js";
 import PageLayout from "../layouts/PageLayout.astro";
 import { SITE } from "../site.config.js";
@@ -8,7 +9,7 @@ import { SITE } from "../site.config.js";
   description={`How ${SITE.name} handles data: what the calculators store, how to clear saved materials and how to contact the publisher.`}
   updated={pageDates("/privacy/").updated ?? pageDates("/privacy/").published}
 >
-  <p>This policy explains what information {SITE.name} ({SITE.domain}) collects, how it is used and the choices you have. If you have questions, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  <p>This policy explains what information {SITE.name} ({SITE.domain}) collects, how it is used and the choices you have. If you have questions, email <EmailLink />.</p>
 
   <h2>The calculators</h2>
   <p>The calculators run entirely in your browser. Changed inputs can appear in the page URL, browser history, shared links and request logs when a link is opened. The project planner stores your material list and prices in local storage on this device until you remove them or clear site data. Avoid entering private information.</p>
@@ -26,7 +27,7 @@ import { SITE } from "../site.config.js";
 
   <h2>Your privacy rights</h2>
   <p>Depending on where you live, you may have rights to access, correct or delete personal information, object to its use or contact your local data protection authority.</p>
-  <p>To make a request, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. We will answer within 30 days.</p>
+  <p>To make a request, email <EmailLink />. We will answer within 30 days.</p>
 
   <h2>Children</h2>
   <p>This site is meant for adults planning home projects. It is not directed at children under 13, and we do not knowingly collect personal information from them.</p>

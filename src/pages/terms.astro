@@ -1,4 +1,5 @@
 ---
+import EmailLink from "../components/EmailLink.astro";
 import { pageDates } from "../page-dates.js";
 import PageLayout from "../layouts/PageLayout.astro";
 import { SITE } from "../site.config.js";
@@ -17,7 +18,7 @@ import { SITE } from "../site.config.js";
   <p>You may use the calculators and read the guides for personal and commercial projects at no cost. You may not copy the site's text, tables or code in bulk, scrape the site, or republish its content as your own. Quoting a short passage with a link back is fine.</p>
 
   <h2>Content ownership and permitted use</h2>
-  <p>The text, tables, diagrams and calculator code on {SITE.name} belong to the site and its author. You may use the numbers you get from a calculator for your own project, link to any page, and quote short passages with attribution and a link. Any other copying, republishing or commercial reuse needs written permission; email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  <p>The text, tables, diagrams and calculator code on {SITE.name} belong to the site and its author. You may use the numbers you get from a calculator for your own project, link to any page, and quote short passages with attribution and a link. Any other copying, republishing or commercial reuse needs written permission; email <EmailLink />.</p>
 
   <h2>Cookies and advertising</h2>
   <p>Advertising is paused. See the <a href="/privacy/#cookies">Privacy Policy</a> for details about browser storage and advertising.</p>
@@ -35,5 +36,5 @@ import { SITE } from "../site.config.js";
   <p>Links to other websites are provided for convenience. We are not responsible for their content.</p>
 
   <h2>Changes</h2>
-  <p>These terms may change. The date at the top shows the latest version. Questions: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  <p>These terms may change. The date at the top shows the latest version. Questions: <EmailLink />.</p>
 </PageLayout>

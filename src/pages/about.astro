@@ -1,4 +1,5 @@
 ---
+import EmailLink from "../components/EmailLink.astro";
 import { pageDates } from "../page-dates.js";
 import PageLayout from "../layouts/PageLayout.astro";
 import { SITE, AUTHOR } from "../site.config.js";
@@ -29,6 +30,6 @@ import { SITE, AUTHOR } from "../site.config.js";
   <p>The calculators are free and need no account. Advertising is currently paused. Advertisers do not influence the calculators or guides. See the <a href="/editorial-policy/">editorial policy</a>.</p>
 
   <h2>Get in touch</h2>
-  <p>Corrections and suggestions are welcome. Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> or use the <a href="/contact/">contact page</a>.</p>
+  <p>Corrections and suggestions are welcome. Email <EmailLink /> or use the <a href="/contact/">contact page</a>.</p>
   <p>Use the <a href="/project-planner/">project planner</a> to put estimates on one shopping list. The <a href="/research/">research tables</a> show where simple area allowances fall short.</p>
 </PageLayout>

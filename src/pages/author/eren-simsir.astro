@@ -1,4 +1,5 @@
 ---
+import EmailLink from "../../components/EmailLink.astro";
 import { pageDates } from "../../page-dates.js";
 import PageLayout from "../../layouts/PageLayout.astro";
 import { getCollection } from "astro:content";
@@ -50,7 +51,7 @@ const person = {
   <p>For more details on calculation standards and verification, read our <a href="/methodology/">methodology page</a> and our <a href="/editorial-policy/">editorial policy</a>.</p>
 
   <h2>Connect with Eren</h2>
-  <p>Have feedback, found a discrepancy, or need a specific formula added? Reach out directly via <a href={`mailto:${SITE.email}`}>{SITE.email}</a> or visit the <a href="/contact/">contact page</a>.</p>
+  <p>Have feedback, found a discrepancy, or need a specific formula added? Reach out directly via <EmailLink /> or visit the <a href="/contact/">contact page</a>.</p>
   <p>Professional profiles: <a href={AUTHOR.linkedin} rel="me noopener" target="_blank">LinkedIn Profile</a> · <a href={AUTHOR.github} rel="me noopener" target="_blank">GitHub Profile</a></p>
 
   {guides.length > 0 && (
