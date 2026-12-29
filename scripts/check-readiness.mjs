@@ -75,7 +75,7 @@ try {
       });
       assert.deepEqual(readings.before,readings.after,path+" reset");
       assert.deepEqual(readings.values,scenario.values.map(x=>[x,...scenario.calculate(x)].map(n=>
-        n.toLocaleString("en-US",{maximumFractionDigits:4}))),path+" scenario outputs");
+        (Object.is(n,-0) ? 0 : n).toLocaleString("en-US",{maximumFractionDigits:4}))),path+" scenario outputs");
       checkedPoints+=readings.values.length;
     }
     const studies = {
