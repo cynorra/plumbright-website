@@ -1,0 +1,80 @@
+---
+interface Props { study: "tiles" | "planks" | "drywall" }
+const { study } = Astro.props;
+const board = study === "drywall", tile = study === "tiles";
+const sizes = Array.from({length:board ? 25 : 61}, (_, i) => board ? 96+i*6 : 60+i*3);
+const title = board ? "Compare sheet area and butt joints" : tile ? "Will the extra 10% cover the cuts?" : "Which direction uses fewer planks?";
+---
+<section id="room-study" class="my-6 rounded-xl border bg-card p-5" data-study={study}>
+  <h2 class="text-xl font-bold">{title}</h2>
+  <p>{board ? "Compare four 8-foot walls and a ceiling, with no openings. The ceiling runs along the longer side. Each butt joint counts as four feet, even on a narrow final course." : tile ? "Choose a room to compare three straight layouts with ⅛-inch joints. Each count uses the better of two directions from a corner. The model ignores edge strips up to ¼ inch." : "Compare 48 × 7 inch planks running along either wall. The model reuses eligible end cuts and targets an 8-inch stagger. Check the product’s required stagger before choosing a direction."}</p>
+  <div class="grid gap-3 sm:grid-cols-2">
+    {["Wall A","Wall B"].map((label,i) =>
+      <label>{label}
+        <select class="block w-full rounded border p-2 bg-background" autocomplete="off">
+          {sizes.map(n => <option value={n} selected={n === (tile ? [99,111] : [120,144])[i]}>{Math.floor(n/12)} ft {n%12} in</option>)}
+        </select>
+      </label>
+    )}
+    {!board && <label>Pieces per carton
+      <select class="block w-full rounded border p-2 bg-background" autocomplete="off">
+        {Array.from({length:50},(_,i)=><option selected={i===6} value={i+1}>{i+1}</option>)}
+      </select>
+    </label>}
+  </div>
+  <div aria-live="polite" data-results></div>
+  <p class="text-sm">Only simulated sizes are listed. For an irregular room, split the floor plan and check each edge separately. <a href={`/studies/${study}.csv`} download>Download the room data</a> · <a href="/research/">Study methods</a></p>
+</section>
+<script>
+  async function setup(root: HTMLElement) {
+    const study = root.dataset.study;
+    const out = root.querySelector<HTMLElement>("[data-results]")!;
+    const controls = Array.from(root.querySelectorAll("select"));
+    try {
+      const response = await fetch(`/studies/${study}.csv`);
+      if (!response.ok) throw Error();
+      const rows = (await response.text()).trim().split("\n").slice(1).map(line=>line.split(",").map(Number));
+      function update() {
+        const [a,b,pack] = controls.map(el=>Number(el.value));
+        const match = (x:number,y:number) => rows.filter(r=>r[0]===x && r[1]===y);
+        const result = document.createDocumentFragment();
+        function line(title:string, text:string) {
+          const p=document.createElement("p"), label=document.createElement("strong");
+          label.textContent=title;
+          p.append(label," "+text);
+          result.append(p);
+        }
+        if (study==="drywall") {
+          const [r] = match(Math.max(a,b),Math.min(a,b));
+          for (const i of [0,1]) {
+            const count=r[2+i], area=count*(i?48:32);
+            line(i?"4 × 12 ft":"4 × 8 ft",`${count} sheets cover ${area} ft² of purchased board, with ${r[4+i]} ft of butt joints. With zero cutting loss the count would be ${r[7+i]}.`);
+          }
+          line("Price check.",`Divide the price of a long sheet by the price of a short one. Below ${(r[2]/r[3]).toFixed(3)} (approximately ${r[2]} ÷ ${r[3]}), long sheets cost less before handling and finishing.`);
+        } else if (study==="planks") {
+          const [x]=match(a,b), [y]=match(b,a);
+          for (const [i,r] of [x,y].entries()) {
+            const boxes=Math.ceil(r[2]/pack);
+            line(i?"Along B":"Along A",`${r[2]} planks in ${boxes} cartons, leaving ${boxes*pack-r[2]} whole planks.`);
+          }
+          const delta=Math.ceil(x[2]/pack)-Math.ceil(y[2]/pack);
+          line("Order impact.",delta===0?"Both directions cost the same in full cartons. Compare the spare counts before choosing.":`Running along ${delta>0?"B":"A"} saves ${Math.abs(delta)} carton(s).`);
+        } else {
+          const matches=match(a,b);
+          if (matches.length!==3) throw Error();
+          for (const r of matches) {
+            const boxes=Math.ceil(r[6]/pack), balance=boxes*pack-r[4];
+            line(`${r[2]} × ${r[3]} in`,`The 10% estimate gives ${r[6]} tiles. Buying ${boxes} cartons supplies ${boxes*pack}. The layout uses ${r[4]}. ${balance<0?`Short by ${-balance}. Add ${Math.ceil(-balance/pack)} carton(s).`:`${balance} whole tiles left.`}`);
+          }
+          line("Compare like for like.","Set the carton count from the label for each tile size. The same pack size rarely applies to all three.");
+        }
+        out.replaceChildren(result);
+      }
+      update();
+      root.addEventListener("change",update);
+    } catch {
+      out.textContent="Room data unavailable. Try the CSV link below.";
+    }
+  }
+  document.querySelectorAll<HTMLElement>("[data-study]").forEach(setup);
+</script>

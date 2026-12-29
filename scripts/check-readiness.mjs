@@ -54,6 +54,19 @@ try {
     }
     if(info.canonical!=="https://materialguides.com"+path || info.h1!==1 || info.publisher!=="ca-"+publisher || info.ad) issues.add(path+" head");
     for(const link of info.links) if(!existsSync(file(link))) issues.add(path+" -> "+link);
+    const studies = {
+      "/guides/tile-waste-factor-by-layout/":["Short by 1","layout uses 22. 2 whole tiles left","4"],
+      "/guides/flooring-waste-factor/":["53 planks in 8 cartons","Along A 53 planks in 9 cartons","6"],
+      "/guides/4x8-vs-4x12-drywall/":["18 sheets cover 576","10 sheets cover 320","96"]
+    };
+    if (studies[path]) {
+      const [initial,changed,value]=studies[path];
+      const study=page.locator("#room-study");
+      await study.locator("[data-results]").getByText(initial,{exact:false}).first().waitFor({timeout:10000});
+      if(path.includes("drywall")) await study.locator("select").first().selectOption("96");
+      await study.locator("select").last().selectOption(value);
+      assert.ok((await study.innerText()).includes(changed),path);
+    }
     if(path==="/project-planner/"){
       await page.waitForSelector("main astro-island:not([ssr]) form");
       await page.getByPlaceholder("Floor tile, box").fill("Tiles");

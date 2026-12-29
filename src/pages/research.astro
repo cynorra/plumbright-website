@@ -6,6 +6,12 @@ const tile = rows("tiles"), plank = rows("planks"), wall = rows("drywall");
 ---
 <PageLayout title="Material waste research" description="Download room-level tile, plank and drywall simulations and check how often a fixed ordering allowance runs short." updated={new Date("2026-12-29")}>
   <p>These are simulated rectangles, each weighted equally. Counts describe this grid of dimensions. They do not measure the odds of a shortage on a job site.</p>
+  <h2>Look up a room without opening a spreadsheet</h2>
+  <ul>
+    <li><a href="/guides/tile-waste-factor-by-layout/#room-study">Tile carton check</a> — see whether rounding to full cartons absorbs a shortage.</li>
+    <li><a href="/guides/flooring-waste-factor/#room-study">Plank direction comparison</a> — rotate the boards and compare unopened stock.</li>
+    <li><a href="/guides/4x8-vs-4x12-drywall/#room-study">Drywall price comparison</a> — find the price ratio where longer sheets start saving money.</li>
+  </ul>
   <h2>When does a fixed allowance fall short?</h2>
   <p>Both room dimensions run from 60 to 240 inches in 3-inch steps. For each layout, compare the modeled piece count with the area estimate plus the allowance, rounded up. A positive last column in the CSV means a shortage.</p>
   <table><thead><tr><th>Piece (in)</th><th>Allowance</th><th>Short / tested</th></tr></thead>
